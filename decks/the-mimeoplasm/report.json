@@ -115,75 +115,6 @@
       "alternatives": []
     },
     {
-      "out": "Duplicant",
-      "in": "Fauna Shaman",
-      "category": "synergy",
-      "reason": "[[Fauna Shaman]] turns a creature in hand into both graveyard setup and the next creature you need. [[Duplicant]] is useful removal, but six mana is too much for that job here.",
-      "outCard": {
-        "name": "Duplicant",
-        "oracleId": "ea86abfa-6cab-4ef0-8463-34136fc25b59",
-        "manaCost": "{6}",
-        "cmc": 6,
-        "typeLine": "Artifact Creature — Shapeshifter",
-        "oracleText": "Imprint — When this creature enters, you may exile target nontoken creature.\nAs long as a card exiled with this creature is a creature card, this creature has the power, toughness, and creature types of the last creature card exiled with it. It's still a Shapeshifter.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.33,
-        "power": "2",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/9/e/9ecb184f-c282-42f3-9576-09781a116352.jpg?1783915408",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/e/9ecb184f-c282-42f3-9576-09781a116352.jpg?1783915408",
-        "scryfallUri": "https://scryfall.com/card/cmm/946/duplicant?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "inCard": {
-        "name": "Fauna Shaman",
-        "oracleId": "35b8fa77-4e85-418b-b335-cd1af127075c",
-        "manaCost": "{1}{G}",
-        "cmc": 2,
-        "typeLine": "Creature — Elf Shaman",
-        "oracleText": "{G}, {T}, Discard a creature card: Search your library for a creature card, reveal it, put it into your hand, then shuffle.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 4.32,
-        "power": "2",
-        "toughness": "2",
-        "image": "https://cards.scryfall.io/normal/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
-        "scryfallUri": "https://scryfall.com/card/bro/179/fauna-shaman?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Hermit Druid",
-          "image": "https://cards.scryfall.io/normal/front/3/9/39c66895-9c2d-49db-8261-e300a69b6cd5.jpg?1783908097",
-          "scryfallUri": "https://scryfall.com/card/inr/202/hermit-druid?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Extractor Demon",
       "in": "Birds of Paradise",
       "category": "ramp",
@@ -901,22 +832,22 @@
     "mana": {
       "landCount": 36,
       "mdfcLands": 0,
-      "recommendedLands": 38,
-      "avgCmc": 3.48,
+      "recommendedLands": 37,
+      "avgCmc": 3.41,
       "curve": {
         "1": 5,
-        "2": 16,
+        "2": 17,
         "3": 17,
         "4": 8,
         "5": 9,
-        "6": 5,
+        "6": 4,
         "7+": 3
       },
       "colors": [
         {
           "color": "U",
           "pips": 18,
-          "pipShare": 0.182,
+          "pipShare": 0.18,
           "landSources": 15,
           "rampSources": 1,
           "targetSources": 17,
@@ -929,7 +860,7 @@
         {
           "color": "B",
           "pips": 39,
-          "pipShare": 0.394,
+          "pipShare": 0.39,
           "landSources": 18,
           "rampSources": 2,
           "targetSources": 18,
@@ -941,8 +872,8 @@
         },
         {
           "color": "G",
-          "pips": 42,
-          "pipShare": 0.424,
+          "pips": 43,
+          "pipShare": 0.43,
           "landSources": 17,
           "rampSources": 2,
           "targetSources": 19,
@@ -966,7 +897,6 @@
       },
       "rampCount": 9,
       "issues": [
-        "Only 36 lands; about 38 recommended for an average mana value of 3.48.",
         "Blue: 15 lands make it, about 17 wanted.",
         "Green: 17 lands make it, about 19 wanted."
       ]
@@ -977,27 +907,27 @@
       "landDropByTurn": {
         "1": 99.9,
         "2": 99.7,
-        "3": 89.1,
-        "4": 72,
+        "3": 89.3,
+        "4": 72.3,
         "5": 53,
-        "6": 35.8,
-        "7": 22.4,
-        "8": 13
+        "6": 36,
+        "7": 22.3,
+        "8": 13.1
       },
-      "commanderOnCurve": 66.6,
+      "commanderOnCurve": 67.4,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
         "3": 2.2,
-        "4": 32.7,
-        "5": 66.6,
-        "6": 78.1,
-        "7": 84.9,
-        "8": 89.8
+        "4": 33.6,
+        "5": 67.4,
+        "6": 79,
+        "7": 85.7,
+        "8": 90.4
       },
-      "allColorsByTurn3": 81.8,
-      "avgManaTurn4": 4.37,
-      "screwRate": 6.9,
+      "allColorsByTurn3": 82.2,
+      "avgManaTurn4": 4.39,
+      "screwRate": 6.8,
       "floodRate": 0.4,
       "combos": []
     },
@@ -1019,7 +949,7 @@
       },
       {
         "role": "removal",
-        "count": 9,
+        "count": 8,
         "target": 8
       },
       {
@@ -1034,7 +964,7 @@
       },
       {
         "role": "tutor",
-        "count": 5,
+        "count": 6,
         "target": 0
       },
       {
@@ -1059,7 +989,7 @@
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 340.85
+    "totalPriceUsd": 344.84
   },
   "after": {
     "mana": {
@@ -1235,7 +1165,7 @@
       "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/513-5034--46/",
-      "popularity": 373710
+      "popularity": 374243
     },
     {
       "id": "936-1290",
@@ -1255,7 +1185,7 @@
       "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/936-1290/",
-      "popularity": 65236
+      "popularity": 65333
     },
     {
       "id": "542-5034",
@@ -1273,7 +1203,7 @@
       "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-5034/",
-      "popularity": 38437
+      "popularity": 38482
     },
     {
       "id": "936-5069",
@@ -1292,7 +1222,7 @@
       "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/936-5069/",
-      "popularity": 20113
+      "popularity": 20141
     },
     {
       "id": "864-5352",
@@ -1317,7 +1247,7 @@
       "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-5352/",
-      "popularity": 12737
+      "popularity": 12753
     },
     {
       "id": "864-2596-4050",
@@ -1340,7 +1270,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Eternal Witness and all other creatures you control, adding {B} for each creature sacrificed.\nCast Living Death by paying {3}{B}{B}, causing each player to exile all creatures from their graveyard, sacrifice all creatures they control, then return the exiled cards to the battlefield.\nWhen Eternal Witness enters the battlefield, it triggers, returning Living Death from your graveyard to your hand.\nRepeat any number of times.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-2596-4050/",
-      "popularity": 10444
+      "popularity": 10458
     },
     {
       "id": "4131-4684",
@@ -1357,7 +1287,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4684/",
-      "popularity": 10211
+      "popularity": 10210
     },
     {
       "id": "182-6323",
@@ -1375,7 +1305,7 @@
       "description": "Declare Jumbo Cactuar as an attacker, triggering its ability, giving it +9999/+0 until end of turn.\nActivate Jarad by paying {1}{B}{G} and sacrificing Jumbo Cactuar, causing each opponent to lose 10,000 life.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/182-6323/",
-      "popularity": 5402
+      "popularity": 5414
     },
     {
       "id": "182-2749",
@@ -1393,7 +1323,7 @@
       "description": "Activate Wall of Blood by paying 1 life, causing it to get +1/+1 until end of turn.\nRepeat step 1 until Wall of Blood's power is equal to the highest life total among your opponent.\nActivate Jarad by paying {1}{B}{G} and sacrificing Wall of Blood, causing each opponent to lose life equal to Wall of Blood's power.\nEach opponent loses the game due to having zero or less life.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/182-2749/",
-      "popularity": 4146
+      "popularity": 4152
     },
     {
       "id": "876-4944",
@@ -1410,7 +1340,7 @@
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
       "bracketTag": "O",
       "url": "https://commanderspellbook.com/combo/876-4944/",
-      "popularity": 4086
+      "popularity": 4087
     },
     {
       "id": "3609-4312",
@@ -1463,7 +1393,7 @@
       "description": "Cast Animate Dead by paying {1}{B}.\nAnimate Dead enters the battlefield, returning Kederekt Leviathan from your graveyard to the battlefield attached with Animate Dead.\nKederekt Leviathan triggers, returning all nonland permanents to their owner's hands.\nAnimate Dead triggers, causing you to sacrifice Kederekt Leviathan.\nRepeat each turn.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4413-4812/",
-      "popularity": 2068
+      "popularity": 2072
     },
     {
       "id": "4091-4684",
@@ -1480,7 +1410,7 @@
       "description": "Activate Aphetto Alchemist by tapping it, untapping itself.\nWhen Aphetto Alchemist becomes untapped, Mesmeric Orb triggers, causing you to mill a card.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4091-4684/",
-      "popularity": 1939
+      "popularity": 1942
     },
     {
       "id": "445-3304",
@@ -1534,7 +1464,7 @@
       "description": "Activate Phyrexian Devourer's second ability by exiling the top card of your library, causing you to put a number of +1/+1 counters on Phyrexian Devourer equal to that card's mana value.\nRepeat step 1 until Phyrexian Devourer's power is greater than each opponent's life total.\nPhyrexian Devourer's first ability triggers.\nHolding priority, activate Jarad by paying {1}{B}{G} and sacrificing Phyrexian Devourer, causing each opponent to lose life equal to Phyrexian Devourer's power.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/182-4899/",
-      "popularity": 634
+      "popularity": 636
     },
     {
       "id": "182-1877",
@@ -1552,7 +1482,7 @@
       "description": "Cast Hatred by paying {3}{B}{B} and by paying life equal to the highest life total among your opponent, causing any other creature you control to get +X/+0 until end of turn, where X is the life paid this way.\nActivate Jarad by paying {1}{B}{G} and sacrificing the creature, causing each opponent to lose life equal to the creature's power.\nEach opponent loses the game due to having zero or less life.",
       "bracketTag": "O",
       "url": "https://commanderspellbook.com/combo/182-1877/",
-      "popularity": 426
+      "popularity": 427
     },
     {
       "id": "648-3304",
@@ -1570,7 +1500,7 @@
       "description": "Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fractal creature token and putting a number of +1/+1 counters on it equal to the number of cards in your library.\nActivate Greater Good by sacrificing the Fractal, causing you to draw cards equal to the Fractal's power, then discard three cards.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/648-3304/",
-      "popularity": 375
+      "popularity": 377
     },
     {
       "id": "876-2796",
@@ -1668,7 +1598,7 @@
       "massLandDenial": [],
       "extraTurns": [],
       "combos": [],
-      "power": 39,
+      "power": 41,
       "position": "low",
       "checks": [
         {
@@ -2293,6 +2223,18 @@
       "delta": 0
     },
     {
+      "name": "Scavenging Ooze",
+      "manaCost": "{1}{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
+      "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
+      "priceUsd": 0.3,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Sheoldred, Whispering One",
       "manaCost": "{5}{B}{B}",
       "qty": 1,
@@ -2593,14 +2535,14 @@
       "delta": 0
     },
     {
-      "name": "Scavenging Ooze",
+      "name": "Fauna Shaman",
       "manaCost": "{1}{G}",
       "qty": 1,
       "group": "Creature",
       "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
-      "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
-      "priceUsd": 0.3,
+      "image": "https://cards.scryfall.io/normal/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
+      "scryfallUri": "https://scryfall.com/card/bro/179/fauna-shaman?utm_source=api",
+      "priceUsd": 4.32,
       "isNew": false,
       "delta": 0
     },
@@ -2613,18 +2555,6 @@
       "image": "https://cards.scryfall.io/normal/front/1/d/1df2c2a6-94a9-4365-9bd5-dd5f2854c562.jpg?1793023039",
       "scryfallUri": "https://scryfall.com/card/trc/448/toxic-deluge?utm_source=api",
       "priceUsd": 3.66,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Fauna Shaman",
-      "manaCost": "{1}{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
-      "scryfallUri": "https://scryfall.com/card/bro/179/fauna-shaman?utm_source=api",
-      "priceUsd": 4.32,
       "isNew": true,
       "delta": 1
     },
@@ -2956,18 +2886,6 @@
         "delta": 0
       },
       {
-        "name": "Duplicant",
-        "manaCost": "{6}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 6,
-        "image": "https://cards.scryfall.io/normal/front/9/e/9ecb184f-c282-42f3-9576-09781a116352.jpg?1783915408",
-        "scryfallUri": "https://scryfall.com/card/cmm/946/duplicant?utm_source=api",
-        "priceUsd": 0.33,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Entomb",
         "manaCost": "{B}",
         "qty": 1,
@@ -3048,6 +2966,18 @@
         "image": "https://cards.scryfall.io/normal/front/d/d/dde15e36-ad2d-4438-9b51-78a04bc80779.jpg?1793281387",
         "scryfallUri": "https://scryfall.com/card/trc/462/farseek?utm_source=api",
         "priceUsd": 0.43,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Fauna Shaman",
+        "manaCost": "{1}{G}",
+        "qty": 1,
+        "group": "Creature",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
+        "scryfallUri": "https://scryfall.com/card/bro/179/fauna-shaman?utm_source=api",
+        "priceUsd": 4.32,
         "isNew": false,
         "delta": 0
       },
@@ -3718,7 +3648,7 @@
         "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/513-5034--46/",
-        "popularity": 373710
+        "popularity": 374243
       },
       {
         "id": "936-1290",
@@ -3738,7 +3668,7 @@
         "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/936-1290/",
-        "popularity": 65236
+        "popularity": 65333
       },
       {
         "id": "542-5034",
@@ -3756,7 +3686,7 @@
         "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/542-5034/",
-        "popularity": 38437
+        "popularity": 38482
       },
       {
         "id": "936-5069",
@@ -3775,7 +3705,7 @@
         "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/936-5069/",
-        "popularity": 20113
+        "popularity": 20141
       },
       {
         "id": "864-5352",
@@ -3800,7 +3730,7 @@
         "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/864-5352/",
-        "popularity": 12737
+        "popularity": 12753
       },
       {
         "id": "864-2596-4050",
@@ -3823,7 +3753,7 @@
         "description": "Activate Phyrexian Altar by sacrificing Eternal Witness and all other creatures you control, adding {B} for each creature sacrificed.\nCast Living Death by paying {3}{B}{B}, causing each player to exile all creatures from their graveyard, sacrifice all creatures they control, then return the exiled cards to the battlefield.\nWhen Eternal Witness enters the battlefield, it triggers, returning Living Death from your graveyard to your hand.\nRepeat any number of times.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/864-2596-4050/",
-        "popularity": 10444
+        "popularity": 10458
       },
       {
         "id": "182-6323",
@@ -3841,7 +3771,7 @@
         "description": "Declare Jumbo Cactuar as an attacker, triggering its ability, giving it +9999/+0 until end of turn.\nActivate Jarad by paying {1}{B}{G} and sacrificing Jumbo Cactuar, causing each opponent to lose 10,000 life.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/182-6323/",
-        "popularity": 5402
+        "popularity": 5414
       },
       {
         "id": "182-2749",
@@ -3859,7 +3789,7 @@
         "description": "Activate Wall of Blood by paying 1 life, causing it to get +1/+1 until end of turn.\nRepeat step 1 until Wall of Blood's power is equal to the highest life total among your opponent.\nActivate Jarad by paying {1}{B}{G} and sacrificing Wall of Blood, causing each opponent to lose life equal to Wall of Blood's power.\nEach opponent loses the game due to having zero or less life.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/182-2749/",
-        "popularity": 4146
+        "popularity": 4152
       },
       {
         "id": "876-4944",
@@ -3876,7 +3806,7 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/876-4944/",
-        "popularity": 4086
+        "popularity": 4087
       },
       {
         "id": "3609-4312",
@@ -3929,7 +3859,7 @@
         "description": "Cast Animate Dead by paying {1}{B}.\nAnimate Dead enters the battlefield, returning Kederekt Leviathan from your graveyard to the battlefield attached with Animate Dead.\nKederekt Leviathan triggers, returning all nonland permanents to their owner's hands.\nAnimate Dead triggers, causing you to sacrifice Kederekt Leviathan.\nRepeat each turn.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/4413-4812/",
-        "popularity": 2068
+        "popularity": 2072
       },
       {
         "id": "445-3304",
@@ -3966,7 +3896,7 @@
         "description": "Activate Phyrexian Devourer's second ability by exiling the top card of your library, causing you to put a number of +1/+1 counters on Phyrexian Devourer equal to that card's mana value.\nRepeat step 1 until Phyrexian Devourer's power is greater than each opponent's life total.\nPhyrexian Devourer's first ability triggers.\nHolding priority, activate Jarad by paying {1}{B}{G} and sacrificing Phyrexian Devourer, causing each opponent to lose life equal to Phyrexian Devourer's power.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/182-4899/",
-        "popularity": 634
+        "popularity": 636
       },
       {
         "id": "182-1877",
@@ -3984,7 +3914,7 @@
         "description": "Cast Hatred by paying {3}{B}{B} and by paying life equal to the highest life total among your opponent, causing any other creature you control to get +X/+0 until end of turn, where X is the life paid this way.\nActivate Jarad by paying {1}{B}{G} and sacrificing the creature, causing each opponent to lose life equal to the creature's power.\nEach opponent loses the game due to having zero or less life.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/182-1877/",
-        "popularity": 426
+        "popularity": 427
       },
       {
         "id": "648-3304",
@@ -4002,7 +3932,7 @@
         "description": "Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fractal creature token and putting a number of +1/+1 counters on it equal to the number of cards in your library.\nActivate Greater Good by sacrificing the Fractal, causing you to draw cards equal to the Fractal's power, then discard three cards.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/648-3304/",
-        "popularity": 375
+        "popularity": 377
       },
       {
         "id": "876-2796",
@@ -4066,13 +3996,32 @@
         "description": "Activate Greater Good by sacrificing a creature with power 1 or greater, causing you to to draw cards equal to the creature's power and then discard three cards.\nCryptcaller Chariot triggers, causing you to create a tapped 2/2 Zombie creature token for each card discarded.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/3304-6264/",
-        "popularity": 160
+        "popularity": 161
+      },
+      {
+        "id": "1061-6653-6655",
+        "cards": [
+          "Fauna Shaman",
+          "Timestream Navigator",
+          "Genesis"
+        ],
+        "missing": [
+          "Timestream Navigator"
+        ],
+        "produces": [
+          "Infinite turns",
+          "Lock"
+        ],
+        "description": "At the beginning of your upkeep, Genesis triggers, causing you to pay {2}{G} to return it from your graveyard to your hand.\nActivate Timestream Navigator by paying {2}{U}{U}, tapping it, and putting it from the battlefield onto the bottom of your library, causing you to take an extra turn after this one.\nActivate Fauna Shaman by paying {G}, tapping it and discarding Genesis, searching your library for Timestream Navigator and putting it into your hand.\nCast Timestream Navigator by paying {1}{U}.\nRepeat each turn.",
+        "bracketTag": "R",
+        "url": "https://commanderspellbook.com/combo/1061-6653-6655/",
+        "popularity": 2
       }
     ]
   },
   "manaSuggestions": [
     {
-      "id": "0cfa10de-993d-4536-b802-2ea317076185",
+      "id": "a26e427b-b29b-42e8-aedf-65912862a88e",
       "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
       "changes": [
         {
@@ -4376,102 +4325,117 @@
         "Jarad, Golgari Lich Lord"
       ],
       "explanation": "[[Mesmeric Orb]] stocks opposing graveyards with creatures for [[Scavenging Ooze]] to exile, letting it grow without consuming your own reanimation targets. Once it's big enough, sacrifice it to [[Jarad, Golgari Lich Lord]] to make each opponent lose life equal to its power."
+    },
+    {
+      "title": "Draw 18, Reanimate, Repeat",
+      "cards": [
+        "Fauna Shaman",
+        "Yargle and Multani",
+        "Sheoldred, Whispering One",
+        "Greater Good"
+      ],
+      "explanation": "Discard [[Yargle and Multani]] to [[Fauna Shaman]] to find [[Sheoldred, Whispering One]], which can reanimate the 18-power creature on your upkeep. Sacrifice it to [[Greater Good]] to draw eighteen cards and discard three, leaving it in the graveyard for your next upkeep."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "[[The Mimeoplasm]] turns creatures from any graveyard into oversized threats. Win with commander damage, poison, or a big sacrifice to [[Jarad, Golgari Lich Lord]].",
+      "summary": "Fill graveyards, then reanimate threats or turn them into one huge attacker with [[The Mimeoplasm]]. Win with commander damage, poison, or a big sacrifice to [[Jarad, Golgari Lich Lord]].",
       "early": [
-        "Use [[Skull Prophet]] for mana first, then mill once you have enough lands.",
-        "Cycle [[Titanoth Rex]] to stock your graveyard and give a creature trample."
+        "Use [[Skull Prophet]] for mana early, then mill yourself when you can spare it.",
+        "Discard [[Golgari Grave-Troll]] to [[Frantic Search]], then dredge it on your next draw.",
+        "Discard [[Wonder]] to [[Survival of the Fittest]], then find [[Titanoth Rex]] to cycle."
       ],
       "mid": [
-        "Use [[Buried Alive]] to find [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]].",
-        "Sacrifice a spare creature to [[Victimize]] to return [[Acidic Slime]] and [[Eternal Witness]].",
-        "Use [[Life from the Loam]] to recover lands sacrificed to [[Sylvan Safekeeper]]."
+        "Bury [[Titanoth Rex]], [[Yargle and Multani]], and [[Skithiryx, the Blight Dragon]] with [[Buried Alive]].",
+        "Sacrifice [[Sakura-Tribe Elder]] to [[Victimize]] for [[Sheoldred, Whispering One]] and [[Eternal Witness]].",
+        "Use opposing graveyards for [[The Mimeoplasm]] to save your own creatures for [[Victimize]]."
       ],
       "late": [
-        "Cast [[Living Death]] when your graveyard has better creatures than your opponents’ graveyards.",
-        "Double [[The Mimeoplasm]]’s counters with [[Vorel of the Hull Clade]] before attacking."
+        "Double [[The Mimeoplasm]]'s counters with [[Vorel of the Hull Clade]] before equipping [[Lightning Greaves]].",
+        "Protect [[The Mimeoplasm]] with [[Sylvan Safekeeper]] and recover sacrificed lands with [[Life from the Loam]].",
+        "Turn a doomed [[The Mimeoplasm]] into a fresh hand and stocked graveyard with [[Greater Good]]."
       ],
       "winConditions": [
-        "Have [[The Mimeoplasm]] copy [[Titanoth Rex]] using [[Yargle and Multani]] for 29 trampling power.",
-        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]] to threaten a one-hit poison kill.",
-        "Sacrifice a huge [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]] to drain everyone."
+        "Deal lethal commander damage with [[The Mimeoplasm]] as [[Titanoth Rex]], boosted by [[Yargle and Multani]].",
+        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]], using [[Titanoth Rex]] for lethal poison.",
+        "Finish the table by feeding a huge [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]]."
       ],
       "keyCards": [
         {
-          "name": "The Mimeoplasm",
-          "why": "Copies one creature and adds another creature’s power as counters."
-        },
-        {
           "name": "Buried Alive",
-          "why": "Stocks your graveyard with a copy target, extra power, and backup."
+          "why": "Stocks your graveyard for commander damage, poison, or reanimation."
         },
         {
-          "name": "Wonder",
-          "why": "Grants your creatures flying from the graveyard if you control an Island."
+          "name": "Survival of the Fittest",
+          "why": "Discards reanimation targets while finding your next creature."
         },
         {
           "name": "Victimize",
-          "why": "Trades one creature for two from your graveyard."
+          "why": "Trades one expendable creature for two threats from your graveyard."
+        },
+        {
+          "name": "Yargle and Multani",
+          "why": "Adds eighteen counters when [[The Mimeoplasm]] uses its power."
+        },
+        {
+          "name": "Wonder",
+          "why": "Grants flying from your graveyard while you control an Island."
         }
       ],
-      "mulligan": "Keep three lands, early mana from [[Skull Prophet]] or [[Farseek]], and a graveyard setup card.",
+      "mulligan": "Keep three lands including a green source, ramp like [[Farseek]], and setup like [[Buried Alive]].",
       "watchOut": [
-        "Graveyard exile can strand [[Victimize]], so avoid committing every threat to the graveyard.",
-        "[[Lightning Greaves]] also stops your own [[Vorel of the Hull Clade]] from targeting the wearer.",
-        "[[Bane of Progress]] destroys your own [[Animate Dead]] and [[Survival of the Fittest]]."
+        "Keep some threats in hand because graveyard exile can blank [[The Mimeoplasm]] or [[Victimize]].",
+        "Exile opposing threats with [[Scavenging Ooze]] before [[Living Death]] can bring them back."
       ]
     },
     "optimized": {
-      "summary": "Fill graveyards, then use [[The Mimeoplasm]] to give an evasive creature a huge power boost. Win with commander damage, poison, or a table-wide drain from [[Jarad, Golgari Lich Lord]].",
+      "summary": "Fill graveyards to build a huge [[The Mimeoplasm]] or bring threats back with [[Victimize]]. Win with commander damage, poison, or a big drain from [[Jarad, Golgari Lich Lord]].",
       "early": [
-        "Use [[Nature's Lore]] to fetch [[Breeding Pool]], an Island for [[Wonder]].",
-        "Play [[Skull Prophet]] to ramp or mill, depending on what your hand needs.",
-        "Cycle [[Titanoth Rex]] to draw a card and stock your graveyard."
+        "Fetch [[Breeding Pool]] with [[Nature's Lore]] so [[Wonder]] can grant flying from your graveyard.",
+        "Use [[Skull Prophet]] for mana first, then mill to stock your graveyard.",
+        "Put [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]] into your graveyard with [[Buried Alive]]."
       ],
       "mid": [
-        "Use [[Buried Alive]] to bury [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]].",
-        "Have [[The Mimeoplasm]] copy [[Titanoth Rex]] and exile [[Yargle and Multani]] for counters.",
-        "Sacrifice [[Skull Prophet]] to [[Victimize]] to bring back [[Sheoldred, Whispering One]] and [[Eternal Witness]]."
+        "Copy [[Titanoth Rex]] with [[The Mimeoplasm]], exiling [[Yargle and Multani]] for eighteen +1/+1 counters.",
+        "Trade a spare creature for [[Sheoldred, Whispering One]] and [[Eternal Witness]] with [[Victimize]].",
+        "Protect [[The Mimeoplasm]] with [[Sylvan Safekeeper]], then recover sacrificed lands with [[Life from the Loam]]."
       ],
       "late": [
-        "Use [[Sylvan Safekeeper]] to protect [[The Mimeoplasm]], then recover sacrificed lands with [[Life from the Loam]].",
-        "Let [[Mesmeric Orb]] grow [[Lord of Extinction]] before sacrificing it to [[Jarad, Golgari Lich Lord]]."
+        "Turn [[Lord of Extinction]] into counters for [[The Mimeoplasm]] after [[Mesmeric Orb]] fills graveyards.",
+        "Double [[The Mimeoplasm]]'s counters with [[Vorel of the Hull Clade]] before equipping [[Lightning Greaves]]."
       ],
       "winConditions": [
-        "Swing for commander damage with [[The Mimeoplasm]] copying a trampling [[Titanoth Rex]].",
-        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]] and add enough counters for lethal poison.",
-        "Sacrifice a huge [[The Mimeoplasm]] to [[Jarad, Golgari Lich Lord]] to drain every opponent."
+        "Connect with your 29-power [[The Mimeoplasm]] to knock someone out with commander damage.",
+        "Copy [[Skithiryx, the Blight Dragon]] with counters from [[Titanoth Rex]] for a lethal poison hit.",
+        "Drain every opponent by sacrificing your oversized [[The Mimeoplasm]] to [[Jarad, Golgari Lich Lord]]."
       ],
       "keyCards": [
         {
           "name": "The Mimeoplasm",
-          "why": "Copies one graveyard creature and uses another's power for counters."
+          "why": "Copies from any graveyard and converts another creature's power into counters."
         },
         {
           "name": "Buried Alive",
-          "why": "Sets up both commander targets and leaves [[Wonder]] behind."
+          "why": "Bins a creature to copy, one for counters, and [[Wonder]]."
         },
         {
-          "name": "Wonder",
-          "why": "Gives your team flying from the graveyard with an Island."
+          "name": "Survival of the Fittest",
+          "why": "Discards creatures for reanimation while finding your next threat."
+        },
+        {
+          "name": "Mesmeric Orb",
+          "why": "Fills every graveyard and grows [[Lord of Extinction]]."
         },
         {
           "name": "Victimize",
-          "why": "Trades a spare creature for two buried threats."
-        },
-        {
-          "name": "Jarad, Golgari Lich Lord",
-          "why": "Turns one huge creature into life loss for every opponent."
+          "why": "Trades one expendable creature for two from your graveyard."
         }
       ],
-      "mulligan": "Keep three lands, early ramp like [[Skull Prophet]], and graveyard setup like [[Grisly Salvage]].",
+      "mulligan": "Keep two or three lands with green mana, ramp like [[Nature's Lore]], and graveyard setup like [[Grisly Salvage]] or [[Buried Alive]].",
       "watchOut": [
-        "Graveyard hate can strand [[The Mimeoplasm]], so avoid burying every threat at once.",
-        "Check opponents' graveyards before casting [[Living Death]], especially after [[Mesmeric Orb]] fills them.",
-        "Leave [[Wonder]] in your graveyard if you want it to give your team flying."
+        "Remove graveyard hate with [[Assassin's Trophy]] before loading up with [[Buried Alive]].",
+        "Check opposing graveyards before casting [[Living Death]], especially after [[Mesmeric Orb]] fills them.",
+        "Keep [[Wonder]] in your graveyard when choosing creatures to exile with [[The Mimeoplasm]]."
       ]
     }
   },
@@ -5275,6 +5239,11 @@
       "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
       "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
       "priceUsd": 0.3
+    },
+    "Timestream Navigator": {
+      "image": "https://cards.scryfall.io/normal/front/0/8/086afafe-6b6c-4a54-8ce7-0040295d309c.jpg?1783913879",
+      "scryfallUri": "https://scryfall.com/card/lcc/178/timestream-navigator?utm_source=api",
+      "priceUsd": 0.38
     }
   },
   "edits": [
@@ -5673,6 +5642,25 @@
           "name": "Scavenging Ooze",
           "qty": 1,
           "reason": "Adds a two-mana creature that can selectively exile cards from graveyards."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T15:59:41.727Z",
+      "request": "Swap: Duplicant → Fauna Shaman",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Duplicant",
+          "qty": 1,
+          "reason": "[[Fauna Shaman]] turns a creature in hand into both graveyard setup and the next creature you need. [[Duplicant]] is useful removal, but six mana is too much for that job here."
+        },
+        {
+          "action": "add",
+          "name": "Fauna Shaman",
+          "qty": 1,
+          "reason": "[[Fauna Shaman]] turns a creature in hand into both graveyard setup and the next creature you need. [[Duplicant]] is useful removal, but six mana is too much for that job here."
         }
       ]
     }

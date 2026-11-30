@@ -18,7 +18,6 @@ Deck
 1 Decree of Pain
 1 Dreadship Reef
 1 Dreamborn Muse
-1 Duplicant
 1 Entomb
 1 Eternal Witness
 1 Exotic Orchard
@@ -26,6 +25,7 @@ Deck
 1 Fabled Passage
 1 Fact or Fiction
 1 Farseek
+1 Fauna Shaman
 8 Forest
 1 Frantic Search
 1 Genesis
