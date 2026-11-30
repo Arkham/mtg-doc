@@ -51,73 +51,6 @@
   ],
   "swaps": [
     {
-      "out": "Mindleech Mass",
-      "in": "Windfall",
-      "category": "draw",
-      "reason": "[[Windfall]] turns stranded reanimation targets into graveyard resources and reloads your hand for three mana. [[Mindleech Mass]] needs to connect before it pays off.",
-      "outCard": {
-        "name": "Mindleech Mass",
-        "oracleId": "facc2d6f-3f28-4b87-b643-44fdf939a2b5",
-        "manaCost": "{5}{U}{B}{B}",
-        "cmc": 8,
-        "typeLine": "Creature — Horror",
-        "oracleText": "Trample\nWhenever this creature deals combat damage to a player, you may look at that player's hand. If you do, you may cast a spell from among those cards without paying its mana cost.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.54,
-        "power": "6",
-        "toughness": "6",
-        "image": "https://cards.scryfall.io/normal/front/8/8/88df246f-708b-4fbb-94e4-6df9471e626e.jpg?1783913282",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/8/88df246f-708b-4fbb-94e4-6df9471e626e.jpg?1783913282",
-        "scryfallUri": "https://scryfall.com/card/rvr/201/mindleech-mass?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Windfall",
-        "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50",
-        "manaCost": "{2}{U}",
-        "cmc": 3,
-        "typeLine": "Sorcery",
-        "oracleText": "Each player discards their hand, then draws cards equal to the greatest number of cards a player discarded this way.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 5.41,
-        "image": "https://cards.scryfall.io/normal/front/9/c/9ce7113b-08f7-4584-b65f-a7b5caa90c2f.jpg?1783911933",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/c/9ce7113b-08f7-4584-b65f-a7b5caa90c2f.jpg?1783911933",
-        "scryfallUri": "https://scryfall.com/card/otc/123/windfall?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": []
-    },
-    {
       "out": "Decree of Pain",
       "in": "Toxic Deluge",
       "category": "interaction",
@@ -180,222 +113,6 @@
         ]
       },
       "alternatives": []
-    },
-    {
-      "out": "Gaea's Revenge",
-      "in": "Yargle and Multani",
-      "category": "synergy",
-      "reason": "[[Yargle and Multani]] gives [[The Mimeoplasm]] a predictable eighteen counters without needing a stocked graveyard. [[Gaea's Revenge]] contributes only eight when used as the power donor.",
-      "outCard": {
-        "name": "Gaea's Revenge",
-        "oracleId": "26f6cc1e-d85e-45a3-a1ed-7f09d7cfc7df",
-        "manaCost": "{5}{G}{G}",
-        "cmc": 7,
-        "typeLine": "Creature — Elemental",
-        "oracleText": "This spell can't be countered.\nHaste\nThis creature can't be the target of nongreen spells or abilities from nongreen sources.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.31,
-        "power": "8",
-        "toughness": "5",
-        "image": "https://cards.scryfall.io/normal/front/5/0/50fad73f-c6eb-46d7-8971-9be4d7d7b75f.jpg?1783938322",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/0/50fad73f-c6eb-46d7-8971-9be4d7d7b75f.jpg?1783938322",
-        "scryfallUri": "https://scryfall.com/card/ori/177/gaeas-revenge?utm_source=api",
-        "roles": [
-          "protection"
-        ]
-      },
-      "inCard": {
-        "name": "Yargle and Multani",
-        "oracleId": "980e1721-3717-4425-95a4-938dbf2ac661",
-        "manaCost": "{3}{B}{B}{G}",
-        "cmc": 6,
-        "typeLine": "Legendary Creature — Frog Spirit Elemental",
-        "oracleText": "",
-        "colors": [
-          "B",
-          "G"
-        ],
-        "colorIdentity": [
-          "B",
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": true,
-        "priceUsd": 2.42,
-        "power": "18",
-        "toughness": "6",
-        "image": "https://cards.scryfall.io/normal/front/9/c/9c15e244-14cc-46a5-abd4-66a58d1c0dd0.jpg?1783916936",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/c/9c15e244-14cc-46a5-abd4-66a58d1c0dd0.jpg?1783916936",
-        "scryfallUri": "https://scryfall.com/card/mom/256/yargle-and-multani?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Sepulchral Primordial",
-      "in": "Consuming Aberration",
-      "category": "synergy",
-      "reason": "[[Consuming Aberration]] is both a scalable power donor and a threat that fills opposing graveyards for [[The Mimeoplasm]]. [[Sepulchral Primordial]] costs more and depends on opponents already having worthwhile creatures to steal.",
-      "outCard": {
-        "name": "Sepulchral Primordial",
-        "oracleId": "480454a0-fb10-432b-a963-8b0c0ffc6680",
-        "manaCost": "{5}{B}{B}",
-        "cmc": 7,
-        "typeLine": "Creature — Avatar",
-        "oracleText": "Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nWhen this creature enters, for each opponent, you may put up to one target creature card from that player's graveyard onto the battlefield under your control.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.39,
-        "power": "5",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/2/e/2ed2b1d9-3c23-4f2e-b816-6f2bea74b797.jpg?1783929474",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/e/2ed2b1d9-3c23-4f2e-b816-6f2bea74b797.jpg?1783929474",
-        "scryfallUri": "https://scryfall.com/card/znc/54/sepulchral-primordial?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Consuming Aberration",
-        "oracleId": "9b55fb72-237d-4935-b645-8ebc6eb4140e",
-        "manaCost": "{3}{U}{B}",
-        "cmc": 5,
-        "typeLine": "Creature — Horror",
-        "oracleText": "Consuming Aberration's power and toughness are each equal to the number of cards in your opponents' graveyards.\nWhenever you cast a spell, each opponent reveals cards from the top of their library until they reveal a land card, then puts those cards into their graveyard.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.38,
-        "power": "*",
-        "toughness": "*",
-        "image": "https://cards.scryfall.io/normal/front/4/9/497fba45-201d-4688-b420-d093beb4e8f4.jpg?1783907032",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/9/497fba45-201d-4688-b420-d093beb4e8f4.jpg?1783907032",
-        "scryfallUri": "https://scryfall.com/card/tdc/283/consuming-aberration?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Tornado Elemental",
-      "in": "Skull Prophet",
-      "category": "ramp",
-      "reason": "[[Skull Prophet]] accelerates the commander when you need mana and mills you when you need material. [[Tornado Elemental]] is an expensive answer to a narrow slice of the board.",
-      "outCard": {
-        "name": "Tornado Elemental",
-        "oracleId": "822cecd9-f93e-4fd4-a496-9bec653b4099",
-        "manaCost": "{5}{G}{G}",
-        "cmc": 7,
-        "typeLine": "Creature — Elemental",
-        "oracleText": "When this creature enters, it deals 6 damage to each creature with flying.\nYou may have this creature assign its combat damage as though it weren't blocked.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.36,
-        "power": "6",
-        "toughness": "6",
-        "image": "https://cards.scryfall.io/normal/front/9/8/9859d07b-d7df-4fc3-895a-6b2749c562ad.jpg?1783936241",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/8/9859d07b-d7df-4fc3-895a-6b2749c562ad.jpg?1783936241",
-        "scryfallUri": "https://scryfall.com/card/cma/159/tornado-elemental?utm_source=api",
-        "roles": [
-          "wipe"
-        ]
-      },
-      "inCard": {
-        "name": "Skull Prophet",
-        "oracleId": "39b51f62-8421-42d1-86d3-74fd6e6f31a2",
-        "manaCost": "{B}{G}",
-        "cmc": 2,
-        "typeLine": "Creature — Human Druid",
-        "oracleText": "{T}: Add {B} or {G}.\n{T}: Mill two cards. (Put the top two cards of your library into your graveyard.)",
-        "colors": [
-          "B",
-          "G"
-        ],
-        "colorIdentity": [
-          "B",
-          "G"
-        ],
-        "producedMana": [
-          "B",
-          "G"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.75,
-        "power": "3",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/e/a/ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126.jpg?1783907020",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/e/a/ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126.jpg?1783907020",
-        "scryfallUri": "https://scryfall.com/card/tdc/304/skull-prophet?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Hermit Druid",
-          "image": "https://cards.scryfall.io/normal/front/3/9/39c66895-9c2d-49db-8261-e300a69b6cd5.jpg?1783908097",
-          "scryfallUri": "https://scryfall.com/card/inr/202/hermit-druid?utm_source=api"
-        }
-      ]
     },
     {
       "out": "Duplicant",
@@ -535,80 +252,6 @@
         "scryfallUri": "https://scryfall.com/card/msc/170/birds-of-paradise?utm_source=api",
         "roles": [
           "ramp"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Hermit Druid",
-          "image": "https://cards.scryfall.io/normal/front/3/9/39c66895-9c2d-49db-8261-e300a69b6cd5.jpg?1783908097",
-          "scryfallUri": "https://scryfall.com/card/inr/202/hermit-druid?utm_source=api"
-        },
-        {
-          "name": "Brawn",
-          "image": "https://cards.scryfall.io/normal/front/8/c/8c05568e-fa50-46e9-aec4-1ba5e814029e.jpg?1783917143",
-          "scryfallUri": "https://scryfall.com/card/moc/292/brawn?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Steel Hellkite",
-      "in": "Titanoth Rex",
-      "category": "synergy",
-      "reason": "[[Titanoth Rex]] cycles for two mana, puts itself in the graveyard as an eleven-power donor, and can give an attacker trample. [[Steel Hellkite]] has to connect and take another mana investment before it removes anything.",
-      "outCard": {
-        "name": "Steel Hellkite",
-        "oracleId": "6e64f1e0-ddd6-4ee7-8797-086e234b02e8",
-        "manaCost": "{6}",
-        "cmc": 6,
-        "typeLine": "Artifact Creature — Dragon",
-        "oracleText": "Flying\n{2}: This creature gets +1/+0 until end of turn.\n{X}: Destroy each nonland permanent with mana value X whose controller was dealt combat damage by this creature this turn. Activate only once each turn.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.34,
-        "power": "5",
-        "toughness": "5",
-        "image": "https://cards.scryfall.io/normal/front/5/4/548cbc66-d915-4b94-86da-4c909a1ce645.jpg?1783907007",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/4/548cbc66-d915-4b94-86da-4c909a1ce645.jpg?1783907007",
-        "scryfallUri": "https://scryfall.com/card/tdc/327/steel-hellkite?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Titanoth Rex",
-        "oracleId": "8656a32b-eb95-402b-9daf-0b6d876b4b13",
-        "manaCost": "{7}{G}{G}",
-        "cmc": 9,
-        "typeLine": "Creature — Dinosaur Beast",
-        "oracleText": "Trample\nCycling {1}{G} ({1}{G}, Discard this card: Draw a card.)\nWhen you cycle this card, put a trample counter on target creature you control.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.37,
-        "power": "11",
-        "toughness": "11",
-        "image": "https://cards.scryfall.io/normal/front/9/d/9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88.jpg?1783931029",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/d/9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88.jpg?1783931029",
-        "scryfallUri": "https://scryfall.com/card/iko/174/titanoth-rex?utm_source=api",
-        "roles": [
-          "draw"
         ]
       },
       "alternatives": [
@@ -787,148 +430,6 @@
       ]
     },
     {
-      "out": "Corpse Connoisseur",
-      "in": "Arcane Signet",
-      "category": "ramp",
-      "reason": "[[Arcane Signet]] fixes all three colors and helps you reach five mana ahead of schedule. [[Corpse Connoisseur]] costs as much as the commander just to put one creature into the graveyard.",
-      "outCard": {
-        "name": "Corpse Connoisseur",
-        "oracleId": "f39e2611-c837-4ad7-b3a8-1ee48b74777c",
-        "manaCost": "{4}{B}",
-        "cmc": 5,
-        "typeLine": "Creature — Zombie Wizard",
-        "oracleText": "When this creature enters, you may search your library for a creature card, put that card into your graveyard, then shuffle.\nUnearth {3}{B} ({3}{B}: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.29,
-        "power": "3",
-        "toughness": "3",
-        "image": "https://cards.scryfall.io/normal/front/3/f/3f4ef04b-5434-480e-82a1-118ed1ff551f.jpg?1783936660",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/f/3f4ef04b-5434-480e-82a1-118ed1ff551f.jpg?1783936660",
-        "scryfallUri": "https://scryfall.com/card/mm3/61/corpse-connoisseur?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "inCard": {
-        "name": "Arcane Signet",
-        "oracleId": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
-        "manaCost": "{2}",
-        "cmc": 2,
-        "typeLine": "Artifact",
-        "oracleText": "{T}: Add one mana of any color in your commander's color identity.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.33,
-        "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
-        "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Brawn",
-          "image": "https://cards.scryfall.io/normal/front/8/c/8c05568e-fa50-46e9-aec4-1ba5e814029e.jpg?1783917143",
-          "scryfallUri": "https://scryfall.com/card/moc/292/brawn?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Dissipate",
-      "in": "Counterspell",
-      "category": "interaction",
-      "reason": "[[Counterspell]] costs one less mana, making it easier to advance your graveyard plan while holding up protection. [[Dissipate]] is harder to leave open and exiles creatures you might otherwise copy.",
-      "outCard": {
-        "name": "Dissipate",
-        "oracleId": "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
-        "manaCost": "{1}{U}{U}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.22,
-        "image": "https://cards.scryfall.io/normal/front/4/6/4689b3f2-e4b7-448e-b3d4-ab33194aafb2.jpg?1783925644",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/6/4689b3f2-e4b7-448e-b3d4-ab33194aafb2.jpg?1783925644",
-        "scryfallUri": "https://scryfall.com/card/mid/49/dissipate?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "inCard": {
-        "name": "Counterspell",
-        "oracleId": "cc187110-1148-4090-bbb8-e205694a39f5",
-        "manaCost": "{U}{U}",
-        "cmc": 2,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 4.02,
-        "image": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
-        "scryfallUri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Brawn",
-          "image": "https://cards.scryfall.io/normal/front/8/c/8c05568e-fa50-46e9-aec4-1ba5e814029e.jpg?1783917143",
-          "scryfallUri": "https://scryfall.com/card/moc/292/brawn?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Dreamborn Muse",
       "in": "Ripples of Undeath",
       "category": "synergy",
@@ -1059,233 +560,6 @@
       "alternatives": []
     },
     {
-      "out": "Disciple of Bolas",
-      "in": "Likeness Looter",
-      "category": "synergy",
-      "reason": "[[Likeness Looter]] gives you repeatable discard early and can copy a creature from your graveyard later. [[Disciple of Bolas]] needs you to already have a large creature in play and asks you to sacrifice it to get paid.",
-      "outCard": {
-        "name": "Disciple of Bolas",
-        "oracleId": "8f2c8498-5b10-4ec7-8678-598c90987556",
-        "manaCost": "{3}{B}",
-        "cmc": 4,
-        "typeLine": "Creature — Human Wizard",
-        "oracleText": "When this creature enters, sacrifice another creature. You gain X life and draw X cards, where X is that creature's power.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.37,
-        "power": "2",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/0/1/01ea8333-38a8-4b7b-9f03-c5534df28353.jpg?1783907090",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/0/1/01ea8333-38a8-4b7b-9f03-c5534df28353.jpg?1783907090",
-        "scryfallUri": "https://scryfall.com/card/tdc/178/disciple-of-bolas?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "inCard": {
-        "name": "Likeness Looter",
-        "oracleId": "e04560ea-f2bd-4cb7-8f65-3aa0dd58fbdf",
-        "manaCost": "{U}{B}",
-        "cmc": 2,
-        "typeLine": "Creature — Faerie Shapeshifter",
-        "oracleText": "Flying\n{T}: Draw a card, then discard a card.\n{X}: This creature becomes a copy of target creature card in your graveyard with mana value X, except it has flying and this ability. Activate only as a sorcery.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 2.46,
-        "power": "1",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/2/9/2957472a-825e-4904-b7e8-62bef1cb432d.jpg?1783915070",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/9/2957472a-825e-4904-b7e8-62bef1cb432d.jpg?1783915070",
-        "scryfallUri": "https://scryfall.com/card/woe/208/likeness-looter?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Consecrated Sphinx",
-          "image": "https://cards.scryfall.io/normal/front/c/9/c9bd60fc-2777-44bc-b314-a792e8e48360.jpg?1783921921",
-          "scryfallUri": "https://scryfall.com/card/2x2/43/consecrated-sphinx?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Lonely Sandbar",
-      "in": "Rejuvenating Springs",
-      "category": "mana",
-      "reason": "[[Rejuvenating Springs]] usually enters untapped in multiplayer and adds green without giving up blue. [[Lonely Sandbar]] always costs tempo when played as a land.",
-      "outCard": {
-        "name": "Lonely Sandbar",
-        "oracleId": "765863c8-1be0-4bb1-9e9c-db7701cffde3",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\n{T}: Add {U}.\nCycling {U} ({U}, Discard this card: Draw a card.)",
-        "colors": [],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.27,
-        "image": "https://cards.scryfall.io/normal/front/4/2/42f8591e-df30-49ec-962c-a75d32e6d9f5.jpg?1783906010",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/2/42f8591e-df30-49ec-962c-a75d32e6d9f5.jpg?1783906010",
-        "scryfallUri": "https://scryfall.com/card/eoc/166/lonely-sandbar?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Rejuvenating Springs",
-        "oracleId": "d1620449-930a-4895-a143-fd2a0a3c8b17",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped unless you have two or more opponents.\n{T}: Add {G} or {U}.",
-        "colors": [],
-        "colorIdentity": [
-          "G",
-          "U"
-        ],
-        "producedMana": [
-          "G",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 3.95,
-        "image": "https://cards.scryfall.io/normal/front/c/4/c4565a7b-a0ed-4a7f-ad48-7745c56d141b.jpg?1783903196",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/4/c4565a7b-a0ed-4a7f-ad48-7745c56d141b.jpg?1783903196",
-        "scryfallUri": "https://scryfall.com/card/msc/260/rejuvenating-springs?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Hedge Maze",
-          "image": "https://cards.scryfall.io/normal/front/5/2/5260f8ae-805b-4eae-badf-62de0f768867.jpg?1783912824",
-          "scryfallUri": "https://scryfall.com/card/mkm/262/hedge-maze?utm_source=api"
-        },
-        {
-          "name": "Zagoth Triome",
-          "image": "https://cards.scryfall.io/normal/front/c/c/cc520518-2063-4b57-a0d4-10cf62a7175e.jpg?1783930997",
-          "scryfallUri": "https://scryfall.com/card/iko/259/zagoth-triome?utm_source=api"
-        },
-        {
-          "name": "Underground Mortuary",
-          "image": "https://cards.scryfall.io/normal/front/f/6/f6ca59cd-8779-4a84-a54b-e863b79c61f0.jpg?1783912822",
-          "scryfallUri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Krosan Grip",
-      "in": "Assassin's Trophy",
-      "category": "interaction",
-      "reason": "[[Assassin's Trophy]] answers graveyard hate, planeswalkers, and problematic lands for two mana. [[Krosan Grip]] has split second, but it costs more and only hits artifacts and enchantments.",
-      "outCard": {
-        "name": "Krosan Grip",
-        "oracleId": "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
-        "manaCost": "{2}{G}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)\nDestroy target artifact or enchantment.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 1.56,
-        "image": "https://cards.scryfall.io/normal/front/d/3/d3571dee-7b90-4c0c-abc7-59b515ffa129.jpg?1783927533",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/3/d3571dee-7b90-4c0c-abc7-59b515ffa129.jpg?1783927533",
-        "scryfallUri": "https://scryfall.com/card/c21/198/krosan-grip?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "inCard": {
-        "name": "Assassin's Trophy",
-        "oracleId": "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
-        "manaCost": "{B}{G}",
-        "cmc": 2,
-        "typeLine": "Instant",
-        "oracleText": "Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",
-        "colors": [
-          "B",
-          "G"
-        ],
-        "colorIdentity": [
-          "B",
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 1.36,
-        "image": "https://cards.scryfall.io/normal/front/a/a/aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03.jpg?1783903757",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/a/a/aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03.jpg?1783903757",
-        "scryfallUri": "https://scryfall.com/card/soc/294/assassins-trophy?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Necrotic Ooze",
-          "image": "https://cards.scryfall.io/normal/front/a/c/acc3557d-49c6-49cd-a540-1b24897f4e86.jpg?1783921901",
-          "scryfallUri": "https://scryfall.com/card/2x2/83/necrotic-ooze?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Mimic Vat",
       "in": "Mesmeric Orb",
       "category": "synergy",
@@ -1343,157 +617,6 @@
           "name": "Necrotic Ooze",
           "image": "https://cards.scryfall.io/normal/front/a/c/acc3557d-49c6-49cd-a540-1b24897f4e86.jpg?1783921901",
           "scryfallUri": "https://scryfall.com/card/2x2/83/necrotic-ooze?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Mortivore",
-      "in": "The Ancient One",
-      "category": "curve",
-      "reason": "[[The Ancient One]] supplies a reliable eight power in the graveyard and can turn excess cards in hand into more self-mill. [[Mortivore]] costs twice as much and needs creature-filled graveyards to become a meaningful donor.",
-      "outCard": {
-        "name": "Mortivore",
-        "oracleId": "2f554218-2072-4d9b-b4d4-34f161f1f2a9",
-        "manaCost": "{2}{B}{B}",
-        "cmc": 4,
-        "typeLine": "Creature — Lhurgoyf",
-        "oracleText": "Mortivore's power and toughness are each equal to the number of creature cards in all graveyards.\n{B}: Regenerate this creature. (The next time this creature would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.45,
-        "power": "*",
-        "toughness": "*",
-        "image": "https://cards.scryfall.io/normal/front/b/e/beeaaef1-5cd9-402a-982e-2cb4e69cfaca.jpg?1783934754",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/b/e/beeaaef1-5cd9-402a-982e-2cb4e69cfaca.jpg?1783934754",
-        "scryfallUri": "https://scryfall.com/card/cm2/69/mortivore?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "The Ancient One",
-        "oracleId": "6615f881-960c-4216-a32a-63856bc3afd0",
-        "manaCost": "{U}{B}",
-        "cmc": 2,
-        "typeLine": "Legendary Creature — Spirit God",
-        "oracleText": "Descend 8 — The Ancient One can't attack or block unless there are eight or more permanent cards in your graveyard.\n{2}{U}{B}: Draw a card, then discard a card. When you discard a card this way, target player mills cards equal to its mana value.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": true,
-        "priceUsd": 2.36,
-        "power": "8",
-        "toughness": "8",
-        "image": "https://cards.scryfall.io/normal/front/6/6/66dd43d7-76a7-46ea-b431-097fcea417af.jpg?1783913736",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/6/66dd43d7-76a7-46ea-b431-097fcea417af.jpg?1783913736",
-        "scryfallUri": "https://scryfall.com/card/lci/222/the-ancient-one?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Necrotic Ooze",
-          "image": "https://cards.scryfall.io/normal/front/a/c/acc3557d-49c6-49cd-a540-1b24897f4e86.jpg?1783921901",
-          "scryfallUri": "https://scryfall.com/card/2x2/83/necrotic-ooze?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Nezumi Graverobber // Nighteyes the Desecrator",
-      "in": "Survival of the Fittest",
-      "category": "bracket",
-      "reason": "[[Survival of the Fittest]] repeatedly turns spare creatures into the exact copy target or power donor you need while stocking your graveyard. [[Nezumi Graverobber // Nighteyes the Desecrator]] needs more mana and a cooperative opposing graveyard before it can reanimate anything.",
-      "outCard": {
-        "name": "Nezumi Graverobber // Nighteyes the Desecrator",
-        "oracleId": "1373fa8d-0a39-4451-a482-ce2071438dc8",
-        "manaCost": "{1}{B}",
-        "cmc": 2,
-        "typeLine": "Creature — Rat Rogue // Legendary Creature — Rat Wizard",
-        "oracleText": "{1}{B}: Exile target card from an opponent's graveyard. If no cards are in that graveyard, flip this creature.\n//\n{4}{B}: Put target creature card from a graveyard onto the battlefield under your control.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.52,
-        "power": "2",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/a/0/a00a7180-49bd-4ead-852a-67b6b5e4b933.jpg?1783934754",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/a/0/a00a7180-49bd-4ead-852a-67b6b5e4b933.jpg?1783934754",
-        "scryfallUri": "https://scryfall.com/card/cm2/71/nezumi-graverobber-nighteyes-the-desecrator?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "inCard": {
-        "name": "Survival of the Fittest",
-        "oracleId": "119d719d-e965-45b4-9bc9-ac03211b10c2",
-        "manaCost": "{1}{G}",
-        "cmc": 2,
-        "typeLine": "Enchantment",
-        "oracleText": "{G}, Discard a creature card: Search your library for a creature card, reveal that card, put it into your hand, then shuffle.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 79.21,
-        "image": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
-        "scryfallUri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Death's Shadow",
-          "image": "https://cards.scryfall.io/normal/front/5/5/5526ff6e-c079-4ad4-ac8d-5e26ecacf50d.jpg?1783930184",
-          "scryfallUri": "https://scryfall.com/card/2xm/82/deaths-shadow?utm_source=api"
-        },
-        {
-          "name": "Cruel Somnophage // Can't Wake Up",
-          "image": "https://cards.scryfall.io/normal/front/3/9/39b11ff0-9946-4337-86fb-42e967f3d2e4.jpg?1783915066",
-          "scryfallUri": "https://scryfall.com/card/woe/222/cruel-somnophage-cant-wake-up?utm_source=api"
         }
       ]
     },
@@ -1571,430 +694,6 @@
           "name": "Cruel Somnophage // Can't Wake Up",
           "image": "https://cards.scryfall.io/normal/front/3/9/39b11ff0-9946-4337-86fb-42e967f3d2e4.jpg?1783915066",
           "scryfallUri": "https://scryfall.com/card/woe/222/cruel-somnophage-cant-wake-up?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Terramorphic Expanse",
-      "in": "Verdant Catacombs",
-      "category": "mana",
-      "reason": "[[Verdant Catacombs]] can find any of the three shock lands and give you usable mana immediately. [[Terramorphic Expanse]] only finds a basic and always puts it onto the battlefield tapped.",
-      "outCard": {
-        "name": "Terramorphic Expanse",
-        "oracleId": "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.29,
-        "image": "https://cards.scryfall.io/normal/front/5/8/58ebd718-982d-4370-b4af-ef49b978d97d.jpg?1793021389",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/8/58ebd718-982d-4370-b4af-ef49b978d97d.jpg?1793021389",
-        "scryfallUri": "https://scryfall.com/card/trc/571/terramorphic-expanse?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Verdant Catacombs",
-        "oracleId": "67d60b24-d429-4ded-90d9-06e49f28c396",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 30.1,
-        "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-        "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Zagoth Triome",
-          "image": "https://cards.scryfall.io/normal/front/c/c/cc520518-2063-4b57-a0d4-10cf62a7175e.jpg?1783930997",
-          "scryfallUri": "https://scryfall.com/card/iko/259/zagoth-triome?utm_source=api"
-        },
-        {
-          "name": "Underground Mortuary",
-          "image": "https://cards.scryfall.io/normal/front/f/6/f6ca59cd-8779-4a84-a54b-e863b79c61f0.jpg?1783912822",
-          "scryfallUri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api"
-        },
-        {
-          "name": "Rogue's Passage",
-          "image": "https://cards.scryfall.io/normal/front/c/8/c84f49bb-3780-4f92-8db2-b27605ceefed.jpg?1793021355",
-          "scryfallUri": "https://scryfall.com/card/trc/552/rogues-passage?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Temple of the False God",
-      "in": "Undergrowth Stadium",
-      "category": "mana",
-      "reason": "[[Undergrowth Stadium]] usually enters untapped in multiplayer and supplies either color for early graveyard setup. [[Temple of the False God]] is dead before your fifth land and never fixes a color.",
-      "outCard": {
-        "name": "Temple of the False God",
-        "oracleId": "cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add {C}{C}. Activate only if you control five or more lands.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "C"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.3,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644",
-        "scryfallUri": "https://scryfall.com/card/trc/570/temple-of-the-false-god?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Undergrowth Stadium",
-        "oracleId": "7c69f718-acc8-4851-8e5d-0cbaaa86192c",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {G}.",
-        "colors": [],
-        "colorIdentity": [
-          "B",
-          "G"
-        ],
-        "producedMana": [
-          "B",
-          "G"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 5.61,
-        "image": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
-        "scryfallUri": "https://scryfall.com/card/tmc/80/undergrowth-stadium?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Underground Mortuary",
-          "image": "https://cards.scryfall.io/normal/front/f/6/f6ca59cd-8779-4a84-a54b-e863b79c61f0.jpg?1783912822",
-          "scryfallUri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api"
-        },
-        {
-          "name": "Rogue's Passage",
-          "image": "https://cards.scryfall.io/normal/front/c/8/c84f49bb-3780-4f92-8db2-b27605ceefed.jpg?1793021355",
-          "scryfallUri": "https://scryfall.com/card/trc/552/rogues-passage?utm_source=api"
-        },
-        {
-          "name": "Undercity Sewers",
-          "image": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1786507741",
-          "scryfallUri": "https://scryfall.com/card/mkm/270/undercity-sewers?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Spell Crumple",
-      "in": "Frantic Search",
-      "category": "synergy",
-      "reason": "[[Frantic Search]] discards creatures at instant speed and untaps up to three lands so you can still interact. [[Spell Crumple]] ties up three mana and does nothing to build your own graveyard.",
-      "outCard": {
-        "name": "Spell Crumple",
-        "oracleId": "d4ab7848-5c37-4c6b-be29-0bb703333e5b",
-        "manaCost": "{1}{U}{U}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell. If that spell is countered this way, put it on the bottom of its owner's library instead of into that player's graveyard. Put Spell Crumple on the bottom of its owner's library.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.68,
-        "image": "https://cards.scryfall.io/normal/front/5/2/522d6195-7660-42c0-848b-cc46e19fc4eb.jpg?1783934762",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/2/522d6195-7660-42c0-848b-cc46e19fc4eb.jpg?1783934762",
-        "scryfallUri": "https://scryfall.com/card/cm2/50/spell-crumple?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "inCard": {
-        "name": "Frantic Search",
-        "oracleId": "16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c",
-        "manaCost": "{2}{U}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Draw two cards, then discard two cards. Untap up to three lands.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.35,
-        "image": "https://cards.scryfall.io/normal/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg?1793111872",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg?1793111872",
-        "scryfallUri": "https://scryfall.com/card/trc/438/frantic-search?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Cruel Somnophage // Can't Wake Up",
-          "image": "https://cards.scryfall.io/normal/front/3/9/39b11ff0-9946-4337-86fb-42e967f3d2e4.jpg?1783915066",
-          "scryfallUri": "https://scryfall.com/card/woe/222/cruel-somnophage-cant-wake-up?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Momentous Fall",
-      "in": "Careful Study",
-      "category": "curve",
-      "reason": "[[Careful Study]] puts up to two creatures where you want them for one mana. [[Momentous Fall]] is powerful after you stick a large threat, but it is expensive and demands you sacrifice that threat up front.",
-      "outCard": {
-        "name": "Momentous Fall",
-        "oracleId": "6a5ce1b0-ac78-4a74-9eb7-4064e1687bf1",
-        "manaCost": "{2}{G}{G}",
-        "cmc": 4,
-        "typeLine": "Instant",
-        "oracleText": "As an additional cost to cast this spell, sacrifice a creature.\nYou draw cards equal to the sacrificed creature's power, then you gain life equal to its toughness.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 3.74,
-        "image": "https://cards.scryfall.io/normal/front/9/1/91a6f558-a754-4437-8328-00a6ca47f9b5.jpg?1783930359",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/1/91a6f558-a754-4437-8328-00a6ca47f9b5.jpg?1783930359",
-        "scryfallUri": "https://scryfall.com/card/jmp/411/momentous-fall?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "inCard": {
-        "name": "Careful Study",
-        "oracleId": "32e9aa23-fc0a-4b82-82f9-1659c304428c",
-        "manaCost": "{U}",
-        "cmc": 1,
-        "typeLine": "Sorcery",
-        "oracleText": "Draw two cards, then discard two cards.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 7.86,
-        "image": "https://cards.scryfall.io/normal/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264",
-        "scryfallUri": "https://scryfall.com/card/ody/70/careful-study?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Champion of Wits",
-          "image": "https://cards.scryfall.io/normal/front/4/8/489e339b-3bc6-4221-9734-d796b65910d2.jpg?1783923284",
-          "scryfallUri": "https://scryfall.com/card/ncc/213/champion-of-wits?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Sword of Body and Mind",
-      "in": "Victimize",
-      "category": "synergy",
-      "reason": "[[Victimize]] turns an expendable creature into two lasting threats, giving you a strong line when the commander is unavailable. [[Sword of Body and Mind]] takes more mana to cast and equip, then mills only after combat damage.",
-      "outCard": {
-        "name": "Sword of Body and Mind",
-        "oracleId": "fac42229-4f5f-4d04-85dd-5031d4e435aa",
-        "manaCost": "{3}",
-        "cmc": 3,
-        "typeLine": "Artifact — Equipment",
-        "oracleText": "Equipped creature gets +2/+2 and has protection from green and from blue.\nWhenever equipped creature deals combat damage to a player, you create a 2/2 green Wolf creature token and that player mills ten cards.\nEquip {2}",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 18.19,
-        "image": "https://cards.scryfall.io/normal/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg?1783930094",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg?1783930094",
-        "scryfallUri": "https://scryfall.com/card/2xm/295/sword-of-body-and-mind?utm_source=api",
-        "roles": [
-          "protection"
-        ]
-      },
-      "inCard": {
-        "name": "Victimize",
-        "oracleId": "240e85d3-e495-4877-8609-4b4056c402f7",
-        "manaCost": "{2}{B}",
-        "cmc": 3,
-        "typeLine": "Sorcery",
-        "oracleText": "Choose two target creature cards in your graveyard. Sacrifice a creature. If you do, return the chosen cards to the battlefield tapped.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 1.57,
-        "image": "https://cards.scryfall.io/normal/front/e/e/ee008d81-df28-49a8-917d-44f66527e469.jpg?1783907079",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/e/e/ee008d81-df28-49a8-917d-44f66527e469.jpg?1783907079",
-        "scryfallUri": "https://scryfall.com/card/tdc/198/victimize?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Tranquil Thicket",
-      "in": "Yavimaya Coast",
-      "category": "mana",
-      "reason": "[[Yavimaya Coast]] gives you untapped green for early ramp and blue for looting or interaction. [[Tranquil Thicket]] offers cycling, but it slows the turns when you need it as a land.",
-      "outCard": {
-        "name": "Tranquil Thicket",
-        "oracleId": "9f8fe514-77ed-41b4-a6f3-c6f095bb97be",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\n{T}: Add {G}.\nCycling {G} ({G}, Discard this card: Draw a card.)",
-        "colors": [],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [
-          "G"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.19,
-        "image": "https://cards.scryfall.io/normal/front/7/a/7aed7d9d-d796-493e-98fd-c5b1a26621ed.jpg?1783909558",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/7/a/7aed7d9d-d796-493e-98fd-c5b1a26621ed.jpg?1783909558",
-        "scryfallUri": "https://scryfall.com/card/dsc/318/tranquil-thicket?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Yavimaya Coast",
-        "oracleId": "40b36bc6-c185-4bda-99e7-0118953c2c97",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add {C}.\n{T}: Add {G} or {U}. This land deals 1 damage to you.",
-        "colors": [],
-        "colorIdentity": [
-          "G",
-          "U"
-        ],
-        "producedMana": [
-          "C",
-          "G",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.36,
-        "image": "https://cards.scryfall.io/normal/front/f/4/f4c1500b-1f4c-4d33-810c-25e3bb0a4666.jpg?1783903712",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/4/f4c1500b-1f4c-4d33-810c-25e3bb0a4666.jpg?1783903712",
-        "scryfallUri": "https://scryfall.com/card/soc/425/yavimaya-coast?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Rogue's Passage",
-          "image": "https://cards.scryfall.io/normal/front/c/8/c84f49bb-3780-4f92-8db2-b27605ceefed.jpg?1793021355",
-          "scryfallUri": "https://scryfall.com/card/trc/552/rogues-passage?utm_source=api"
-        },
-        {
-          "name": "Undercity Sewers",
-          "image": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1786507741",
-          "scryfallUri": "https://scryfall.com/card/mkm/270/undercity-sewers?utm_source=api"
         }
       ]
     },
@@ -2132,146 +831,10 @@
       "alternatives": []
     },
     {
-      "out": "Skithiryx, the Blight Dragon",
-      "in": "Underrealm Lich",
-      "category": "bracket",
-      "reason": "[[Underrealm Lich]] filters every draw into a useful card in hand and two more in the graveyard. [[Skithiryx, the Blight Dragon]] lets a ramped [[The Mimeoplasm]] knock a player out in one early poison hit; the Lich gives you a durable engine without that early elimination line.",
-      "outCard": {
-        "name": "Skithiryx, the Blight Dragon",
-        "oracleId": "daf6c421-e7f7-4fc6-967c-65f4ab96fcfd",
-        "manaCost": "{3}{B}{B}",
-        "cmc": 5,
-        "typeLine": "Legendary Creature — Phyrexian Dragon Skeleton",
-        "oracleText": "Flying\nInfect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\n{B}: Skithiryx gains haste until end of turn.\n{B}{B}: Regenerate Skithiryx.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": true,
-        "priceUsd": 13.07,
-        "power": "4",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/c/a/cab61c7e-e00a-413b-a0b5-7718b479582f.jpg?1783930175",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/a/cab61c7e-e00a-413b-a0b5-7718b479582f.jpg?1783930175",
-        "scryfallUri": "https://scryfall.com/card/2xm/107/skithiryx-the-blight-dragon?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Underrealm Lich",
-        "oracleId": "e1bce9c3-300c-4a9d-abe0-a1f02d3a1105",
-        "manaCost": "{3}{B}{G}",
-        "cmc": 5,
-        "typeLine": "Creature — Zombie Elf Shaman",
-        "oracleText": "If you would draw a card, instead look at the top three cards of your library, then put one into your hand and the rest into your graveyard.\nPay 4 life: This creature gains indestructible until end of turn. Tap it.",
-        "colors": [
-          "B",
-          "G"
-        ],
-        "colorIdentity": [
-          "B",
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 9.71,
-        "power": "4",
-        "toughness": "3",
-        "image": "https://cards.scryfall.io/normal/front/3/0/30c94b1b-35be-4c98-b279-80d95b28201e.jpg?1783912513",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/0/30c94b1b-35be-4c98-b279-80d95b28201e.jpg?1783912513",
-        "scryfallUri": "https://scryfall.com/card/clu/215/underrealm-lich?utm_source=api",
-        "roles": [
-          "draw",
-          "protection"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Dimir Aqueduct",
-      "in": "Exotic Orchard",
-      "category": "mana",
-      "reason": "[[Dimir Aqueduct]] always enters tapped; [[Exotic Orchard]] makes black and green and blue untapped, helping blue and black and green, which are short.",
-      "outCard": {
-        "name": "Dimir Aqueduct",
-        "oracleId": "378a1d57-e2f1-4b84-9692-1564602e9e99",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {U}{B}.",
-        "colors": [],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [
-          "B",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.34,
-        "image": "https://cards.scryfall.io/normal/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1783909578",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1783909578",
-        "scryfallUri": "https://scryfall.com/card/dsc/270/dimir-aqueduct?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Exotic Orchard",
-        "oracleId": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add one mana of any color that a land an opponent controls could produce.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.32,
-        "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-        "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      }
-    },
-    {
       "out": "Golgari Rot Farm",
       "in": "Reflecting Pool",
       "category": "mana",
-      "reason": "[[Golgari Rot Farm]] always enters tapped; [[Reflecting Pool]] makes black and green and blue untapped, helping blue and black, which are short.",
+      "reason": "[[Golgari Rot Farm]] always enters tapped; [[Reflecting Pool]] enters untapped and can make black, green, or blue if another land you control could produce that color, helping blue and black, which are short.",
       "outCard": {
         "name": "Golgari Rot Farm",
         "oracleId": "1b301478-b14f-4ef8-94e6-9647d582eabe",
@@ -2332,66 +895,6 @@
           "land"
         ]
       }
-    },
-    {
-      "out": "Simic Growth Chamber",
-      "in": "Fabled Passage",
-      "category": "mana",
-      "reason": "[[Simic Growth Chamber]] always enters tapped; [[Fabled Passage]] makes blue and black and green untapped, helping black, which is short.",
-      "outCard": {
-        "name": "Simic Growth Chamber",
-        "oracleId": "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {G}{U}.",
-        "colors": [],
-        "colorIdentity": [
-          "G",
-          "U"
-        ],
-        "producedMana": [
-          "G",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.61,
-        "image": "https://cards.scryfall.io/normal/front/2/1/212d97c5-c144-483b-b42e-00623477e928.jpg?1783909568",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/1/212d97c5-c144-483b-b42e-00623477e928.jpg?1783909568",
-        "scryfallUri": "https://scryfall.com/card/dsc/298/simic-growth-chamber?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Fabled Passage",
-        "oracleId": "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Then if you control four or more lands, untap that land.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.45,
-        "image": "https://cards.scryfall.io/normal/front/5/e/5ea98881-83bf-4daa-9d53-9e638340ea2e.jpg?1793112001",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/e/5ea98881-83bf-4daa-9d53-9e638340ea2e.jpg?1793112001",
-        "scryfallUri": "https://scryfall.com/card/trc/529/fabled-passage?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      }
     }
   ],
   "before": {
@@ -2399,37 +902,37 @@
       "landCount": 36,
       "mdfcLands": 0,
       "recommendedLands": 38,
-      "avgCmc": 3.78,
+      "avgCmc": 3.48,
       "curve": {
         "1": 5,
-        "2": 10,
-        "3": 18,
-        "4": 10,
+        "2": 16,
+        "3": 17,
+        "4": 8,
         "5": 9,
         "6": 5,
-        "7+": 6
+        "7+": 3
       },
       "colors": [
         {
           "color": "U",
-          "pips": 17,
-          "pipShare": 0.173,
+          "pips": 18,
+          "pipShare": 0.182,
           "landSources": 15,
-          "rampSources": 0,
+          "rampSources": 1,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
-            "name": "Dissipate",
-            "manaCost": "{1}{U}{U}"
+            "name": "Counterspell",
+            "manaCost": "{U}{U}"
           }
         },
         {
           "color": "B",
-          "pips": 41,
-          "pipShare": 0.418,
-          "landSources": 16,
-          "rampSources": 0,
-          "targetSources": 19,
+          "pips": 39,
+          "pipShare": 0.394,
+          "landSources": 18,
+          "rampSources": 2,
+          "targetSources": 18,
           "targetReason": "share",
           "heaviestCard": {
             "name": "Decree of Pain",
@@ -2438,10 +941,10 @@
         },
         {
           "color": "G",
-          "pips": 40,
-          "pipShare": 0.408,
-          "landSources": 14,
-          "rampSources": 0,
+          "pips": 42,
+          "pipShare": 0.424,
+          "landSources": 17,
+          "rampSources": 2,
           "targetSources": 19,
           "targetReason": "share",
           "heaviestCard": {
@@ -2452,58 +955,49 @@
       ],
       "tappedLands": [
         "Barren Moor",
-        "Dimir Aqueduct",
         "Golgari Rot Farm",
-        "Jwar Isle Refuge",
-        "Lonely Sandbar",
-        "Simic Growth Chamber",
-        "Tranquil Thicket"
+        "Jwar Isle Refuge"
       ],
-      "colorlessLands": [
-        "Temple of the False God"
-      ],
+      "colorlessLands": [],
       "basics": {
         "Forest": 8,
         "Island": 8,
         "Swamp": 8
       },
-      "rampCount": 7,
+      "rampCount": 9,
       "issues": [
-        "Only 36 lands; about 38 recommended for an average mana value of 3.78.",
+        "Only 36 lands; about 38 recommended for an average mana value of 3.48.",
         "Blue: 15 lands make it, about 17 wanted.",
-        "Black: 16 lands make it, about 19 wanted.",
-        "Green: 14 lands make it, about 19 wanted.",
-        "7 lands enter tapped unconditionally; aim for 4 or fewer.",
-        "Only 7 ramp pieces; 10 or so is typical."
+        "Green: 17 lands make it, about 19 wanted."
       ]
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 21.6,
+      "mulliganRate": 20.9,
       "landDropByTurn": {
-        "1": 100,
+        "1": 99.9,
         "2": 99.7,
-        "3": 89.3,
-        "4": 71.7,
-        "5": 52.5,
-        "6": 36.2,
-        "7": 22.7,
-        "8": 13.2
+        "3": 89.1,
+        "4": 72,
+        "5": 53,
+        "6": 35.8,
+        "7": 22.4,
+        "8": 13
       },
-      "commanderOnCurve": 53.9,
+      "commanderOnCurve": 66.6,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 1.2,
-        "4": 20.1,
-        "5": 53.9,
-        "6": 71.4,
-        "7": 79.5,
-        "8": 85.4
+        "3": 2.2,
+        "4": 32.7,
+        "5": 66.6,
+        "6": 78.1,
+        "7": 84.9,
+        "8": 89.8
       },
-      "allColorsByTurn3": 70.3,
-      "avgManaTurn4": 4.19,
-      "screwRate": 6.5,
+      "allColorsByTurn3": 81.8,
+      "avgManaTurn4": 4.37,
+      "screwRate": 6.9,
       "floodRate": 0.4,
       "combos": []
     },
@@ -2515,12 +1009,12 @@
       },
       {
         "role": "ramp",
-        "count": 7,
+        "count": 9,
         "target": 10
       },
       {
         "role": "draw",
-        "count": 9,
+        "count": 12,
         "target": 10
       },
       {
@@ -2530,12 +1024,12 @@
       },
       {
         "role": "wipe",
-        "count": 4,
+        "count": 3,
         "target": 2
       },
       {
         "role": "counter",
-        "count": 3,
+        "count": 2,
         "target": 0
       },
       {
@@ -2545,7 +1039,7 @@
       },
       {
         "role": "protection",
-        "count": 6,
+        "count": 4,
         "target": 3
       },
       {
@@ -2560,24 +1054,24 @@
       },
       {
         "role": "other",
-        "count": 19,
+        "count": 18,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 228.96
+    "totalPriceUsd": 340.85
   },
   "after": {
     "mana": {
       "landCount": 36,
       "mdfcLands": 0,
-      "recommendedLands": 36,
-      "avgCmc": 3.1,
+      "recommendedLands": 37,
+      "avgCmc": 3.14,
       "curve": {
-        "1": 7,
+        "1": 6,
         "2": 21,
         "3": 16,
-        "4": 6,
+        "4": 7,
         "5": 8,
         "6": 3,
         "7+": 2
@@ -2585,8 +1079,8 @@
       "colors": [
         {
           "color": "U",
-          "pips": 19,
-          "pipShare": 0.196,
+          "pips": 17,
+          "pipShare": 0.175,
           "landSources": 17,
           "rampSources": 2,
           "targetSources": 17,
@@ -2611,11 +1105,11 @@
         },
         {
           "color": "G",
-          "pips": 42,
-          "pipShare": 0.433,
+          "pips": 44,
+          "pipShare": 0.454,
           "landSources": 18,
           "rampSources": 3,
-          "targetSources": 18,
+          "targetSources": 19,
           "targetReason": "share",
           "heaviestCard": {
             "name": "Acidic Slime",
@@ -2635,31 +1129,31 @@
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 21.6,
+      "mulliganRate": 20.8,
       "landDropByTurn": {
         "1": 99.9,
         "2": 99.7,
-        "3": 89.1,
-        "4": 72.4,
-        "5": 53.3,
-        "6": 35.9,
-        "7": 22.6,
-        "8": 13.4
+        "3": 88.8,
+        "4": 71.4,
+        "5": 52.8,
+        "6": 35.6,
+        "7": 21.9,
+        "8": 12.9
       },
-      "commanderOnCurve": 72.7,
+      "commanderOnCurve": 71.8,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 4.3,
-        "4": 41.1,
-        "5": 72.7,
-        "6": 81.3,
-        "7": 87.2,
-        "8": 91.8
+        "3": 4.8,
+        "4": 40.4,
+        "5": 71.8,
+        "6": 79.8,
+        "7": 86.1,
+        "8": 90.6
       },
-      "allColorsByTurn3": 87.8,
-      "avgManaTurn4": 4.42,
-      "screwRate": 6.6,
+      "allColorsByTurn3": 87.9,
+      "avgManaTurn4": 4.41,
+      "screwRate": 6.8,
       "floodRate": 0.3,
       "combos": []
     },
@@ -2676,12 +1170,12 @@
       },
       {
         "role": "draw",
-        "count": 12,
+        "count": 10,
         "target": 10
       },
       {
         "role": "removal",
-        "count": 8,
+        "count": 9,
         "target": 8
       },
       {
@@ -2701,7 +1195,7 @@
       },
       {
         "role": "protection",
-        "count": 5,
+        "count": 4,
         "target": 3
       },
       {
@@ -2716,12 +1210,12 @@
       },
       {
         "role": "other",
-        "count": 17,
+        "count": 18,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 452.29
+    "totalPriceUsd": 447.86
   },
   "combosPresent": [],
   "combosOneAway": [
@@ -2741,7 +1235,7 @@
       "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/513-5034--46/",
-      "popularity": 370663
+      "popularity": 373710
     },
     {
       "id": "936-1290",
@@ -2761,7 +1255,7 @@
       "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/936-1290/",
-      "popularity": 64763
+      "popularity": 65236
     },
     {
       "id": "542-5034",
@@ -2779,7 +1273,7 @@
       "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-5034/",
-      "popularity": 38230
+      "popularity": 38437
     },
     {
       "id": "936-5069",
@@ -2798,7 +1292,7 @@
       "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/936-5069/",
-      "popularity": 19992
+      "popularity": 20113
     },
     {
       "id": "864-5352",
@@ -2823,7 +1317,7 @@
       "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-5352/",
-      "popularity": 12690
+      "popularity": 12737
     },
     {
       "id": "864-2596-4050",
@@ -2846,7 +1340,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Eternal Witness and all other creatures you control, adding {B} for each creature sacrificed.\nCast Living Death by paying {3}{B}{B}, causing each player to exile all creatures from their graveyard, sacrifice all creatures they control, then return the exiled cards to the battlefield.\nWhen Eternal Witness enters the battlefield, it triggers, returning Living Death from your graveyard to your hand.\nRepeat any number of times.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-2596-4050/",
-      "popularity": 10347
+      "popularity": 10444
     },
     {
       "id": "4131-4684",
@@ -2863,7 +1357,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4684/",
-      "popularity": 10150
+      "popularity": 10211
     },
     {
       "id": "182-6323",
@@ -2881,7 +1375,7 @@
       "description": "Declare Jumbo Cactuar as an attacker, triggering its ability, giving it +9999/+0 until end of turn.\nActivate Jarad by paying {1}{B}{G} and sacrificing Jumbo Cactuar, causing each opponent to lose 10,000 life.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/182-6323/",
-      "popularity": 5313
+      "popularity": 5402
     },
     {
       "id": "182-2749",
@@ -2899,7 +1393,7 @@
       "description": "Activate Wall of Blood by paying 1 life, causing it to get +1/+1 until end of turn.\nRepeat step 1 until Wall of Blood's power is equal to the highest life total among your opponent.\nActivate Jarad by paying {1}{B}{G} and sacrificing Wall of Blood, causing each opponent to lose life equal to Wall of Blood's power.\nEach opponent loses the game due to having zero or less life.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/182-2749/",
-      "popularity": 4103
+      "popularity": 4146
     },
     {
       "id": "876-4944",
@@ -2916,7 +1410,7 @@
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
       "bracketTag": "O",
       "url": "https://commanderspellbook.com/combo/876-4944/",
-      "popularity": 4048
+      "popularity": 4086
     },
     {
       "id": "3609-4312",
@@ -2934,7 +1428,7 @@
       "description": "Pay {U}{G} and tap Vorel to double the number of counters on Magistrate's Scepter, leaving it with 6 counters.\nTap Magistrate's Scepter to gain an extra turn.\nMove to that extra turn.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/3609-4312/",
-      "popularity": 2459
+      "popularity": 2448
     },
     {
       "id": "876-2904",
@@ -2951,7 +1445,7 @@
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting Cephalid Illusionist.\nCephalid Illusionist triggers, causing you to mill three cards.\nResolve the Lightning Greaves ability, attaching it to Cephalid Illusionist.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/876-2904/",
-      "popularity": 2282
+      "popularity": 2277
     },
     {
       "id": "4413-4812",
@@ -2969,7 +1463,7 @@
       "description": "Cast Animate Dead by paying {1}{B}.\nAnimate Dead enters the battlefield, returning Kederekt Leviathan from your graveyard to the battlefield attached with Animate Dead.\nKederekt Leviathan triggers, returning all nonland permanents to their owner's hands.\nAnimate Dead triggers, causing you to sacrifice Kederekt Leviathan.\nRepeat each turn.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4413-4812/",
-      "popularity": 2035
+      "popularity": 2068
     },
     {
       "id": "4091-4684",
@@ -2986,7 +1480,27 @@
       "description": "Activate Aphetto Alchemist by tapping it, untapping itself.\nWhen Aphetto Alchemist becomes untapped, Mesmeric Orb triggers, causing you to mill a card.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4091-4684/",
-      "popularity": 1933
+      "popularity": 1939
+    },
+    {
+      "id": "445-3304",
+      "cards": [
+        "Ominous Seas",
+        "Greater Good"
+      ],
+      "missing": [
+        "Ominous Seas"
+      ],
+      "produces": [
+        "Infinite draw triggers",
+        "Near-infinite card draw",
+        "Near-infinite looting",
+        "Near-infinite self-discard triggers"
+      ],
+      "description": "Activate Ominous Seas by removing eight foreshadow counters from it, creating a 8/8 Kraken creature token.\nActivate Greater Good by sacrificing the Kraken token, drawing eight cards and discarding three cards.\nOminous Seas triggers eight times, putting eight foreshadow counters on itself.\nRepeat",
+      "bracketTag": "R",
+      "url": "https://commanderspellbook.com/combo/445-3304/",
+      "popularity": 792
     },
     {
       "id": "3457-4684",
@@ -3003,7 +1517,7 @@
       "description": "Tap Seeker, and respond to its ability by untapping itself.\nOrb triggers milling you for one.\nRepeat until you've milled yourself out.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/3457-4684/",
-      "popularity": 762
+      "popularity": 765
     },
     {
       "id": "182-4899",
@@ -3020,7 +1534,7 @@
       "description": "Activate Phyrexian Devourer's second ability by exiling the top card of your library, causing you to put a number of +1/+1 counters on Phyrexian Devourer equal to that card's mana value.\nRepeat step 1 until Phyrexian Devourer's power is greater than each opponent's life total.\nPhyrexian Devourer's first ability triggers.\nHolding priority, activate Jarad by paying {1}{B}{G} and sacrificing Phyrexian Devourer, causing each opponent to lose life equal to Phyrexian Devourer's power.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/182-4899/",
-      "popularity": 628
+      "popularity": 634
     },
     {
       "id": "182-1877",
@@ -3038,7 +1552,25 @@
       "description": "Cast Hatred by paying {3}{B}{B} and by paying life equal to the highest life total among your opponent, causing any other creature you control to get +X/+0 until end of turn, where X is the life paid this way.\nActivate Jarad by paying {1}{B}{G} and sacrificing the creature, causing each opponent to lose life equal to the creature's power.\nEach opponent loses the game due to having zero or less life.",
       "bracketTag": "O",
       "url": "https://commanderspellbook.com/combo/182-1877/",
-      "popularity": 422
+      "popularity": 426
+    },
+    {
+      "id": "648-3304",
+      "cards": [
+        "Greater Good",
+        "Body of Research"
+      ],
+      "missing": [
+        "Body of Research"
+      ],
+      "produces": [
+        "Infinite card draw",
+        "Infinite draw triggers"
+      ],
+      "description": "Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fractal creature token and putting a number of +1/+1 counters on it equal to the number of cards in your library.\nActivate Greater Good by sacrificing the Fractal, causing you to draw cards equal to the Fractal's power, then discard three cards.",
+      "bracketTag": "R",
+      "url": "https://commanderspellbook.com/combo/648-3304/",
+      "popularity": 375
     },
     {
       "id": "876-2796",
@@ -3055,24 +1587,7 @@
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting Cephalid Aristocrat.\nCephalid Aristocrat triggers, causing you to mill two cards.\nResolve Lightning Greaves's ability, attaching it to Cephalid Aristrocrat.\nActivate Lightning Greaves's equip ability by paying {0}, attaching it to another creature you control.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/876-2796/",
-      "popularity": 206
-    },
-    {
-      "id": "4644-4684",
-      "cards": [
-        "Mesmeric Orb",
-        "Tidewater Minion"
-      ],
-      "missing": [
-        "Tidewater Minion"
-      ],
-      "produces": [
-        "Infinite self-mill"
-      ],
-      "description": "Activate Tidewater Minion's last ability by tapping it, untapping itself.\nWhen Tidewater Minion becomes untapped, Mesmeric Orb triggers, causing you to mill a card.\nRepeat.",
-      "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/4644-4684/",
-      "popularity": 77
+      "popularity": 209
     }
   ],
   "research": {
@@ -3145,19 +1660,21 @@
     "minTurns": 6,
     "tone": "max",
     "before": {
-      "bracket": 2,
-      "spellbookTag": "E",
-      "gameChangers": [],
+      "bracket": 3,
+      "spellbookTag": "P",
+      "gameChangers": [
+        "Survival of the Fittest"
+      ],
       "massLandDenial": [],
       "extraTurns": [],
       "combos": [],
-      "power": 30,
+      "power": 39,
       "position": "low",
       "checks": [
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "0 of 3 allowed"
+          "detail": "1 of 3 allowed"
         },
         {
           "label": "Mass land denial",
@@ -3181,8 +1698,8 @@
       "spellbookTag": "P",
       "gameChangers": [
         "Cyclonic Rift",
-        "Survival of the Fittest",
-        "Gifts Ungiven"
+        "Gifts Ungiven",
+        "Survival of the Fittest"
       ],
       "massLandDenial": [],
       "extraTurns": [],
@@ -3332,6 +1849,30 @@
       "delta": 0
     },
     {
+      "name": "Arcane Signet",
+      "manaCost": "{2}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
+      "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
+      "priceUsd": 0.33,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Assassin's Trophy",
+      "manaCost": "{B}{G}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/a/a/aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03.jpg?1783903757",
+      "scryfallUri": "https://scryfall.com/card/soc/294/assassins-trophy?utm_source=api",
+      "priceUsd": 1.36,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Bane of Progress",
       "manaCost": "{4}{G}{G}",
       "qty": 1,
@@ -3380,6 +1921,30 @@
       "delta": 0
     },
     {
+      "name": "Consuming Aberration",
+      "manaCost": "{3}{U}{B}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/4/9/497fba45-201d-4688-b420-d093beb4e8f4.jpg?1783907032",
+      "scryfallUri": "https://scryfall.com/card/tdc/283/consuming-aberration?utm_source=api",
+      "priceUsd": 0.38,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Counterspell",
+      "manaCost": "{U}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
+      "scryfallUri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
+      "priceUsd": 4.02,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Cultivate",
       "manaCost": "{2}{G}",
       "qty": 1,
@@ -3412,6 +1977,30 @@
       "image": "https://cards.scryfall.io/normal/front/3/9/39704000-65d3-4d39-849e-a3b617376bbc.jpg?1783915632",
       "scryfallUri": "https://scryfall.com/card/cmm/286/eternal-witness?utm_source=api",
       "priceUsd": 1.93,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Exotic Orchard",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
+      "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
+      "priceUsd": 0.32,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Fabled Passage",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/5/e/5ea98881-83bf-4daa-9d53-9e638340ea2e.jpg?1793112001",
+      "scryfallUri": "https://scryfall.com/card/trc/529/fabled-passage?utm_source=api",
+      "priceUsd": 0.45,
       "isNew": false,
       "delta": 0
     },
@@ -3452,6 +2041,18 @@
       "delta": 0
     },
     {
+      "name": "Frantic Search",
+      "manaCost": "{2}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg?1793111872",
+      "scryfallUri": "https://scryfall.com/card/trc/438/frantic-search?utm_source=api",
+      "priceUsd": 0.35,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Golgari Grave-Troll",
       "manaCost": "{4}{G}",
       "qty": 1,
@@ -3460,6 +2061,18 @@
       "image": "https://cards.scryfall.io/normal/front/d/3/d332acbc-6224-43bc-a509-3a7edc877423.jpg?1783913302",
       "scryfallUri": "https://scryfall.com/card/rvr/144/golgari-grave-troll?utm_source=api",
       "priceUsd": 2.44,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Greater Good",
+      "manaCost": "{2}{G}{G}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 4,
+      "image": "https://cards.scryfall.io/normal/front/9/d/9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9.jpg?1783903229",
+      "scryfallUri": "https://scryfall.com/card/msc/174/greater-good?utm_source=api",
+      "priceUsd": 2.13,
       "isNew": false,
       "delta": 0
     },
@@ -3560,6 +2173,18 @@
       "delta": 0
     },
     {
+      "name": "Likeness Looter",
+      "manaCost": "{U}{B}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/2/9/2957472a-825e-4904-b7e8-62bef1cb432d.jpg?1783915070",
+      "scryfallUri": "https://scryfall.com/card/woe/208/likeness-looter?utm_source=api",
+      "priceUsd": 2.46,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Living Death",
       "manaCost": "{3}{B}{B}",
       "qty": 1,
@@ -3632,6 +2257,18 @@
       "delta": 0
     },
     {
+      "name": "Rejuvenating Springs",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/c/4/c4565a7b-a0ed-4a7f-ad48-7745c56d141b.jpg?1783903196",
+      "scryfallUri": "https://scryfall.com/card/msc/260/rejuvenating-springs?utm_source=api",
+      "priceUsd": 3.95,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Relic Crush",
       "manaCost": "{4}{G}",
       "qty": 1,
@@ -3664,6 +2301,30 @@
       "image": "https://cards.scryfall.io/normal/front/8/b/8b207a4a-47d1-4905-81d3-455c59bfd7da.jpg?1783930409",
       "scryfallUri": "https://scryfall.com/card/jmp/278/sheoldred-whispering-one?utm_source=api",
       "priceUsd": 23.79,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Skithiryx, the Blight Dragon",
+      "manaCost": "{3}{B}{B}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/c/a/cab61c7e-e00a-413b-a0b5-7718b479582f.jpg?1783930175",
+      "scryfallUri": "https://scryfall.com/card/2xm/107/skithiryx-the-blight-dragon?utm_source=api",
+      "priceUsd": 13.07,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Skull Prophet",
+      "manaCost": "{B}{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/e/a/ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126.jpg?1783907020",
+      "scryfallUri": "https://scryfall.com/card/tdc/304/skull-prophet?utm_source=api",
+      "priceUsd": 0.75,
       "isNew": false,
       "delta": 0
     },
@@ -3716,6 +2377,18 @@
       "delta": 0
     },
     {
+      "name": "Survival of the Fittest",
+      "manaCost": "{1}{G}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
+      "scryfallUri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
+      "priceUsd": 79.21,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Swamp",
       "manaCost": "",
       "qty": 8,
@@ -3752,6 +2425,18 @@
       "delta": 0
     },
     {
+      "name": "Titanoth Rex",
+      "manaCost": "{7}{G}{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 9,
+      "image": "https://cards.scryfall.io/normal/front/9/d/9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88.jpg?1783931029",
+      "scryfallUri": "https://scryfall.com/card/iko/174/titanoth-rex?utm_source=api",
+      "priceUsd": 0.37,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Trygon Predator",
       "manaCost": "{1}{G}{U}",
       "qty": 1,
@@ -3760,6 +2445,42 @@
       "image": "https://cards.scryfall.io/normal/front/c/d/cdb88a22-8086-4bf7-89e8-cce929440dd8.jpg?1783908909",
       "scryfallUri": "https://scryfall.com/card/fdn/667/trygon-predator?utm_source=api",
       "priceUsd": 0.1,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Undergrowth Stadium",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
+      "scryfallUri": "https://scryfall.com/card/tmc/80/undergrowth-stadium?utm_source=api",
+      "priceUsd": 5.61,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Verdant Catacombs",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
+      "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
+      "priceUsd": 30.1,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Victimize",
+      "manaCost": "{2}{B}",
+      "qty": 1,
+      "group": "Sorcery",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/e/e/ee008d81-df28-49a8-917d-44f66527e469.jpg?1783907079",
+      "scryfallUri": "https://scryfall.com/card/tdc/198/victimize?utm_source=api",
+      "priceUsd": 1.57,
       "isNew": false,
       "delta": 0
     },
@@ -3800,6 +2521,18 @@
       "delta": 0
     },
     {
+      "name": "Windfall",
+      "manaCost": "{2}{U}",
+      "qty": 1,
+      "group": "Sorcery",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/9/c/9ce7113b-08f7-4584-b65f-a7b5caa90c2f.jpg?1783911933",
+      "scryfallUri": "https://scryfall.com/card/otc/123/windfall?utm_source=api",
+      "priceUsd": 5.41,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Wonder",
       "manaCost": "{3}{U}",
       "qty": 1,
@@ -3808,6 +2541,30 @@
       "image": "https://cards.scryfall.io/normal/front/5/6/567abd78-d4a3-4a33-9b5b-b5ca361059cc.jpg?1783907096",
       "scryfallUri": "https://scryfall.com/card/tdc/170/wonder?utm_source=api",
       "priceUsd": 3.83,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Yargle and Multani",
+      "manaCost": "{3}{B}{B}{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 6,
+      "image": "https://cards.scryfall.io/normal/front/9/c/9c15e244-14cc-46a5-abd4-66a58d1c0dd0.jpg?1783916936",
+      "scryfallUri": "https://scryfall.com/card/mom/256/yargle-and-multani?utm_source=api",
+      "priceUsd": 2.42,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Yavimaya Coast",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/f/4/f4c1500b-1f4c-4d33-810c-25e3bb0a4666.jpg?1783903712",
+      "scryfallUri": "https://scryfall.com/card/soc/425/yavimaya-coast?utm_source=api",
+      "priceUsd": 0.36,
       "isNew": false,
       "delta": 0
     },
@@ -3836,16 +2593,16 @@
       "delta": 0
     },
     {
-      "name": "Windfall",
-      "manaCost": "{2}{U}",
+      "name": "Scavenging Ooze",
+      "manaCost": "{1}{G}",
       "qty": 1,
-      "group": "Sorcery",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/9/c/9ce7113b-08f7-4584-b65f-a7b5caa90c2f.jpg?1783911933",
-      "scryfallUri": "https://scryfall.com/card/otc/123/windfall?utm_source=api",
-      "priceUsd": 5.41,
-      "isNew": true,
-      "delta": 1
+      "group": "Creature",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
+      "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
+      "priceUsd": 0.3,
+      "isNew": false,
+      "delta": 0
     },
     {
       "name": "Toxic Deluge",
@@ -3856,42 +2613,6 @@
       "image": "https://cards.scryfall.io/normal/front/1/d/1df2c2a6-94a9-4365-9bd5-dd5f2854c562.jpg?1793023039",
       "scryfallUri": "https://scryfall.com/card/trc/448/toxic-deluge?utm_source=api",
       "priceUsd": 3.66,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Yargle and Multani",
-      "manaCost": "{3}{B}{B}{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 6,
-      "image": "https://cards.scryfall.io/normal/front/9/c/9c15e244-14cc-46a5-abd4-66a58d1c0dd0.jpg?1783916936",
-      "scryfallUri": "https://scryfall.com/card/mom/256/yargle-and-multani?utm_source=api",
-      "priceUsd": 2.42,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Consuming Aberration",
-      "manaCost": "{3}{U}{B}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 5,
-      "image": "https://cards.scryfall.io/normal/front/4/9/497fba45-201d-4688-b420-d093beb4e8f4.jpg?1783907032",
-      "scryfallUri": "https://scryfall.com/card/tdc/283/consuming-aberration?utm_source=api",
-      "priceUsd": 0.38,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Skull Prophet",
-      "manaCost": "{B}{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/e/a/ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126.jpg?1783907020",
-      "scryfallUri": "https://scryfall.com/card/tdc/304/skull-prophet?utm_source=api",
-      "priceUsd": 0.75,
       "isNew": true,
       "delta": 1
     },
@@ -3920,18 +2641,6 @@
       "delta": 1
     },
     {
-      "name": "Titanoth Rex",
-      "manaCost": "{7}{G}{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 9,
-      "image": "https://cards.scryfall.io/normal/front/9/d/9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88.jpg?1783931029",
-      "scryfallUri": "https://scryfall.com/card/iko/174/titanoth-rex?utm_source=api",
-      "priceUsd": 0.37,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Breeding Pool",
       "manaCost": "",
       "qty": 1,
@@ -3952,30 +2661,6 @@
       "image": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
       "scryfallUri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
       "priceUsd": 7.63,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Arcane Signet",
-      "manaCost": "{2}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
-      "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
-      "priceUsd": 0.33,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Counterspell",
-      "manaCost": "{U}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
-      "scryfallUri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
-      "priceUsd": 4.02,
       "isNew": true,
       "delta": 1
     },
@@ -4004,42 +2689,6 @@
       "delta": 1
     },
     {
-      "name": "Likeness Looter",
-      "manaCost": "{U}{B}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/2/9/2957472a-825e-4904-b7e8-62bef1cb432d.jpg?1783915070",
-      "scryfallUri": "https://scryfall.com/card/woe/208/likeness-looter?utm_source=api",
-      "priceUsd": 2.46,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Rejuvenating Springs",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/c/4/c4565a7b-a0ed-4a7f-ad48-7745c56d141b.jpg?1783903196",
-      "scryfallUri": "https://scryfall.com/card/msc/260/rejuvenating-springs?utm_source=api",
-      "priceUsd": 3.95,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Assassin's Trophy",
-      "manaCost": "{B}{G}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/a/a/aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03.jpg?1783903757",
-      "scryfallUri": "https://scryfall.com/card/soc/294/assassins-trophy?utm_source=api",
-      "priceUsd": 1.36,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Mesmeric Orb",
       "manaCost": "{2}",
       "qty": 1,
@@ -4052,30 +2701,6 @@
       "delta": 1
     },
     {
-      "name": "The Ancient One",
-      "manaCost": "{U}{B}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/6/6/66dd43d7-76a7-46ea-b431-097fcea417af.jpg?1783913736",
-      "scryfallUri": "https://scryfall.com/card/lci/222/the-ancient-one?utm_source=api",
-      "priceUsd": 2.36,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Survival of the Fittest",
-      "manaCost": "{1}{G}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
-      "scryfallUri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
-      "priceUsd": 79.21,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Gifts Ungiven",
       "manaCost": "{3}{U}",
       "qty": 1,
@@ -4084,78 +2709,6 @@
       "image": "https://cards.scryfall.io/normal/front/c/c/cc950b6c-0346-4939-b36b-9f10a75f7a32.jpg?1783921916",
       "scryfallUri": "https://scryfall.com/card/2x2/51/gifts-ungiven?utm_source=api",
       "priceUsd": 4.59,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Verdant Catacombs",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-      "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
-      "priceUsd": 30.1,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Undergrowth Stadium",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
-      "scryfallUri": "https://scryfall.com/card/tmc/80/undergrowth-stadium?utm_source=api",
-      "priceUsd": 5.61,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Frantic Search",
-      "manaCost": "{2}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg?1793111872",
-      "scryfallUri": "https://scryfall.com/card/trc/438/frantic-search?utm_source=api",
-      "priceUsd": 0.35,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Careful Study",
-      "manaCost": "{U}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264",
-      "scryfallUri": "https://scryfall.com/card/ody/70/careful-study?utm_source=api",
-      "priceUsd": 7.86,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Victimize",
-      "manaCost": "{2}{B}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/e/e/ee008d81-df28-49a8-917d-44f66527e469.jpg?1783907079",
-      "scryfallUri": "https://scryfall.com/card/tdc/198/victimize?utm_source=api",
-      "priceUsd": 1.57,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Yavimaya Coast",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/f/4/f4c1500b-1f4c-4d33-810c-25e3bb0a4666.jpg?1783903712",
-      "scryfallUri": "https://scryfall.com/card/soc/425/yavimaya-coast?utm_source=api",
-      "priceUsd": 0.36,
       "isNew": true,
       "delta": 1
     },
@@ -4184,30 +2737,6 @@
       "delta": 1
     },
     {
-      "name": "Underrealm Lich",
-      "manaCost": "{3}{B}{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 5,
-      "image": "https://cards.scryfall.io/normal/front/3/0/30c94b1b-35be-4c98-b279-80d95b28201e.jpg?1783912513",
-      "scryfallUri": "https://scryfall.com/card/clu/215/underrealm-lich?utm_source=api",
-      "priceUsd": 9.71,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Exotic Orchard",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-      "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
-      "priceUsd": 0.32,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Reflecting Pool",
       "manaCost": "",
       "qty": 1,
@@ -4216,18 +2745,6 @@
       "image": "https://cards.scryfall.io/normal/front/c/b/cbc4281a-b70d-4f96-b309-38e986484829.jpg?1789644471",
       "scryfallUri": "https://scryfall.com/card/frc/23/reflecting-pool?utm_source=api",
       "priceUsd": 6.36,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Fabled Passage",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/5/e/5ea98881-83bf-4daa-9d53-9e638340ea2e.jpg?1793112001",
-      "scryfallUri": "https://scryfall.com/card/trc/529/fabled-passage?utm_source=api",
-      "priceUsd": 0.45,
       "isNew": true,
       "delta": 1
     }
@@ -4279,6 +2796,30 @@
         "image": "https://cards.scryfall.io/normal/front/c/c/cc0c2bab-4392-4e7b-9d14-2901f4ffbae8.jpg?1783903787",
         "scryfallUri": "https://scryfall.com/card/soc/207/animate-dead?utm_source=api",
         "priceUsd": 7.73,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Arcane Signet",
+        "manaCost": "{2}",
+        "qty": 1,
+        "group": "Artifact",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
+        "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
+        "priceUsd": 0.33,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Assassin's Trophy",
+        "manaCost": "{B}{G}",
+        "qty": 1,
+        "group": "Instant",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/a/a/aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03.jpg?1783903757",
+        "scryfallUri": "https://scryfall.com/card/soc/294/assassins-trophy?utm_source=api",
+        "priceUsd": 1.36,
         "isNew": false,
         "delta": 0
       },
@@ -4343,14 +2884,26 @@
         "delta": 0
       },
       {
-        "name": "Corpse Connoisseur",
-        "manaCost": "{4}{B}",
+        "name": "Consuming Aberration",
+        "manaCost": "{3}{U}{B}",
         "qty": 1,
         "group": "Creature",
         "cmc": 5,
-        "image": "https://cards.scryfall.io/normal/front/3/f/3f4ef04b-5434-480e-82a1-118ed1ff551f.jpg?1783936660",
-        "scryfallUri": "https://scryfall.com/card/mm3/61/corpse-connoisseur?utm_source=api",
-        "priceUsd": 0.29,
+        "image": "https://cards.scryfall.io/normal/front/4/9/497fba45-201d-4688-b420-d093beb4e8f4.jpg?1783907032",
+        "scryfallUri": "https://scryfall.com/card/tdc/283/consuming-aberration?utm_source=api",
+        "priceUsd": 0.38,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Counterspell",
+        "manaCost": "{U}{U}",
+        "qty": 1,
+        "group": "Instant",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
+        "scryfallUri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
+        "priceUsd": 4.02,
         "isNew": false,
         "delta": 0
       },
@@ -4375,42 +2928,6 @@
         "image": "https://cards.scryfall.io/normal/front/b/d/bd594aeb-f5cc-4435-8ea8-c35c5824b58c.jpg?1783909622",
         "scryfallUri": "https://scryfall.com/card/dsc/136/decree-of-pain?utm_source=api",
         "priceUsd": 0.34,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Dimir Aqueduct",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1783909578",
-        "scryfallUri": "https://scryfall.com/card/dsc/270/dimir-aqueduct?utm_source=api",
-        "priceUsd": 0.34,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Disciple of Bolas",
-        "manaCost": "{3}{B}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 4,
-        "image": "https://cards.scryfall.io/normal/front/0/1/01ea8333-38a8-4b7b-9f03-c5534df28353.jpg?1783907090",
-        "scryfallUri": "https://scryfall.com/card/tdc/178/disciple-of-bolas?utm_source=api",
-        "priceUsd": 0.37,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Dissipate",
-        "manaCost": "{1}{U}{U}",
-        "qty": 1,
-        "group": "Instant",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/4/6/4689b3f2-e4b7-448e-b3d4-ab33194aafb2.jpg?1783925644",
-        "scryfallUri": "https://scryfall.com/card/mid/49/dissipate?utm_source=api",
-        "priceUsd": 0.22,
         "isNew": false,
         "delta": 0
       },
@@ -4475,6 +2992,18 @@
         "delta": 0
       },
       {
+        "name": "Exotic Orchard",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
+        "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
+        "priceUsd": 0.32,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Extractor Demon",
         "manaCost": "{4}{B}{B}",
         "qty": 1,
@@ -4483,6 +3012,18 @@
         "image": "https://cards.scryfall.io/normal/front/c/8/c8d09723-3729-44b7-8f3d-3de47c135849.jpg?1783934758",
         "scryfallUri": "https://scryfall.com/card/cm2/62/extractor-demon?utm_source=api",
         "priceUsd": 0.19,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Fabled Passage",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/5/e/5ea98881-83bf-4daa-9d53-9e638340ea2e.jpg?1793112001",
+        "scryfallUri": "https://scryfall.com/card/trc/529/fabled-passage?utm_source=api",
+        "priceUsd": 0.45,
         "isNew": false,
         "delta": 0
       },
@@ -4523,14 +3064,14 @@
         "delta": 0
       },
       {
-        "name": "Gaea's Revenge",
-        "manaCost": "{5}{G}{G}",
+        "name": "Frantic Search",
+        "manaCost": "{2}{U}",
         "qty": 1,
-        "group": "Creature",
-        "cmc": 7,
-        "image": "https://cards.scryfall.io/normal/front/5/0/50fad73f-c6eb-46d7-8971-9be4d7d7b75f.jpg?1783938322",
-        "scryfallUri": "https://scryfall.com/card/ori/177/gaeas-revenge?utm_source=api",
-        "priceUsd": 0.31,
+        "group": "Instant",
+        "cmc": 3,
+        "image": "https://cards.scryfall.io/normal/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg?1793111872",
+        "scryfallUri": "https://scryfall.com/card/trc/438/frantic-search?utm_source=api",
+        "priceUsd": 0.35,
         "isNew": false,
         "delta": 0
       },
@@ -4567,6 +3108,18 @@
         "image": "https://cards.scryfall.io/normal/front/4/2/42486edd-24b7-4299-84fa-50559917b2a8.jpg?1783904527",
         "scryfallUri": "https://scryfall.com/card/ecc/151/golgari-rot-farm?utm_source=api",
         "priceUsd": 0.35,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Greater Good",
+        "manaCost": "{2}{G}{G}",
+        "qty": 1,
+        "group": "Enchantment",
+        "cmc": 4,
+        "image": "https://cards.scryfall.io/normal/front/9/d/9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9.jpg?1783903229",
+        "scryfallUri": "https://scryfall.com/card/msc/174/greater-good?utm_source=api",
+        "priceUsd": 2.13,
         "isNew": false,
         "delta": 0
       },
@@ -4643,18 +3196,6 @@
         "delta": 0
       },
       {
-        "name": "Krosan Grip",
-        "manaCost": "{2}{G}",
-        "qty": 1,
-        "group": "Instant",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/d/3/d3571dee-7b90-4c0c-abc7-59b515ffa129.jpg?1783927533",
-        "scryfallUri": "https://scryfall.com/card/c21/198/krosan-grip?utm_source=api",
-        "priceUsd": 1.56,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Life from the Loam",
         "manaCost": "{1}{G}",
         "qty": 1,
@@ -4691,6 +3232,18 @@
         "delta": 0
       },
       {
+        "name": "Likeness Looter",
+        "manaCost": "{U}{B}",
+        "qty": 1,
+        "group": "Creature",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/2/9/2957472a-825e-4904-b7e8-62bef1cb432d.jpg?1783915070",
+        "scryfallUri": "https://scryfall.com/card/woe/208/likeness-looter?utm_source=api",
+        "priceUsd": 2.46,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Living Death",
         "manaCost": "{3}{B}{B}",
         "qty": 1,
@@ -4699,18 +3252,6 @@
         "image": "https://cards.scryfall.io/normal/front/4/a/4ac29c46-f8ee-42ba-a98c-d785ba65485e.jpg?1783907088",
         "scryfallUri": "https://scryfall.com/card/tdc/185/living-death?utm_source=api",
         "priceUsd": 6.42,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Lonely Sandbar",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/4/2/42f8591e-df30-49ec-962c-a75d32e6d9f5.jpg?1783906010",
-        "scryfallUri": "https://scryfall.com/card/eoc/166/lonely-sandbar?utm_source=api",
-        "priceUsd": 0.27,
         "isNew": false,
         "delta": 0
       },
@@ -4747,54 +3288,6 @@
         "image": "https://cards.scryfall.io/normal/front/8/8/8858a941-8175-476d-8177-2db4ffdcb3ad.jpg?1783922388",
         "scryfallUri": "https://scryfall.com/card/clb/866/mindcrank?utm_source=api",
         "priceUsd": 13.02,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Mindleech Mass",
-        "manaCost": "{5}{U}{B}{B}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 8,
-        "image": "https://cards.scryfall.io/normal/front/8/8/88df246f-708b-4fbb-94e4-6df9471e626e.jpg?1783913282",
-        "scryfallUri": "https://scryfall.com/card/rvr/201/mindleech-mass?utm_source=api",
-        "priceUsd": 0.54,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Momentous Fall",
-        "manaCost": "{2}{G}{G}",
-        "qty": 1,
-        "group": "Instant",
-        "cmc": 4,
-        "image": "https://cards.scryfall.io/normal/front/9/1/91a6f558-a754-4437-8328-00a6ca47f9b5.jpg?1783930359",
-        "scryfallUri": "https://scryfall.com/card/jmp/411/momentous-fall?utm_source=api",
-        "priceUsd": 3.74,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Mortivore",
-        "manaCost": "{2}{B}{B}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 4,
-        "image": "https://cards.scryfall.io/normal/front/b/e/beeaaef1-5cd9-402a-982e-2cb4e69cfaca.jpg?1783934754",
-        "scryfallUri": "https://scryfall.com/card/cm2/69/mortivore?utm_source=api",
-        "priceUsd": 0.45,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Nezumi Graverobber // Nighteyes the Desecrator",
-        "manaCost": "{1}{B}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 2,
-        "image": "https://cards.scryfall.io/normal/front/a/0/a00a7180-49bd-4ead-852a-67b6b5e4b933.jpg?1783934754",
-        "scryfallUri": "https://scryfall.com/card/cm2/71/nezumi-graverobber-nighteyes-the-desecrator?utm_source=api",
-        "priceUsd": 0.52,
         "isNew": false,
         "delta": 0
       },
@@ -4847,6 +3340,18 @@
         "delta": 0
       },
       {
+        "name": "Rejuvenating Springs",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/c/4/c4565a7b-a0ed-4a7f-ad48-7745c56d141b.jpg?1783903196",
+        "scryfallUri": "https://scryfall.com/card/msc/260/rejuvenating-springs?utm_source=api",
+        "priceUsd": 3.95,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Relic Crush",
         "manaCost": "{4}{G}",
         "qty": 1,
@@ -4871,14 +3376,14 @@
         "delta": 0
       },
       {
-        "name": "Sepulchral Primordial",
-        "manaCost": "{5}{B}{B}",
+        "name": "Scavenging Ooze",
+        "manaCost": "{1}{G}",
         "qty": 1,
         "group": "Creature",
-        "cmc": 7,
-        "image": "https://cards.scryfall.io/normal/front/2/e/2ed2b1d9-3c23-4f2e-b816-6f2bea74b797.jpg?1783929474",
-        "scryfallUri": "https://scryfall.com/card/znc/54/sepulchral-primordial?utm_source=api",
-        "priceUsd": 0.39,
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
+        "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
+        "priceUsd": 0.3,
         "isNew": false,
         "delta": 0
       },
@@ -4895,18 +3400,6 @@
         "delta": 0
       },
       {
-        "name": "Simic Growth Chamber",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/2/1/212d97c5-c144-483b-b42e-00623477e928.jpg?1783909568",
-        "scryfallUri": "https://scryfall.com/card/dsc/298/simic-growth-chamber?utm_source=api",
-        "priceUsd": 0.61,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Skithiryx, the Blight Dragon",
         "manaCost": "{3}{B}{B}",
         "qty": 1,
@@ -4915,6 +3408,18 @@
         "image": "https://cards.scryfall.io/normal/front/c/a/cab61c7e-e00a-413b-a0b5-7718b479582f.jpg?1783930175",
         "scryfallUri": "https://scryfall.com/card/2xm/107/skithiryx-the-blight-dragon?utm_source=api",
         "priceUsd": 13.07,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Skull Prophet",
+        "manaCost": "{B}{G}",
+        "qty": 1,
+        "group": "Creature",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/e/a/ea53e2c9-0a3f-4fda-a6ab-9a558bb8f126.jpg?1783907020",
+        "scryfallUri": "https://scryfall.com/card/tdc/304/skull-prophet?utm_source=api",
+        "priceUsd": 0.75,
         "isNew": false,
         "delta": 0
       },
@@ -4967,30 +3472,6 @@
         "delta": 0
       },
       {
-        "name": "Spell Crumple",
-        "manaCost": "{1}{U}{U}",
-        "qty": 1,
-        "group": "Instant",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/5/2/522d6195-7660-42c0-848b-cc46e19fc4eb.jpg?1783934762",
-        "scryfallUri": "https://scryfall.com/card/cm2/50/spell-crumple?utm_source=api",
-        "priceUsd": 0.68,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Steel Hellkite",
-        "manaCost": "{6}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 6,
-        "image": "https://cards.scryfall.io/normal/front/5/4/548cbc66-d915-4b94-86da-4c909a1ce645.jpg?1783907007",
-        "scryfallUri": "https://scryfall.com/card/tdc/327/steel-hellkite?utm_source=api",
-        "priceUsd": 0.34,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Stitch Together",
         "manaCost": "{B}{B}",
         "qty": 1,
@@ -4999,6 +3480,18 @@
         "image": "https://cards.scryfall.io/normal/front/8/4/8423c98d-4cb6-4a70-8bf2-3ac24c025c4e.jpg?1783934297",
         "scryfallUri": "https://scryfall.com/card/c18/119/stitch-together?utm_source=api",
         "priceUsd": 1.42,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Survival of the Fittest",
+        "manaCost": "{1}{G}",
+        "qty": 1,
+        "group": "Enchantment",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
+        "scryfallUri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
+        "priceUsd": 79.21,
         "isNew": false,
         "delta": 0
       },
@@ -5015,18 +3508,6 @@
         "delta": 0
       },
       {
-        "name": "Sword of Body and Mind",
-        "manaCost": "{3}",
-        "qty": 1,
-        "group": "Artifact",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg?1783930094",
-        "scryfallUri": "https://scryfall.com/card/2xm/295/sword-of-body-and-mind?utm_source=api",
-        "priceUsd": 18.19,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Sylvan Safekeeper",
         "manaCost": "{G}",
         "qty": 1,
@@ -5035,30 +3516,6 @@
         "image": "https://cards.scryfall.io/normal/front/8/3/83036e21-21ea-4324-aa07-11757f80c417.jpg?1783911211",
         "scryfallUri": "https://scryfall.com/card/mh3/287/sylvan-safekeeper?utm_source=api",
         "priceUsd": 5.5,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Temple of the False God",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644",
-        "scryfallUri": "https://scryfall.com/card/trc/570/temple-of-the-false-god?utm_source=api",
-        "priceUsd": 0.3,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Terramorphic Expanse",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/5/8/58ebd718-982d-4370-b4af-ef49b978d97d.jpg?1793021389",
-        "scryfallUri": "https://scryfall.com/card/trc/571/terramorphic-expanse?utm_source=api",
-        "priceUsd": 0.29,
         "isNew": false,
         "delta": 0
       },
@@ -5075,26 +3532,14 @@
         "delta": 0
       },
       {
-        "name": "Tornado Elemental",
-        "manaCost": "{5}{G}{G}",
+        "name": "Titanoth Rex",
+        "manaCost": "{7}{G}{G}",
         "qty": 1,
         "group": "Creature",
-        "cmc": 7,
-        "image": "https://cards.scryfall.io/normal/front/9/8/9859d07b-d7df-4fc3-895a-6b2749c562ad.jpg?1783936241",
-        "scryfallUri": "https://scryfall.com/card/cma/159/tornado-elemental?utm_source=api",
-        "priceUsd": 0.36,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Tranquil Thicket",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/7/a/7aed7d9d-d796-493e-98fd-c5b1a26621ed.jpg?1783909558",
-        "scryfallUri": "https://scryfall.com/card/dsc/318/tranquil-thicket?utm_source=api",
-        "priceUsd": 0.19,
+        "cmc": 9,
+        "image": "https://cards.scryfall.io/normal/front/9/d/9d02e1e8-b85b-4e26-8ab8-ca2f49d05b88.jpg?1783931029",
+        "scryfallUri": "https://scryfall.com/card/iko/174/titanoth-rex?utm_source=api",
+        "priceUsd": 0.37,
         "isNew": false,
         "delta": 0
       },
@@ -5107,6 +3552,42 @@
         "image": "https://cards.scryfall.io/normal/front/c/d/cdb88a22-8086-4bf7-89e8-cce929440dd8.jpg?1783908909",
         "scryfallUri": "https://scryfall.com/card/fdn/667/trygon-predator?utm_source=api",
         "priceUsd": 0.1,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Undergrowth Stadium",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
+        "scryfallUri": "https://scryfall.com/card/tmc/80/undergrowth-stadium?utm_source=api",
+        "priceUsd": 5.61,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Verdant Catacombs",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
+        "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
+        "priceUsd": 30.1,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Victimize",
+        "manaCost": "{2}{B}",
+        "qty": 1,
+        "group": "Sorcery",
+        "cmc": 3,
+        "image": "https://cards.scryfall.io/normal/front/e/e/ee008d81-df28-49a8-917d-44f66527e469.jpg?1783907079",
+        "scryfallUri": "https://scryfall.com/card/tdc/198/victimize?utm_source=api",
+        "priceUsd": 1.57,
         "isNew": false,
         "delta": 0
       },
@@ -5147,6 +3628,18 @@
         "delta": 0
       },
       {
+        "name": "Windfall",
+        "manaCost": "{2}{U}",
+        "qty": 1,
+        "group": "Sorcery",
+        "cmc": 3,
+        "image": "https://cards.scryfall.io/normal/front/9/c/9ce7113b-08f7-4584-b65f-a7b5caa90c2f.jpg?1783911933",
+        "scryfallUri": "https://scryfall.com/card/otc/123/windfall?utm_source=api",
+        "priceUsd": 5.41,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Wonder",
         "manaCost": "{3}{U}",
         "qty": 1,
@@ -5155,6 +3648,30 @@
         "image": "https://cards.scryfall.io/normal/front/5/6/567abd78-d4a3-4a33-9b5b-b5ca361059cc.jpg?1783907096",
         "scryfallUri": "https://scryfall.com/card/tdc/170/wonder?utm_source=api",
         "priceUsd": 3.83,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Yargle and Multani",
+        "manaCost": "{3}{B}{B}{G}",
+        "qty": 1,
+        "group": "Creature",
+        "cmc": 6,
+        "image": "https://cards.scryfall.io/normal/front/9/c/9c15e244-14cc-46a5-abd4-66a58d1c0dd0.jpg?1783916936",
+        "scryfallUri": "https://scryfall.com/card/mom/256/yargle-and-multani?utm_source=api",
+        "priceUsd": 2.42,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Yavimaya Coast",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/f/4/f4c1500b-1f4c-4d33-810c-25e3bb0a4666.jpg?1783903712",
+        "scryfallUri": "https://scryfall.com/card/soc/425/yavimaya-coast?utm_source=api",
+        "priceUsd": 0.36,
         "isNew": false,
         "delta": 0
       },
@@ -5201,7 +3718,7 @@
         "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/513-5034--46/",
-        "popularity": 370663
+        "popularity": 373710
       },
       {
         "id": "936-1290",
@@ -5221,7 +3738,7 @@
         "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/936-1290/",
-        "popularity": 64763
+        "popularity": 65236
       },
       {
         "id": "542-5034",
@@ -5239,7 +3756,7 @@
         "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/542-5034/",
-        "popularity": 38230
+        "popularity": 38437
       },
       {
         "id": "936-5069",
@@ -5258,7 +3775,7 @@
         "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/936-5069/",
-        "popularity": 19992
+        "popularity": 20113
       },
       {
         "id": "864-5352",
@@ -5283,7 +3800,7 @@
         "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/864-5352/",
-        "popularity": 12690
+        "popularity": 12737
       },
       {
         "id": "864-2596-4050",
@@ -5306,7 +3823,7 @@
         "description": "Activate Phyrexian Altar by sacrificing Eternal Witness and all other creatures you control, adding {B} for each creature sacrificed.\nCast Living Death by paying {3}{B}{B}, causing each player to exile all creatures from their graveyard, sacrifice all creatures they control, then return the exiled cards to the battlefield.\nWhen Eternal Witness enters the battlefield, it triggers, returning Living Death from your graveyard to your hand.\nRepeat any number of times.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/864-2596-4050/",
-        "popularity": 10347
+        "popularity": 10444
       },
       {
         "id": "182-6323",
@@ -5324,7 +3841,7 @@
         "description": "Declare Jumbo Cactuar as an attacker, triggering its ability, giving it +9999/+0 until end of turn.\nActivate Jarad by paying {1}{B}{G} and sacrificing Jumbo Cactuar, causing each opponent to lose 10,000 life.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/182-6323/",
-        "popularity": 5313
+        "popularity": 5402
       },
       {
         "id": "182-2749",
@@ -5342,7 +3859,7 @@
         "description": "Activate Wall of Blood by paying 1 life, causing it to get +1/+1 until end of turn.\nRepeat step 1 until Wall of Blood's power is equal to the highest life total among your opponent.\nActivate Jarad by paying {1}{B}{G} and sacrificing Wall of Blood, causing each opponent to lose life equal to Wall of Blood's power.\nEach opponent loses the game due to having zero or less life.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/182-2749/",
-        "popularity": 4103
+        "popularity": 4146
       },
       {
         "id": "876-4944",
@@ -5359,7 +3876,7 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/876-4944/",
-        "popularity": 4048
+        "popularity": 4086
       },
       {
         "id": "3609-4312",
@@ -5377,7 +3894,7 @@
         "description": "Pay {U}{G} and tap Vorel to double the number of counters on Magistrate's Scepter, leaving it with 6 counters.\nTap Magistrate's Scepter to gain an extra turn.\nMove to that extra turn.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/3609-4312/",
-        "popularity": 2459
+        "popularity": 2448
       },
       {
         "id": "876-2904",
@@ -5394,7 +3911,7 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting Cephalid Illusionist.\nCephalid Illusionist triggers, causing you to mill three cards.\nResolve the Lightning Greaves ability, attaching it to Cephalid Illusionist.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/876-2904/",
-        "popularity": 2282
+        "popularity": 2277
       },
       {
         "id": "4413-4812",
@@ -5412,7 +3929,27 @@
         "description": "Cast Animate Dead by paying {1}{B}.\nAnimate Dead enters the battlefield, returning Kederekt Leviathan from your graveyard to the battlefield attached with Animate Dead.\nKederekt Leviathan triggers, returning all nonland permanents to their owner's hands.\nAnimate Dead triggers, causing you to sacrifice Kederekt Leviathan.\nRepeat each turn.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/4413-4812/",
-        "popularity": 2035
+        "popularity": 2068
+      },
+      {
+        "id": "445-3304",
+        "cards": [
+          "Ominous Seas",
+          "Greater Good"
+        ],
+        "missing": [
+          "Ominous Seas"
+        ],
+        "produces": [
+          "Infinite draw triggers",
+          "Near-infinite card draw",
+          "Near-infinite looting",
+          "Near-infinite self-discard triggers"
+        ],
+        "description": "Activate Ominous Seas by removing eight foreshadow counters from it, creating a 8/8 Kraken creature token.\nActivate Greater Good by sacrificing the Kraken token, drawing eight cards and discarding three cards.\nOminous Seas triggers eight times, putting eight foreshadow counters on itself.\nRepeat",
+        "bracketTag": "R",
+        "url": "https://commanderspellbook.com/combo/445-3304/",
+        "popularity": 792
       },
       {
         "id": "182-4899",
@@ -5429,7 +3966,7 @@
         "description": "Activate Phyrexian Devourer's second ability by exiling the top card of your library, causing you to put a number of +1/+1 counters on Phyrexian Devourer equal to that card's mana value.\nRepeat step 1 until Phyrexian Devourer's power is greater than each opponent's life total.\nPhyrexian Devourer's first ability triggers.\nHolding priority, activate Jarad by paying {1}{B}{G} and sacrificing Phyrexian Devourer, causing each opponent to lose life equal to Phyrexian Devourer's power.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/182-4899/",
-        "popularity": 628
+        "popularity": 634
       },
       {
         "id": "182-1877",
@@ -5447,7 +3984,25 @@
         "description": "Cast Hatred by paying {3}{B}{B} and by paying life equal to the highest life total among your opponent, causing any other creature you control to get +X/+0 until end of turn, where X is the life paid this way.\nActivate Jarad by paying {1}{B}{G} and sacrificing the creature, causing each opponent to lose life equal to the creature's power.\nEach opponent loses the game due to having zero or less life.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/182-1877/",
-        "popularity": 422
+        "popularity": 426
+      },
+      {
+        "id": "648-3304",
+        "cards": [
+          "Greater Good",
+          "Body of Research"
+        ],
+        "missing": [
+          "Body of Research"
+        ],
+        "produces": [
+          "Infinite card draw",
+          "Infinite draw triggers"
+        ],
+        "description": "Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fractal creature token and putting a number of +1/+1 counters on it equal to the number of cards in your library.\nActivate Greater Good by sacrificing the Fractal, causing you to draw cards equal to the Fractal's power, then discard three cards.",
+        "bracketTag": "R",
+        "url": "https://commanderspellbook.com/combo/648-3304/",
+        "popularity": 375
       },
       {
         "id": "876-2796",
@@ -5464,30 +4019,135 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting Cephalid Aristocrat.\nCephalid Aristocrat triggers, causing you to mill two cards.\nResolve Lightning Greaves's ability, attaching it to Cephalid Aristrocrat.\nActivate Lightning Greaves's equip ability by paying {0}, attaching it to another creature you control.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/876-2796/",
-        "popularity": 206
+        "popularity": 209
       },
       {
-        "id": "329-648",
+        "id": "2351-3304",
         "cards": [
-          "Disciple of Bolas",
-          "Body of Research"
+          "The Watcher in the Water",
+          "Greater Good"
         ],
         "missing": [
-          "Body of Research"
+          "The Watcher in the Water"
         ],
         "produces": [
-          "Infinite card draw",
           "Infinite draw triggers",
-          "Near-infinite lifegain"
+          "Infinite self-discard triggers",
+          "Near-infinite death triggers",
+          "Near-infinite creature ETB",
+          "Near-infinite creature LTB",
+          "Near-infinite creature sacrifice triggers",
+          "Near-infinite untap of some creatures you control"
         ],
-        "description": "Cast Body of Research by paying {G}{G}{G}{U}{U}{U}, creating a 0/0 Fractal creature token and putting a number of +1/+1 counters on it equal to the number of cards in your library.\nCast Disciple of Bolas by paying {3}{B}.\nDisciple of Bolas enters the battlefield, sacrificing the Fractal and causing you to gain life and draw cards equal to the Fractal's power.",
-        "bracketTag": "C",
-        "url": "https://commanderspellbook.com/combo/329-648/",
-        "popularity": 9
+        "description": "During an opponent's turn, activate Greater Good by sacrificing another creature with power one or greater.\nIf the creature was a Tentacle, The Watcher triggers, untapping up to one Kraken you control and putting a stun counter on up to one nonland permanent.\nResolve the Greater Good ability, causing you to draw cards equal to the sacrificed creature's power and then discard three cards.\nFor each card drawn this way, The Watcher's first ability triggers, creating that many 1/1 Tentacle creature tokens.\nRepeat.",
+        "bracketTag": "O",
+        "url": "https://commanderspellbook.com/combo/2351-3304/",
+        "popularity": 205
+      },
+      {
+        "id": "3304-6264",
+        "cards": [
+          "Cryptcaller Chariot",
+          "Greater Good"
+        ],
+        "missing": [
+          "Cryptcaller Chariot"
+        ],
+        "produces": [
+          "Infinite self-discard triggers",
+          "Near-infinite creature ETB",
+          "Infinite draw triggers",
+          "Infinite looting",
+          "Near-infinite creature LTB",
+          "Near-infinite death triggers",
+          "Near-infinite creature sacrifice triggers",
+          "Near-infinite tapped creature tokens"
+        ],
+        "description": "Activate Greater Good by sacrificing a creature with power 1 or greater, causing you to to draw cards equal to the creature's power and then discard three cards.\nCryptcaller Chariot triggers, causing you to create a tapped 2/2 Zombie creature token for each card discarded.\nRepeat.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/3304-6264/",
+        "popularity": 160
       }
     ]
   },
-  "manaSuggestions": [],
+  "manaSuggestions": [
+    {
+      "id": "0cfa10de-993d-4536-b802-2ea317076185",
+      "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Island",
+          "qty": 1,
+          "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
+          "card": {
+            "name": "Island",
+            "oracleId": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Basic Land — Island",
+            "oracleText": "({T}: Add {U}.)",
+            "colors": [],
+            "colorIdentity": [
+              "U"
+            ],
+            "producedMana": [
+              "U"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": null,
+            "image": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
+            "scryfallUri": "https://scryfall.com/card/mdd/294/island?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "City of Brass",
+          "qty": 1,
+          "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
+          "card": {
+            "name": "City of Brass",
+            "oracleId": "f25351e3-539b-4bbc-b92d-6480acf4d722",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color.",
+            "colors": [],
+            "colorIdentity": [],
+            "producedMana": [
+              "B",
+              "G",
+              "R",
+              "U",
+              "W"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 10.48,
+            "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+            "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "synergies": [
     {
       "title": "One Tutor, Two Lethal Swings",
@@ -5546,103 +4206,272 @@
         "Yargle and Multani"
       ],
       "explanation": "Find only [[Wonder]] and [[Yargle and Multani]] with [[Gifts Ungiven]], forcing both into your graveyard. Use [[Yargle and Multani]] for 18 counters on [[The Mimeoplasm]], copy a different creature already in a graveyard, and leave [[Wonder]] in yours to give your team flying as long as you control an Island."
+    },
+    {
+      "title": "Trample Past the Chump",
+      "cards": [
+        "Entomb",
+        "Animate Dead",
+        "Skithiryx, the Blight Dragon",
+        "Titanoth Rex"
+      ],
+      "explanation": "[[Entomb]] puts [[Skithiryx, the Blight Dragon]] in your graveyard for [[Animate Dead]], and the dragon can grant itself haste for one black mana. Cycle [[Titanoth Rex]] to give it trample so a small flying blocker can't absorb the entire infect hit, while stocking the graveyard with an 11-power creature for later."
+    },
+    {
+      "title": "One Discard, Two Threats",
+      "cards": [
+        "Likeness Looter",
+        "Lord of Extinction",
+        "The Mimeoplasm"
+      ],
+      "explanation": "Discard [[Lord of Extinction]] with [[Likeness Looter]], then turn the looter into a flying copy for five mana without removing the original from your graveyard. [[The Mimeoplasm]] can later exile the original for a pile of +1/+1 counters while the flying copy stays on the battlefield."
+    },
+    {
+      "title": "Dredge and Reload",
+      "cards": [
+        "Frantic Search",
+        "Golgari Grave-Troll",
+        "The Mimeoplasm"
+      ],
+      "explanation": "Replace one of the draws from [[Frantic Search]] by dredging [[Golgari Grave-Troll]] to mill six cards, then discard it back to the graveyard and untap up to three lands. That stocks the graveyard for [[The Mimeoplasm]], which can copy [[Golgari Grave-Troll]] to get its own graveyard-based counters on top of those from the other exiled creature."
+    },
+    {
+      "title": "Stack the Resurrection",
+      "cards": [
+        "Survival of the Fittest",
+        "Living Death",
+        "Sheoldred, Whispering One",
+        "Bane of Progress"
+      ],
+      "explanation": "Use [[Survival of the Fittest]] to put [[Sheoldred, Whispering One]] and [[Bane of Progress]] into your graveyard before casting [[Living Death]]. Both return after the creature sacrifice, so the Elemental clears artifacts and enchantments while the Praetor starts rebuilding your board on your next upkeep."
+    },
+    {
+      "title": "Keep the Tutor Fed",
+      "cards": [
+        "Survival of the Fittest",
+        "Phyrexian Reclamation",
+        "Sakura-Tribe Elder"
+      ],
+      "explanation": "After sacrificing [[Sakura-Tribe Elder]] to ramp, use [[Phyrexian Reclamation]] to bring it back to hand and discard it to [[Survival of the Fittest]] for whichever creature you need. You can reclaim the same fodder again for each additional search as long as you can pay the mana and life."
+    },
+    {
+      "title": "Draw Into Dredge",
+      "cards": [
+        "Greater Good",
+        "Golgari Grave-Troll",
+        "Lord of Extinction",
+        "The Mimeoplasm"
+      ],
+      "explanation": "Sacrifice a large [[Lord of Extinction]] to [[Greater Good]] and replace one draw with dredge from [[Golgari Grave-Troll]], then discard the Troll again among your three discards. The six milled cards and the discards stock the graveyard with copy options for [[The Mimeoplasm]] and increase the power it can borrow from [[Lord of Extinction]]."
+    },
+    {
+      "title": "One Pile, Two Payoffs",
+      "cards": [
+        "Buried Alive",
+        "Victimize",
+        "Sheoldred, Whispering One",
+        "Bane of Progress"
+      ],
+      "explanation": "Use [[Buried Alive]] to bin [[Sheoldred, Whispering One]], [[Bane of Progress]], and a third creature. [[Victimize]] brings back the first two for an immediate artifact and enchantment sweep, then [[Sheoldred, Whispering One]] can return the third creature on your next upkeep."
+    },
+    {
+      "title": "A Second Flight for Wonder",
+      "cards": [
+        "Victimize",
+        "Wonder",
+        "The Mimeoplasm"
+      ],
+      "explanation": "Sacrifice [[Wonder]] to [[Victimize]] to bring back two other creatures and give your team flying if you control an Island. Leave [[Wonder]] in the graveyard when choosing what to exile with [[The Mimeoplasm]] so your commander gets flying too."
+    },
+    {
+      "title": "Two Bodies, Two Answers",
+      "cards": [
+        "Victimize",
+        "Acidic Slime",
+        "Eternal Witness"
+      ],
+      "explanation": "[[Victimize]] returns [[Acidic Slime]] to destroy an artifact, enchantment, or land and [[Eternal Witness]] to pick up the same [[Victimize]] after it resolves. On a later cast, you can sacrifice one of those bodies to bring back two more creatures."
+    },
+    {
+      "title": "Fetch a Flight Path",
+      "cards": [
+        "Verdant Catacombs",
+        "Breeding Pool",
+        "Wonder",
+        "The Mimeoplasm"
+      ],
+      "explanation": "[[Verdant Catacombs]] can fetch [[Breeding Pool]] because it's a Forest, and its Island type turns on [[Wonder]] in your graveyard. Exile two other creatures with [[The Mimeoplasm]] so your oversized commander keeps flying."
+    },
+    {
+      "title": "Dredge, Fetch, Repeat",
+      "cards": [
+        "Fabled Passage",
+        "Verdant Catacombs",
+        "Life from the Loam",
+        "Stitch Together"
+      ],
+      "explanation": "Sacrifice [[Fabled Passage]] and [[Verdant Catacombs]] to fix your mana, then reclaim both with [[Life from the Loam]] for future land drops. Reused fetchlands and dredge help reach the seven cards [[Stitch Together]] needs to return a creature directly to the battlefield."
+    },
+    {
+      "title": "Cash In the Untap",
+      "cards": [
+        "Fabled Passage",
+        "Mesmeric Orb",
+        "Lord of Extinction",
+        "The Mimeoplasm"
+      ],
+      "explanation": "If you control four or more lands after fetching with [[Fabled Passage]], the basic untaps and triggers [[Mesmeric Orb]]. The sacrificed land and the milled card both grow [[Lord of Extinction]], which can supply more +1/+1 counters when [[The Mimeoplasm]] exiles it."
+    },
+    {
+      "title": "Double the Payload",
+      "cards": [
+        "Rejuvenating Springs",
+        "Vorel of the Hull Clade",
+        "The Mimeoplasm"
+      ],
+      "explanation": "Use [[Rejuvenating Springs]] for either green or blue to cast [[The Mimeoplasm]], then use it for either half of [[Vorel of the Hull Clade]]'s activation cost on a later turn. [[Vorel of the Hull Clade]] doubles the +1/+1 counters [[The Mimeoplasm]] entered with, turning a high-power creature in a graveyard into an even bigger payoff."
+    },
+    {
+      "title": "Ramp Without Skipping the Setup",
+      "cards": [
+        "Rejuvenating Springs",
+        "Skull Prophet",
+        "The Mimeoplasm"
+      ],
+      "explanation": "With at least two opponents, [[Rejuvenating Springs]] can enter untapped and immediately provide green to cast [[Skull Prophet]]. On later turns, [[Rejuvenating Springs]] can supply blue while [[Skull Prophet]] supplies black or green to cast [[The Mimeoplasm]], or [[Skull Prophet]] can mill two if you still need creatures in the graveyard."
+    },
+    {
+      "title": "Loot, Untap, Mill",
+      "cards": [
+        "Rejuvenating Springs",
+        "Frantic Search",
+        "Mesmeric Orb",
+        "The Mimeoplasm"
+      ],
+      "explanation": "Tap [[Rejuvenating Springs]] for blue to cast [[Frantic Search]], then untap it and up to two other tapped lands to trigger [[Mesmeric Orb]] for each. The discards and extra mill help stock the graveyard for [[The Mimeoplasm]], and the untapped lands can pay toward casting it."
+    },
+    {
+      "title": "Big Ooze, Bigger Counters",
+      "cards": [
+        "Scavenging Ooze",
+        "The Mimeoplasm",
+        "Yargle and Multani",
+        "Vorel of the Hull Clade"
+      ],
+      "explanation": "Have [[The Mimeoplasm]] copy [[Scavenging Ooze]] and exile [[Yargle and Multani]] for 18 additional +1/+1 counters. It can grow further by exiling expendable creature cards, and [[Vorel of the Hull Clade]] doubles the whole stack."
+    },
+    {
+      "title": "No Reanimate for You",
+      "cards": [
+        "Scavenging Ooze",
+        "Sheoldred, Whispering One"
+      ],
+      "explanation": "[[Sheoldred, Whispering One]] makes each opponent sacrifice a creature on their upkeep, giving [[Scavenging Ooze]] fresh targets when they sacrifice nontoken creatures. Exile the ones opponents could reuse while leaving your own graveyard stocked for [[Sheoldred, Whispering One]] to reanimate from."
+    },
+    {
+      "title": "Turn Grave Hate into a Drain",
+      "cards": [
+        "Scavenging Ooze",
+        "Mesmeric Orb",
+        "Jarad, Golgari Lich Lord"
+      ],
+      "explanation": "[[Mesmeric Orb]] stocks opposing graveyards with creatures for [[Scavenging Ooze]] to exile, letting it grow without consuming your own reanimation targets. Once it's big enough, sacrifice it to [[Jarad, Golgari Lich Lord]] to make each opponent lose life equal to its power."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "[[The Mimeoplasm]] turns creatures from any graveyard into oversized threats. Win by attacking with your commander or sacrificing a huge creature to [[Jarad, Golgari Lich Lord]].",
+      "summary": "[[The Mimeoplasm]] turns creatures from any graveyard into oversized threats. Win with commander damage, poison, or a big sacrifice to [[Jarad, Golgari Lich Lord]].",
       "early": [
-        "Fetch [[Overgrown Tomb]] with [[Farseek]] to fix your black and green mana.",
-        "Use [[Grisly Salvage]] to find a land while stocking your graveyard.",
-        "Use [[Entomb]] to put [[Wonder]] in your graveyard if you control an Island."
+        "Use [[Skull Prophet]] for mana first, then mill once you have enough lands.",
+        "Cycle [[Titanoth Rex]] to stock your graveyard and give a creature trample."
       ],
       "mid": [
-        "Use [[Buried Alive]] to find a creature worth copying and another with high power.",
-        "Check opposing graveyards for better options before casting [[The Mimeoplasm]].",
-        "Recover lands sacrificed to [[Sylvan Safekeeper]] with [[Life from the Loam]]."
+        "Use [[Buried Alive]] to find [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]].",
+        "Sacrifice a spare creature to [[Victimize]] to return [[Acidic Slime]] and [[Eternal Witness]].",
+        "Use [[Life from the Loam]] to recover lands sacrificed to [[Sylvan Safekeeper]]."
       ],
       "late": [
-        "Cast [[Living Death]] when your graveyard offers better creatures than your opponents’ graveyards.",
-        "Sacrifice an oversized [[The Mimeoplasm]] to [[Momentous Fall]] in response to removal."
+        "Cast [[Living Death]] when your graveyard has better creatures than your opponents’ graveyards.",
+        "Double [[The Mimeoplasm]]’s counters with [[Vorel of the Hull Clade]] before attacking."
       ],
       "winConditions": [
-        "Copy [[Mindleech Mass]] with [[The Mimeoplasm]] and trample through blockers for commander damage.",
-        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]] to threaten lethal poison.",
-        "Feed a huge [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]] to drain every opponent."
+        "Have [[The Mimeoplasm]] copy [[Titanoth Rex]] using [[Yargle and Multani]] for 29 trampling power.",
+        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]] to threaten a one-hit poison kill.",
+        "Sacrifice a huge [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]] to drain everyone."
       ],
       "keyCards": [
         {
           "name": "The Mimeoplasm",
-          "why": "Copies one creature and adds counters based on another’s power."
+          "why": "Copies one creature and adds another creature’s power as counters."
         },
         {
           "name": "Buried Alive",
-          "why": "Loads your graveyard with three creatures of your choice."
+          "why": "Stocks your graveyard with a copy target, extra power, and backup."
         },
         {
-          "name": "Lord of Extinction",
-          "why": "Converts every graveyard’s size into power."
+          "name": "Wonder",
+          "why": "Grants your creatures flying from the graveyard if you control an Island."
         },
         {
-          "name": "Sylvan Safekeeper",
-          "why": "Trades lands to shield your commander from targeted removal."
-        },
-        {
-          "name": "Life from the Loam",
-          "why": "Restocks sacrificed lands and fills your graveyard through dredge."
+          "name": "Victimize",
+          "why": "Trades one creature for two from your graveyard."
         }
       ],
-      "mulligan": "Keep three lands with green and black mana, plus [[Grisly Salvage]] or [[Buried Alive]].",
+      "mulligan": "Keep three lands, early mana from [[Skull Prophet]] or [[Farseek]], and a graveyard setup card.",
       "watchOut": [
-        "Graveyard exile can leave [[The Mimeoplasm]] without two creatures to use.",
-        "Creatures exiled by [[The Mimeoplasm]] won’t come back with [[Living Death]].",
-        "Equip [[Lightning Greaves]] after using [[Vorel of the Hull Clade]] to double your commander’s counters."
+        "Graveyard exile can strand [[Victimize]], so avoid committing every threat to the graveyard.",
+        "[[Lightning Greaves]] also stops your own [[Vorel of the Hull Clade]] from targeting the wearer.",
+        "[[Bane of Progress]] destroys your own [[Animate Dead]] and [[Survival of the Fittest]]."
       ]
     },
     "optimized": {
-      "summary": "Fill graveyards, then use [[The Mimeoplasm]] to turn two creatures into one oversized attacker. Win through combat or sacrifice a huge creature to [[Jarad, Golgari Lich Lord]] to drain everyone.",
+      "summary": "Fill graveyards, then use [[The Mimeoplasm]] to give an evasive creature a huge power boost. Win with commander damage, poison, or a table-wide drain from [[Jarad, Golgari Lich Lord]].",
       "early": [
-        "Use [[Nature's Lore]] to fetch [[Breeding Pool]], which also enables flying from [[Wonder]].",
-        "Pitch [[Titanoth Rex]] with [[Careful Study]] to set up a trampling commander.",
-        "Use [[Skull Prophet]] for mana early, then mill yourself once your colors are set."
+        "Use [[Nature's Lore]] to fetch [[Breeding Pool]], an Island for [[Wonder]].",
+        "Play [[Skull Prophet]] to ramp or mill, depending on what your hand needs.",
+        "Cycle [[Titanoth Rex]] to draw a card and stock your graveyard."
       ],
       "mid": [
-        "Use [[Buried Alive]] to bin [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]].",
-        "Make [[The Mimeoplasm]] copy [[Titanoth Rex]] using [[Yargle and Multani]] for eighteen extra counters.",
-        "Sacrifice [[Sakura-Tribe Elder]] to [[Victimize]] to bring back [[Sheoldred, Whispering One]] and [[Eternal Witness]]."
+        "Use [[Buried Alive]] to bury [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]].",
+        "Have [[The Mimeoplasm]] copy [[Titanoth Rex]] and exile [[Yargle and Multani]] for counters.",
+        "Sacrifice [[Skull Prophet]] to [[Victimize]] to bring back [[Sheoldred, Whispering One]] and [[Eternal Witness]]."
       ],
       "late": [
-        "Use [[Life from the Loam]] to recover lands sacrificed to [[Sylvan Safekeeper]].",
-        "Let [[Mesmeric Orb]] grow [[Lord of Extinction]] before sacrificing it to [[Jarad, Golgari Lich Lord]].",
-        "Equip [[Lightning Greaves]] before attacking with a freshly cast [[The Mimeoplasm]]."
+        "Use [[Sylvan Safekeeper]] to protect [[The Mimeoplasm]], then recover sacrificed lands with [[Life from the Loam]].",
+        "Let [[Mesmeric Orb]] grow [[Lord of Extinction]] before sacrificing it to [[Jarad, Golgari Lich Lord]]."
       ],
       "winConditions": [
-        "Two unblocked hits from [[The Mimeoplasm]] copying [[Titanoth Rex]] with eighteen extra counters deal lethal commander damage.",
-        "Sacrifice a giant [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]] to drain every opponent."
+        "Swing for commander damage with [[The Mimeoplasm]] copying a trampling [[Titanoth Rex]].",
+        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]] and add enough counters for lethal poison.",
+        "Sacrifice a huge [[The Mimeoplasm]] to [[Jarad, Golgari Lich Lord]] to drain every opponent."
       ],
       "keyCards": [
         {
           "name": "The Mimeoplasm",
-          "why": "Builds a giant attacker from creatures in any graveyard."
+          "why": "Copies one graveyard creature and uses another's power for counters."
         },
         {
           "name": "Buried Alive",
           "why": "Sets up both commander targets and leaves [[Wonder]] behind."
         },
         {
-          "name": "Mesmeric Orb",
-          "why": "Fills every graveyard and grows [[Lord of Extinction]]."
+          "name": "Wonder",
+          "why": "Gives your team flying from the graveyard with an Island."
+        },
+        {
+          "name": "Victimize",
+          "why": "Trades a spare creature for two buried threats."
         },
         {
           "name": "Jarad, Golgari Lich Lord",
-          "why": "Turns one huge creature into life loss for everyone else."
+          "why": "Turns one huge creature into life loss for every opponent."
         }
       ],
-      "mulligan": "Keep three lands, early acceleration like [[Nature's Lore]], and graveyard setup like [[Careful Study]].",
+      "mulligan": "Keep three lands, early ramp like [[Skull Prophet]], and graveyard setup like [[Grisly Salvage]].",
       "watchOut": [
-        "Graveyard exile can strand [[The Mimeoplasm]], so avoid committing every threat at once.",
-        "Check opponents' graveyards before casting [[Living Death]], especially after [[Mesmeric Orb]] has been milling everyone.",
-        "Use [[Vorel of the Hull Clade]] before equipping [[Lightning Greaves]], since shroud blocks Vorel's ability."
+        "Graveyard hate can strand [[The Mimeoplasm]], so avoid burying every threat at once.",
+        "Check opponents' graveyards before casting [[Living Death]], especially after [[Mesmeric Orb]] fills them.",
+        "Leave [[Wonder]] in your graveyard if you want it to give your team flying."
       ]
     }
   },
@@ -6127,11 +4956,6 @@
       "scryfallUri": "https://scryfall.com/card/2xm/272/mesmeric-orb?utm_source=api",
       "priceUsd": 17.83
     },
-    "The Ancient One": {
-      "image": "https://cards.scryfall.io/normal/front/6/6/66dd43d7-76a7-46ea-b431-097fcea417af.jpg?1783913736",
-      "scryfallUri": "https://scryfall.com/card/lci/222/the-ancient-one?utm_source=api",
-      "priceUsd": 2.36
-    },
     "Survival of the Fittest": {
       "image": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
       "scryfallUri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
@@ -6156,11 +4980,6 @@
       "image": "https://cards.scryfall.io/normal/front/4/5/4547db5f-f031-4dc1-8a61-532c9be4533a.jpg?1793111872",
       "scryfallUri": "https://scryfall.com/card/trc/438/frantic-search?utm_source=api",
       "priceUsd": 0.35
-    },
-    "Careful Study": {
-      "image": "https://cards.scryfall.io/normal/front/d/e/dea15b53-2940-40e7-8d48-8ec11341da83.jpg?1783945264",
-      "scryfallUri": "https://scryfall.com/card/ody/70/careful-study?utm_source=api",
-      "priceUsd": 7.86
     },
     "Victimize": {
       "image": "https://cards.scryfall.io/normal/front/e/e/ee008d81-df28-49a8-917d-44f66527e469.jpg?1783907079",
@@ -6232,11 +5051,6 @@
       "scryfallUri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api",
       "priceUsd": 15.61
     },
-    "Rogue's Passage": {
-      "image": "https://cards.scryfall.io/normal/front/c/8/c84f49bb-3780-4f92-8db2-b27605ceefed.jpg?1793021355",
-      "scryfallUri": "https://scryfall.com/card/trc/552/rogues-passage?utm_source=api",
-      "priceUsd": 0.31
-    },
     "Undercity Sewers": {
       "image": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1786507741",
       "scryfallUri": "https://scryfall.com/card/mkm/270/undercity-sewers?utm_source=api",
@@ -6286,11 +5100,6 @@
       "image": "https://cards.scryfall.io/normal/front/d/5/d56d1535-d9de-459f-bc31-0923f621e0e9.jpg?1783915683",
       "scryfallUri": "https://scryfall.com/card/cmm/139/bloodchief-ascension?utm_source=api",
       "priceUsd": 22.09
-    },
-    "Champion of Wits": {
-      "image": "https://cards.scryfall.io/normal/front/4/8/489e339b-3bc6-4221-9734-d796b65910d2.jpg?1783923284",
-      "scryfallUri": "https://scryfall.com/card/ncc/213/champion-of-wits?utm_source=api",
-      "priceUsd": 0.19
     },
     "Ancient Tomb": {
       "image": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1783933762",
@@ -6407,16 +5216,6 @@
       "scryfallUri": "https://scryfall.com/card/tor/27/cephalid-aristocrat?utm_source=api",
       "priceUsd": 0.14
     },
-    "Tidewater Minion": {
-      "image": "https://cards.scryfall.io/normal/front/6/7/67ffa68f-cc21-41c8-ad3d-d6b60a4ccd36.jpg?1783943677",
-      "scryfallUri": "https://scryfall.com/card/rav/71/tidewater-minion?utm_source=api",
-      "priceUsd": 0.18
-    },
-    "Body of Research": {
-      "image": "https://cards.scryfall.io/normal/front/9/8/98b56823-0076-49cc-b5aa-4accb8e2782e.jpg?1783927322",
-      "scryfallUri": "https://scryfall.com/card/stx/168/body-of-research?utm_source=api",
-      "priceUsd": 1.4
-    },
     "Walking Ballista": {
       "image": "https://cards.scryfall.io/normal/front/5/2/5272436e-74f0-44c4-a291-ea8ebc3f1525.jpg?1783930088",
       "scryfallUri": "https://scryfall.com/card/2xm/306/walking-ballista?utm_source=api",
@@ -6441,6 +5240,441 @@
       "image": "https://cards.scryfall.io/normal/front/b/c/bc1f42a2-fe11-45da-9552-069803b4068a.jpg?1783915670",
       "scryfallUri": "https://scryfall.com/card/cmm/173/mikaeus-the-unhallowed?utm_source=api",
       "priceUsd": 23.48
+    },
+    "Greater Good": {
+      "image": "https://cards.scryfall.io/normal/front/9/d/9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9.jpg?1783903229",
+      "scryfallUri": "https://scryfall.com/card/msc/174/greater-good?utm_source=api",
+      "priceUsd": 2.13
+    },
+    "Ominous Seas": {
+      "image": "https://cards.scryfall.io/normal/front/c/e/ce8965f2-756a-4461-a643-db024a11c2de.jpg?1783931072",
+      "scryfallUri": "https://scryfall.com/card/iko/61/ominous-seas?utm_source=api",
+      "priceUsd": 1.44
+    },
+    "Body of Research": {
+      "image": "https://cards.scryfall.io/normal/front/9/8/98b56823-0076-49cc-b5aa-4accb8e2782e.jpg?1783927322",
+      "scryfallUri": "https://scryfall.com/card/stx/168/body-of-research?utm_source=api",
+      "priceUsd": 1.39
+    },
+    "The Watcher in the Water": {
+      "image": "https://cards.scryfall.io/normal/front/1/c/1cb8e8bb-75a0-4b5e-b4b3-5d8f3795032d.jpg?1783916309",
+      "scryfallUri": "https://scryfall.com/card/ltr/75/the-watcher-in-the-water?utm_source=api",
+      "priceUsd": 1.73
+    },
+    "Cryptcaller Chariot": {
+      "image": "https://cards.scryfall.io/normal/front/a/0/a0c8259c-055e-4bff-b945-c0ecb057a8f0.jpg?1783907897",
+      "scryfallUri": "https://scryfall.com/card/dft/80/cryptcaller-chariot?utm_source=api",
+      "priceUsd": 0.38
+    },
+    "City of Brass": {
+      "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+      "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
+      "priceUsd": 10.48
+    },
+    "Scavenging Ooze": {
+      "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
+      "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
+      "priceUsd": 0.3
     }
-  }
+  },
+  "edits": [
+    {
+      "at": "2026-11-30T10:35:08.975Z",
+      "request": "Declined: Skithiryx, the Blight Dragon → Underrealm Lich",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Underrealm Lich",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Skithiryx, the Blight Dragon",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:37:11.543Z",
+      "request": "Swap: Mindleech Mass → Windfall",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Mindleech Mass",
+          "qty": 1,
+          "reason": "[[Windfall]] turns stranded reanimation targets into graveyard resources and reloads your hand for three mana. [[Mindleech Mass]] needs to connect before it pays off."
+        },
+        {
+          "action": "add",
+          "name": "Windfall",
+          "qty": 1,
+          "reason": "[[Windfall]] turns stranded reanimation targets into graveyard resources and reloads your hand for three mana. [[Mindleech Mass]] needs to connect before it pays off."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:37:41.598Z",
+      "request": "Swap: Gaea's Revenge → Yargle and Multani",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Gaea's Revenge",
+          "qty": 1,
+          "reason": "[[Yargle and Multani]] gives [[The Mimeoplasm]] a predictable eighteen counters without needing a stocked graveyard. [[Gaea's Revenge]] contributes only eight when used as the power donor."
+        },
+        {
+          "action": "add",
+          "name": "Yargle and Multani",
+          "qty": 1,
+          "reason": "[[Yargle and Multani]] gives [[The Mimeoplasm]] a predictable eighteen counters without needing a stocked graveyard. [[Gaea's Revenge]] contributes only eight when used as the power donor."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:37:56.442Z",
+      "request": "Swap: Sepulchral Primordial → Consuming Aberration",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Sepulchral Primordial",
+          "qty": 1,
+          "reason": "[[Consuming Aberration]] is both a scalable power donor and a threat that fills opposing graveyards for [[The Mimeoplasm]]. [[Sepulchral Primordial]] costs more and depends on opponents already having worthwhile creatures to steal."
+        },
+        {
+          "action": "add",
+          "name": "Consuming Aberration",
+          "qty": 1,
+          "reason": "[[Consuming Aberration]] is both a scalable power donor and a threat that fills opposing graveyards for [[The Mimeoplasm]]. [[Sepulchral Primordial]] costs more and depends on opponents already having worthwhile creatures to steal."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:38:25.012Z",
+      "request": "Swap: Tornado Elemental → Skull Prophet",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Tornado Elemental",
+          "qty": 1,
+          "reason": "[[Skull Prophet]] accelerates the commander when you need mana and mills you when you need material. [[Tornado Elemental]] is an expensive answer to a narrow slice of the board."
+        },
+        {
+          "action": "add",
+          "name": "Skull Prophet",
+          "qty": 1,
+          "reason": "[[Skull Prophet]] accelerates the commander when you need mana and mills you when you need material. [[Tornado Elemental]] is an expensive answer to a narrow slice of the board."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:38:51.307Z",
+      "request": "Swap: Steel Hellkite → Titanoth Rex",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Steel Hellkite",
+          "qty": 1,
+          "reason": "[[Titanoth Rex]] cycles for two mana, puts itself in the graveyard as an eleven-power donor, and can give an attacker trample. [[Steel Hellkite]] has to connect and take another mana investment before it removes anything."
+        },
+        {
+          "action": "add",
+          "name": "Titanoth Rex",
+          "qty": 1,
+          "reason": "[[Titanoth Rex]] cycles for two mana, puts itself in the graveyard as an eleven-power donor, and can give an attacker trample. [[Steel Hellkite]] has to connect and take another mana investment before it removes anything."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:39:28.997Z",
+      "request": "Swap: Corpse Connoisseur → Arcane Signet",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Corpse Connoisseur",
+          "qty": 1,
+          "reason": "[[Arcane Signet]] fixes all three colors and helps you reach five mana ahead of schedule. [[Corpse Connoisseur]] costs as much as the commander just to put one creature into the graveyard."
+        },
+        {
+          "action": "add",
+          "name": "Arcane Signet",
+          "qty": 1,
+          "reason": "[[Arcane Signet]] fixes all three colors and helps you reach five mana ahead of schedule. [[Corpse Connoisseur]] costs as much as the commander just to put one creature into the graveyard."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:40:15.481Z",
+      "request": "Swap: Dissipate → Counterspell",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Dissipate",
+          "qty": 1,
+          "reason": "[[Counterspell]] costs one less mana, making it easier to advance your graveyard plan while holding up protection. [[Dissipate]] is harder to leave open and exiles creatures you might otherwise copy."
+        },
+        {
+          "action": "add",
+          "name": "Counterspell",
+          "qty": 1,
+          "reason": "[[Counterspell]] costs one less mana, making it easier to advance your graveyard plan while holding up protection. [[Dissipate]] is harder to leave open and exiles creatures you might otherwise copy."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:40:39.457Z",
+      "request": "Swap: Disciple of Bolas → Likeness Looter",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Disciple of Bolas",
+          "qty": 1,
+          "reason": "[[Likeness Looter]] gives you repeatable discard early and can copy a creature from your graveyard later. [[Disciple of Bolas]] needs you to already have a large creature in play and asks you to sacrifice it to get paid."
+        },
+        {
+          "action": "add",
+          "name": "Likeness Looter",
+          "qty": 1,
+          "reason": "[[Likeness Looter]] gives you repeatable discard early and can copy a creature from your graveyard later. [[Disciple of Bolas]] needs you to already have a large creature in play and asks you to sacrifice it to get paid."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:41:08.623Z",
+      "request": "Swap: Krosan Grip → Assassin's Trophy",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Krosan Grip",
+          "qty": 1,
+          "reason": "[[Assassin's Trophy]] answers graveyard hate, planeswalkers, and problematic lands for two mana. [[Krosan Grip]] has split second, but it costs more and only hits artifacts and enchantments."
+        },
+        {
+          "action": "add",
+          "name": "Assassin's Trophy",
+          "qty": 1,
+          "reason": "[[Assassin's Trophy]] answers graveyard hate, planeswalkers, and problematic lands for two mana. [[Krosan Grip]] has split second, but it costs more and only hits artifacts and enchantments."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:41:29.909Z",
+      "request": "Swap: Spell Crumple → Frantic Search",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Spell Crumple",
+          "qty": 1,
+          "reason": "[[Frantic Search]] discards creatures at instant speed and untaps up to three lands so you can still interact. [[Spell Crumple]] ties up three mana and does nothing to build your own graveyard."
+        },
+        {
+          "action": "add",
+          "name": "Frantic Search",
+          "qty": 1,
+          "reason": "[[Frantic Search]] discards creatures at instant speed and untaps up to three lands so you can still interact. [[Spell Crumple]] ties up three mana and does nothing to build your own graveyard."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:42:54.590Z",
+      "request": "Swap: Nezumi Graverobber // Nighteyes the Desecrator → Survival of the Fittest",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Nezumi Graverobber // Nighteyes the Desecrator",
+          "qty": 1,
+          "reason": "[[Survival of the Fittest]] repeatedly turns spare creatures into the exact copy target or power donor you need while stocking your graveyard. [[Nezumi Graverobber // Nighteyes the Desecrator]] needs more mana and a cooperative opposing graveyard before it can reanimate anything."
+        },
+        {
+          "action": "add",
+          "name": "Survival of the Fittest",
+          "qty": 1,
+          "reason": "[[Survival of the Fittest]] repeatedly turns spare creatures into the exact copy target or power donor you need while stocking your graveyard. [[Nezumi Graverobber // Nighteyes the Desecrator]] needs more mana and a cooperative opposing graveyard before it can reanimate anything."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:44:10.563Z",
+      "request": "replace momentous fall with greater good",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Momentous Fall",
+          "qty": 1,
+          "reason": "[[Momentous Fall]] is a one-shot draw spell that requires four mana at the moment you sacrifice a creature."
+        },
+        {
+          "action": "add",
+          "name": "Greater Good",
+          "qty": 1,
+          "reason": "[[Greater Good]] lets you sacrifice creatures repeatedly without spending mana and discard reanimation targets."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:46:33.520Z",
+      "request": "Swap: Sword of Body and Mind → Victimize",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Sword of Body and Mind",
+          "qty": 1,
+          "reason": "[[Victimize]] turns an expendable creature into two lasting threats, giving you a strong line when the commander is unavailable. [[Sword of Body and Mind]] takes more mana to cast and equip, then mills only after combat damage."
+        },
+        {
+          "action": "add",
+          "name": "Victimize",
+          "qty": 1,
+          "reason": "[[Victimize]] turns an expendable creature into two lasting threats, giving you a strong line when the commander is unavailable. [[Sword of Body and Mind]] takes more mana to cast and equip, then mills only after combat damage."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:47:32.974Z",
+      "request": "Swap: Simic Growth Chamber → Fabled Passage",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Simic Growth Chamber",
+          "qty": 1,
+          "reason": "[[Simic Growth Chamber]] always enters tapped; [[Fabled Passage]] fetches a basic land that can make blue, black, or green and untaps it if you control four or more lands, helping black, which is short."
+        },
+        {
+          "action": "add",
+          "name": "Fabled Passage",
+          "qty": 1,
+          "reason": "[[Simic Growth Chamber]] always enters tapped; [[Fabled Passage]] fetches a basic land that can make blue, black, or green and untaps it if you control four or more lands, helping black, which is short."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:47:57.303Z",
+      "request": "Swap: Dimir Aqueduct → Exotic Orchard",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Dimir Aqueduct",
+          "qty": 1,
+          "reason": "[[Dimir Aqueduct]] always enters tapped; [[Exotic Orchard]] makes black and green and blue untapped, helping blue and black and green, which are short."
+        },
+        {
+          "action": "add",
+          "name": "Exotic Orchard",
+          "qty": 1,
+          "reason": "[[Dimir Aqueduct]] always enters tapped; [[Exotic Orchard]] makes black and green and blue untapped, helping blue and black and green, which are short."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:48:31.307Z",
+      "request": "Swap: Tranquil Thicket → Yavimaya Coast",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Tranquil Thicket",
+          "qty": 1,
+          "reason": "[[Yavimaya Coast]] gives you untapped green for early ramp and blue for looting or interaction. [[Tranquil Thicket]] offers cycling, but it slows the turns when you need it as a land."
+        },
+        {
+          "action": "add",
+          "name": "Yavimaya Coast",
+          "qty": 1,
+          "reason": "[[Yavimaya Coast]] gives you untapped green for early ramp and blue for looting or interaction. [[Tranquil Thicket]] offers cycling, but it slows the turns when you need it as a land."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:48:42.073Z",
+      "request": "Swap: Temple of the False God → Undergrowth Stadium",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Temple of the False God",
+          "qty": 1,
+          "reason": "[[Undergrowth Stadium]] usually enters untapped in multiplayer and supplies either color for early graveyard setup. [[Temple of the False God]] is dead before your fifth land and never fixes a color."
+        },
+        {
+          "action": "add",
+          "name": "Undergrowth Stadium",
+          "qty": 1,
+          "reason": "[[Undergrowth Stadium]] usually enters untapped in multiplayer and supplies either color for early graveyard setup. [[Temple of the False God]] is dead before your fifth land and never fixes a color."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:49:14.730Z",
+      "request": "Swap: Terramorphic Expanse → Verdant Catacombs",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Terramorphic Expanse",
+          "qty": 1,
+          "reason": "[[Verdant Catacombs]] can find two of the three shock lands and give you usable mana immediately. [[Terramorphic Expanse]] only finds a basic and always puts it onto the battlefield tapped."
+        },
+        {
+          "action": "add",
+          "name": "Verdant Catacombs",
+          "qty": 1,
+          "reason": "[[Verdant Catacombs]] can find two of the three shock lands and give you usable mana immediately. [[Terramorphic Expanse]] only finds a basic and always puts it onto the battlefield tapped."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:50:40.057Z",
+      "request": "Swap: Lonely Sandbar → Rejuvenating Springs",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Lonely Sandbar",
+          "qty": 1,
+          "reason": "[[Rejuvenating Springs]] usually enters untapped in multiplayer and adds green without giving up blue. [[Lonely Sandbar]] always costs tempo when played as a land."
+        },
+        {
+          "action": "add",
+          "name": "Rejuvenating Springs",
+          "qty": 1,
+          "reason": "[[Rejuvenating Springs]] usually enters untapped in multiplayer and adds green without giving up blue. [[Lonely Sandbar]] always costs tempo when played as a land."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T10:53:22.134Z",
+      "request": "ok replace it then",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Mortivore",
+          "qty": 1,
+          "reason": "[[Lord of Extinction]] already fills the role of a large graveyard-scaling threat."
+        },
+        {
+          "action": "add",
+          "name": "Scavenging Ooze",
+          "qty": 1,
+          "reason": "Adds a two-mana creature that can selectively exile cards from graveyards."
+        }
+      ]
+    }
+  ]
 }

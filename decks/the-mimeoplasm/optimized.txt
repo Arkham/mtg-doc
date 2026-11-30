@@ -12,7 +12,6 @@ Deck
 1 Birds of Paradise
 1 Breeding Pool
 1 Buried Alive
-1 Careful Study
 1 Command Tower
 1 Consuming Aberration
 1 Counterspell
@@ -29,6 +28,7 @@ Deck
 1 Frantic Search
 1 Gifts Ungiven
 1 Golgari Grave-Troll
+1 Greater Good
 1 Grisly Salvage
 8 Island
 1 Jarad, Golgari Lich Lord
@@ -52,7 +52,9 @@ Deck
 1 Relic Crush
 1 Ripples of Undeath
 1 Sakura-Tribe Elder
+1 Scavenging Ooze
 1 Sheoldred, Whispering One
+1 Skithiryx, the Blight Dragon
 1 Skull Prophet
 1 Skullclamp
 1 Skyshroud Claim
@@ -61,13 +63,11 @@ Deck
 1 Survival of the Fittest
 8 Swamp
 1 Sylvan Safekeeper
-1 The Ancient One
 1 Thirst for Knowledge
 1 Titanoth Rex
 1 Toxic Deluge
 1 Trygon Predator
 1 Undergrowth Stadium
-1 Underrealm Lich
 1 Verdant Catacombs
 1 Victimize
 1 Vorel of the Hull Clade
