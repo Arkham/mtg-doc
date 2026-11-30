@@ -1,25 +1,37 @@
 # Shared by flake.nix and shell.nix so `nix develop` and `nix-shell` give the same tools.
-{ pkgs }:
+{ pkgs, lib }:
 
 let
   # Node 24 mirrors CI (.github/workflows/ci.yml); pnpm 10 mirrors packageManager.
   nodejs = pkgs.nodejs_24;
   pnpm = pkgs.pnpm_10;
-  # The Elm toolchain, in the versions elm-tooling.json pins, so the shell builds, formats and tests
-  # Elm even before `pnpm install` has downloaded its own copies (pnpm scripts prefer those:
-  # node_modules/.bin comes first in PATH).
-  elm = pkgs.elmPackages;
+  # The Elm toolchain comes from here, and `pnpm install` skips elm-tooling's copies (ELM_FROM_NIX,
+  # see scripts/postinstall.ts); elm-tooling.json still pins the versions for everyone else.
+  elmTools = {
+    inherit (pkgs.elmPackages)
+      elm
+      elm-format
+      elm-json
+      elm-test-rs
+      ;
+  };
+  pinned = (builtins.fromJSON (builtins.readFile ../elm-tooling.json)).tools;
+  drifted = lib.filterAttrs (name: tool: tool.version != pinned.${name} or null) elmTools;
+  driftWarnings = lib.concatStrings (
+    lib.mapAttrsToList (name: tool: ''
+      echo "warning: nixpkgs has ${name} ${tool.version}, elm-tooling.json pins ${pinned.${name} or "nothing"}"
+    '') drifted
+  );
 in
 pkgs.mkShell {
   packages = [
     nodejs
     pnpm
     pkgs.git
-    elm.elm
-    elm.elm-format
-    elm.elm-json
-    elm.elm-test-rs
-  ];
+  ]
+  ++ lib.attrValues elmTools;
+
+  ELM_FROM_NIX = "1";
 
   # Playwright fetches browsers into ~/.cache/ms-playwright, which works as-is on macOS.
   # On NixOS/Linux the browsers need system libraries; either install them for your distro
@@ -29,6 +41,7 @@ pkgs.mkShell {
 
   shellHook = ''
     echo "mtg-doc: node $(node --version), pnpm $(pnpm --version), elm $(elm --version)"
+    ${driftWarnings}
     if [ ! -f .env ] && [ -f .env.example ]; then
       echo "tip: cp .env.example .env  # then fill in LLM_* (optional: the app also runs list-only)"
     fi

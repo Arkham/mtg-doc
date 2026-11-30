@@ -8,7 +8,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { tool } from "./tools.ts";
+import { BIN, tool, toolEnv } from "./tools.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const LOCK = path.join(ROOT, "elm-stuff", "build.lock");
@@ -34,11 +34,11 @@ async function lock() {
 export async function buildElm(optimize: boolean, then?: () => Promise<unknown>) {
   await lock();
   try {
-    execFileSync(
-      path.join(ROOT, "node_modules/.bin/elm-watch"),
-      ["make", ...(optimize ? ["--optimize"] : [])],
-      { cwd: ROOT, stdio: ["ignore", "ignore", "inherit"] },
-    );
+    execFileSync(path.join(BIN, "elm-watch"), ["make", ...(optimize ? ["--optimize"] : [])], {
+      cwd: ROOT,
+      env: toolEnv,
+      stdio: ["ignore", "ignore", "inherit"],
+    });
     await then?.();
   } finally {
     fs.rmSync(LOCK, { recursive: true, force: true });

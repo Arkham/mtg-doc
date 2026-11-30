@@ -7,7 +7,7 @@
     "dev": "node --import tsx scripts/dev.ts",
     "build": "node --import tsx scripts/elm.ts --optimize && vite build",
     "start": "NODE_ENV=production tsx src/server/index.ts",
-    "postinstall": "elm-tooling install",
+    "postinstall": "node --import tsx scripts/postinstall.ts",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write . && elm-format --yes src/web tests",
     "format:check": "prettier --check . && elm-format --validate src/web tests",

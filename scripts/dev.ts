@@ -3,12 +3,14 @@
  * Vite for the rest) restarts on server changes. Ctrl+C stops both.
  */
 import { spawn } from "node:child_process";
+import path from "node:path";
+import { BIN, toolEnv } from "./tools.ts";
 
 const run = (command: string, args: string[]) =>
-  spawn(command, args, { stdio: "inherit", env: process.env });
+  spawn(path.join(BIN, command), args, { stdio: "inherit", env: toolEnv });
 
-const elm = run("node_modules/.bin/elm-watch", ["hot"]);
-const server = run("node_modules/.bin/tsx", [
+const elm = run("elm-watch", ["hot"]);
+const server = run("tsx", [
   "watch",
   "--clear-screen=false",
   "--ignore",

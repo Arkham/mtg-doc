@@ -29,8 +29,11 @@ pnpm dev               # http://localhost:5173
 ```
 
 With Nix, `nix develop` (or `direnv allow` with the bundled `.envrc`) gives you the same Node 24 +
-pnpm 10 as CI, plus the Elm toolchain (elm, elm-format, elm-json, elm-test-rs); `nix-shell` works
-too and reads your `<nixpkgs>` instead of the pinned flake input. Run the commands above inside it.
+pnpm 10 as CI, plus the Elm toolchain (elm, elm-format, elm-json, elm-test-rs), which `pnpm install`
+then uses instead of downloading the copies `elm-tooling.json` pins; the shell warns if nixpkgs'
+versions drift from those pins. `nix-shell` works too and reads your `<nixpkgs>` instead of the
+pinned flake input. Run the commands above inside it. Without Nix, `pnpm install` downloads the
+Elm tools itself.
 
 ### LLM dependencies
 
