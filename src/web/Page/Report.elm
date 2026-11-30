@@ -1073,8 +1073,8 @@ colorBars env ctx before after =
 
         max =
             List.maximum
-                (List.map (\c -> Basics.max c.targetSources c.landSources) after.mana.colors
-                    ++ List.map .landSources beforeColors
+                (List.map (\c -> Basics.max c.targetSources c.sources) after.mana.colors
+                    ++ List.map .sources beforeColors
                     ++ [ 1 ]
                 )
                 |> Maybe.withDefault 1
@@ -1084,7 +1084,7 @@ colorBars env ctx before after =
             List.Extra.find (\x -> x.color == c.color) beforeColors
 
         changed =
-            before /= Nothing && List.any (\c -> Maybe.map .landSources (beforeOf c) /= Just c.landSources) after.mana.colors
+            before /= Nothing && List.any (\c -> Maybe.map .sources (beforeOf c) /= Just c.sources) after.mana.colors
     in
     div [ class "color-bars" ]
         (List.map
@@ -1094,7 +1094,7 @@ colorBars env ctx before after =
                         beforeOf c
 
                     gap =
-                        c.targetSources - c.landSources
+                        c.targetSources - c.sources
 
                     word =
                         colorWord c.color
@@ -1103,13 +1103,13 @@ colorBars env ctx before after =
                     [ span [ title (colorName c.color) ] [ Mana.cost env.base 22 (Just ("{" ++ colorToString c.color ++ "}")) ]
                     , div [ class "color-row-head" ]
                         [ span []
-                            [ strong [] [ text (String.fromInt c.landSources) ]
+                            [ strong [] [ text (String.fromInt c.sources) ]
                             , text " of the "
                             , strong [] [ text (String.fromInt c.targetSources) ]
-                            , text (" lands we'd want make " ++ word)
+                            , text (" sources we'd want make " ++ word)
                             , case b of
                                 Just bb ->
-                                    when (changed && bb.landSources /= c.landSources) (muted (" (was " ++ String.fromInt bb.landSources ++ ")"))
+                                    when (changed && bb.sources /= c.sources) (muted (" (was " ++ String.fromInt bb.sources ++ ")"))
 
                                 Nothing ->
                                     text ""
@@ -1135,7 +1135,7 @@ colorBars env ctx before after =
                             ]
                         ]
                     , div [ class "bar-track" ]
-                        [ when changed (div [ class "bar before", style "width" (pct (b |> Maybe.map .landSources |> Maybe.withDefault 0 |> toFloat) max) ] [])
+                        [ when changed (div [ class "bar before", style "width" (pct (b |> Maybe.map .sources |> Maybe.withDefault 0 |> toFloat) max) ] [])
                         , div
                             [ class
                                 ("bar after "
@@ -1146,7 +1146,7 @@ colorBars env ctx before after =
                                             "solo"
                                        )
                                 )
-                            , style "width" (pct (toFloat c.landSources) max)
+                            , style "width" (pct (toFloat c.sources) max)
                             ]
                             []
                         , div [ class "target", style "left" (pct (toFloat c.targetSources) max), title ("target " ++ String.fromInt c.targetSources) ] []
@@ -1165,14 +1165,7 @@ colorBars env ctx before after =
                                     _ ->
                                         []
                                )
-                            ++ [ text
-                                    (if c.rampSources /= 0 then
-                                        " Your mana rocks and creatures add " ++ String.fromInt c.rampSources ++ " more " ++ word ++ " sources."
-
-                                     else
-                                        ""
-                                    )
-                               ]
+                            ++ rampWhy ctx c
                         )
                     ]
             )
@@ -1188,10 +1181,37 @@ colorBars env ctx before after =
                       else
                         []
                      )
-                        ++ [ span [ class "target-swatch" ] [], text " lands we'd want" ]
+                        ++ [ span [ class "target-swatch" ] [], text " sources we'd want" ]
                     )
                ]
         )
+
+
+{-| Which of a color's sources aren't lands: rocks, dorks and land ramp each count as part of one,
+since they come down later than a land and can be removed.
+-}
+rampWhy : Card.Ctx msg -> ColorStat -> List (Html msg)
+rampWhy ctx c =
+    if List.isEmpty c.rampSources then
+        []
+
+    else
+        let
+            extra =
+                c.sources - c.landSources
+        in
+        text (" " ++ String.fromInt c.landSources ++ " are lands; ")
+            :: Card.list ctx ", " (List.map .name c.rampSources)
+            ++ [ text
+                    ((if extra > 0 then
+                        " add about " ++ String.fromInt extra ++ " more"
+
+                      else
+                        " add a little"
+                     )
+                        ++ ", counted as part of a land each since they come down later and can be removed."
+                    )
+               ]
 
 
 {-| The synergies among the deck's cards; on the suggested deck, a search for them can run again.
@@ -3024,7 +3044,7 @@ viewReport env requested model detail full =
         , section [ class "panel", id (sectionId ManaSection) ]
             [ panelHead
                 { title = "Mana base"
-                , desc = Just [ text "How many of your lands make each color, against how many a deck leaning on that color this much needs to cast its spells on time." ]
+                , desc = Just [ text "How many of your lands and mana rocks make each color, against how many a deck leaning on that color this much needs to cast its spells on time." ]
                 , actions = Nothing
                 , compact = False
                 }

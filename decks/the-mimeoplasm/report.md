@@ -26,22 +26,22 @@
 - 1 Likeness Looter {U}{B}
 - 1 Skull Prophet {B}{G}
 - 1 Eternal Witness {1}{G}{G}
+- 1 Yavimaya Elder {1}{G}{G}
 - 1 Trygon Predator {1}{G}{U}
 - 1 Vorel of the Hull Clade {1}{G}{U}
-- 1 Yavimaya Elder {1}{G}{G}
 - 1 Solemn Simulacrum {4}
 - 1 Wonder {3}{U}
 - 1 Dreamborn Muse {2}{U}{U}
 - 1 Jarad, Golgari Lich Lord {B}{B}{G}{G}
 - 1 Genesis {4}{G}
 - 1 Golgari Grave-Troll {4}{G}
+- 1 Skithiryx, the Blight Dragon {3}{B}{B}
 - 1 Acidic Slime {3}{G}{G}
 - 1 Consuming Aberration {3}{U}{B}
 - 1 Lord of Extinction {3}{B}{G}
-- 1 Skithiryx, the Blight Dragon {3}{B}{B}
 - 1 Vulturous Zombie {3}{B}{G}
-- 1 Bane of Progress {4}{G}{G}
 - 1 Extractor Demon {4}{B}{B}
+- 1 Bane of Progress {4}{G}{G}
 - 1 Yargle and Multani {3}{B}{B}{G}
 - 1 Sheoldred, Whispering One {5}{B}{B}
 - 1 Titanoth Rex {7}{G}{G}
@@ -49,13 +49,13 @@
 #### Instant (12)
 
 - 1 Entomb {B}
+- 1 Counterspell {U}{U}
 - 1 Abrupt Decay {B}{G}
 - 1 Assassin's Trophy {B}{G}
-- 1 Counterspell {U}{U}
 - 1 Grisly Salvage {B}{G}
-- 1 Beast Within {2}{G}
 - 1 Frantic Search {2}{U}
 - 1 Thirst for Knowledge {2}{U}
+- 1 Beast Within {2}{G}
 - 1 Perplex {1}{U}{B}
 - 1 Putrefy {1}{B}{G}
 - 1 Fact or Fiction {3}{U}
@@ -66,12 +66,12 @@
 - 1 Farseek {1}{G}
 - 1 Life from the Loam {1}{G}
 - 1 Stitch Together {B}{B}
+- 1 Windfall {2}{U}
 - 1 Buried Alive {2}{B}
+- 1 Victimize {2}{B}
+- 1 Yawgmoth's Will {2}{B}
 - 1 Cultivate {2}{G}
 - 1 Kodama's Reach {2}{G}
-- 1 Victimize {2}{B}
-- 1 Windfall {2}{U}
-- 1 Yawgmoth's Will {2}{B}
 - 1 Skyshroud Claim {3}{G}
 - 1 Jarad's Orders {2}{B}{G}
 - 1 Living Death {3}{B}{B}
@@ -166,9 +166,9 @@ Fill graveyards, then reanimate threats or turn them into one huge attacker with
 | Average mana value of spells | 3.41 |
 | Ramp pieces | 9 |
 | Lands that enter tapped | 3 |
-| Lands making U | 15 (target 17) |
-| Lands making B | 18 (target 18) |
-| Lands making G | 17 (target 19) |
+| Sources of U | 18 (15 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) |
+| Sources of B | 22 (18 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 18) |
+| Sources of G | 20 (17 lands, Arcane Signet, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 19) |
 | Mulligan rate | 20.9% |
 | Land drop on turn 2 | 99.7% |
 | Land drop on turn 3 | 89.3% |
@@ -190,9 +190,6 @@ Fill graveyards, then reanimate threats or turn them into one huge attacker with
 | Role: recursion | 6 (target 2) |
 | Role: wincon | 0 |
 | Role: other | 18 |
-
-- ⚠️ Blue: 15 lands make it, about 17 wanted.
-- ⚠️ Green: 17 lands make it, about 19 wanted.
 
 Lands that enter tapped: Barren Moor, Golgari Rot Farm, Jwar Isle Refuge
 
@@ -341,9 +338,9 @@ Other cards that could take the same slot:
 | Average mana value of spells | 3.41 | 3.14 |
 | Ramp pieces | 9 | 10 |
 | Lands that enter tapped | 3 | 0 |
-| Lands making U | 15 (target 17) | 17 (target 17) |
-| Lands making B | 18 (target 18) | 17 (target 17) |
-| Lands making G | 17 (target 19) | 18 (target 19) |
+| Sources of U | 18 (15 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) | 21 (17 lands, Arcane Signet, Birds of Paradise, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) |
+| Sources of B | 22 (18 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 18) | 21 (17 lands, Arcane Signet, Birds of Paradise, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 17) |
+| Sources of G | 20 (17 lands, Arcane Signet, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 19) | 22 (18 lands, Arcane Signet, Birds of Paradise, Cultivate, Kodama's Reach, Nature's Lore, Sakura-Tribe Elder, Skull Prophet; target 19) |
 | Mulligan rate | 20.9% | 20.8% |
 | Land drop on turn 2 | 99.7% | 99.7% |
 | Land drop on turn 3 | 89.3% | 88.8% |
@@ -418,16 +415,16 @@ Checked against the rules of bracket 3:
 - 1 Likeness Looter {U}{B}
 - 1 Skull Prophet {B}{G}
 - 1 Eternal Witness {1}{G}{G}
+- 1 Yavimaya Elder {1}{G}{G}
 - 1 Trygon Predator {1}{G}{U}
 - 1 Vorel of the Hull Clade {1}{G}{U}
-- 1 Yavimaya Elder {1}{G}{G}
 - 1 Wonder {3}{U}
 - 1 Jarad, Golgari Lich Lord {B}{B}{G}{G}
 - 1 Golgari Grave-Troll {4}{G}
+- 1 Skithiryx, the Blight Dragon {3}{B}{B}
 - 1 Acidic Slime {3}{G}{G}
 - 1 Consuming Aberration {3}{U}{B}
 - 1 Lord of Extinction {3}{B}{G}
-- 1 Skithiryx, the Blight Dragon {3}{B}{B}
 - 1 Vulturous Zombie {3}{B}{G}
 - 1 Bane of Progress {4}{G}{G}
 - 1 Yargle and Multani {3}{B}{B}{G}
@@ -438,13 +435,13 @@ Checked against the rules of bracket 3:
 
 - 1 Entomb {B}
 - 1 Cyclonic Rift {1}{U} _(new)_
+- 1 Counterspell {U}{U}
 - 1 Abrupt Decay {B}{G}
 - 1 Assassin's Trophy {B}{G}
-- 1 Counterspell {U}{U}
 - 1 Grisly Salvage {B}{G}
-- 1 Beast Within {2}{G}
 - 1 Frantic Search {2}{U}
 - 1 Thirst for Knowledge {2}{U}
+- 1 Beast Within {2}{G}
 - 1 Putrefy {1}{B}{G}
 - 1 Fact or Fiction {3}{U}
 - 1 Gifts Ungiven {3}{U} _(new)_
@@ -456,13 +453,13 @@ Checked against the rules of bracket 3:
 - 1 Life from the Loam {1}{G}
 - 1 Nature's Lore {1}{G} _(new)_
 - 1 Stitch Together {B}{B}
+- 1 Windfall {2}{U}
 - 1 Buried Alive {2}{B}
-- 1 Cultivate {2}{G}
-- 1 Kodama's Reach {2}{G}
 - 1 Toxic Deluge {2}{B} _(new)_
 - 1 Victimize {2}{B}
-- 1 Windfall {2}{U}
 - 1 Yawgmoth's Will {2}{B}
+- 1 Cultivate {2}{G}
+- 1 Kodama's Reach {2}{G}
 - 1 Skyshroud Claim {3}{G}
 - 1 Jarad's Orders {2}{B}{G}
 - 1 Living Death {3}{B}{B}

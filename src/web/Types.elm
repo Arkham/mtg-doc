@@ -46,6 +46,7 @@ module Types exposing
     , OptimizeOptions
     , PlayGuide
     , PlayGuideKeyCard
+    , RampSource
     , Recognition
     , RecognitionJob
     , RecognitionJobStatus(..)
@@ -186,6 +187,7 @@ module Types exposing
     , encodeOptimizeOptions
     , encodePlayGuide
     , encodePlayGuideKeyCard
+    , encodeRampSource
     , encodeRecognition
     , encodeRecognitionJob
     , encodeRecognitionJobStatus
@@ -234,6 +236,7 @@ module Types exposing
     , optimizeOptionsDecoder
     , playGuideDecoder
     , playGuideKeyCardDecoder
+    , rampSourceDecoder
     , recognitionDecoder
     , recognitionJobDecoder
     , recognitionJobStatusDecoder
@@ -1037,6 +1040,8 @@ colorValues =
 
 {-| pips: Weighted: hybrid symbols count half, the commander's count extra.
 
+sources: Lands plus ramp's shares, rounded: what the target is measured against.
+
 targetReason: What sets the target: one card's heavy cost in this color, or the color's overall share.
 
 heaviestCard: The spell needing the most symbols of this color, with its cost.
@@ -1047,7 +1052,8 @@ type alias ColorStat =
     , pips : Float
     , pipShare : Float
     , landSources : Int
-    , rampSources : Int
+    , rampSources : List RampSource
+    , sources : Int
     , targetSources : Int
     , targetReason : Maybe ColorStatTargetReason
     , heaviestCard : Maybe ColorStatHeaviestCard
@@ -1061,7 +1067,8 @@ colorStatDecoder =
         |> P.required "pips" D.float
         |> P.required "pipShare" D.float
         |> P.required "landSources" D.int
-        |> P.required "rampSources" D.int
+        |> P.required "rampSources" (D.list rampSourceDecoder)
+        |> P.required "sources" D.int
         |> P.required "targetSources" D.int
         |> P.optional "targetReason" (D.map Just colorStatTargetReasonDecoder) Nothing
         |> P.optional "heaviestCard" (D.map Just colorStatHeaviestCardDecoder) Nothing
@@ -1075,7 +1082,8 @@ encodeColorStat value =
             , Just ( "pips", E.float value.pips )
             , Just ( "pipShare", E.float value.pipShare )
             , Just ( "landSources", E.int value.landSources )
-            , Just ( "rampSources", E.int value.rampSources )
+            , Just ( "rampSources", E.list encodeRampSource value.rampSources )
+            , Just ( "sources", E.int value.sources )
             , Just ( "targetSources", E.int value.targetSources )
             , Maybe.map (\v -> ( "targetReason", encodeColorStatTargetReason v )) value.targetReason
             , Maybe.map (\v -> ( "heaviestCard", encodeColorStatHeaviestCard v )) value.heaviestCard
@@ -2344,6 +2352,31 @@ encodePlayGuideKeyCard value =
         (List.filterMap identity
             [ Just ( "name", E.string value.name )
             , Just ( "why", E.string value.why )
+            ]
+        )
+
+
+{-| share: Of one land, for all its copies (rocks 3/4, dorks 1/2, less for pricier ones).
+-}
+type alias RampSource =
+    { name : String
+    , share : Float
+    }
+
+
+rampSourceDecoder : Decoder RampSource
+rampSourceDecoder =
+    D.succeed RampSource
+        |> P.required "name" D.string
+        |> P.required "share" D.float
+
+
+encodeRampSource : RampSource -> E.Value
+encodeRampSource value =
+    E.object
+        (List.filterMap identity
+            [ Just ( "name", E.string value.name )
+            , Just ( "share", E.float value.share )
             ]
         )
 

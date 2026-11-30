@@ -567,7 +567,33 @@
           "pips": 30.5,
           "pipShare": 0.335,
           "landSources": 20,
-          "rampSources": 4,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Izzet Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Wayfarer's Bauble",
+              "share": 0.75
+            }
+          ],
+          "sources": 24,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -580,7 +606,29 @@
           "pips": 26.5,
           "pipShare": 0.291,
           "landSources": 20,
-          "rampSources": 3,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Wayfarer's Bauble",
+              "share": 0.75
+            }
+          ],
+          "sources": 23,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -593,7 +641,29 @@
           "pips": 34,
           "pipShare": 0.374,
           "landSources": 18,
-          "rampSources": 3,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Izzet Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Wayfarer's Bauble",
+              "share": 0.75
+            }
+          ],
+          "sources": 21,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -624,7 +694,6 @@
       },
       "rampCount": 9,
       "issues": [
-        "Red: 18 lands make it, about 21 wanted.",
         "9 lands enter tapped unconditionally; aim for 4 or fewer.",
         "2 colorless-only lands strain a 3-color mana base."
       ]
@@ -757,7 +826,37 @@
           "pips": 30.5,
           "pipShare": 0.351,
           "landSources": 21,
-          "rampSources": 5,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Izzet Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Talisman of Creativity",
+              "share": 0.75
+            },
+            {
+              "name": "Wayfarer's Bauble",
+              "share": 0.75
+            }
+          ],
+          "sources": 26,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -770,7 +869,29 @@
           "pips": 25.5,
           "pipShare": 0.293,
           "landSources": 20,
-          "rampSources": 3,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Wayfarer's Bauble",
+              "share": 0.75
+            }
+          ],
+          "sources": 23,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -783,7 +904,33 @@
           "pips": 31,
           "pipShare": 0.356,
           "landSources": 18,
-          "rampSources": 4,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Izzet Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Talisman of Creativity",
+              "share": 0.75
+            },
+            {
+              "name": "Wayfarer's Bauble",
+              "share": 0.75
+            }
+          ],
+          "sources": 22,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -811,7 +958,6 @@
       },
       "rampCount": 10,
       "issues": [
-        "Red: 18 lands make it, about 21 wanted.",
         "6 lands enter tapped unconditionally; aim for 4 or fewer.",
         "2 colorless-only lands strain a 3-color mana base."
       ]

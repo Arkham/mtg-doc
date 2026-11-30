@@ -314,7 +314,7 @@ export async function rebalanceBasics(
     const mana = analyzeMana(next, edhrecAvgLands);
     const deficit = (c: Color) => {
       const s = mana.colors.find((x) => x.color === c)!;
-      return s.targetSources > 0 ? (s.targetSources - s.landSources) / s.targetSources : -1;
+      return s.targetSources > 0 ? (s.targetSources - s.sources) / s.targetSources : -1;
     };
     const donors = identity
       .map((c) => ({ c, slot: next.slots.find((s) => s.card.name === BASIC_FOR[c]) }))
@@ -328,8 +328,8 @@ export async function rebalanceBasics(
     const donorStat = mana.colors.find((x) => x.color === donor.c)!;
     // Only move when the needy color is clearly short and the donor stays at/above its own target.
     if (
-      needyStat.landSources >= needyStat.targetSources ||
-      donorStat.landSources - 1 < donorStat.targetSources ||
+      needyStat.sources >= needyStat.targetSources ||
+      donorStat.sources - 1 < donorStat.targetSources ||
       deficit(needy) - deficit(donor.c) < 0.1
     )
       break;
@@ -344,7 +344,7 @@ export async function rebalanceBasics(
       out: donor.slot!.card.name,
       in: inCard.name,
       category: "mana",
-      reason: `${needy} is short on sources (${needyStat.landSources}/${needyStat.targetSources}) while ${donor.c} has ${donorStat.landSources}/${donorStat.targetSources}.`,
+      reason: `${needy} is short on sources (${needyStat.sources}/${needyStat.targetSources}) while ${donor.c} has ${donorStat.sources}/${donorStat.targetSources}.`,
       outCard: donor.slot!.card,
       inCard,
     });
@@ -400,7 +400,7 @@ export async function fixLandCount(
         .filter((s) => !s.card.isLand)
         .sort((a, b) => cutCost(a.card) - cutCost(b.card))[0];
       const needy = [...mana.colors].sort(
-        (a, b) => b.targetSources - b.landSources - (a.targetSources - a.landSources),
+        (a, b) => b.targetSources - b.sources - (a.targetSources - a.sources),
       )[0];
       const land =
         candidates.find(
@@ -427,7 +427,7 @@ export async function fixLandCount(
         Math.min(
           ...landColors(c, identity).map((col) => {
             const s = mana.colors.find((x) => x.color === col);
-            return s ? s.landSources - s.targetSources : 0;
+            return s ? s.sources - s.targetSources : 0;
           }),
         );
       const cut = cuttable

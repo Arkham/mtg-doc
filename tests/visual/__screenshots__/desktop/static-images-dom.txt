@@ -458,6 +458,20 @@
                         "✦"
                       " new"
                 <li class="deck-image new">
+                  <button aria-label="Show Miara, Thorn of the Glade full size">
+                    <img alt="Miara, Thorn of the Glade" loading="eager" src="https://cards.scryfall.io/normal/front/7/b/7bdb9bfe-5e56-429d-af23-7548532e2406.jpg?1783928320">
+                    <span class="deck-image-new">
+                      <span aria-hidden="true">
+                        "✦"
+                      " new"
+                <li class="deck-image new">
+                  <button aria-label="Show Skemfar Avenger full size">
+                    <img alt="Skemfar Avenger" loading="eager" src="https://cards.scryfall.io/normal/front/f/a/fad2c6d4-03dd-4dab-861c-77c55bda0db7.jpg?1783928240">
+                    <span class="deck-image-new">
+                      <span aria-hidden="true">
+                        "✦"
+                      " new"
+                <li class="deck-image new">
                   <button aria-label="Show Dwynen's Elite full size">
                     <img alt="Dwynen's Elite" loading="eager" src="https://cards.scryfall.io/normal/front/8/9/89d94c28-ea2e-4a3d-935f-6b2d9f2efc7a.jpg?1783909060">
                     <span class="deck-image-new">
@@ -470,23 +484,9 @@
                 <li class="deck-image ">
                   <button aria-label="Show Grizzly Bears full size">
                     <img alt="Grizzly Bears" loading="eager" src="https://cards.scryfall.io/normal/front/4/0/409f9b88-f03e-40b6-9883-68c14c37c0de.jpg?1783943001">
-                <li class="deck-image new">
-                  <button aria-label="Show Miara, Thorn of the Glade full size">
-                    <img alt="Miara, Thorn of the Glade" loading="eager" src="https://cards.scryfall.io/normal/front/7/b/7bdb9bfe-5e56-429d-af23-7548532e2406.jpg?1783928320">
-                    <span class="deck-image-new">
-                      <span aria-hidden="true">
-                        "✦"
-                      " new"
                 <li class="deck-image ">
                   <button aria-label="Show Priest of Titania full size">
                     <img alt="Priest of Titania" loading="eager" src="https://cards.scryfall.io/normal/front/e/b/eb11921b-1b28-483f-a707-4de21a6daa31.jpg?1783911212">
-                <li class="deck-image new">
-                  <button aria-label="Show Skemfar Avenger full size">
-                    <img alt="Skemfar Avenger" loading="eager" src="https://cards.scryfall.io/normal/front/f/a/fad2c6d4-03dd-4dab-861c-77c55bda0db7.jpg?1783928240">
-                    <span class="deck-image-new">
-                      <span aria-hidden="true">
-                        "✦"
-                      " new"
                 <li class="deck-image ">
                   <button aria-label="Show Leaf-Crowned Visionary full size">
                     <img alt="Leaf-Crowned Visionary" loading="eager" src="https://cards.scryfall.io/normal/front/2/3/236bd163-baee-4971-8678-49db750ed294.jpg?1783908634">
@@ -513,9 +513,6 @@
                         "✦"
                       " new"
                 <li class="deck-image ">
-                  <button aria-label="Show Abomination of Llanowar full size">
-                    <img alt="Abomination of Llanowar" loading="eager" src="https://cards.scryfall.io/normal/front/4/b/4b68bc46-5591-44dd-becc-eca154066925.jpg?1783928307">
-                <li class="deck-image ">
                   <button aria-label="Show Elvish Archdruid full size">
                     <img alt="Elvish Archdruid" loading="eager" src="https://cards.scryfall.io/normal/front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg?1785497593">
                 <li class="deck-image ">
@@ -525,6 +522,9 @@
                   <button aria-label="Show Ezuri, Renegade Leader full size">
                     <img alt="Ezuri, Renegade Leader" loading="eager" src="https://cards.scryfall.io/normal/front/8/a/8a448dbf-08a1-4145-a4b2-0265cc9f2e53.jpg?1783935094">
                 <li class="deck-image ">
+                  <button aria-label="Show Abomination of Llanowar full size">
+                    <img alt="Abomination of Llanowar" loading="eager" src="https://cards.scryfall.io/normal/front/4/b/4b68bc46-5591-44dd-becc-eca154066925.jpg?1783928307">
+                <li class="deck-image ">
                   <button aria-label="Show Morcant's Loyalist full size">
                     <img alt="Morcant's Loyalist" loading="eager" src="https://cards.scryfall.io/normal/front/1/7/175c6b1c-8790-41a2-ae15-5031206c410f.jpg?1783904405">
                 <li class="deck-image ">
@@ -533,6 +533,9 @@
                 <li class="deck-image ">
                   <button aria-label="Show Circle of Dreams Druid full size">
                     <img alt="Circle of Dreams Druid" loading="eager" src="https://cards.scryfall.io/normal/front/b/e/be6fdec0-a2c4-4da2-ae14-961185eaee66.jpg?1783926466">
+                <li class="deck-image ">
+                  <button aria-label="Show Skemfar Shadowsage full size">
+                    <img alt="Skemfar Shadowsage" loading="eager" src="https://cards.scryfall.io/normal/front/3/0/306e67b5-7d00-412a-894d-c9412cb9e4f2.jpg?1783908711">
                 <li class="deck-image ">
                   <button aria-label="Show Canopy Tactician full size">
                     <img alt="Canopy Tactician" loading="eager" src="https://cards.scryfall.io/normal/front/3/e/3eaf48c9-09bc-4d81-a3a5-432219a71754.jpg?1783928121">
@@ -553,9 +556,6 @@
                         "✦"
                       " new"
                 <li class="deck-image ">
-                  <button aria-label="Show Skemfar Shadowsage full size">
-                    <img alt="Skemfar Shadowsage" loading="eager" src="https://cards.scryfall.io/normal/front/3/0/306e67b5-7d00-412a-894d-c9412cb9e4f2.jpg?1783908711">
-                <li class="deck-image ">
                   <button aria-label="Show Wirewood Channeler full size">
                     <img alt="Wirewood Channeler" loading="eager" src="https://cards.scryfall.io/normal/front/5/6/5670ae47-befb-4aaf-a77a-d7dbd4d8dc08.jpg?1783928307">
                 <li class="deck-image ">
@@ -565,11 +565,11 @@
                   <button aria-label="Show Dwynen, Gilt-Leaf Daen full size">
                     <img alt="Dwynen, Gilt-Leaf Daen" loading="eager" src="https://cards.scryfall.io/normal/front/0/1/01c00d7b-7fac-4f8c-a1ea-de2cf4d06627.jpg?1783909060">
                 <li class="deck-image ">
-                  <button aria-label="Show High Perfect Morcant full size">
-                    <img alt="High Perfect Morcant" loading="eager" src="https://cards.scryfall.io/normal/front/d/f/dfe7b8bf-c150-4be0-aef4-e8bb6f09787a.jpg?1783904407">
-                <li class="deck-image ">
                   <button aria-label="Show Lys Alana Huntmaster full size">
                     <img alt="Lys Alana Huntmaster" loading="eager" src="https://cards.scryfall.io/normal/front/0/8/0849f67b-da5d-49f7-840f-f87f48518156.jpg?1783928313">
+                <li class="deck-image ">
+                  <button aria-label="Show High Perfect Morcant full size">
+                    <img alt="High Perfect Morcant" loading="eager" src="https://cards.scryfall.io/normal/front/d/f/dfe7b8bf-c150-4be0-aef4-e8bb6f09787a.jpg?1783904407">
                 <li class="deck-image ">
                   <button aria-label="Show Poison-Tip Archer full size">
                     <img alt="Poison-Tip Archer" loading="eager" src="https://cards.scryfall.io/normal/front/1/6/1677d49e-3d63-45bd-9849-01b1bdd95ad8.jpg?1783928303">
@@ -783,7 +783,7 @@
               <h2>
                 "Mana base"
               <p class="panel-desc">
-                "How many of your lands make each color, against how many a deck leaning on that color this much needs to cast its spells on time."
+                "How many of your lands and mana rocks make each color, against how many a deck leaning on that color this much needs to cast its spells on time."
           <div class="split">
             <div>
               <div class="color-bars">
@@ -795,19 +795,19 @@
                   <div class="color-row-head">
                     <span>
                       <strong>
-                        "20"
+                        "22"
                       " of the "
                       <strong>
                         "17"
-                      " lands we'd want make black"
+                      " sources we'd want make black"
                       <span class="muted">
-                        " (was 18)"
+                        " (was 20)"
                     <span class="status-chip ok">
                       "enough"
                   <div class="bar-track">
-                    <div class="bar before" style="width: 72%">
-                    <div class="bar after " style="width: 80%">
-                    <div class="target" style="left: 68%" title="target 17">
+                    <div class="bar before" style="width: 66.6667%">
+                    <div class="bar after " style="width: 73.3333%">
+                    <div class="target" style="left: 56.6667%" title="target 17">
                   <span class="small color-why">
                     "27% of the colored mana symbols in your spells are black. The target is higher because "
                     <span class="card-name ">
@@ -821,7 +821,26 @@
                         <img alt="{B}" height="13" src="./symbols/B.svg" width="13">
                         <img alt="{G}" height="13" src="./symbols/G.svg" width="13">
                         <img alt="{G}" height="13" src="./symbols/G.svg" width="13">
-                    ". Your mana rocks and creatures add 5 more black sources."
+                    ". 20 are lands; "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/485/arcane-signet?utm_source=api" rel="noreferrer" target="_blank">
+                        "Arcane Signet"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/460/cultivate?utm_source=api" rel="noreferrer" target="_blank">
+                        "Cultivate"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/ddj/47/elves-of-deep-shadow?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elves of Deep Shadow"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/evg/4/elvish-harbinger?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Harbinger"
+                    " add about 2 more, counted as part of a land each since they come down later and can be removed."
                 <div class="color-row">
                   <span title="Green">
                     <span aria-label="{G}" class="mana-cost">
@@ -830,26 +849,82 @@
                   <div class="color-row-head">
                     <span>
                       <strong>
-                        "25"
+                        "30"
                       " of the "
                       <strong>
                         "25"
-                      " lands we'd want make green"
+                      " sources we'd want make green"
+                      <span class="muted">
+                        " (was 29)"
                     <span class="status-chip ok">
                       "enough"
                   <div class="bar-track">
-                    <div class="bar before" style="width: 100%">
+                    <div class="bar before" style="width: 96.6667%">
                     <div class="bar after " style="width: 100%">
-                    <div class="target" style="left: 100%" title="target 25">
+                    <div class="target" style="left: 83.3333%" title="target 25">
                   <span class="small color-why">
-                    "73% of the colored mana symbols in your spells are green.  Your mana rocks and creatures add 11 more green sources."
+                    "73% of the colored mana symbols in your spells are green.  25 are lands; "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/485/arcane-signet?utm_source=api" rel="noreferrer" target="_blank">
+                        "Arcane Signet"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/afr/176/circle-of-dreams-druid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Circle of Dreams Druid"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/460/cultivate?utm_source=api" rel="noreferrer" target="_blank">
+                        "Cultivate"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hoc/204/elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Archdruid"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/evg/4/elvish-harbinger?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Harbinger"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hoc/205/elvish-mystic?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Mystic"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/cmr/228/fyndhorn-elves?utm_source=api" rel="noreferrer" target="_blank">
+                        "Fyndhorn Elves"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/lci/188/growing-rites-of-itlimoc-itlimoc-cradle-of-the-sun?utm_source=api" rel="noreferrer" target="_blank">
+                        "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/fdn/227/llanowar-elves?utm_source=api" rel="noreferrer" target="_blank">
+                        "Llanowar Elves"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/mh3/286/priest-of-titania?utm_source=api" rel="noreferrer" target="_blank">
+                        "Priest of Titania"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hob/142/wood-elves?utm_source=api" rel="noreferrer" target="_blank">
+                        "Wood Elves"
+                    " add about 5 more, counted as part of a land each since they come down later and can be removed."
                 <div class="muted small legend">
                   <span class="bar-swatch before">
                   " before "
                   <span class="bar-swatch after">
                   " after"
                   <span class="target-swatch">
-                  " lands we'd want"
+                  " sources we'd want"
               <h3>
                 "Mana curve"
               <p class="sub-desc">

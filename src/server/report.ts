@@ -108,8 +108,8 @@ function statRows(s: DeckSnapshot): [string, string | number][] {
     ["Ramp pieces", s.mana.rampCount],
     ["Lands that enter tapped", s.mana.tappedLands.length],
     ...s.mana.colors.map((c): [string, string] => [
-      `Lands making ${c.color}`,
-      `${c.landSources} (target ${c.targetSources})`,
+      `Sources of ${c.color}`,
+      `${c.sources} (${c.landSources} lands${c.rampSources.length ? `, ${c.rampSources.map((r) => r.name).join(", ")}` : ""}; target ${c.targetSources})`,
     ]),
     ["Mulligan rate", pct(s.sim.mulliganRate)],
     ...[2, 3, 4, 5].map((t): [string, string] => [

@@ -37,13 +37,10 @@ export interface ManaFix {
   reason: string;
 }
 
-/** How far the mana base is from ideal: missing color sources, plus tapped and colorless lands. */
+/** How far the mana base is from ideal: missing color sources (ramp included), plus tapped and colorless lands. */
 export function manaDeficit(deck: Deck, identity: Color[], avgLands: number | null): number {
   const mana = analyzeMana(deck, avgLands);
-  const shortfall = mana.colors.reduce(
-    (n, c) => n + Math.max(0, c.targetSources - c.landSources),
-    0,
-  );
+  const shortfall = mana.colors.reduce((n, c) => n + Math.max(0, c.targetSources - c.sources), 0);
   const tapped = deck.slots
     .filter((s) => s.card.isLand && s.card.entersTapped)
     .reduce((n, s) => n + s.qty, 0);
@@ -85,7 +82,7 @@ function explain(
   const mana = analyzeMana(deck, avgLands);
   const inColors = landColors(inCard, identity);
   const short = mana.colors.filter(
-    (c) => c.landSources < c.targetSources && inColors.includes(c.color),
+    (c) => c.sources < c.targetSources && inColors.includes(c.color),
   );
   const why: string[] = [];
   if (out.entersTapped) why.push(`${ref(out.name)} always enters tapped`);

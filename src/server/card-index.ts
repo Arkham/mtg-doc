@@ -21,7 +21,10 @@ export function referencedNames(r: Report): string[] {
   for (const snap of [r.before, r.after]) {
     snap.mana.tappedLands.forEach((n) => names.add(n));
     snap.mana.colorlessLands.forEach((n) => names.add(n));
-    snap.mana.colors.forEach((c) => c.heaviestCard && names.add(c.heaviestCard.name));
+    snap.mana.colors.forEach((c) => {
+      if (c.heaviestCard) names.add(c.heaviestCard.name);
+      c.rampSources.forEach((r) => names.add(r.name));
+    });
   }
   const b = r.bracket;
   if (b) {

@@ -1289,7 +1289,21 @@
           "pips": 60.5,
           "pipShare": 0.691,
           "landSources": 21,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Fellwar Stone",
+              "share": 0.5
+            }
+          ],
+          "sources": 23,
           "targetSources": 25,
           "targetReason": "share",
           "heaviestCard": {
@@ -1302,7 +1316,21 @@
           "pips": 27,
           "pipShare": 0.309,
           "landSources": 18,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Fellwar Stone",
+              "share": 0.5
+            }
+          ],
+          "sources": 20,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1334,8 +1362,7 @@
       },
       "rampCount": 9,
       "issues": [
-        "Blue: 21 lands make it, about 25 wanted.",
-        "Black: 18 lands make it, about 21 wanted.",
+        "Blue: 23 sources make it (21 lands, the rest ramp), about 25 wanted.",
         "7 lands enter tapped unconditionally; aim for 4 or fewer.",
         "6 colorless-only lands strain a 2-color mana base."
       ]
@@ -1452,7 +1479,21 @@
           "pips": 52.5,
           "pipShare": 0.587,
           "landSources": 22,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Fellwar Stone",
+              "share": 0.5
+            }
+          ],
+          "sources": 24,
           "targetSources": 22,
           "targetReason": "share",
           "heaviestCard": {
@@ -1465,12 +1506,26 @@
           "pips": 37,
           "pipShare": 0.413,
           "landSources": 19,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Fellwar Stone",
+              "share": 0.5
+            }
+          ],
+          "sources": 21,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
-            "name": "Necropotence",
-            "manaCost": "{B}{B}{B}"
+            "name": "Bolas's Citadel",
+            "manaCost": "{3}{B}{B}{B}"
           }
         }
       ],
@@ -1495,7 +1550,6 @@
       },
       "rampCount": 9,
       "issues": [
-        "Black: 19 lands make it, about 21 wanted.",
         "5 lands enter tapped unconditionally; aim for 4 or fewer.",
         "6 colorless-only lands strain a 2-color mana base."
       ]

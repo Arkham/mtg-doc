@@ -23,7 +23,7 @@ import {
   writeDeck,
 } from "../../src/server/storage.ts";
 import type { DeckSummary, OptimizeOptions } from "../../src/shared/types.ts";
-import { forest, solverCard, spell, swamp, testDeck } from "../support/cards.ts";
+import { card, forest, solverCard, spell, swamp, testDeck } from "../support/cards.ts";
 
 const OPTIONS: OptimizeOptions = {
   maxSwaps: 10,
@@ -132,6 +132,33 @@ describe("mana base fixes (real basics)", () => {
     const after = analyzeMana(r.deck, null).colors.find((c) => c.color === "B")!.landSources;
     assert.ok(after > before);
     assert.ok(r.swaps.every((s) => s.out === "Forest" && s.in === "Swamp"));
+  });
+
+  test("rebalanceBasics counts mana rocks as sources, so it moves fewer basics", async () => {
+    const blackHeavy = Array.from({ length: 30 }, (_, i) =>
+      spell(`Black ${i}`, { manaCost: "{B}{B}", colorIdentity: ["B"] }),
+    );
+    const rocks = Array.from({ length: 20 }, (_, i) =>
+      card({
+        name: `Black Rock ${i}`,
+        typeLine: "Artifact",
+        cmc: 2,
+        oracleText: "{T}: Add {B}.",
+        producedMana: ["B"],
+      }),
+    );
+    const deckWith = (extra: typeof rocks) => ({
+      ...testDeck(36),
+      slots: [
+        { card: forest, qty: 30 },
+        { card: swamp, qty: 6 },
+        ...[...blackHeavy, ...extra].map((card) => ({ card, qty: 1 })),
+        ...Array.from({ length: 33 - extra.length }, (_, i) => ({ card: spell(`G ${i}`), qty: 1 })),
+      ],
+    });
+    const plain = await rebalanceBasics(deckWith([]), ["B", "G"], null, new Set());
+    const withRocks = await rebalanceBasics(deckWith(rocks), ["B", "G"], null, new Set());
+    assert.ok(withRocks.swaps.length < plain.swaps.length);
   });
 
   test("mergeSwaps collapses basic-land chains and drops no-ops", () => {

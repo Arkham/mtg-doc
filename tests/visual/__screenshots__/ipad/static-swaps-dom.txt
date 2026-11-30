@@ -1265,7 +1265,7 @@
               <h2>
                 "Mana base"
               <p class="panel-desc">
-                "How many of your lands make each color, against how many a deck leaning on that color this much needs to cast its spells on time."
+                "How many of your lands and mana rocks make each color, against how many a deck leaning on that color this much needs to cast its spells on time."
           <div class="split">
             <div>
               <div class="color-bars">
@@ -1277,19 +1277,19 @@
                   <div class="color-row-head">
                     <span>
                       <strong>
-                        "20"
+                        "22"
                       " of the "
                       <strong>
                         "17"
-                      " lands we'd want make black"
+                      " sources we'd want make black"
                       <span class="muted">
-                        " (was 18)"
+                        " (was 20)"
                     <span class="status-chip ok">
                       "enough"
                   <div class="bar-track">
-                    <div class="bar before" style="width: 72%">
-                    <div class="bar after " style="width: 80%">
-                    <div class="target" style="left: 68%" title="target 17">
+                    <div class="bar before" style="width: 66.666667%">
+                    <div class="bar after " style="width: 73.333333%">
+                    <div class="target" style="left: 56.666667%" title="target 17">
                   <span class="small color-why">
                     "27% of the colored mana symbols in your spells are black. The target is higher because "
                     <span class="card-name ">
@@ -1303,7 +1303,26 @@
                         <img alt="{B}" height="13" src="./symbols/B.svg" width="13">
                         <img alt="{G}" height="13" src="./symbols/G.svg" width="13">
                         <img alt="{G}" height="13" src="./symbols/G.svg" width="13">
-                    ". Your mana rocks and creatures add 5 more black sources."
+                    ". 20 are lands; "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/485/arcane-signet?utm_source=api" rel="noreferrer" target="_blank">
+                        "Arcane Signet"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/460/cultivate?utm_source=api" rel="noreferrer" target="_blank">
+                        "Cultivate"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/ddj/47/elves-of-deep-shadow?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elves of Deep Shadow"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/evg/4/elvish-harbinger?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Harbinger"
+                    " add about 2 more, counted as part of a land each since they come down later and can be removed."
                 <div class="color-row">
                   <span title="Green">
                     <span aria-label="{G}" class="mana-cost">
@@ -1312,26 +1331,82 @@
                   <div class="color-row-head">
                     <span>
                       <strong>
-                        "25"
+                        "30"
                       " of the "
                       <strong>
                         "25"
-                      " lands we'd want make green"
+                      " sources we'd want make green"
+                      <span class="muted">
+                        " (was 29)"
                     <span class="status-chip ok">
                       "enough"
                   <div class="bar-track">
-                    <div class="bar before" style="width: 100%">
+                    <div class="bar before" style="width: 96.666667%">
                     <div class="bar after " style="width: 100%">
-                    <div class="target" style="left: 100%" title="target 25">
+                    <div class="target" style="left: 83.333333%" title="target 25">
                   <span class="small color-why">
-                    "73% of the colored mana symbols in your spells are green.  Your mana rocks and creatures add 11 more green sources."
+                    "73% of the colored mana symbols in your spells are green.  25 are lands; "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/485/arcane-signet?utm_source=api" rel="noreferrer" target="_blank">
+                        "Arcane Signet"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/afr/176/circle-of-dreams-druid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Circle of Dreams Druid"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/trc/460/cultivate?utm_source=api" rel="noreferrer" target="_blank">
+                        "Cultivate"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hoc/204/elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Archdruid"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/evg/4/elvish-harbinger?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Harbinger"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hoc/205/elvish-mystic?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Mystic"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/cmr/228/fyndhorn-elves?utm_source=api" rel="noreferrer" target="_blank">
+                        "Fyndhorn Elves"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/lci/188/growing-rites-of-itlimoc-itlimoc-cradle-of-the-sun?utm_source=api" rel="noreferrer" target="_blank">
+                        "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/fdn/227/llanowar-elves?utm_source=api" rel="noreferrer" target="_blank">
+                        "Llanowar Elves"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/mh3/286/priest-of-titania?utm_source=api" rel="noreferrer" target="_blank">
+                        "Priest of Titania"
+                    <span class="muted">
+                      ", "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hob/142/wood-elves?utm_source=api" rel="noreferrer" target="_blank">
+                        "Wood Elves"
+                    " add about 5 more, counted as part of a land each since they come down later and can be removed."
                 <div class="muted small legend">
                   <span class="bar-swatch before">
                   " before "
                   <span class="bar-swatch after">
                   " after"
                   <span class="target-swatch">
-                  " lands we'd want"
+                  " sources we'd want"
               <h3>
                 "Mana curve"
               <p class="sub-desc">

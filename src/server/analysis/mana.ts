@@ -1,4 +1,4 @@
-import type { Card, Color, ColorStat, ManaReport } from "../../shared/types.ts";
+import type { Card, Color, ColorStat, ManaReport, RampSource } from "../../shared/types.ts";
 import { COLORS } from "../../shared/types.ts";
 import { isBasicLand } from "../sources/scryfall.ts";
 import { type Deck, identityOf } from "./deck.ts";
@@ -32,11 +32,9 @@ export function pipsOf(manaCost: string): Record<Color, number> {
   return pips;
 }
 
-/** Colors a land can effectively produce, including fetch lands that find basics or typed lands. */
-export function landColors(card: Card, identity: Color[]): Color[] {
-  const direct = card.producedMana.filter((m): m is Color => identity.includes(m as Color));
-  if (direct.length) return direct;
-  const text = card.oracleText.toLowerCase();
+/** Colors a card that searches for lands can find: any basic, or the basic types it names. */
+function fetchedColors(oracleText: string, identity: Color[]): Color[] {
+  const text = oracleText.toLowerCase();
   if (!/search your library for/.test(text)) return [];
   if (
     /basic land card|land card with a basic land type/.test(text) &&
@@ -49,6 +47,39 @@ export function landColors(card: Card, identity: Color[]): Color[] {
     if (new RegExp(`\\b${type}\\b`).test(text) && identity.includes(color)) found.add(color);
   }
   return [...found];
+}
+
+/** Colors a land can effectively produce, including fetch lands that find basics or typed lands. */
+export function landColors(card: Card, identity: Color[]): Color[] {
+  const direct = card.producedMana.filter((m): m is Color => identity.includes(m as Color));
+  if (direct.length) return direct;
+  return fetchedColors(card.oracleText, identity);
+}
+
+/** A tap ability that adds mana and doesn't sacrifice the card: what makes a rock or a dork. */
+const TAPS_FOR_MANA = /^(?:(?!sacrifice)[^:])*\{T\}(?:(?!sacrifice)[^:])*: (?:[^.]*\b)?add\b/im;
+const FETCHES_LAND = /search your library for[^.]*\b(land|plains|island|swamp|mountain|forest)/i;
+
+/**
+ * How much of a land source a nonland card is worth for its colors, after Karsten: a rock or
+ * land ramp cast by turn two counts three-fourths, a dork half (it dies more), and one that
+ * costs three half as much again; pricier ramp comes too late to fix early colors. Treasure
+ * and rituals don't count: they're gone once used.
+ */
+export function rampSource(card: Card, identity: Color[]): { colors: Color[]; share: number } {
+  const none = { colors: [], share: 0 };
+  if (card.isLand || !card.roles.includes("ramp") || card.cmc > 3) return none;
+  const late = card.cmc === 3 ? 0.5 : 1;
+  if (TAPS_FOR_MANA.test(card.oracleText)) {
+    const colors = card.producedMana.filter((m): m is Color => identity.includes(m as Color));
+    const dork = /\bCreature\b/.test(card.typeLine);
+    // Fellwar Stone and friends only make what the opponents' lands do.
+    const borrowed = /an opponent controls could produce/i.test(card.oracleText);
+    return { colors, share: (dork || borrowed ? 0.5 : 0.75) * late };
+  }
+  if (FETCHES_LAND.test(card.oracleText))
+    return { colors: fetchedColors(card.oracleText, identity), share: 0.75 * late };
+  return none;
 }
 
 export function recommendedLandCount(avgCmc: number, cheapAccel: number, edhrecAvg: number | null) {
@@ -99,9 +130,13 @@ export function analyzeMana(deck: Deck, edhrecAvgLands: number | null): ManaRepo
     const landSources = lands
       .filter((s) => landColors(s.card, identity).includes(color))
       .reduce((n, s) => n + s.qty, 0);
-    const rampSources = nonland
-      .filter((s) => s.card.roles.includes("ramp") && s.card.producedMana.includes(color))
-      .reduce((n, s) => n + s.qty, 0);
+    const rampSources: RampSource[] = nonland.flatMap((s) => {
+      const r = rampSource(s.card, identity);
+      return r.share && r.colors.includes(color)
+        ? [{ name: s.card.name, share: r.share * s.qty }]
+        : [];
+    });
+    const sources = Math.round(rampSources.reduce((n, r) => n + r.share, landSources));
     const pipShare = pipTotals[color] / pipSum;
     const intensity =
       maxPips[color] >= 3 ? 21 : maxPips[color] >= 2 ? 17 : maxPips[color] > 0 ? 12 : 0;
@@ -117,6 +152,7 @@ export function analyzeMana(deck: Deck, edhrecAvgLands: number | null): ManaRepo
       pipShare: Math.round(pipShare * 1000) / 1000,
       landSources,
       rampSources,
+      sources,
       targetSources: Math.min(recommendedLands, Math.max(intensity, shareTarget)),
       targetReason: intensity > shareTarget ? "heaviest-card" : "share",
       ...(h ? { heaviestCard: { name: h.name, manaCost: h.manaCost } } : {}),
@@ -146,9 +182,9 @@ export function analyzeMana(deck: Deck, edhrecAvgLands: number | null): ManaRepo
     );
   const colorWord = { W: "White", U: "Blue", B: "Black", R: "Red", G: "Green" } as const;
   for (const c of colors) {
-    if (c.landSources < c.targetSources - 1)
+    if (c.sources < c.targetSources - 1)
       issues.push(
-        `${colorWord[c.color]}: ${c.landSources} lands make it, about ${c.targetSources} wanted.`,
+        `${colorWord[c.color]}: ${c.sources} sources make it${c.sources > c.landSources ? ` (${c.landSources} lands, the rest ramp)` : ""}, about ${c.targetSources} wanted.`,
       );
   }
   if (tappedLands.length > 4)

@@ -849,7 +849,29 @@
           "pips": 18,
           "pipShare": 0.18,
           "landSources": 15,
-          "rampSources": 1,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Farseek",
+              "share": 0.75
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            }
+          ],
+          "sources": 18,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -862,7 +884,33 @@
           "pips": 39,
           "pipShare": 0.39,
           "landSources": 18,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Farseek",
+              "share": 0.75
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Skull Prophet",
+              "share": 0.5
+            }
+          ],
+          "sources": 22,
           "targetSources": 18,
           "targetReason": "share",
           "heaviestCard": {
@@ -875,7 +923,29 @@
           "pips": 43,
           "pipShare": 0.43,
           "landSources": 17,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Skull Prophet",
+              "share": 0.5
+            }
+          ],
+          "sources": 20,
           "targetSources": 19,
           "targetReason": "share",
           "heaviestCard": {
@@ -896,10 +966,7 @@
         "Swamp": 8
       },
       "rampCount": 9,
-      "issues": [
-        "Blue: 15 lands make it, about 17 wanted.",
-        "Green: 17 lands make it, about 19 wanted."
-      ]
+      "issues": []
     },
     "sim": {
       "games": 10000,
@@ -1012,7 +1079,33 @@
           "pips": 17,
           "pipShare": 0.175,
           "landSources": 17,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Farseek",
+              "share": 0.75
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            }
+          ],
+          "sources": 21,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1025,7 +1118,37 @@
           "pips": 36,
           "pipShare": 0.371,
           "landSources": 17,
-          "rampSources": 3,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Farseek",
+              "share": 0.75
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Skull Prophet",
+              "share": 0.5
+            }
+          ],
+          "sources": 21,
           "targetSources": 17,
           "targetReason": "share",
           "heaviestCard": {
@@ -1038,7 +1161,37 @@
           "pips": 44,
           "pipShare": 0.454,
           "landSources": 18,
-          "rampSources": 3,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Nature's Lore",
+              "share": 0.75
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Skull Prophet",
+              "share": 0.5
+            }
+          ],
+          "sources": 22,
           "targetSources": 19,
           "targetReason": "share",
           "heaviestCard": {

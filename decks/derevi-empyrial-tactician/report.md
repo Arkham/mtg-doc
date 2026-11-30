@@ -19,11 +19,11 @@
 
 #### Creature (26)
 
-- 1 Bloom Tender {1}{G}
 - 1 Kataki, War's Wage {1}{W}
+- 1 Bloom Tender {1}{G}
 - 1 Kazandu Tuskcaller {1}{G}
-- 1 Kinnan, Bonder Prodigy {G}{U}
 - 1 Voidmage Prodigy {U}{U}
+- 1 Kinnan, Bonder Prodigy {G}{U}
 - 1 Intrepid Hero {2}{W}
 - 1 Mirror Entity {2}{W}
 - 1 Stonecloaker {2}{W}
@@ -37,8 +37,8 @@
 - 1 Lu Xun, Scholar General {2}{U}{U}
 - 1 Stoic Angel {1}{G}{W}{U}
 - 1 Reveillark {4}{W}
-- 1 Acidic Slime {3}{G}{G}
 - 1 Karmic Guide {3}{W}{W}
+- 1 Acidic Slime {3}{G}{G}
 - 1 Seedborn Muse {3}{G}{G}
 - 1 Murkfiend Liege {2}{G/U}{G/U}{G/U}
 - 1 Roon of the Hidden Realm {2}{G}{W}{U}
@@ -54,9 +54,9 @@
 - 1 Worldly Tutor {G}
 - 1 Arcane Denial {1}{U}
 - 1 Cyclonic Rift {1}{U}
+- 1 Oblation {2}{W}
 - 1 Fierce Guardianship {2}{U}
 - 1 Krosan Grip {2}{G}
-- 1 Oblation {2}{W}
 - 1 Dissipate {1}{U}{U}
 - 1 Bant Charm {G}{W}{U}
 - 1 Ray of Command {3}{U}
@@ -87,12 +87,12 @@
 - 1 Darksteel Mutation {1}{W}
 - 1 Sylvan Library {1}{G}
 - 1 Rhystic Study {2}{U}
-- 1 Aura Shards {1}{G}{W}
 - 1 Squirrel Nest {1}{G}{G}
+- 1 Aura Shards {1}{G}{W}
 - 1 Rising Waters {3}{U}
-- 1 Glare of Subdual {2}{G}{W}
 - 1 Land Equilibrium {2}{U}{U}
 - 1 Opposition {2}{U}{U}
+- 1 Glare of Subdual {2}{G}{W}
 
 #### Land (37)
 
@@ -169,9 +169,9 @@ Slow opponents with Winter Orb while Derevi, Empyrial Tactician turns combat hit
 | Average mana value of spells | 3.21 |
 | Ramp pieces | 8 |
 | Lands that enter tapped | 6 |
-| Lands making W | 18 (target 17) |
-| Lands making U | 21 (target 17) |
-| Lands making G | 18 (target 17) |
+| Sources of W | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) |
+| Sources of U | 23 (21 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) |
+| Sources of G | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) |
 | Mulligan rate | 19.3% |
 | Land drop on turn 2 | 99.7% |
 | Land drop on turn 3 | 89.9% |
@@ -356,9 +356,9 @@ Other cards that could take the same slot:
 | Average mana value of spells | 3.21 | 3.11 |
 | Ramp pieces | 8 | 10 |
 | Lands that enter tapped | 6 | 4 |
-| Lands making W | 18 (target 17) | 17 (target 17) |
-| Lands making U | 21 (target 17) | 21 (target 17) |
-| Lands making G | 18 (target 17) | 19 (target 17) |
+| Sources of W | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 19 (17 lands, Birds of Paradise, Bloom Tender, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) |
+| Sources of U | 23 (21 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 23 (21 lands, Birds of Paradise, Bloom Tender, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) |
+| Sources of G | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 21 (19 lands, Birds of Paradise, Bloom Tender, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) |
 | Mulligan rate | 19.3% | 19.6% |
 | Land drop on turn 2 | 99.7% | 99.8% |
 | Land drop on turn 3 | 89.9% | 89.8% |
@@ -423,11 +423,11 @@ Checked against the rules of bracket 4:
 #### Creature (26)
 
 - 1 Birds of Paradise {G} _(new)_
-- 1 Bloom Tender {1}{G}
 - 1 Drannith Magistrate {1}{W} _(new)_
+- 1 Bloom Tender {1}{G}
 - 1 Kazandu Tuskcaller {1}{G}
-- 1 Kinnan, Bonder Prodigy {G}{U}
 - 1 Voidmage Prodigy {U}{U}
+- 1 Kinnan, Bonder Prodigy {G}{U}
 - 1 Intrepid Hero {2}{W}
 - 1 Mirror Entity {2}{W}
 - 1 Stonecloaker {2}{W}
@@ -441,8 +441,8 @@ Checked against the rules of bracket 4:
 - 1 Lu Xun, Scholar General {2}{U}{U}
 - 1 Stoic Angel {1}{G}{W}{U}
 - 1 Reveillark {4}{W}
-- 1 Acidic Slime {3}{G}{G}
 - 1 Karmic Guide {3}{W}{W}
+- 1 Acidic Slime {3}{G}{G}
 - 1 Seedborn Muse {3}{G}{G}
 - 1 Murkfiend Liege {2}{G/U}{G/U}{G/U}
 - 1 Roon of the Hidden Realm {2}{G}{W}{U}
@@ -457,9 +457,9 @@ Checked against the rules of bracket 4:
 - 1 Worldly Tutor {G}
 - 1 Arcane Denial {1}{U}
 - 1 Cyclonic Rift {1}{U}
+- 1 Oblation {2}{W}
 - 1 Fierce Guardianship {2}{U}
 - 1 Krosan Grip {2}{G}
-- 1 Oblation {2}{W}
 - 1 Bant Charm {G}{W}{U}
 - 1 Ray of Command {3}{U}
 - 1 Unexpectedly Absent {X}{W}{W}
@@ -489,13 +489,13 @@ Checked against the rules of bracket 4:
 - 1 Darksteel Mutation {1}{W}
 - 1 Sylvan Library {1}{G}
 - 1 Rhystic Study {2}{U}
-- 1 Aura Shards {1}{G}{W}
 - 1 Squirrel Nest {1}{G}{G}
-- 1 Rising Waters {3}{U}
+- 1 Aura Shards {1}{G}{W}
 - 1 Smothering Tithe {3}{W} _(new)_
-- 1 Glare of Subdual {2}{G}{W}
+- 1 Rising Waters {3}{U}
 - 1 Land Equilibrium {2}{U}{U}
 - 1 Opposition {2}{U}{U}
+- 1 Glare of Subdual {2}{G}{W}
 
 #### Land (37)
 

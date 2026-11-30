@@ -37,16 +37,17 @@ const swap = (out: string, add: string, extra: Partial<Swap> = {}): Swap => ({
   ...extra,
 });
 
-function report(overrides: Partial<Report> = {}): Report {
+function report({ after, ...overrides }: Partial<Report> = {}): Report {
   return {
     decklist: current,
     original: { decklist: submitted, combosPresent: [], combosOneAway: [] },
     swaps: [swap("Fog Bank", "Fevered Visions")],
-    after: { totalCards: 6 },
+    before: { mana: { colors: [] } },
+    after: { totalCards: 6, mana: { colors: [] }, ...after },
     combosPresent: [],
     combosOneAway: [],
     ...overrides,
-  } as Report;
+  } as unknown as Report;
 }
 
 const optimized = {
@@ -242,6 +243,22 @@ describe("checkReport", () => {
   test("new and change marks must follow the submitted deck", () => {
     const wrong = current.map((c) => (c.name === "Fevered Visions" ? { ...c, isNew: false } : c));
     assert.match(checkReport(report({ decklist: wrong }))[0], /Fevered Visions is marked not new/);
+  });
+
+  test("mana sources must be cards in the deck they're counted for", () => {
+    const counting = (name: string) =>
+      ({
+        totalCards: 6,
+        mana: { colors: [{ color: "U", rampSources: [{ name, share: 0.75 }] }] },
+      }) as unknown as Report["after"];
+    assert.deepEqual(checkReport(report({ after: counting("Helm of the Ghastlord") })), []);
+    assert.deepEqual(checkReport(report({ after: counting("Fog Bank") })), [
+      "Mana: counts Fog Bank as a U source, but it isn't in the deck.",
+    ]);
+    assert.deepEqual(
+      checkReport(report({ before: counting("Fevered Visions") } as Partial<Report>)),
+      ["Mana as submitted: counts Fevered Visions as a U source, but it isn't in the deck."],
+    );
   });
 
   test("singleton and totals", () => {

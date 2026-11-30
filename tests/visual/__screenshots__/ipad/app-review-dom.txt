@@ -493,38 +493,6 @@
                 <li class="card-row  ">
                   <div class="thumb">
                     <span class="card-name ">
-                      <a href="https://scryfall.com/card/khc/81/abomination-of-llanowar?utm_source=api" rel="noreferrer" target="_blank">
-                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/4/b/4b68bc46-5591-44dd-becc-eca154066925.jpg?1783928307">
-                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
-                  <div class="card-row-main">
-                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="Abomination of Llanowar">
-                    <div class="card-row-sub small">
-                      <span class="muted">
-                        <span class="card-row-cost-inline">
-                          <span aria-label="{1}{B}{G}" class="mana-cost">
-                            <span class="mana-face">
-                              <img alt="{1}" height="13" src="/symbols/1.svg" width="13">
-                              <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
-                              <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
-                        "Legendary Creature — Elf Horror"
-                  <span class="card-row-cost">
-                    <span aria-label="{1}{B}{G}" class="mana-cost">
-                      <span class="mana-face">
-                        <img alt="{1}" height="15" src="/symbols/1.svg" width="15">
-                        <img alt="{B}" height="15" src="/symbols/B.svg" width="15">
-                        <img alt="{G}" height="15" src="/symbols/G.svg" width="15">
-                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
-                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
-                    <span class="lock-label">
-                      "Keep"
-                  <button aria-label="Remove Abomination of Llanowar" class="icon">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
-                <li class="card-row  ">
-                  <div class="thumb">
-                    <span class="card-name ">
                       <a href="https://scryfall.com/card/hoc/204/elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
                         <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg?1785497593">
                   <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
@@ -621,6 +589,38 @@
                 <li class="card-row  ">
                   <div class="thumb">
                     <span class="card-name ">
+                      <a href="https://scryfall.com/card/khc/81/abomination-of-llanowar?utm_source=api" rel="noreferrer" target="_blank">
+                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/4/b/4b68bc46-5591-44dd-becc-eca154066925.jpg?1783928307">
+                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
+                  <div class="card-row-main">
+                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="Abomination of Llanowar">
+                    <div class="card-row-sub small">
+                      <span class="muted">
+                        <span class="card-row-cost-inline">
+                          <span aria-label="{1}{B}{G}" class="mana-cost">
+                            <span class="mana-face">
+                              <img alt="{1}" height="13" src="/symbols/1.svg" width="13">
+                              <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
+                              <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
+                        "Legendary Creature — Elf Horror"
+                  <span class="card-row-cost">
+                    <span aria-label="{1}{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{1}" height="15" src="/symbols/1.svg" width="15">
+                        <img alt="{B}" height="15" src="/symbols/B.svg" width="15">
+                        <img alt="{G}" height="15" src="/symbols/G.svg" width="15">
+                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
+                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
+                    <span class="lock-label">
+                      "Keep"
+                  <button aria-label="Remove Abomination of Llanowar" class="icon">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
+                <li class="card-row  ">
+                  <div class="thumb">
+                    <span class="card-name ">
                       <a href="https://scryfall.com/card/ecl/236/morcants-loyalist?utm_source=api" rel="noreferrer" target="_blank">
                         <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/1/7/175c6b1c-8790-41a2-ae15-5031206c410f.jpg?1783904405">
                   <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
@@ -712,6 +712,36 @@
                     <span class="lock-label">
                       "Keep"
                   <button aria-label="Remove Circle of Dreams Druid" class="icon">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
+                <li class="card-row  ">
+                  <div class="thumb">
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/j25/489/skemfar-shadowsage?utm_source=api" rel="noreferrer" target="_blank">
+                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/3/0/306e67b5-7d00-412a-894d-c9412cb9e4f2.jpg?1783908711">
+                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
+                  <div class="card-row-main">
+                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="Skemfar Shadowsage">
+                    <div class="card-row-sub small">
+                      <span class="muted">
+                        <span class="card-row-cost-inline">
+                          <span aria-label="{3}{B}" class="mana-cost">
+                            <span class="mana-face">
+                              <img alt="{3}" height="13" src="/symbols/3.svg" width="13">
+                              <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
+                        "Creature — Elf Cleric"
+                  <span class="card-row-cost">
+                    <span aria-label="{3}{B}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{3}" height="15" src="/symbols/3.svg" width="15">
+                        <img alt="{B}" height="15" src="/symbols/B.svg" width="15">
+                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
+                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
+                    <span class="lock-label">
+                      "Keep"
+                  <button aria-label="Remove Skemfar Shadowsage" class="icon">
                     <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
                       <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
                 <li class="card-row  ">
@@ -837,36 +867,6 @@
                 <li class="card-row  ">
                   <div class="thumb">
                     <span class="card-name ">
-                      <a href="https://scryfall.com/card/j25/489/skemfar-shadowsage?utm_source=api" rel="noreferrer" target="_blank">
-                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/3/0/306e67b5-7d00-412a-894d-c9412cb9e4f2.jpg?1783908711">
-                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
-                  <div class="card-row-main">
-                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="Skemfar Shadowsage">
-                    <div class="card-row-sub small">
-                      <span class="muted">
-                        <span class="card-row-cost-inline">
-                          <span aria-label="{3}{B}" class="mana-cost">
-                            <span class="mana-face">
-                              <img alt="{3}" height="13" src="/symbols/3.svg" width="13">
-                              <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
-                        "Creature — Elf Cleric"
-                  <span class="card-row-cost">
-                    <span aria-label="{3}{B}" class="mana-cost">
-                      <span class="mana-face">
-                        <img alt="{3}" height="15" src="/symbols/3.svg" width="15">
-                        <img alt="{B}" height="15" src="/symbols/B.svg" width="15">
-                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
-                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
-                    <span class="lock-label">
-                      "Keep"
-                  <button aria-label="Remove Skemfar Shadowsage" class="icon">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
-                <li class="card-row  ">
-                  <div class="thumb">
-                    <span class="card-name ">
                       <a href="https://scryfall.com/card/khc/79/wirewood-channeler?utm_source=api" rel="noreferrer" target="_blank">
                         <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/5/6/5670ae47-befb-4aaf-a77a-d7dbd4d8dc08.jpg?1783928307">
                   <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
@@ -961,38 +961,6 @@
                 <li class="card-row  ">
                   <div class="thumb">
                     <span class="card-name ">
-                      <a href="https://scryfall.com/card/ecl/229/high-perfect-morcant?utm_source=api" rel="noreferrer" target="_blank">
-                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/d/f/dfe7b8bf-c150-4be0-aef4-e8bb6f09787a.jpg?1783904407">
-                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
-                  <div class="card-row-main">
-                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="High Perfect Morcant">
-                    <div class="card-row-sub small">
-                      <span class="muted">
-                        <span class="card-row-cost-inline">
-                          <span aria-label="{2}{B}{G}" class="mana-cost">
-                            <span class="mana-face">
-                              <img alt="{2}" height="13" src="/symbols/2.svg" width="13">
-                              <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
-                              <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
-                        "Legendary Creature — Elf Noble"
-                  <span class="card-row-cost">
-                    <span aria-label="{2}{B}{G}" class="mana-cost">
-                      <span class="mana-face">
-                        <img alt="{2}" height="15" src="/symbols/2.svg" width="15">
-                        <img alt="{B}" height="15" src="/symbols/B.svg" width="15">
-                        <img alt="{G}" height="15" src="/symbols/G.svg" width="15">
-                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
-                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
-                    <span class="lock-label">
-                      "Keep"
-                  <button aria-label="Remove High Perfect Morcant" class="icon">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
-                <li class="card-row  ">
-                  <div class="thumb">
-                    <span class="card-name ">
                       <a href="https://scryfall.com/card/khc/67/lys-alana-huntmaster?utm_source=api" rel="noreferrer" target="_blank">
                         <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/0/8/0849f67b-da5d-49f7-840f-f87f48518156.jpg?1783928313">
                   <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
@@ -1020,6 +988,38 @@
                     <span class="lock-label">
                       "Keep"
                   <button aria-label="Remove Lys Alana Huntmaster" class="icon">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
+                <li class="card-row  ">
+                  <div class="thumb">
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/ecl/229/high-perfect-morcant?utm_source=api" rel="noreferrer" target="_blank">
+                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/d/f/dfe7b8bf-c150-4be0-aef4-e8bb6f09787a.jpg?1783904407">
+                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
+                  <div class="card-row-main">
+                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="High Perfect Morcant">
+                    <div class="card-row-sub small">
+                      <span class="muted">
+                        <span class="card-row-cost-inline">
+                          <span aria-label="{2}{B}{G}" class="mana-cost">
+                            <span class="mana-face">
+                              <img alt="{2}" height="13" src="/symbols/2.svg" width="13">
+                              <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
+                              <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
+                        "Legendary Creature — Elf Noble"
+                  <span class="card-row-cost">
+                    <span aria-label="{2}{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{2}" height="15" src="/symbols/2.svg" width="15">
+                        <img alt="{B}" height="15" src="/symbols/B.svg" width="15">
+                        <img alt="{G}" height="15" src="/symbols/G.svg" width="15">
+                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
+                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
+                    <span class="lock-label">
+                      "Keep"
+                  <button aria-label="Remove High Perfect Morcant" class="icon">
                     <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
                       <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
                 <li class="card-row  ">
@@ -1552,6 +1552,31 @@
                   <button aria-label="Remove Demonic Tutor" class="icon">
                     <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
                       <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
+                <li class="card-row warn ">
+                  <div class="thumb">
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/m19/51/divination?utm_source=api" rel="noreferrer" target="_blank">
+                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/c/b/cb3b35b8-f321-46d8-a441-6b9a6efa9021.jpg?1783934590">
+                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
+                  <div class="card-row-main">
+                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="Divination">
+                    <div class="card-row-sub small">
+                      <span class="warn">
+                        "Outside the commander’s colors, will be cut."
+                  <span class="card-row-cost">
+                    <span aria-label="{2}{U}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{2}" height="15" src="/symbols/2.svg" width="15">
+                        <img alt="{U}" height="15" src="/symbols/U.svg" width="15">
+                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
+                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
+                    <span class="lock-label">
+                      "Keep"
+                  <button aria-label="Remove Divination" class="icon">
+                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
                 <li class="card-row  ">
                   <div class="thumb">
                     <span class="card-name ">
@@ -1580,31 +1605,6 @@
                     <span class="lock-label">
                       "Keep"
                   <button aria-label="Remove Cultivate" class="icon">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
-                <li class="card-row warn ">
-                  <div class="thumb">
-                    <span class="card-name ">
-                      <a href="https://scryfall.com/card/m19/51/divination?utm_source=api" rel="noreferrer" target="_blank">
-                        <img alt="" loading="eager" src="https://cards.scryfall.io/art_crop/front/c/b/cb3b35b8-f321-46d8-a441-6b9a6efa9021.jpg?1783934590">
-                  <input aria-label="Quantity" class="qty" inputmode="numeric" min="1" type="number" .value="1">
-                  <div class="card-row-main">
-                    <input aria-label="Card name" class="name" list="name-ac" placeholder="Card name" .value="Divination">
-                    <div class="card-row-sub small">
-                      <span class="warn">
-                        "Outside the commander’s colors, will be cut."
-                  <span class="card-row-cost">
-                    <span aria-label="{2}{U}" class="mana-cost">
-                      <span class="mana-face">
-                        <img alt="{2}" height="15" src="/symbols/2.svg" width="15">
-                        <img alt="{U}" height="15" src="/symbols/U.svg" width="15">
-                  <button aria-pressed="false" class="lock " title="Keep this card (never cut)">
-                    <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
-                      <rect fill="none" height="10" rx="2" width="16" x="4" y="11">
-                      <path d="M8 11V7a4 4 0 0 1 7.5-1.9">
-                    <span class="lock-label">
-                      "Keep"
-                  <button aria-label="Remove Divination" class="icon">
                     <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
                       <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3">
                 <li class="card-row  ">

@@ -21,19 +21,19 @@
 
 - 1 Baleful Strix {U}{B}
 - 1 Burnished Hart {3}
-- 1 Shadowmage Infiltrator {1}{U}{B}
-- 1 Thada Adel, Acquisitor {1}{U}{U}
 - 1 Trinket Mage {2}{U}
+- 1 Thada Adel, Acquisitor {1}{U}{U}
+- 1 Shadowmage Infiltrator {1}{U}{B}
 - 1 Clone {3}{U}
-- 1 Dreamborn Muse {2}{U}{U}
 - 1 Phyrexian Metamorph {3}{U/P}
+- 1 Dreamborn Muse {2}{U}{U}
 - 1 Sakashima the Impostor {2}{U}{U}
 - 1 Body Double {4}{U}
 - 1 Ixidron {3}{U}{U}
 - 1 Quicksilver Elemental {3}{U}{U}
-- 1 Consecrated Sphinx {4}{U}{U}
 - 1 Duplicant {6}
 - 1 Steel Hellkite {6}
+- 1 Consecrated Sphinx {4}{U}{U}
 - 1 Stormtide Leviathan {5}{U}{U}{U}
 - 1 Jin-Gitaxias, Core Augur {8}{U}{U}
 
@@ -45,9 +45,8 @@
 
 - 1 Mystical Tutor {U}
 - 1 Vampiric Tutor {B}
-- 1 Counterspell {U}{U}
 - 1 Cyclonic Rift {1}{U}
-- 1 Blue Sun's Zenith {X}{U}{U}{U}
+- 1 Counterspell {U}{U}
 - 1 Capsize {1}{U}{U}
 - 1 Hinder {1}{U}{U}
 - 1 Spell Crumple {1}{U}{U}
@@ -55,22 +54,23 @@
 - 1 Snuff Out {3}{B}
 - 1 Submerge {4}{U}
 - 1 Spinal Embrace {3}{U}{U}{B}
+- 1 Blue Sun's Zenith {X}{U}{U}{U}
 
 #### Sorcery (13)
 
 - 1 Ponder {U}
-- 1 Black Sun's Zenith {X}{B}{B}
-- 1 Curse of the Swine {X}{U}{U}
 - 1 Demonic Tutor {1}{B}
-- 1 Exsanguinate {X}{B}{B}
-- 1 Praetor's Grasp {1}{B}{B}
 - 1 Toxic Deluge {2}{B}
-- 1 Damnation {2}{B}{B}
-- 1 Rite of Replication {2}{U}{U}
+- 1 Praetor's Grasp {1}{B}{B}
 - 1 Wash Out {3}{U}
-- 1 Beacon of Unrest {3}{B}{B}
+- 1 Rite of Replication {2}{U}{U}
+- 1 Damnation {2}{B}{B}
 - 1 Bribery {3}{U}{U}
+- 1 Beacon of Unrest {3}{B}{B}
 - 1 Blatant Thievery {4}{U}{U}{U}
+- 1 Curse of the Swine {X}{U}{U}
+- 1 Black Sun's Zenith {X}{B}{B}
+- 1 Exsanguinate {X}{B}{B}
 
 #### Artifact (16)
 
@@ -94,8 +94,8 @@
 #### Enchantment (3)
 
 - 1 Animate Dead {1}{B}
-- 1 Necropotence {B}{B}{B}
 - 1 Rhystic Study {2}{U}
+- 1 Necropotence {B}{B}{B}
 
 #### Land (37)
 
@@ -107,19 +107,19 @@
 - 1 Dimir Aqueduct
 - 1 Dimir Guildgate
 - 1 Dreadship Reef
-- 11 Island
 - 1 Lonely Sandbar
 - 1 Miren, the Moaning Well
 - 1 Reliquary Tower
 - 1 Salt Marsh
 - 1 Strip Mine
-- 7 Swamp
 - 1 Terramorphic Expanse
 - 1 Thespian's Stage
 - 1 Tolaria West
 - 1 Urborg, Tomb of Yawgmoth
 - 1 Urza's Factory
 - 1 Watery Grave
+- 11 Island
+- 7 Swamp
 
 ### How to play
 
@@ -175,8 +175,8 @@ Get Wrexial, the Risen Deep through unblocked and cast the best spells from oppo
 | Average mana value of spells | 3.34 |
 | Ramp pieces | 9 |
 | Lands that enter tapped | 7 |
-| Lands making U | 21 (target 25) |
-| Lands making B | 18 (target 21) |
+| Sources of U | 23 (21 lands, Burnished Hart, Dimir Signet, Fellwar Stone; target 25) |
+| Sources of B | 20 (18 lands, Burnished Hart, Dimir Signet, Fellwar Stone; target 21) |
 | Mulligan rate | 19.4% |
 | Land drop on turn 2 | 99.8% |
 | Land drop on turn 3 | 90.2% |
@@ -199,8 +199,7 @@ Get Wrexial, the Risen Deep through unblocked and cast the best spells from oppo
 | Role: wincon | 0 |
 | Role: other | 29 |
 
-- ⚠️ Blue: 21 lands make it, about 25 wanted.
-- ⚠️ Black: 18 lands make it, about 21 wanted.
+- ⚠️ Blue: 23 sources make it (21 lands, the rest ramp), about 25 wanted.
 - ⚠️ 7 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ 6 colorless-only lands strain a 2-color mana base.
 
@@ -343,8 +342,8 @@ Other cards that could take the same slot:
 | Average mana value of spells | 3.34 | 2.81 |
 | Ramp pieces | 9 | 9 |
 | Lands that enter tapped | 7 | 5 |
-| Lands making U | 21 (target 25) | 22 (target 22) |
-| Lands making B | 18 (target 21) | 19 (target 21) |
+| Sources of U | 23 (21 lands, Burnished Hart, Dimir Signet, Fellwar Stone; target 25) | 24 (22 lands, Burnished Hart, Dimir Signet, Fellwar Stone; target 22) |
+| Sources of B | 20 (18 lands, Burnished Hart, Dimir Signet, Fellwar Stone; target 21) | 21 (19 lands, Burnished Hart, Dimir Signet, Fellwar Stone; target 21) |
 | Mulligan rate | 19.4% | 19.9% |
 | Land drop on turn 2 | 99.8% | 99.7% |
 | Land drop on turn 3 | 90.2% | 90.4% |
@@ -367,7 +366,6 @@ Other cards that could take the same slot:
 | Role: wincon | 0 | 1 |
 | Role: other | 29 | 21 |
 
-- ⚠️ After the swaps: Black: 19 lands make it, about 21 wanted.
 - ⚠️ After the swaps: 5 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ After the swaps: 6 colorless-only lands strain a 2-color mana base.
 
@@ -422,14 +420,14 @@ Checked against the rules of bracket 4:
 - 1 Baleful Strix {U}{B}
 - 1 Duskmantle Guildmage {U}{B} _(new)_
 - 1 Burnished Hart {3}
-- 1 Opposition Agent {2}{B} _(new)_
-- 1 Shadowmage Infiltrator {1}{U}{B}
-- 1 Thada Adel, Acquisitor {1}{U}{U}
 - 1 Trinket Mage {2}{U}
-- 1 Dreamborn Muse {2}{U}{U}
-- 1 Notion Thief {2}{U}{B} _(new)_
+- 1 Opposition Agent {2}{B} _(new)_
+- 1 Thada Adel, Acquisitor {1}{U}{U}
+- 1 Shadowmage Infiltrator {1}{U}{B}
 - 1 Phyrexian Metamorph {3}{U/P}
+- 1 Dreamborn Muse {2}{U}{U}
 - 1 Sakashima the Impostor {2}{U}{U}
+- 1 Notion Thief {2}{U}{B} _(new)_
 - 1 Consecrated Sphinx {4}{U}{U}
 - 1 Hullbreaker Horror {5}{U}{U} _(new)_
 
@@ -442,35 +440,35 @@ Checked against the rules of bracket 4:
 
 - 1 Mystical Tutor {U}
 - 1 Vampiric Tutor {B}
-- 1 Counterspell {U}{U}
 - 1 Cyclonic Rift {1}{U}
-- 1 Drown in the Loch {U}{B} _(new)_
+- 1 Counterspell {U}{U}
 - 1 Mana Drain {U}{U} _(new)_
-- 1 Blue Sun's Zenith {X}{U}{U}{U}
-- 1 Capsize {1}{U}{U}
+- 1 Drown in the Loch {U}{B} _(new)_
 - 1 Fierce Guardianship {2}{U} _(new)_
-- 1 Perplex {1}{U}{B} _(new)_
+- 1 Capsize {1}{U}{U}
 - 1 Sudden Death {1}{B}{B}
+- 1 Perplex {1}{U}{B} _(new)_
 - 1 Snuff Out {3}{B}
-- 1 Force of Will {3}{U}{U} _(new)_
 - 1 Submerge {4}{U}
+- 1 Force of Will {3}{U}{U} _(new)_
+- 1 Blue Sun's Zenith {X}{U}{U}{U}
 
 #### Sorcery (14)
 
+- 1 Ponder {U}
 - 1 Imperial Seal {B} _(new)_
 - 1 Insatiable Avarice {B} _(new)_
-- 1 Ponder {U}
-- 1 Black Sun's Zenith {X}{B}{B}
-- 1 Curse of the Swine {X}{U}{U}
 - 1 Demonic Tutor {1}{B}
-- 1 Exsanguinate {X}{B}{B}
-- 1 Praetor's Grasp {1}{B}{B}
-- 1 Toxic Deluge {2}{B}
 - 1 Windfall {2}{U} _(new)_
-- 1 Damnation {2}{B}{B}
-- 1 Rite of Replication {2}{U}{U}
+- 1 Toxic Deluge {2}{B}
+- 1 Praetor's Grasp {1}{B}{B}
 - 1 Wash Out {3}{U}
+- 1 Rite of Replication {2}{U}{U}
+- 1 Damnation {2}{B}{B}
 - 1 Beacon of Unrest {3}{B}{B}
+- 1 Curse of the Swine {X}{U}{U}
+- 1 Black Sun's Zenith {X}{B}{B}
+- 1 Exsanguinate {X}{B}{B}
 
 #### Artifact (15)
 
@@ -494,8 +492,8 @@ Checked against the rules of bracket 4:
 
 - 1 Bloodchief Ascension {B} _(new)_
 - 1 Animate Dead {1}{B}
-- 1 Necropotence {B}{B}{B}
 - 1 Rhystic Study {2}{U}
+- 1 Necropotence {B}{B}{B}
 
 #### Land (37)
 
@@ -507,19 +505,19 @@ Checked against the rules of bracket 4:
 - 1 Dimir Guildgate
 - 1 Dreadship Reef
 - 1 Exotic Orchard _(new)_
-- 11 Island
 - 1 Miren, the Moaning Well
 - 1 Reliquary Tower
 - 1 Salt Marsh
 - 1 Strip Mine
 - 1 Sunken Hollow _(new)_
-- 7 Swamp
 - 1 Terramorphic Expanse
 - 1 Thespian's Stage
 - 1 Tolaria West
 - 1 Urborg, Tomb of Yawgmoth
 - 1 Urza's Factory
 - 1 Watery Grave
+- 11 Island
+- 7 Swamp
 
 Cards marked _(new)_ are the ones the swaps add.
 

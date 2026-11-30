@@ -94,4 +94,4 @@ Deck
                   "Bracket 2 · 34 lands · $382"
                 <span class="deck-suggest">
                   <img alt="" height="18" src="./icon-64.png" width="18">
-                  "10 suggested swaps for bracket 2"
+                  "9 suggested swaps for bracket 2"

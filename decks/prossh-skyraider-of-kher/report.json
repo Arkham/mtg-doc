@@ -1483,7 +1483,25 @@
           "pips": 31,
           "pipShare": 0.29,
           "landSources": 18,
-          "rampSources": 0,
+          "rampSources": [
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Viridian Emissary",
+              "share": 0.75
+            }
+          ],
+          "sources": 20,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1496,7 +1514,25 @@
           "pips": 33,
           "pipShare": 0.308,
           "landSources": 18,
-          "rampSources": 1,
+          "rampSources": [
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Viridian Emissary",
+              "share": 0.75
+            }
+          ],
+          "sources": 20,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1509,7 +1545,25 @@
           "pips": 43,
           "pipShare": 0.402,
           "landSources": 18,
-          "rampSources": 2,
+          "rampSources": [
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Viridian Emissary",
+              "share": 0.75
+            }
+          ],
+          "sources": 20,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1541,9 +1595,6 @@
       "rampCount": 10,
       "issues": [
         "Only 37 lands; about 39 recommended for an average mana value of 3.66.",
-        "Black: 18 lands make it, about 21 wanted.",
-        "Red: 18 lands make it, about 21 wanted.",
-        "Green: 18 lands make it, about 21 wanted.",
         "7 lands enter tapped unconditionally; aim for 4 or fewer.",
         "4 colorless-only lands strain a 3-color mana base."
       ]
@@ -1659,7 +1710,33 @@
           "pips": 27,
           "pipShare": 0.303,
           "landSources": 20,
-          "rampSources": 4,
+          "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Ignoble Hierarch",
+              "share": 0.5
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Viridian Emissary",
+              "share": 0.75
+            }
+          ],
+          "sources": 23,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1672,7 +1749,33 @@
           "pips": 21,
           "pipShare": 0.236,
           "landSources": 17,
-          "rampSources": 5,
+          "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Ignoble Hierarch",
+              "share": 0.5
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Viridian Emissary",
+              "share": 0.75
+            }
+          ],
+          "sources": 20,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1685,7 +1788,33 @@
           "pips": 41,
           "pipShare": 0.461,
           "landSources": 21,
-          "rampSources": 5,
+          "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Ignoble Hierarch",
+              "share": 0.5
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            },
+            {
+              "name": "Sakura-Tribe Elder",
+              "share": 0.75
+            },
+            {
+              "name": "Viridian Emissary",
+              "share": 0.75
+            }
+          ],
+          "sources": 24,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {

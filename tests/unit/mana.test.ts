@@ -4,8 +4,10 @@ import {
   analyzeMana,
   landColors,
   pipsOf,
+  rampSource,
   recommendedLandCount,
 } from "../../src/server/analysis/mana.ts";
+import type { Card } from "../../src/shared/types.ts";
 import { card, commander, forest, spell, swamp, testDeck } from "../support/cards.ts";
 
 describe("pipsOf", () => {
@@ -108,5 +110,112 @@ describe("analyzeMana", () => {
       null,
     );
     assert.equal(mana.mdfcLands, 1);
+  });
+});
+
+const rock = (name: string, extra: Partial<Card> & { oracleText: string }) =>
+  card({ name, typeLine: "Artifact", cmc: 2, ...extra });
+
+const signet = rock("Golgari Signet", {
+  oracleText: "{1}, {T}: Add {B}{G}.",
+  producedMana: ["B", "G"],
+});
+const birds = card({
+  name: "Birds of Paradise",
+  typeLine: "Creature — Bird",
+  cmc: 1,
+  oracleText: "Flying\n{T}: Add one mana of any color.",
+  producedMana: ["W", "U", "B", "R", "G"],
+});
+const ingot = rock("Darksteel Ingot", {
+  cmc: 3,
+  oracleText: "Indestructible\n{T}: Add one mana of any color.",
+  producedMana: ["W", "U", "B", "R", "G"],
+});
+const farseek = card({
+  name: "Nature's Lore",
+  typeLine: "Sorcery",
+  cmc: 2,
+  oracleText:
+    "Search your library for a Forest card, put that card onto the battlefield, then shuffle.",
+});
+
+describe("rampSource", () => {
+  test("counts cheap rocks and land ramp as three-fourths of a land, dorks as half", () => {
+    assert.deepEqual(rampSource(signet, ["B", "G"]), { colors: ["B", "G"], share: 0.75 });
+    assert.deepEqual(rampSource(birds, ["B", "G"]), { colors: ["B", "G"], share: 0.5 });
+    assert.deepEqual(rampSource(farseek, ["B", "G"]), { colors: ["G"], share: 0.75 });
+    assert.deepEqual(rampSource(ingot, ["B", "G"]), { colors: ["B", "G"], share: 0.375 });
+  });
+
+  test("ignores pricey ramp, one-shot mana and cost reducers", () => {
+    const thran = rock("Gilded Lotus", {
+      cmc: 5,
+      oracleText: "{T}: Add three mana of any one color.",
+      producedMana: ["W", "U", "B", "R", "G"],
+    });
+    const petal = rock("Lotus Petal", {
+      cmc: 0,
+      oracleText: "{T}, Sacrifice Lotus Petal: Add one mana of any color.",
+      producedMana: ["W", "U", "B", "R", "G"],
+    });
+    const tithe = card({
+      name: "Smothering Tithe",
+      typeLine: "Enchantment",
+      cmc: 4,
+      oracleText:
+        "Whenever an opponent draws a card, that player may pay {2}. If they don't, you create a Treasure token.",
+      producedMana: ["W", "U", "B", "R", "G"],
+    });
+    const altar = rock("Phyrexian Altar", {
+      cmc: 3,
+      oracleText: "Sacrifice a creature: Add one mana of any color.",
+      producedMana: ["W", "U", "B", "R", "G"],
+      roles: ["ramp"],
+    });
+    for (const c of [thran, petal, tithe, altar])
+      assert.equal(rampSource(c, ["B", "G"]).share, 0, c.name);
+  });
+});
+
+describe("analyzeMana counts ramp toward color sources", () => {
+  const blackHeavy = Array.from({ length: 20 }, (_, i) =>
+    spell(`Black ${i}`, { manaCost: "{1}{B}{B}", cmc: 3, colorIdentity: ["B"] }),
+  );
+  const ramp = [signet, birds, farseek, ingot];
+  const deckWith = (extra: Card[]) => ({
+    commanders: [commander],
+    slots: [
+      { card: forest, qty: 24 },
+      { card: swamp, qty: 12 },
+      ...[...blackHeavy, ...extra].map((card) => ({ card, qty: 1 })),
+      ...Array.from({ length: 43 - extra.length }, (_, i) => ({
+        card: spell(`Filler ${i}`),
+        qty: 1,
+      })),
+    ],
+  });
+
+  test("rocks and dorks add their shares to the color's sources", () => {
+    const b = analyzeMana(deckWith(ramp), null).colors.find((c) => c.color === "B")!;
+    assert.equal(b.landSources, 12);
+    assert.deepEqual(b.rampSources, [
+      { name: "Golgari Signet", share: 0.75 },
+      { name: "Birds of Paradise", share: 0.5 },
+      { name: "Darksteel Ingot", share: 0.375 },
+    ]);
+    assert.equal(b.sources, Math.round(12 + 0.75 + 0.5 + 0.375));
+    const g = analyzeMana(deckWith(ramp), null).colors.find((c) => c.color === "G")!;
+    assert.equal(g.sources, Math.round(24 + 0.75 + 0.5 + 0.75 + 0.375));
+  });
+
+  test("a color short on lands is less short once rocks make it", () => {
+    const plain = analyzeMana(deckWith([]), null).colors.find((c) => c.color === "B")!;
+    const rocks = Array.from({ length: 4 }, (_, i) =>
+      rock(`Black Rock ${i}`, { oracleText: "{T}: Add {B}.", producedMana: ["B"] }),
+    );
+    const helped = analyzeMana(deckWith(rocks), null).colors.find((c) => c.color === "B")!;
+    assert.equal(helped.sources, plain.sources + 3);
+    assert.equal(helped.targetSources, plain.targetSources);
   });
 });

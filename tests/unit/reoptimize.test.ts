@@ -15,7 +15,7 @@ function report(over: {
       mana: {
         landCount: over.lands ?? 36,
         recommendedLands: 36,
-        colors: [{ color: "U", landSources: over.blue ?? 15, targetSources: 15 }],
+        colors: [{ color: "U", sources: over.blue ?? 15, targetSources: 15 }],
       },
       roles: [
         { role: "land", count: over.lands ?? 36, target: 36 },

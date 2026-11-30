@@ -20,22 +20,22 @@
 #### Creature (19)
 
 - 1 Kederekt Parasite {B}
+- 1 Nightscape Familiar {1}{B}
 - 1 Harmonic Prodigy {1}{R}
 - 1 Kami of the Crescent Moon {U}{U}
-- 1 Nightscape Familiar {1}{B}
-- 1 Nivix Guildmage {U}{R}
 - 1 Razorkin Needlehead {R}{R}
+- 1 Nivix Guildmage {U}{R}
 - 1 Burnished Hart {3}
-- 1 Jace's Archivist {1}{U}{U}
-- 1 Magus of the Wheel {2}{R}
 - 1 Scrawling Crawler {3}
+- 1 Magus of the Wheel {2}{R}
+- 1 Jace's Archivist {1}{U}{U}
 - 1 Vampire Nighthawk {1}{B}{B}
+- 1 Solemn Simulacrum {4}
 - 1 Fate Unraveler {3}{B}
 - 1 Ob Nixilis, Captive Kingpin {2}{B}{R}
-- 1 Solemn Simulacrum {4}
 - 1 Torbran, Thane of Red Fell {1}{R}{R}{R}
-- 1 Mnemonic Wall {4}{U}
 - 1 Psychosis Crawler {5}
+- 1 Mnemonic Wall {4}{U}
 - 1 Seizan, Perverter of Truth {3}{B}{B}
 - 1 Niv-Mizzet, the Firemind {2}{U}{U}{R}{R}
 
@@ -46,29 +46,29 @@
 #### Instant (9)
 
 - 1 Arcane Denial {1}{U}
-- 1 Starstorm {X}{R}{R}
 - 1 Terminate {B}{R}
-- 1 Blue Sun's Zenith {X}{U}{U}{U}
-- 1 Crosis's Charm {U}{B}{R}
 - 1 Mana Sculpt {1}{U}{U}
 - 1 Sudden Spoiling {1}{B}{B}
+- 1 Crosis's Charm {U}{B}{R}
 - 1 Baleful Mastery {3}{B}
 - 1 Wild Ricochet {2}{R}{R}
+- 1 Starstorm {X}{R}{R}
+- 1 Blue Sun's Zenith {X}{U}{U}{U}
 
 #### Sorcery (12)
 
 - 1 Wheel of Fate
 - 1 Minds Aglow {U}
-- 1 Prosperity {X}{U}
 - 1 Winds of Change {R}
-- 1 Molten Disaster {X}{R}{R}
-- 1 Skyscribing {X}{U}{U}
-- 1 Molten Psyche {1}{R}{R}
 - 1 Windfall {2}{U}
+- 1 Molten Psyche {1}{R}{R}
 - 1 Whispering Madness {2}{U}{B}
 - 1 Incendiary Command {3}{R}{R}
 - 1 Reforge the Soul {3}{R}{R}
 - 1 Decree of Pain {6}{B}{B}
+- 1 Prosperity {X}{U}
+- 1 Skyscribing {X}{U}{U}
+- 1 Molten Disaster {X}{R}{R}
 
 #### Artifact (12)
 
@@ -93,9 +93,9 @@
 - 1 Underworld Dreams {B}{B}{B}
 - 1 Collective Restraint {3}{U}
 - 1 Frozen Aether {3}{U}
+- 1 Manabarbs {3}{R}
 - 1 Helm of the Ghastlord {3}{U/B}
 - 1 Leyline of Punishment {2}{R}{R}
-- 1 Manabarbs {3}{R}
 - 1 Spiteful Visions {2}{B/R}{B/R}
 
 #### Land (36)
@@ -108,19 +108,19 @@
 - 1 Evolving Wilds
 - 1 Exotic Orchard
 - 1 Grixis Panorama
-- 8 Island
 - 1 Izzet Boilerworks
 - 1 Izzet Guildgate
 - 1 Mikokoro, Center of the Sea
 - 1 Molten Slagheap
-- 4 Mountain
 - 1 Opal Palace
 - 1 Rakdos Carnarium
 - 1 Reliquary Tower
-- 6 Swamp
 - 1 Terramorphic Expanse
 - 1 Vivid Creek
 - 1 Vivid Marsh
+- 8 Island
+- 4 Mountain
+- 6 Swamp
 
 ### How to play
 
@@ -177,9 +177,9 @@ This deck forces everyone to draw extra cards while Nekusar, the Mindrazer and e
 | Average mana value of spells | 3.03 |
 | Ramp pieces | 9 |
 | Lands that enter tapped | 9 |
-| Lands making U | 20 (target 21) |
-| Lands making B | 20 (target 21) |
-| Lands making R | 18 (target 21) |
+| Sources of U | 24 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Wayfarer's Bauble; target 21) |
+| Sources of B | 23 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Wayfarer's Bauble; target 21) |
+| Sources of R | 21 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Wayfarer's Bauble; target 21) |
 | Mulligan rate | 21.4% |
 | Land drop on turn 2 | 99.6% |
 | Land drop on turn 3 | 89.2% |
@@ -202,7 +202,6 @@ This deck forces everyone to draw extra cards while Nekusar, the Mindrazer and e
 | Role: wincon | 1 |
 | Role: other | 16 |
 
-- ⚠️ Red: 18 lands make it, about 21 wanted.
 - ⚠️ 9 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ 2 colorless-only lands strain a 3-color mana base.
 
@@ -354,9 +353,9 @@ Other cards that could take the same slot:
 | Average mana value of spells | 3.03 | 2.9 |
 | Ramp pieces | 9 | 10 |
 | Lands that enter tapped | 9 | 6 |
-| Lands making U | 20 (target 21) | 21 (target 21) |
-| Lands making B | 20 (target 21) | 20 (target 21) |
-| Lands making R | 18 (target 21) | 18 (target 21) |
+| Sources of U | 24 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Wayfarer's Bauble; target 21) | 26 (21 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Talisman of Creativity, Wayfarer's Bauble; target 21) |
+| Sources of B | 23 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Wayfarer's Bauble; target 21) | 23 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Wayfarer's Bauble; target 21) |
+| Sources of R | 21 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Wayfarer's Bauble; target 21) | 22 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Talisman of Creativity, Wayfarer's Bauble; target 21) |
 | Mulligan rate | 21.4% | 20.5% |
 | Land drop on turn 2 | 99.6% | 99.7% |
 | Land drop on turn 3 | 89.2% | 89% |
@@ -379,7 +378,6 @@ Other cards that could take the same slot:
 | Role: wincon | 1 | 1 |
 | Role: other | 16 | 14 |
 
-- ⚠️ After the swaps: Red: 18 lands make it, about 21 wanted.
 - ⚠️ After the swaps: 6 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ After the swaps: 2 colorless-only lands strain a 3-color mana base.
 
@@ -415,21 +413,21 @@ Checked against the rules of bracket 3:
 #### Creature (18)
 
 - 1 Kederekt Parasite {B}
+- 1 Nightscape Familiar {1}{B}
 - 1 Harmonic Prodigy {1}{R}
 - 1 Kami of the Crescent Moon {U}{U}
-- 1 Nightscape Familiar {1}{B}
 - 1 Razorkin Needlehead {R}{R}
 - 1 Burnished Hart {3}
-- 1 Jace's Archivist {1}{U}{U}
-- 1 Magus of the Wheel {2}{R}
 - 1 Scrawling Crawler {3}
+- 1 Magus of the Wheel {2}{R}
+- 1 Jace's Archivist {1}{U}{U}
 - 1 Vampire Nighthawk {1}{B}{B}
+- 1 Solemn Simulacrum {4}
 - 1 Fate Unraveler {3}{B}
 - 1 Ob Nixilis, Captive Kingpin {2}{B}{R}
-- 1 Solemn Simulacrum {4}
 - 1 Torbran, Thane of Red Fell {1}{R}{R}{R}
-- 1 Mnemonic Wall {4}{U}
 - 1 Psychosis Crawler {5}
+- 1 Mnemonic Wall {4}{U}
 - 1 Seizan, Perverter of Truth {3}{B}{B}
 - 1 Niv-Mizzet, the Firemind {2}{U}{U}{R}{R}
 
@@ -441,29 +439,29 @@ Checked against the rules of bracket 3:
 
 - 1 Arcane Denial {1}{U}
 - 1 Cyclonic Rift {1}{U} _(new)_
-- 1 Starstorm {X}{R}{R}
 - 1 Terminate {B}{R}
-- 1 Blue Sun's Zenith {X}{U}{U}{U}
-- 1 Crosis's Charm {U}{B}{R}
 - 1 Mana Sculpt {1}{U}{U}
 - 1 Sudden Spoiling {1}{B}{B}
-- 1 Baleful Mastery {3}{B}
+- 1 Crosis's Charm {U}{B}{R}
 - 1 Wheel and Deal {3}{U} _(new)_
+- 1 Baleful Mastery {3}{B}
 - 1 Wild Ricochet {2}{R}{R}
+- 1 Starstorm {X}{R}{R}
+- 1 Blue Sun's Zenith {X}{U}{U}{U}
 
 #### Sorcery (11)
 
 - 1 Wheel of Fate
 - 1 Minds Aglow {U}
-- 1 Prosperity {X}{U}
 - 1 Winds of Change {R}
-- 1 Molten Disaster {X}{R}{R}
-- 1 Skyscribing {X}{U}{U}
-- 1 Molten Psyche {1}{R}{R}
 - 1 Windfall {2}{U}
+- 1 Molten Psyche {1}{R}{R}
 - 1 Whispering Madness {2}{U}{B}
 - 1 Incendiary Command {3}{R}{R}
 - 1 Reforge the Soul {3}{R}{R}
+- 1 Prosperity {X}{U}
+- 1 Skyscribing {X}{U}{U}
+- 1 Molten Disaster {X}{R}{R}
 
 #### Artifact (13)
 
@@ -489,8 +487,8 @@ Checked against the rules of bracket 3:
 - 1 Rhystic Study {2}{U}
 - 1 Underworld Dreams {B}{B}{B}
 - 1 Collective Restraint {3}{U}
-- 1 Helm of the Ghastlord {3}{U/B}
 - 1 Manabarbs {3}{R}
+- 1 Helm of the Ghastlord {3}{U/B}
 - 1 Spiteful Visions {2}{B/R}{B/R}
 
 #### Land (36)
@@ -501,21 +499,21 @@ Checked against the rules of bracket 3:
 - 1 Evolving Wilds
 - 1 Exotic Orchard
 - 1 Grixis Panorama
-- 8 Island
 - 1 Izzet Guildgate
 - 1 Mikokoro, Center of the Sea
 - 1 Molten Slagheap
-- 4 Mountain
 - 1 Opal Palace
 - 1 Rakdos Carnarium
 - 1 Reflecting Pool _(new)_
 - 1 Reliquary Tower
 - 1 Steam Vents _(new)_
-- 6 Swamp
 - 1 Terramorphic Expanse
 - 1 Vivid Creek
 - 1 Vivid Marsh
 - 1 Watery Grave _(new)_
+- 8 Island
+- 4 Mountain
+- 6 Swamp
 
 Cards marked _(new)_ are the ones the swaps add.
 

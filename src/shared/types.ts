@@ -149,13 +149,22 @@ export interface Swap {
   fromChat?: boolean;
 }
 
+/** A nonland card that makes or fetches a color, counted as part of a land source. */
+export interface RampSource {
+  name: string;
+  /** Of one land, for all its copies (rocks 3/4, dorks 1/2, less for pricier ones). */
+  share: number;
+}
+
 export interface ColorStat {
   color: Color;
   /** Weighted: hybrid symbols count half, the commander's count extra. */
   pips: number;
   pipShare: number;
   landSources: Int;
-  rampSources: Int;
+  rampSources: RampSource[];
+  /** Lands plus ramp's shares, rounded: what the target is measured against. */
+  sources: Int;
   targetSources: Int;
   /** What sets the target: one card's heavy cost in this color, or the color's overall share. */
   targetReason?: "heaviest-card" | "share";

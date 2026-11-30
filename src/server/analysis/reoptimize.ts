@@ -25,12 +25,12 @@ export function optimizationGaps(r: Report): Gap[] {
       text: `${m.landCount} lands, ${m.landCount < m.recommendedLands ? "under" : "over"} the recommended ${m.recommendedLands}`,
     });
   for (const c of m.colors) {
-    const short = c.targetSources - c.landSources;
+    const short = c.targetSources - c.sources;
     if (short > SLACK)
       gaps.push({
         key: `color:${c.color}`,
         size: short,
-        text: `${c.landSources} ${c.color} sources, ${short} under the target ${c.targetSources}`,
+        text: `${c.sources} ${c.color} sources, ${short} under the target ${c.targetSources}`,
       });
   }
   for (const role of r.after.roles) {

@@ -560,7 +560,29 @@
           "pips": 37,
           "pipShare": 0.37,
           "landSources": 18,
-          "rampSources": 4,
+          "rampSources": [
+            {
+              "name": "Bloom Tender",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Faeburrow Elder",
+              "share": 0.25
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            }
+          ],
+          "sources": 20,
           "targetSources": 17,
           "targetReason": "share",
           "heaviestCard": {
@@ -573,7 +595,29 @@
           "pips": 31.5,
           "pipShare": 0.315,
           "landSources": 21,
-          "rampSources": 4,
+          "rampSources": [
+            {
+              "name": "Bloom Tender",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Faeburrow Elder",
+              "share": 0.25
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            }
+          ],
+          "sources": 23,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -586,7 +630,29 @@
           "pips": 31.5,
           "pipShare": 0.315,
           "landSources": 18,
-          "rampSources": 4,
+          "rampSources": [
+            {
+              "name": "Bloom Tender",
+              "share": 0.5
+            },
+            {
+              "name": "Cultivate",
+              "share": 0.375
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Faeburrow Elder",
+              "share": 0.25
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            }
+          ],
+          "sources": 20,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -809,7 +875,29 @@
           "pips": 36,
           "pipShare": 0.371,
           "landSources": 17,
-          "rampSources": 6,
+          "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Bloom Tender",
+              "share": 0.5
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Faeburrow Elder",
+              "share": 0.25
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            }
+          ],
+          "sources": 19,
           "targetSources": 17,
           "targetReason": "share",
           "heaviestCard": {
@@ -822,7 +910,29 @@
           "pips": 29.5,
           "pipShare": 0.304,
           "landSources": 21,
-          "rampSources": 6,
+          "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Bloom Tender",
+              "share": 0.5
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Faeburrow Elder",
+              "share": 0.25
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            }
+          ],
+          "sources": 23,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -835,7 +945,29 @@
           "pips": 31.5,
           "pipShare": 0.325,
           "landSources": 19,
-          "rampSources": 6,
+          "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
+              "name": "Bloom Tender",
+              "share": 0.5
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
+            },
+            {
+              "name": "Faeburrow Elder",
+              "share": 0.25
+            },
+            {
+              "name": "Kodama's Reach",
+              "share": 0.375
+            }
+          ],
+          "sources": 21,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {

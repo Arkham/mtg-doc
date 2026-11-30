@@ -21,22 +21,22 @@
 
 - 1 Viscera Seer {B}
 - 1 Reassembling Skeleton {1}{B}
-- 1 Sakura-Tribe Elder {1}{G}
 - 1 Skirsdag High Priest {1}{B}
+- 1 Sakura-Tribe Elder {1}{G}
 - 1 Viridian Emissary {1}{G}
-- 1 Eternal Witness {1}{G}{G}
-- 1 Goblin Sharpshooter {2}{R}
 - 1 Ophiomancer {2}{B}
+- 1 Goblin Sharpshooter {2}{R}
 - 1 Stronghold Assassin {1}{B}{B}
+- 1 Eternal Witness {1}{G}{G}
+- 1 Purphoros, God of the Forge {3}{R}
 - 1 Citanul Hierophants {3}{G}
 - 1 Ogre Battledriver {2}{R}{R}
-- 1 Purphoros, God of the Forge {3}{R}
 - 1 Acidic Slime {3}{G}{G}
 - 1 Xenagos, God of Revels {3}{R}{G}
-- 1 Deathbringer Thoctar {4}{B}{R}
 - 1 Homura, Human Ascendant // Homura's Essence {4}{R}{R}
-- 1 Avenger of Zendikar {5}{G}{G}
+- 1 Deathbringer Thoctar {4}{B}{R}
 - 1 Butcher of Malakir {5}{B}{B}
+- 1 Avenger of Zendikar {5}{G}{G}
 - 1 Chancellor of the Forge {4}{R}{R}{R}
 
 #### Planeswalker (1)
@@ -45,10 +45,10 @@
 
 #### Instant (8)
 
-- 1 Abrupt Decay {B}{G}
-- 1 Artifact Mutation {R}{G}
 - 1 Deglamer {1}{G}
 - 1 Terminate {B}{R}
+- 1 Abrupt Decay {B}{G}
+- 1 Artifact Mutation {R}{G}
 - 1 Putrefy {1}{B}{G}
 - 1 Fresh Meat {3}{G}
 - 1 Tears of Rage {2}{R}{R}
@@ -56,21 +56,21 @@
 
 #### Sorcery (15)
 
-- 1 Tempt with Vengeance {X}{R}
-- 1 Hull Breach {R}{G}
 - 1 Time of Need {1}{G}
+- 1 Hull Breach {R}{G}
 - 1 Cultivate {2}{G}
-- 1 Gaze of Granite {X}{B}{B}{G}
 - 1 Kodama's Reach {2}{G}
+- 1 Skyshroud Claim {3}{G}
 - 1 Diabolic Tutor {2}{B}{B}
 - 1 Harmonize {2}{G}{G}
-- 1 Skyshroud Claim {3}{G}
 - 1 Triumph of the Hordes {2}{G}{G}
-- 1 Diabolic Revelation {X}{3}{B}{B}
 - 1 Mass Mutiny {3}{R}{R}
 - 1 Overrun {2}{G}{G}{G}
 - 1 Insurrection {5}{R}{R}{R}
 - 1 Blasphemous Act {8}{R}
+- 1 Tempt with Vengeance {X}{R}
+- 1 Gaze of Granite {X}{B}{B}{G}
+- 1 Diabolic Revelation {X}{3}{B}{B}
 
 #### Artifact (4)
 
@@ -82,19 +82,19 @@
 #### Enchantment (15)
 
 - 1 Goblin Bombardment {1}{R}
-- 1 Night Soil {G}{G}
 - 1 Shivan Harvest {1}{R}
+- 1 Night Soil {G}{G}
 - 1 Awakening Zone {2}{G}
 - 1 Beastmaster Ascension {2}{G}
 - 1 Fecundity {2}{G}
 - 1 Mind Slash {1}{B}{B}
-- 1 Grave Pact {1}{B}{B}{B}
-- 1 Kyren Negotiations {2}{R}{R}
-- 1 Parallel Lives {3}{G}
 - 1 Tooth and Claw {3}{R}
+- 1 Parallel Lives {3}{G}
+- 1 Kyren Negotiations {2}{R}{R}
+- 1 Grave Pact {1}{B}{B}{B}
+- 1 Primal Vigor {4}{G}
 - 1 Death Pits of Rath {3}{B}{B}
 - 1 Perilous Forays {3}{G}{G}
-- 1 Primal Vigor {4}{G}
 - 1 Infernal Genesis {4}{B}{B}
 
 #### Land (37)
@@ -103,7 +103,6 @@
 - 1 Blood Crypt
 - 1 Command Tower
 - 1 Evolving Wilds
-- 6 Forest
 - 1 Golgari Guildgate
 - 1 Grim Backwoods
 - 1 Jund Panorama
@@ -111,16 +110,17 @@
 - 1 Kessig Wolf Run
 - 1 Khalni Garden
 - 1 Kher Keep
-- 6 Mountain
 - 1 Opal Palace
 - 1 Overgrown Tomb
 - 1 Rakdos Guildgate
 - 1 Savage Lands
 - 1 Stomping Ground
-- 6 Swamp
 - 1 Temple of the False God
 - 1 Terramorphic Expanse
 - 1 Vivid Grove
+- 6 Forest
+- 6 Mountain
+- 6 Swamp
 
 ### How to play
 
@@ -174,9 +174,9 @@ Prossh, Skyraider of Kher brings Kobolds even if countered, and commander tax ma
 | Average mana value of spells | 3.66 |
 | Ramp pieces | 10 |
 | Lands that enter tapped | 7 |
-| Lands making B | 18 (target 21) |
-| Lands making R | 18 (target 21) |
-| Lands making G | 18 (target 21) |
+| Sources of B | 20 (18 lands, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) |
+| Sources of R | 20 (18 lands, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) |
+| Sources of G | 20 (18 lands, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) |
 | Mulligan rate | 19.1% |
 | Land drop on turn 2 | 99.8% |
 | Land drop on turn 3 | 90.2% |
@@ -200,9 +200,6 @@ Prossh, Skyraider of Kher brings Kobolds even if countered, and commander tax ma
 | Role: other | 31 |
 
 - ⚠️ Only 37 lands; about 39 recommended for an average mana value of 3.66.
-- ⚠️ Black: 18 lands make it, about 21 wanted.
-- ⚠️ Red: 18 lands make it, about 21 wanted.
-- ⚠️ Green: 18 lands make it, about 21 wanted.
 - ⚠️ 7 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ 4 colorless-only lands strain a 3-color mana base.
 
@@ -356,9 +353,9 @@ Other cards that could take the same slot:
 | Average mana value of spells | 3.66 | 2.9 |
 | Ramp pieces | 10 | 13 |
 | Lands that enter tapped | 7 | 4 |
-| Lands making B | 18 (target 21) | 20 (target 21) |
-| Lands making R | 18 (target 21) | 17 (target 17) |
-| Lands making G | 18 (target 21) | 21 (target 21) |
+| Sources of B | 20 (18 lands, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) | 23 (20 lands, Birds of Paradise, Cultivate, Ignoble Hierarch, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) |
+| Sources of R | 20 (18 lands, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) | 20 (17 lands, Birds of Paradise, Cultivate, Ignoble Hierarch, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 17) |
+| Sources of G | 20 (18 lands, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) | 24 (21 lands, Birds of Paradise, Cultivate, Ignoble Hierarch, Kodama's Reach, Sakura-Tribe Elder, Viridian Emissary; target 21) |
 | Mulligan rate | 19.1% | 18.9% |
 | Land drop on turn 2 | 99.8% | 99.8% |
 | Land drop on turn 3 | 90.2% | 90.2% |
@@ -438,23 +435,23 @@ Checked against the rules of bracket 4:
 
 #### Creature (20)
 
+- 1 Viscera Seer {B}
 - 1 Birds of Paradise {G} _(new)_
 - 1 Ignoble Hierarch {G} _(new)_
-- 1 Viscera Seer {B}
-- 1 Agate Instigator {1}{R} _(new)_
 - 1 Orcish Bowmasters {1}{B} _(new)_
 - 1 Reassembling Skeleton {1}{B}
-- 1 Sakura-Tribe Elder {1}{G}
 - 1 Skirsdag High Priest {1}{B}
-- 1 Viridian Emissary {1}{G}
 - 1 Zulaport Cutthroat {1}{B} _(new)_
-- 1 Chatterfang, Squirrel General {2}{G} _(new)_
-- 1 Eternal Witness {1}{G}{G}
-- 1 Goblin Sharpshooter {2}{R}
+- 1 Agate Instigator {1}{R} _(new)_
+- 1 Sakura-Tribe Elder {1}{G}
+- 1 Viridian Emissary {1}{G}
 - 1 Ophiomancer {2}{B}
+- 1 Goblin Sharpshooter {2}{R}
+- 1 Chatterfang, Squirrel General {2}{G} _(new)_
 - 1 Stronghold Assassin {1}{B}{B}
-- 1 Ogre Battledriver {2}{R}{R}
+- 1 Eternal Witness {1}{G}{G}
 - 1 Purphoros, God of the Forge {3}{R}
+- 1 Ogre Battledriver {2}{R}{R}
 - 1 Xenagos, God of Revels {3}{R}{G}
 - 1 Deathbringer Thoctar {4}{B}{R}
 - 1 Avenger of Zendikar {5}{G}{G}
@@ -466,10 +463,10 @@ Checked against the rules of bracket 4:
 #### Instant (9)
 
 - 1 Vampiric Tutor {B} _(new)_
-- 1 Abrupt Decay {B}{G}
-- 1 Artifact Mutation {R}{G}
 - 1 Deglamer {1}{G}
 - 1 Terminate {B}{R}
+- 1 Abrupt Decay {B}{G}
+- 1 Artifact Mutation {R}{G}
 - 1 Putrefy {1}{B}{G}
 - 1 Fresh Meat {3}{G}
 - 1 Tears of Rage {2}{R}{R}
@@ -477,19 +474,19 @@ Checked against the rules of bracket 4:
 
 #### Sorcery (13)
 
-- 1 Tempt with Vengeance {X}{R}
 - 1 Demonic Tutor {1}{B} _(new)_
 - 1 Diabolic Intent {1}{B} _(new)_
-- 1 Hull Breach {R}{G}
 - 1 Time of Need {1}{G}
+- 1 Hull Breach {R}{G}
+- 1 Toxic Deluge {2}{B} _(new)_
 - 1 Cultivate {2}{G}
 - 1 Kodama's Reach {2}{G}
-- 1 Toxic Deluge {2}{B} _(new)_
+- 1 Skyshroud Claim {3}{G}
 - 1 Diabolic Tutor {2}{B}{B}
 - 1 Harmonize {2}{G}{G}
-- 1 Skyshroud Claim {3}{G}
 - 1 Triumph of the Hordes {2}{G}{G}
 - 1 Overrun {2}{G}{G}{G}
+- 1 Tempt with Vengeance {X}{R}
 
 #### Artifact (7)
 
@@ -504,16 +501,16 @@ Checked against the rules of bracket 4:
 #### Enchantment (12)
 
 - 1 Goblin Bombardment {1}{R}
-- 1 Night Soil {G}{G}
 - 1 Shivan Harvest {1}{R}
+- 1 Night Soil {G}{G}
 - 1 Awakening Zone {2}{G}
 - 1 Beastmaster Ascension {2}{G}
 - 1 Fecundity {2}{G}
 - 1 Food Chain {2}{G} _(new)_
 - 1 Mind Slash {1}{B}{B}
-- 1 Grave Pact {1}{B}{B}{B}
-- 1 Parallel Lives {3}{G}
 - 1 Tooth and Claw {3}{R}
+- 1 Parallel Lives {3}{G}
+- 1 Grave Pact {1}{B}{B}{B}
 - 1 Primal Vigor {4}{G}
 
 #### Land (37)
@@ -524,7 +521,6 @@ Checked against the rules of bracket 4:
 - 1 Command Tower
 - 1 Evolving Wilds
 - 1 Exotic Orchard _(new)_
-- 7 Forest _(new)_
 - 1 Golgari Guildgate
 - 1 Grim Backwoods
 - 1 Jund Panorama
@@ -532,14 +528,15 @@ Checked against the rules of bracket 4:
 - 1 Khalni Garden
 - 1 Kher Keep
 - 1 Mana Confluence _(new)_
-- 5 Mountain
 - 1 Opal Palace
 - 1 Overgrown Tomb
 - 1 Savage Lands
 - 1 Stomping Ground
-- 6 Swamp
 - 1 Verdant Catacombs _(new)_
 - 1 Vivid Grove
+- 7 Forest _(new)_
+- 5 Mountain
+- 6 Swamp
 
 Cards marked _(new)_ are the ones the swaps add.
 

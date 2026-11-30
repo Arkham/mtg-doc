@@ -164,6 +164,17 @@ export function checkReport(
         problems.push(`Mana suggestions: adds ${c.name}, which is already in the deck.`);
     }
 
+  for (const [label, snap, deck] of [
+    ["Mana", r.after, has],
+    ["Mana as submitted", r.before, (n: string) => initial.has(n)],
+  ] as const)
+    for (const c of snap.mana.colors)
+      for (const s of c.rampSources)
+        if (!deck(s.name))
+          problems.push(
+            `${label}: counts ${s.name} as a ${c.color} source, but it isn't in the deck.`,
+          );
+
   checkGroups(problems, list);
   return problems;
 }
