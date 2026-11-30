@@ -23,8 +23,9 @@ type alias Mana =
 
 {-| Cheapest first, like a mana curve; cards with X in their mana cost last, since their mana value
 counts the X as zero. Basic lands go after the other lands. At the same mana value, the one that
-asks for fewer colored symbols comes first. Cards without a mana value (unrecognized) sort as zero,
-then by name.
+asks for fewer colored symbols comes first, then the one with fewer colors, then by its colors in
+WUBRG order, so {1}{G}{G} comes before {1}{G}{R} and costs of the same colors sit together. Cards
+without a mana value (unrecognized) sort as zero, then by name.
 -}
 sortByManaValue : ({ a | name : String } -> Maybe Mana) -> List { a | name : String } -> List { a | name : String }
 sortByManaValue manaValue =
@@ -48,13 +49,22 @@ sortByManaValue manaValue =
                             0
                         , m.cmc
                         )
-                      , ( Mana.coloredSymbols m.manaCost, Collate.key r.name )
+                      , ( Mana.coloredSymbols m.manaCost, colorOrder m.manaCost, Collate.key r.name )
                       )
                     , r
                     )
 
                 Nothing ->
-                    ( ( ( basic, 0, 0 ), ( 0, Collate.key r.name ) ), r )
+                    ( ( ( basic, 0, 0 ), ( 0, ( 0, [] ), Collate.key r.name ) ), r )
         )
         >> List.sortBy Tuple.first
         >> List.map Tuple.second
+
+
+colorOrder : String -> ( Int, List Int )
+colorOrder manaCost =
+    let
+        colors =
+            Mana.costColors manaCost
+    in
+    ( List.length colors, colors )

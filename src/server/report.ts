@@ -47,11 +47,21 @@ const hasX = (manaCost: string | undefined) => /\{X\}/i.test(manaCost ?? "");
 const coloredSymbols = (manaCost: string | undefined) =>
   [...(manaCost ?? "").matchAll(/\{([^}]+)\}/g)].filter(([, sym]) => /[WUBRG]/i.test(sym)).length;
 
+/** The colors a mana cost asks for, as their places in WUBRG: {1}{R}{G/P} is [3, 4]. */
+const costColors = (manaCost: string | undefined) => {
+  const symbols = [...(manaCost ?? "").matchAll(/\{([^}]+)\}/g)].map(([, sym]) => sym);
+  return [..."WUBRG"].flatMap((c, i) => (symbols.some((s) => s.includes(c)) ? [i] : []));
+};
+
+const byColors = (a: number[], b: number[]) =>
+  a.length - b.length || a.join("").localeCompare(b.join(""));
+
 /**
  * A full list grouped by type, cheapest first, so readers (and agents) get every card. Cards with X
  * in their mana cost go last: their mana value doesn't count the X. At the same mana value, the one
- * that asks for fewer colored symbols comes first. Basic lands go after the other lands, so the
- * mana base's real choices come first and the basics that fill it out last.
+ * that asks for fewer colored symbols comes first, then the one with fewer colors, then by its
+ * colors in WUBRG order, so {1}{G}{G} comes before {1}{G}{R}. Basic lands go after the other
+ * lands, so the mana base's real choices come first and the basics that fill it out last.
  */
 export function renderDecklist(title: string, cards: DecklistCard[], markNew = false): string[] {
   const total = cards.reduce((n, c) => n + c.qty, 0);
@@ -65,6 +75,7 @@ export function renderDecklist(title: string, cards: DecklistCard[], markNew = f
           Number(hasX(a.manaCost)) - Number(hasX(b.manaCost)) ||
           a.cmc - b.cmc ||
           coloredSymbols(a.manaCost) - coloredSymbols(b.manaCost) ||
+          byColors(costColors(a.manaCost), costColors(b.manaCost)) ||
           a.name.localeCompare(b.name),
       );
     if (!group.length) continue;

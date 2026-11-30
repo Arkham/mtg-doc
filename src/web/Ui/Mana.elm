@@ -1,4 +1,4 @@
-module Ui.Mana exposing (colorIdentity, coloredSymbols, cost, costSymbols, hasX, oracleText, symbolUrl)
+module Ui.Mana exposing (colorIdentity, coloredSymbols, cost, costColors, costSymbols, hasX, oracleText, symbolUrl)
 
 import Html exposing (Html, div, em, img, p, span, text)
 import Html.Attributes exposing (attribute, height, width)
@@ -48,6 +48,21 @@ coloredSymbols manaCost =
             List.any (\c -> String.contains c sym) [ "W", "U", "B", "R", "G" ]
     in
     costSymbols manaCost |> List.filter colored |> List.length
+
+
+{-| The colors a mana cost asks for, as their places in WUBRG: "{1}{G}{G}" is [ 4 ], "{1}{R}{G/P}" is
+[ 3, 4 ].
+-}
+costColors : String -> List Int
+costColors manaCost =
+    let
+        inCost =
+            costSymbols manaCost
+    in
+    [ "W", "U", "B", "R", "G" ]
+        |> List.indexedMap Tuple.pair
+        |> List.filter (\( _, c ) -> List.any (String.contains c) inCost)
+        |> List.map Tuple.first
 
 
 {-| A mana cost like "{2}{G}{B/P}" in Scryfall's symbols.

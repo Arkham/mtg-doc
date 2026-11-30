@@ -52,6 +52,35 @@ suite =
                     |> Cards.sortByManaValue (.card >> Maybe.map (\c -> { cmc = c.cmc, manaCost = c.manaCost }))
                     |> List.map .name
                     |> Expect.equal [ "Essence Scatter", "Mana Leak", "Remove Soul", "Counterspell" ]
+        , test "sortByManaValue puts one-color costs before two-color ones, grouped by color" <|
+            \_ ->
+                [ { name = "Lightning Helix", card = Just { cmc = 2, manaCost = "{R}{W}" } }
+                , { name = "Ancient Grudge", card = Just { cmc = 2, manaCost = "{1}{R}" } }
+                , { name = "Beast Within", card = Just { cmc = 3, manaCost = "{2}{G}" } }
+                , { name = "Abrupt Decay", card = Just { cmc = 2, manaCost = "{B}{G}" } }
+                , { name = "Cultivate", card = Just { cmc = 3, manaCost = "{2}{G}" } }
+                , { name = "Atarka's Command", card = Just { cmc = 3, manaCost = "{1}{G}{R}" } }
+                , { name = "Eternal Witness", card = Just { cmc = 3, manaCost = "{1}{G}{G}" } }
+                , { name = "Arcane Denial", card = Just { cmc = 2, manaCost = "{1}{U}" } }
+                , { name = "Counterspell", card = Just { cmc = 2, manaCost = "{U}{U}" } }
+                , { name = "Kitchen Finks", card = Just { cmc = 3, manaCost = "{1}{G/W}{G/W}" } }
+                , { name = "Beck // Call", card = Just { cmc = 2, manaCost = "{G}{U}" } }
+                ]
+                    |> Cards.sortByManaValue (.card >> Maybe.map (\c -> { cmc = c.cmc, manaCost = c.manaCost }))
+                    |> List.map .name
+                    |> Expect.equal
+                        [ "Arcane Denial"
+                        , "Ancient Grudge"
+                        , "Counterspell"
+                        , "Lightning Helix"
+                        , "Beck // Call"
+                        , "Abrupt Decay"
+                        , "Beast Within"
+                        , "Cultivate"
+                        , "Eternal Witness"
+                        , "Kitchen Finks"
+                        , "Atarka's Command"
+                        ]
         , test "names sort like localeCompare: case and accents only break ties, punctuation first" <|
             \_ ->
                 [ "Lim-Dûl's Vault", "limb", "Limit", "Lim-Dul's Vault", "Æther Vial", "Aetherflux", "Ajani", "aether", "Assassin's Trophy", "Assassins" ]
