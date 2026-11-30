@@ -1,9 +1,9 @@
 # Derevi, Empyrial Tactician: Commander deck report
 
-> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 8 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
+> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 7 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
 
 - Commander: Derevi, Empyrial Tactician
-- Deck as submitted: 100 cards, about $702
+- Deck as submitted: 100 cards, about $747
 - Bracket as submitted: 4 (Optimized)
 - Themes: Stax-combo, Combat-triggered untaps, Creature ramp, Tutor-driven finishers
 - Generated: 2026-11-21T22:22:05.179Z with gpt-6.2-sol
@@ -39,7 +39,7 @@
 - 1 Reveillark {4}{W}
 - 1 Acidic Slime {3}{G}{G}
 - 1 Karmic Guide {3}{W}{W}
-- 1 Azami, Lady of Scrolls {2}{U}{U}{U}
+- 1 Seedborn Muse {3}{G}{G}
 - 1 Murkfiend Liege {2}{G/U}{G/U}{G/U}
 - 1 Roon of the Hidden Realm {2}{G}{W}{U}
 - 1 Rubinia Soulsinger {2}{G}{W}{U}
@@ -85,7 +85,7 @@
 #### Enchantment (9)
 
 - 1 Darksteel Mutation {1}{W}
-- 1 Energy Flux {2}{U}
+- 1 Sylvan Library {1}{G}
 - 1 Rhystic Study {2}{U}
 - 1 Aura Shards {1}{G}{W}
 - 1 Squirrel Nest {1}{G}{G}
@@ -100,13 +100,13 @@
 - 1 Bant Panorama
 - 1 Command Tower
 - 1 Evolving Wilds
+- 1 Exotic Orchard
 - 1 Faerie Conclave
 - 1 Flooded Strand
 - 1 Misty Rainforest
 - 1 Opal Palace
 - 1 Saltcrusted Steppe
 - 1 Secluded Steppe
-- 1 Sejiri Refuge
 - 1 Selesnya Guildgate
 - 1 Selesnya Sanctuary
 - 1 Simic Guildgate
@@ -119,68 +119,69 @@
 
 ### How to play
 
-Use combat damage triggers from Derevi, Empyrial Tactician to untap your mana while Opposition squeezes opposing lands. Close with a huge Finale of Devastation attack or make opponents draw out with Stroke of Genius.
+Slow opponents with Winter Orb while Derevi, Empyrial Tactician turns combat hits into extra mana. Pour infinite mana into Finale of Devastation to finish with one big attack.
 
 **Early game**
 
-- Play Bloom Tender early so it can tap for three mana once your commander arrives.
-- Use Cultivate to fix your colors before Winter Orb slows down land untaps.
-- Attack with Lu Xun, Scholar General for cards and an untap once your commander arrives.
+- Play Bloom Tender early for three mana per tap once Derevi, Empyrial Tactician arrives.
+- Find Basalt Monolith with Enlightened Tutor if you already have Kinnan, Bonder Prodigy.
 
 **Mid game**
 
-- Use Opposition to tap Winter Orb during the end step before your turn.
-- Tap Stonybrook Schoolmaster with Opposition to make tokens that can tap more opposing lands.
-- Use combat damage triggers from Derevi, Empyrial Tactician to untap The One Ring for extra draws.
+- Use Derevi, Empyrial Tactician triggers to untap Bloom Tender after your attackers connect.
+- Tap Stonybrook Schoolmaster with Opposition, then use the new token to tap something else.
+- Tap Winter Orb with Opposition during the end step before your turn to untap freely.
 
 **Late game**
 
 - Overload Cyclonic Rift before your turn to clear blockers for Finale of Devastation.
-- Blink Eternal Witness with Emiel the Blessed to recover a spent Finale of Devastation.
+- Blink Eternal Witness with Emiel the Blessed to recover a countered Finale of Devastation.
 
 **How it wins**
 
-- Pair Kinnan, Bonder Prodigy with Basalt Monolith for unlimited colorless mana.
-- Use that mana and one blue to deck an opponent with Stroke of Genius.
-- Equip Faeburrow Elder with Sword of the Paruns alongside Kinnan, Bonder Prodigy to fuel Finale of Devastation.
+- Pair Kinnan, Bonder Prodigy and Basalt Monolith to power a lethal Finale of Devastation.
+- Pump Squirrel Nest tokens with Mirror Entity and tap blockers with Opposition before attacking.
+- Use infinite colorless and one blue to deck the last opponent with Stroke of Genius.
 
 **Key cards**
 
-- Derevi, Empyrial Tactician: Turns combat damage into extra mana or tapped blockers.
-- Opposition: Turns spare creatures into ways to tap opposing lands.
-- Emiel the Blessed: Blinks Derevi, Empyrial Tactician to untap permanents again.
+- Derevi, Empyrial Tactician: Untaps your mana sources whenever your creatures hit a player.
+- Opposition: Lets spare creatures tap lands during opponents' upkeeps.
+- Winter Orb: Limits land untaps until Opposition taps it.
+- Seedborn Muse: Untaps your creatures for Opposition on every opponent's turn.
+- Kinnan, Bonder Prodigy: Boosts your mana creatures and goes infinite with Basalt Monolith.
+- Finale of Devastation: Finds combo creatures and turns excess mana into lethal attacks.
 
-**Mulligan:** Keep a hand with access to all three colors, early mana from Bloom Tender or Cultivate, and a creature that can connect in combat.
+**Mulligan:** Keep early green, a path to all three colors, and Bloom Tender or Cultivate.
 
 **Watch out for**
 
-- Don't play Winter Orb until you can keep your own mana flowing.
-- Lightning Greaves prevents Emiel the Blessed from blinking the equipped creature.
-- Energy Flux taxes your own Basalt Monolith and Winter Orb too.
+- Save two green mana for Finale of Devastation when looping Basalt Monolith.
+- At three colors, Bloom Tender alone only breaks even with Sword of the Paruns.
 
 ### Stats
 
 | | Value |
 |---|---|
 | Cards | 100 |
-| Price | $702 |
+| Price | $747 |
 | Lands | 37 (recommended 37) |
-| Average mana value of spells | 3.23 |
+| Average mana value of spells | 3.21 |
 | Ramp pieces | 8 |
-| Lands that enter tapped | 7 |
+| Lands that enter tapped | 6 |
 | Lands making W | 18 (target 17) |
-| Lands making U | 21 (target 21) |
-| Lands making G | 17 (target 17) |
-| Mulligan rate | 19.5% |
-| Land drop on turn 2 | 99.8% |
-| Land drop on turn 3 | 90.4% |
-| Land drop on turn 4 | 73.5% |
-| Land drop on turn 5 | 55.1% |
-| Commander cast on curve | 54.3% |
-| All colors by turn 3 | 83.6% |
-| Mana available on turn 4 | 4.31 |
-| Mana screw (under 3 lands on turn 4) | 6.2% |
-| Flood (10+ lands seen by turn 7) | 0.5% |
+| Lands making U | 21 (target 17) |
+| Lands making G | 18 (target 17) |
+| Mulligan rate | 19.3% |
+| Land drop on turn 2 | 99.7% |
+| Land drop on turn 3 | 89.9% |
+| Land drop on turn 4 | 73.7% |
+| Land drop on turn 5 | 55.6% |
+| Commander cast on curve | 57.6% |
+| All colors by turn 3 | 85.2% |
+| Mana available on turn 4 | 4.33 |
+| Mana screw (under 3 lands on turn 4) | 6.1% |
+| Flood (10+ lands seen by turn 7) | 0.3% |
 | Role: land | 37 |
 | Role: ramp | 8 (target 10) |
 | Role: draw | 8 (target 10) |
@@ -193,9 +194,9 @@ Use combat damage triggers from Derevi, Empyrial Tactician to untap your mana wh
 | Role: wincon | 0 |
 | Role: other | 22 |
 
-- ⚠️ 7 lands enter tapped unconditionally; aim for 4 or fewer.
+- ⚠️ 6 lands enter tapped unconditionally; aim for 4 or fewer.
 
-Lands that enter tapped: Azorius Chancery, Faerie Conclave, Secluded Steppe, Sejiri Refuge, Selesnya Guildgate, Selesnya Sanctuary, Simic Guildgate
+Lands that enter tapped: Azorius Chancery, Faerie Conclave, Secluded Steppe, Selesnya Guildgate, Selesnya Sanctuary, Simic Guildgate
 
 Lands that only make colorless: Temple of the False God
 
@@ -203,21 +204,21 @@ Goldfish numbers come from 10,000 solo games with a free mulligan and greedy lan
 
 ### Bracket 4: Optimized
 
-Power 67 of 100. Bracket 4 games are expected to last at least 4 turns.
+Power 68 of 100. Bracket 4 games are expected to last at least 4 turns.
 
 Checked against the rules of bracket 4:
 
-- ✅ **Game Changers:** 7 (no limit)
+- ✅ **Game Changers:** 8 (no limit)
 - ✅ **Mass land denial:** Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb
 - ✅ **Extra turns:** none
 - ✅ **Two-card combos:** allowed
-- Game Changers: Aura Shards, Cyclonic Rift, Enlightened Tutor, Fierce Guardianship, Rhystic Study, The One Ring, Worldly Tutor
+- Game Changers: Aura Shards, Cyclonic Rift, Enlightened Tutor, Fierce Guardianship, Rhystic Study, Seedborn Muse, The One Ring, Worldly Tutor
 - Mass land denial: Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb
 - Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Faeburrow Elder (0% of games assembled before turn 4)
 - Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Bloom Tender (0% of games assembled before turn 4)
 - Two-card combo: Sword of the Paruns + Faeburrow Elder (0.2% of games assembled before turn 4)
-- Two-card combo: Sword of the Paruns + Bloom Tender (1.2% of games assembled before turn 4)
-- Two-card combo: Kinnan, Bonder Prodigy + Basalt Monolith (2.9% of games assembled before turn 4)
+- Two-card combo: Sword of the Paruns + Bloom Tender (1.5% of games assembled before turn 4)
+- Two-card combo: Kinnan, Bonder Prodigy + Basalt Monolith (3.2% of games assembled before turn 4)
 
 ### Combos in the deck
 
@@ -257,6 +258,18 @@ Checked against the rules of bracket 4:
 - **Mana Into a Finisher** (Derevi, Empyrial Tactician + Faeburrow Elder + Finale of Devastation): With Derevi, Empyrial Tactician in play, Faeburrow Elder taps for three mana, and combat damage triggers let you tap it again between untaps. Spend that mana on a postcombat Finale of Devastation to tutor a key creature, or bank enough mana sources to cast it for X of 10 or more before combat on a later turn.
 - **Nest on Repeat** (Island + Squirrel Nest + Derevi, Empyrial Tactician + Opposition): Enchant Island with Squirrel Nest, tap it to make a token, and use triggers from Derevi, Empyrial Tactician to untap the land and make more. Even fresh tokens can pay for Opposition to tap blockers before combat, helping your attackers connect and earn more untaps.
 - **Protect the Mana Squeeze** (Derevi, Empyrial Tactician + Rising Waters + Fierce Guardianship): Rising Waters restricts land untaps, but combat damage triggers from Derevi, Empyrial Tactician let you untap lands outside your untap step. With your commander in play, Fierce Guardianship lets you spend that mana developing your board and still counter a noncreature spell aimed at breaking the lock.
+- **Find the Lock** (Sylvan Library + Enlightened Tutor + Opposition + Derevi, Empyrial Tactician): Put Opposition on top with Enlightened Tutor, then use Sylvan Library to keep it and see two more cards without paying life. Once Opposition is down, combat-damage triggers from Derevi, Empyrial Tactician can untap attackers so you can use them to tap opposing permanents.
+- **Shuffle Away the Rejects** (Sylvan Library + Flooded Strand): After Sylvan Library puts two unwanted cards back, crack Flooded Strand to shuffle them away so your next draw step can see fresh cards.
+- **Your Lands, Their Turns** (Seedborn Muse + Winter Orb + Derevi, Empyrial Tactician): An untapped Winter Orb limits players to one land during their own untap steps, but Seedborn Muse untaps all your lands during each opponent’s untap step. If you spend that mana before your turn, combat damage triggers from Derevi, Empyrial Tactician can untap those lands again.
+- **No Rest for Blockers** (Seedborn Muse + Stoic Angel + Glare of Subdual + Derevi, Empyrial Tactician): Stoic Angel lets each opponent untap at most one creature during their untap step, while Seedborn Muse untaps your whole team during that same step. Use Glare of Subdual to tap the creature they just untapped, then use Derevi, Empyrial Tactician to untap your attackers when they connect so they can help keep blockers tapped.
+- **Turn Tokens into Counters** (Seedborn Muse + Opposition + Stonybrook Schoolmaster + Voidmage Prodigy): Tap Stonybrook Schoolmaster to pay for Opposition, making a Wizard token while tapping down an opposing permanent. Seedborn Muse resets your creatures and mana sources on each opponent’s turn, letting you repeat the play and hold up blue mana for Voidmage Prodigy to turn those tokens into counterspells.
+- **Slime Around the Table** (Seedborn Muse + Roon of the Hidden Realm + Acidic Slime): Seedborn Muse untaps Roon of the Hidden Realm and the mana sources that pay for its ability on each opponent’s turn. Blink Acidic Slime before that turn’s end step to destroy another land, artifact, or enchantment when it returns.
+- **Tap Their Land, Keep Its Colors** (Exotic Orchard + Derevi, Empyrial Tactician + Hokori, Dust Drinker + Opposition): Use Opposition to tap the land an opponent untaps with Hokori, Dust Drinker; even tapped, it still counts toward the colors Exotic Orchard can produce. On your turn, combat damage triggers from Derevi, Empyrial Tactician let you untap Exotic Orchard for additional colored mana.
+- **Bant on Two Lands** (Exotic Orchard + Selesnya Sanctuary + Land Equilibrium): Selesnya Sanctuary taps for two mana but returns a land when it enters, keeping your land count low so Land Equilibrium catches more opponents. Exotic Orchard can supply blue from lands opponents already control, covering all three deck colors across just two lands.
+- **When the Orchard Makes Squirrels** (Exotic Orchard + Squirrel Nest + Seedborn Muse + Glare of Subdual): Squirrel Nest lets Exotic Orchard make a token for Glare of Subdual when you don't need the mana or the table can't supply the right color. Seedborn Muse untaps the enchanted land on each opponent's turn, giving you that choice again.
+- **Removal That Can Fix Your Mana** (Exotic Orchard + Path to Exile): Exotic Orchard can borrow white from one opponent's land to cast Path to Exile on another opponent's creature. If that player searches for a basic that adds a new color to the table's mana options, Exotic Orchard can produce that color immediately, even though the basic enters tapped.
+- **Upkeep Squeeze** (Seedborn Muse + Rising Waters + Opposition): Rising Waters stops lands from untapping on their controllers' turns, but Seedborn Muse untaps your lands and creatures on every opponent's turn. Use those creatures with Opposition to tap the land that opponent untaps in upkeep, forcing them to use any mana they float from it before their main phase.
+- **Send Them Elsewhere** (Seedborn Muse + Bident of Thassa + Windborn Muse + Derevi, Empyrial Tactician): Seedborn Muse readies Bident of Thassa on each opponent's turn so you can force their creatures to attack, while Windborn Muse makes it costly to send those attackers at you. Creatures that stay tapped leave fewer blockers for your next swing, when combat hits draw cards and trigger Derevi, Empyrial Tactician.
 
 ## Part 2: The doc's suggestions (not in the deck yet)
 
@@ -268,46 +281,46 @@ Accelerate into Derevi, Empyrial Tactician, then turn combat damage into extra m
 
 ### How to play the suggested deck
 
-This deck uses combat hits to untap its own mana sources while restricting opponents’ mana. It wins with boosted attackers or by making an opponent draw more cards than they have left.
+Derevi, Empyrial Tactician untaps your mana sources while Opposition and Winter Orb slow opponents down. Win with token attacks or pour infinite mana into Finale of Devastation.
 
 **Early game**
 
-- Lead with Birds of Paradise to fix your colors.
-- Play Bloom Tender before Derevi, Empyrial Tactician so it can tap for three colors.
+- Lead with Birds of Paradise or Bloom Tender to bring Derevi, Empyrial Tactician out early.
+- Find Opposition with Enlightened Tutor when you have creatures to tap.
 
 **Mid game**
 
-- Attack with Lu Xun, Scholar General to draw cards and trigger Derevi, Empyrial Tactician.
-- Use Opposition to tap Winter Orb before your untap step.
-- Tap Stonybrook Schoolmaster with Opposition to make another creature you can tap.
+- Use combat hits to untap Mana Vault with Derevi, Empyrial Tactician.
+- Tap Stonybrook Schoolmaster with Opposition, then use its fresh token to tap something else.
+- Tap Winter Orb with Opposition during the end step before your turn.
 
 **Late game**
 
-- Overload Cyclonic Rift to clear blockers before your big attack.
-- Loop Basalt Monolith with Kinnan, Bonder Prodigy for unlimited colorless mana.
-- Give your creatures haste and a huge boost with Finale of Devastation at ten or more.
+- Kinnan, Bonder Prodigy makes Basalt Monolith tap for four, so each untap nets one mana.
+- Overload Cyclonic Rift before your turn to clear blockers for your Squirrel Nest tokens.
+- Blink Eternal Witness with Emiel the Blessed to recover Finale of Devastation after a counterspell.
 
 **How it wins**
 
-- Spend unlimited colorless mana on Stroke of Genius to deck one opponent.
-- Use Finale of Devastation to turn your Squirrel Nest tokens into lethal attackers.
+- Set X to ten or more on Finale of Devastation, then attack with oversized creatures.
+- Tap blockers with Opposition before combat, then swing with your Squirrel Nest tokens.
+- Make the last opponent draw their library plus one with Stroke of Genius.
 
 **Key cards**
 
-- Derevi, Empyrial Tactician: Turns combat hits into extra mana or tapped blockers.
-- Opposition: Turns spare creatures into ways to tap opposing lands.
-- Winter Orb: Restricts land untaps while it stays untapped.
-- Kinnan, Bonder Prodigy: Lets Basalt Monolith produce more mana than it costs to untap.
+- Derevi, Empyrial Tactician: Its command zone ability dodges commander tax and spell counters.
+- Opposition: It uses spare creatures to tap opposing lands during upkeep.
+- Seedborn Muse: It untaps your creatures each opposing turn for more Opposition activations.
+- Bloom Tender: It makes three colors once Derevi, Empyrial Tactician is out.
 
-**Mulligan:** Keep lands that cover all three colors and early acceleration like Birds of Paradise or Bloom Tender.
+**Mulligan:** Keep two or three lands and early color fixing like Birds of Paradise.
 
 **Watch out for**
 
-- Three mana from Bloom Tender only breaks even with Sword of the Paruns.
-- Use the command-zone ability of Derevi, Empyrial Tactician to bypass Drannith Magistrate.
-- Save Fierce Guardianship for removal aimed at Opposition or your combo pieces.
+- Save two green for Finale of Devastation or one blue for Stroke of Genius.
+- Save Fierce Guardianship for board wipes that would leave Opposition without creatures to tap.
 
-### Suggested swaps (8)
+### Suggested swaps (7)
 
 | # | Cut | Add | Category | Why |
 |---|---|---|---|---|
@@ -316,51 +329,49 @@ This deck uses combat hits to untap its own mana sources while restricting oppon
 | 3 | Cultivate | Mana Vault | ramp | Mana Vault accelerates your colorless costs immediately, and Derevi, Empyrial Tactician can untap it without paying its upkeep untap cost. Cultivate takes three mana up front and puts its extra land onto the battlefield tapped. |
 | 4 | Evolving Wilds | Breeding Pool | mana | Breeding Pool can enter untapped to cast a first-turn mana creature or hold up blue interaction. Evolving Wilds makes you wait a turn to use the land it finds. |
 | 5 | Dissipate | Drannith Magistrate | interaction | Drannith Magistrate proactively shuts off opposing commander casts and other spells cast from outside the hand. It doesn't stop the command-zone ability of Derevi, Empyrial Tactician, so you can develop your own board without leaving three mana open for Dissipate. |
-| 6 | Energy Flux | Mystic Remora | draw | Mystic Remora costs one mana and can refill your hand while opponents develop their boards or fight over key spells. Energy Flux taxes the very artifacts you want to keep in play, including The One Ring. |
-| 7 | Azorius Chancery | Hallowed Fountain | mana | Azorius Chancery always enters tapped; Hallowed Fountain makes blue and white untapped. |
-| 8 | Secluded Steppe | Temple Garden | mana | Secluded Steppe always enters tapped; Temple Garden makes green and white untapped. |
+| 6 | Azorius Chancery | Hallowed Fountain | mana | Azorius Chancery always enters tapped; Hallowed Fountain makes blue and white untapped. |
+| 7 | Secluded Steppe | Temple Garden | mana | Secluded Steppe always enters tapped; Temple Garden makes green and white untapped. |
 
 Other cards that could take the same slot:
 
 - Instead of Mana Vault: Noble Hierarch, Crop Rotation
 - Instead of Breeding Pool: Windswept Heath
 - Instead of Drannith Magistrate: Eladamri's Call, Noble Hierarch
-- Instead of Mystic Remora: Eladamri's Call, Noble Hierarch, Force of Will
 
 ### More land swaps to consider
 
-- Cut Sejiri Refuge, Add Exotic Orchard: Sejiri Refuge always enters tapped; Exotic Orchard makes green and blue and white untapped.
 - Cut Selesnya Guildgate, Add Glacial Fortress: Selesnya Guildgate always enters tapped; Glacial Fortress makes blue and white untapped.
 - Cut Selesnya Sanctuary, Add City of Brass: Selesnya Sanctuary always enters tapped; City of Brass makes green and blue and white untapped.
+- Cut Simic Guildgate, Add Prairie Stream: Simic Guildgate always enters tapped; Prairie Stream makes blue and white untapped.
 
 ### What the swaps change
 
 | | Deck as submitted | With the swaps |
 |---|---|---|
 | Bracket | 4 | 4 |
-| Power (0-100) | 67 | 74 |
+| Power (0-100) | 68 | 74 |
 | Cards | 100 | 100 |
-| Price | $702 | $921 |
+| Price | $747 | $954 |
 | Lands | 37 (recommended 37) | 37 (recommended 37) |
-| Average mana value of spells | 3.23 | 3.1 |
+| Average mana value of spells | 3.21 | 3.11 |
 | Ramp pieces | 8 | 10 |
-| Lands that enter tapped | 7 | 5 |
+| Lands that enter tapped | 6 | 4 |
 | Lands making W | 18 (target 17) | 17 (target 17) |
-| Lands making U | 21 (target 21) | 21 (target 21) |
-| Lands making G | 17 (target 17) | 18 (target 17) |
-| Mulligan rate | 19.5% | 19.9% |
-| Land drop on turn 2 | 99.8% | 99.8% |
-| Land drop on turn 3 | 90.4% | 90% |
-| Land drop on turn 4 | 73.5% | 73.5% |
-| Land drop on turn 5 | 55.1% | 55.1% |
-| Commander cast on curve | 54.3% | 63.7% |
-| All colors by turn 3 | 83.6% | 85.3% |
-| Mana available on turn 4 | 4.31 | 4.54 |
-| Mana screw (under 3 lands on turn 4) | 6.2% | 6.4% |
-| Flood (10+ lands seen by turn 7) | 0.5% | 0.5% |
+| Lands making U | 21 (target 17) | 21 (target 17) |
+| Lands making G | 18 (target 17) | 19 (target 17) |
+| Mulligan rate | 19.3% | 19.6% |
+| Land drop on turn 2 | 99.7% | 99.8% |
+| Land drop on turn 3 | 89.9% | 89.8% |
+| Land drop on turn 4 | 73.7% | 73.1% |
+| Land drop on turn 5 | 55.6% | 55.1% |
+| Commander cast on curve | 57.6% | 67% |
+| All colors by turn 3 | 85.2% | 87% |
+| Mana available on turn 4 | 4.33 | 4.54 |
+| Mana screw (under 3 lands on turn 4) | 6.1% | 6.4% |
+| Flood (10+ lands seen by turn 7) | 0.3% | 0.5% |
 | Role: land | 37 | 37 |
 | Role: ramp | 8 (target 10) | 10 (target 10) |
-| Role: draw | 8 (target 10) | 10 (target 10) |
+| Role: draw | 8 (target 10) | 9 (target 10) |
 | Role: removal | 10 (target 8) | 10 (target 8) |
 | Role: wipe | 3 (target 2) | 2 (target 2) |
 | Role: counter | 5 (target 0) | 4 (target 0) |
@@ -368,9 +379,7 @@ Other cards that could take the same slot:
 | Role: protection | 3 (target 3) | 3 (target 3) |
 | Role: recursion | 4 (target 2) | 4 (target 2) |
 | Role: wincon | 0 | 0 |
-| Role: other | 22 | 21 |
-
-- ⚠️ After the swaps: 5 lands enter tapped unconditionally; aim for 4 or fewer.
+| Role: other | 22 | 22 |
 
 ### Bracket after the swaps: 4
 
@@ -378,17 +387,17 @@ Power 74 of 100, mid in bracket 4 (Optimized).
 
 Checked against the rules of bracket 4:
 
-- ✅ **Game Changers:** 10 (no limit)
+- ✅ **Game Changers:** 11 (no limit)
 - ✅ **Mass land denial:** Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb
 - ✅ **Extra turns:** none
 - ✅ **Two-card combos:** allowed
-- Game Changers: Aura Shards, Cyclonic Rift, Drannith Magistrate, Enlightened Tutor, Fierce Guardianship, Mana Vault, Rhystic Study, Smothering Tithe, The One Ring, Worldly Tutor
+- Game Changers: Aura Shards, Cyclonic Rift, Drannith Magistrate, Enlightened Tutor, Fierce Guardianship, Mana Vault, Rhystic Study, Seedborn Muse, Smothering Tithe, The One Ring, Worldly Tutor
 - Mass land denial: Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb
 - Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Faeburrow Elder (0% of games assembled before turn 4)
 - Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Bloom Tender (0% of games assembled before turn 4)
-- Two-card combo: Sword of the Paruns + Faeburrow Elder (0.5% of games assembled before turn 4)
-- Two-card combo: Sword of the Paruns + Bloom Tender (1.6% of games assembled before turn 4)
-- Two-card combo: Kinnan, Bonder Prodigy + Basalt Monolith (3.3% of games assembled before turn 4)
+- Two-card combo: Sword of the Paruns + Faeburrow Elder (0.6% of games assembled before turn 4)
+- Two-card combo: Sword of the Paruns + Bloom Tender (1.9% of games assembled before turn 4)
+- Two-card combo: Kinnan, Bonder Prodigy + Basalt Monolith (3.6% of games assembled before turn 4)
 
 ### Combos the swaps add
 
@@ -402,8 +411,8 @@ Checked against the rules of bracket 4:
 
 ### Synergies the swaps add
 
-- **Break the Mana Lock** (Derevi, Empyrial Tactician + Hokori, Dust Drinker + Selesnya Sanctuary + Mana Vault): Hokori, Dust Drinker keeps lands from untapping normally, but Derevi, Empyrial Tactician turns combat hits into extra untaps of Selesnya Sanctuary for two mana or Mana Vault for three. The artifact also keeps your mana production from depending entirely on lands.
-- **Titan Keeps Fetching** (Flooded Strand + Sun Titan + Island + Hallowed Fountain): Each time Sun Titan enters or attacks, it can return a sacrificed Flooded Strand directly to the battlefield. Sacrifice it again to build your mana base with Island or Hallowed Fountain, leaving it ready for the next trigger.
+- **Break the Mana Lock** (Derevi, Empyrial Tactician + Hokori, Dust Drinker + Selesnya Sanctuary + Mana Vault): Hokori, Dust Drinker keeps lands from untapping normally, but Derevi, Empyrial Tactician turns combat hits into extra untaps of Selesnya Sanctuary for two mana or, in the suggested deck, Mana Vault for three. The artifact also keeps your mana production from depending entirely on lands.
+- **Titan Keeps Fetching** (Flooded Strand + Sun Titan + Island + Hallowed Fountain): Each time Sun Titan enters or attacks, it can return a sacrificed Flooded Strand directly to the battlefield. Sacrifice it again to build your mana base with Island or, in the suggested deck, Hallowed Fountain, leaving it ready for the next trigger.
 
 ### Suggested decklist (100 cards)
 
@@ -434,7 +443,7 @@ Checked against the rules of bracket 4:
 - 1 Reveillark {4}{W}
 - 1 Acidic Slime {3}{G}{G}
 - 1 Karmic Guide {3}{W}{W}
-- 1 Azami, Lady of Scrolls {2}{U}{U}{U}
+- 1 Seedborn Muse {3}{G}{G}
 - 1 Murkfiend Liege {2}{G/U}{G/U}{G/U}
 - 1 Roon of the Hidden Realm {2}{G}{W}{U}
 - 1 Rubinia Soulsinger {2}{G}{W}{U}
@@ -477,8 +486,8 @@ Checked against the rules of bracket 4:
 
 #### Enchantment (10)
 
-- 1 Mystic Remora {U} _(new)_
 - 1 Darksteel Mutation {1}{W}
+- 1 Sylvan Library {1}{G}
 - 1 Rhystic Study {2}{U}
 - 1 Aura Shards {1}{G}{W}
 - 1 Squirrel Nest {1}{G}{G}
@@ -493,13 +502,13 @@ Checked against the rules of bracket 4:
 - 1 Bant Panorama
 - 1 Breeding Pool _(new)_
 - 1 Command Tower
+- 1 Exotic Orchard
 - 1 Faerie Conclave
 - 1 Flooded Strand
 - 1 Hallowed Fountain _(new)_
 - 1 Misty Rainforest
 - 1 Opal Palace
 - 1 Saltcrusted Steppe
-- 1 Sejiri Refuge
 - 1 Selesnya Guildgate
 - 1 Selesnya Sanctuary
 - 1 Simic Guildgate
@@ -527,6 +536,10 @@ Cards marked _(new)_ are the ones the swaps add.
 - 2026-11-30 (made in the deck as submitted) “Swap: Azorius Guildgate → Flooded Strand”: −Azorius Guildgate, +Flooded Strand
 - 2026-11-30 (made in the deck as submitted) “Swap: Plains → Island”: −Plains, +Island
 - 2026-11-30 (made in the deck as submitted) “Swap: Condemn → Fierce Guardianship”: −Condemn, +Fierce Guardianship
+- 2026-11-30 (made in the deck as submitted) “for now replace energy flux with sylvan library”: −Energy Flux, +Sylvan Library
+- 2026-11-30 “ok, fine replace azami”: −Azami, Lady of Scrolls, +Seedborn Muse
+- 2026-11-30 (made in the deck as submitted) “Mana base: [[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped.”: −Sejiri Refuge, +Exotic Orchard
+- 2026-11-30 (made in the deck as submitted) “Swap: Azami, Lady of Scrolls → Seedborn Muse”: −Azami, Lady of Scrolls, +Seedborn Muse
 
 ## Background
 

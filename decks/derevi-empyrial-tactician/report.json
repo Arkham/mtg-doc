@@ -410,85 +410,6 @@
       ]
     },
     {
-      "out": "Energy Flux",
-      "in": "Mystic Remora",
-      "category": "draw",
-      "reason": "[[Mystic Remora]] costs one mana and can refill your hand while opponents develop their boards or fight over key spells. [[Energy Flux]] taxes the very artifacts you want to keep in play, including [[The One Ring]].",
-      "outCard": {
-        "name": "Energy Flux",
-        "oracleId": "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
-        "manaCost": "{2}{U}",
-        "cmc": 3,
-        "typeLine": "Enchantment",
-        "oracleText": "All artifacts have \"At the beginning of your upkeep, sacrifice this artifact unless you pay {2}.\"",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.26,
-        "image": "https://cards.scryfall.io/normal/front/7/8/78ae772e-cd54-4860-b8a8-94c934853772.jpg?1783941452",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/7/8/78ae772e-cd54-4860-b8a8-94c934853772.jpg?1783941452",
-        "scryfallUri": "https://scryfall.com/card/me4/48/energy-flux?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Mystic Remora",
-        "oracleId": "8a52f3c0-2552-4425-b2e3-5496eb2232a7",
-        "manaCost": "{U}",
-        "cmc": 1,
-        "typeLine": "Enchantment",
-        "oracleText": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 12.19,
-        "image": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
-        "scryfallUri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Eladamri's Call",
-          "image": "https://cards.scryfall.io/normal/front/e/a/ea751fe2-b64a-4265-8885-a9016b29b5b3.jpg?1783933086",
-          "scryfallUri": "https://scryfall.com/card/mh1/197/eladamris-call?utm_source=api"
-        },
-        {
-          "name": "Noble Hierarch",
-          "image": "https://cards.scryfall.io/normal/front/4/0/400382a4-aea2-4827-b06a-1b0b3745908b.jpg?1783930143",
-          "scryfallUri": "https://scryfall.com/card/2xm/177/noble-hierarch?utm_source=api"
-        },
-        {
-          "name": "Force of Will",
-          "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-          "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Azorius Chancery",
       "in": "Hallowed Fountain",
       "category": "mana",
@@ -624,11 +545,11 @@
       "landCount": 37,
       "mdfcLands": 0,
       "recommendedLands": 37,
-      "avgCmc": 3.23,
+      "avgCmc": 3.21,
       "curve": {
         "1": 5,
-        "2": 12,
-        "3": 21,
+        "2": 13,
+        "3": 20,
         "4": 14,
         "5": 8,
         "6": 2
@@ -637,7 +558,7 @@
         {
           "color": "W",
           "pips": 37,
-          "pipShare": 0.366,
+          "pipShare": 0.37,
           "landSources": 18,
           "rampSources": 4,
           "targetSources": 17,
@@ -649,22 +570,22 @@
         },
         {
           "color": "U",
-          "pips": 35.5,
-          "pipShare": 0.351,
+          "pips": 31.5,
+          "pipShare": 0.315,
           "landSources": 21,
           "rampSources": 4,
-          "targetSources": 21,
+          "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
-            "name": "Azami, Lady of Scrolls",
-            "manaCost": "{2}{U}{U}{U}"
+            "name": "Bident of Thassa",
+            "manaCost": "{2}{U}{U}"
           }
         },
         {
           "color": "G",
-          "pips": 28.5,
-          "pipShare": 0.282,
-          "landSources": 17,
+          "pips": 31.5,
+          "pipShare": 0.315,
+          "landSources": 18,
           "rampSources": 4,
           "targetSources": 17,
           "targetReason": "heaviest-card",
@@ -678,7 +599,6 @@
         "Azorius Chancery",
         "Faerie Conclave",
         "Secluded Steppe",
-        "Sejiri Refuge",
         "Selesnya Guildgate",
         "Selesnya Sanctuary",
         "Simic Guildgate"
@@ -693,37 +613,37 @@
       },
       "rampCount": 8,
       "issues": [
-        "7 lands enter tapped unconditionally; aim for 4 or fewer."
+        "6 lands enter tapped unconditionally; aim for 4 or fewer."
       ]
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 19.5,
+      "mulliganRate": 19.3,
       "landDropByTurn": {
-        "1": 100,
-        "2": 99.8,
-        "3": 90.4,
-        "4": 73.5,
-        "5": 55.1,
-        "6": 37.8,
-        "7": 24,
-        "8": 14.4
+        "1": 99.9,
+        "2": 99.7,
+        "3": 89.9,
+        "4": 73.7,
+        "5": 55.6,
+        "6": 37.9,
+        "7": 24.2,
+        "8": 14.5
       },
-      "commanderOnCurve": 54.3,
+      "commanderOnCurve": 57.6,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 54.3,
-        "4": 78.4,
-        "5": 87.5,
-        "6": 91.8,
-        "7": 94.5,
-        "8": 96.1
+        "3": 57.6,
+        "4": 80.9,
+        "5": 88.5,
+        "6": 92.6,
+        "7": 94.9,
+        "8": 96.5
       },
-      "allColorsByTurn3": 83.6,
-      "avgManaTurn4": 4.31,
-      "screwRate": 6.2,
-      "floodRate": 0.5,
+      "allColorsByTurn3": 85.2,
+      "avgManaTurn4": 4.33,
+      "screwRate": 6.1,
+      "floodRate": 0.3,
       "combos": [
         {
           "cards": [
@@ -738,8 +658,8 @@
             "4": 0.1,
             "5": 1.8,
             "6": 4.4,
-            "7": 6.6,
-            "8": 8.3
+            "7": 6.5,
+            "8": 8.1
           }
         },
         {
@@ -753,10 +673,10 @@
             "2": 0,
             "3": 0,
             "4": 1.1,
-            "5": 3.2,
+            "5": 3.5,
             "6": 5.4,
-            "7": 7.1,
-            "8": 8.5
+            "7": 6.9,
+            "8": 8.3
           }
         },
         {
@@ -768,11 +688,11 @@
             "1": 0,
             "2": 0,
             "3": 0.2,
-            "4": 2.5,
-            "5": 4.8,
-            "6": 6.3,
-            "7": 7.7,
-            "8": 9.2
+            "4": 2.8,
+            "5": 5.1,
+            "6": 6.6,
+            "7": 8,
+            "8": 9.3
           }
         },
         {
@@ -783,12 +703,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 1.2,
-            "4": 3,
-            "5": 4.8,
-            "6": 6.3,
-            "7": 7.6,
-            "8": 9
+            "3": 1.5,
+            "4": 3.9,
+            "5": 5.8,
+            "6": 7.2,
+            "7": 8.4,
+            "8": 9.7
           }
         },
         {
@@ -799,12 +719,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 2.9,
+            "3": 3.2,
             "4": 4.6,
-            "5": 5.6,
-            "6": 6.8,
-            "7": 8.1,
-            "8": 9.7
+            "5": 5.8,
+            "6": 7.2,
+            "7": 8.4,
+            "8": 9.6
           }
         }
       ]
@@ -867,17 +787,17 @@
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 702.4
+    "totalPriceUsd": 747.19
   },
   "after": {
     "mana": {
       "landCount": 37,
       "mdfcLands": 0,
       "recommendedLands": 37,
-      "avgCmc": 3.1,
+      "avgCmc": 3.11,
       "curve": {
-        "1": 8,
-        "2": 12,
+        "1": 7,
+        "2": 13,
         "3": 18,
         "4": 15,
         "5": 8,
@@ -887,7 +807,7 @@
         {
           "color": "W",
           "pips": 36,
-          "pipShare": 0.367,
+          "pipShare": 0.371,
           "landSources": 17,
           "rampSources": 6,
           "targetSources": 17,
@@ -899,22 +819,22 @@
         },
         {
           "color": "U",
-          "pips": 33.5,
-          "pipShare": 0.342,
+          "pips": 29.5,
+          "pipShare": 0.304,
           "landSources": 21,
           "rampSources": 6,
-          "targetSources": 21,
+          "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
-            "name": "Azami, Lady of Scrolls",
-            "manaCost": "{2}{U}{U}{U}"
+            "name": "Bident of Thassa",
+            "manaCost": "{2}{U}{U}"
           }
         },
         {
           "color": "G",
-          "pips": 28.5,
-          "pipShare": 0.291,
-          "landSources": 18,
+          "pips": 31.5,
+          "pipShare": 0.325,
+          "landSources": 19,
           "rampSources": 6,
           "targetSources": 17,
           "targetReason": "heaviest-card",
@@ -926,7 +846,6 @@
       ],
       "tappedLands": [
         "Faerie Conclave",
-        "Sejiri Refuge",
         "Selesnya Guildgate",
         "Selesnya Sanctuary",
         "Simic Guildgate"
@@ -940,35 +859,33 @@
         "Plains": 5
       },
       "rampCount": 10,
-      "issues": [
-        "5 lands enter tapped unconditionally; aim for 4 or fewer."
-      ]
+      "issues": []
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 19.9,
+      "mulliganRate": 19.6,
       "landDropByTurn": {
         "1": 100,
         "2": 99.8,
-        "3": 90,
-        "4": 73.5,
+        "3": 89.8,
+        "4": 73.1,
         "5": 55.1,
-        "6": 37.7,
-        "7": 23.7,
-        "8": 14.1
+        "6": 37.6,
+        "7": 24.1,
+        "8": 14.2
       },
-      "commanderOnCurve": 63.7,
+      "commanderOnCurve": 67,
       "commanderByTurn": {
         "1": 0,
         "2": 5.7,
-        "3": 63.7,
-        "4": 81.9,
-        "5": 89.7,
-        "6": 93.5,
-        "7": 95.6,
+        "3": 67,
+        "4": 83.2,
+        "5": 90.2,
+        "6": 93.8,
+        "7": 95.7,
         "8": 97
       },
-      "allColorsByTurn3": 85.3,
+      "allColorsByTurn3": 87,
       "avgManaTurn4": 4.54,
       "screwRate": 6.4,
       "floodRate": 0.5,
@@ -983,11 +900,11 @@
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 0.3,
-            "5": 2.2,
-            "6": 4.7,
+            "4": 0.4,
+            "5": 2.1,
+            "6": 4.4,
             "7": 6.4,
-            "8": 8
+            "8": 7.9
           }
         },
         {
@@ -1000,9 +917,9 @@
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 1.3,
-            "5": 3.6,
-            "6": 5.1,
+            "4": 1.5,
+            "5": 3.7,
+            "6": 5.3,
             "7": 6.8,
             "8": 8.2
           }
@@ -1015,12 +932,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 0.5,
-            "4": 3.1,
+            "3": 0.6,
+            "4": 3.3,
             "5": 5.1,
             "6": 6.4,
-            "7": 7.9,
-            "8": 9.3
+            "7": 7.7,
+            "8": 9.1
           }
         },
         {
@@ -1031,12 +948,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 1.6,
-            "4": 3.7,
-            "5": 5.3,
-            "6": 6.4,
+            "3": 1.9,
+            "4": 3.9,
+            "5": 5.4,
+            "6": 6.7,
             "7": 7.9,
-            "8": 9.3
+            "8": 9.4
           }
         },
         {
@@ -1047,12 +964,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 3.3,
-            "4": 4.6,
-            "5": 5.9,
-            "6": 7.3,
-            "7": 8.6,
-            "8": 9.8
+            "3": 3.6,
+            "4": 4.9,
+            "5": 6,
+            "6": 7.1,
+            "7": 8.4,
+            "8": 9.6
           }
         }
       ]
@@ -1070,7 +987,7 @@
       },
       {
         "role": "draw",
-        "count": 10,
+        "count": 9,
         "target": 10
       },
       {
@@ -1110,12 +1027,12 @@
       },
       {
         "role": "other",
-        "count": 21,
+        "count": 22,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 921.04
+    "totalPriceUsd": 953.9
   },
   "combosPresent": [
     {
@@ -1289,7 +1206,7 @@
       "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/513-5034--46/",
-      "popularity": 373710
+      "popularity": 374243
     },
     {
       "id": "513-2364--47",
@@ -1307,7 +1224,7 @@
       "description": "Activate Mana Vault by tapping it, adding {C}{C}{C}.\nCast the permanent that can be cast using {C}{C} from your hand by paying its mana cost.\nHullbreaker Horror triggers, returning Mana Vault from the battlefield to your hand.\nCast Mana Vault by paying {1}.\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast using {C} or less, this combo nets infinite colorless mana.",
       "bracketTag": "P",
       "url": "https://commanderspellbook.com/combo/513-2364--47/",
-      "popularity": 79739
+      "popularity": 79845
     },
     {
       "id": "4131-4547",
@@ -1324,7 +1241,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4547/",
-      "popularity": 68509
+      "popularity": 68622
     },
     {
       "id": "4131-4235",
@@ -1341,7 +1258,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}.\nRings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability.\nResolve the copy of Basalt Monolith's last ability, untapping it.\nActivate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nResolve the Basalt Monolith ability from step 2, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4235/",
-      "popularity": 54994
+      "popularity": 55098
     },
     {
       "id": "542-5034",
@@ -1359,7 +1276,7 @@
       "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-5034/",
-      "popularity": 38437
+      "popularity": 38482
     },
     {
       "id": "4131-5390",
@@ -1376,7 +1293,7 @@
       "description": "Activate Basalt Monolith's first activated ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {2}, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-5390/",
-      "popularity": 26911
+      "popularity": 26934
     },
     {
       "id": "4222-5168",
@@ -1394,7 +1311,7 @@
       "description": "Activate Bloom Tender by tapping it, adding at least {G}{U}.\nActivate Freed from the Real's second ability by paying {U}, untapping Bloom Tender.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4222-5168/",
-      "popularity": 24779
+      "popularity": 24832
     },
     {
       "id": "129-4222--140",
@@ -1413,7 +1330,7 @@
       "description": "Activate the mana dork by tapping it, adding at least {U}.\nKinnan triggers, adding {1}.\nActivate Freed from the Real by paying {U}, untapping the mana dork.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/129-4222--140/",
-      "popularity": 19783
+      "popularity": 19813
     },
     {
       "id": "2404-2608-4499",
@@ -1436,7 +1353,7 @@
       "description": "Activate Gaea's Cradle by tapping it, adding at least {G}{G}{G}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Gaea's Cradle.\nRepeat.",
       "bracketTag": "P",
       "url": "https://commanderspellbook.com/combo/2404-2608-4499/",
-      "popularity": 18407
+      "popularity": 18429
     },
     {
       "id": "3430-4131",
@@ -1453,7 +1370,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {9}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/3430-4131/",
-      "popularity": 15365
+      "popularity": 15379
     },
     {
       "id": "2645-5168",
@@ -1477,7 +1394,7 @@
       "description": "Activate Bloom Tender by tapping it, adding {W}{U}{B}{R}{G}.\nActivate Staff of Domination's third ability by paying {3} and tapping it, untapping Bloom Tender.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/2645-5168/",
-      "popularity": 15224
+      "popularity": 15256
     },
     {
       "id": "3525-5168",
@@ -1495,7 +1412,7 @@
       "description": "Activate Bloom Tender by tapping it, adding at least {G}{U}.\nActivate Pemmin's Aura's first ability by paying {U}, untapping Bloom Tender.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/3525-5168/",
-      "popularity": 15019
+      "popularity": 15059
     },
     {
       "id": "129-184-4682",
@@ -1517,7 +1434,7 @@
       "description": "Activate Faerie Mastermind by paying {3}{U}, causing each player to draw a card.\nSmothering Tithe triggers for each opponent you have, creating at least three Treasure tokens.\nActivate two Treasures by tapping and sacrificing them, adding {1}{U}.\nKinnan triggers twice, adding {1}{U}.\nRepeat.",
       "bracketTag": "P",
       "url": "https://commanderspellbook.com/combo/129-184-4682/",
-      "popularity": 14276
+      "popularity": 14308
     },
     {
       "id": "542-2364",
@@ -1535,7 +1452,7 @@
       "description": "Cast Mana Vault by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C}{C} from the battlefield to your hand.\nActivate Mana Vault by tapping it, adding {C}{C}{C}\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Mana Vault from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-2364/",
-      "popularity": 14017
+      "popularity": 14030
     },
     {
       "id": "864-5352",
@@ -1560,7 +1477,7 @@
       "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-5352/",
-      "popularity": 12737
+      "popularity": 12753
     },
     {
       "id": "3779-6323",
@@ -1577,7 +1494,7 @@
       "description": "Declare Jumbo Cactuar as an attacker, triggering its ability, giving it +9999/+0 until end of turn.\nCast Swords to Plowshares by paying {W}, exiling Jumbo Cactuar and causing you to gain 10,000 life.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/3779-6323/",
-      "popularity": 12671
+      "popularity": 12700
     },
     {
       "id": "129-3525--140",
@@ -1596,7 +1513,7 @@
       "description": "Activate the mana dork by tapping it, adding at least {U}.\nKinnan triggers, adding {1}.\nActivate Pemmin's Aura by paying {U}, untapping the mana dork.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/129-3525--140/",
-      "popularity": 12486
+      "popularity": 12514
     },
     {
       "id": "4131-5149",
@@ -1613,7 +1530,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4131-5149/",
-      "popularity": 11253
+      "popularity": 11274
     },
     {
       "id": "67-2034-4681",
@@ -1636,7 +1553,7 @@
       "description": "Activate Ashnod's Altar by sacrificing Karmic Guide.\nActivate Ashnod's Altar by sacrificing Reveillark.\nWhen Reveillark dies, it triggers, returning Karmic Guide and up to one other creature with power 2 or less from your graveyard to the battlefield.\nWhen Karmic Guide enters the battlefield, it triggers, returning Reveillark from your graveyard to the battlefield.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/67-2034-4681/",
-      "popularity": 11217
+      "popularity": 11232
     },
     {
       "id": "570-4222",
@@ -1654,7 +1571,7 @@
       "description": "Activate Faeburrow Elder by tapping it, adding {W}{U}{G}.\nActivate Freed from the Real's second ability by paying {U}, untapping Faeburrow Elder.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/570-4222/",
-      "popularity": 10433
+      "popularity": 10450
     }
   ],
   "research": {
@@ -1726,6 +1643,7 @@
         "Enlightened Tutor",
         "Fierce Guardianship",
         "Rhystic Study",
+        "Seedborn Muse",
         "The One Ring",
         "Worldly Tutor"
       ],
@@ -1802,7 +1720,7 @@
           ],
           "twoCard": true,
           "tag": "S",
-          "earlyPct": 1.2,
+          "earlyPct": 1.5,
           "url": "https://commanderspellbook.com/combo/5168-5200/"
         },
         {
@@ -1832,17 +1750,17 @@
           ],
           "twoCard": true,
           "tag": "R",
-          "earlyPct": 2.9,
+          "earlyPct": 3.2,
           "url": "https://commanderspellbook.com/combo/129-4131/"
         }
       ],
-      "power": 67,
+      "power": 68,
       "position": "mid",
       "checks": [
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "7 (no limit)"
+          "detail": "8 (no limit)"
         },
         {
           "label": "Mass land denial",
@@ -1872,6 +1790,7 @@
         "Fierce Guardianship",
         "Mana Vault",
         "Rhystic Study",
+        "Seedborn Muse",
         "Smothering Tithe",
         "The One Ring",
         "Worldly Tutor"
@@ -1934,7 +1853,7 @@
           ],
           "twoCard": true,
           "tag": "S",
-          "earlyPct": 0.5,
+          "earlyPct": 0.6,
           "url": "https://commanderspellbook.com/combo/570-5200/"
         },
         {
@@ -1949,7 +1868,7 @@
           ],
           "twoCard": true,
           "tag": "S",
-          "earlyPct": 1.6,
+          "earlyPct": 1.9,
           "url": "https://commanderspellbook.com/combo/5168-5200/"
         },
         {
@@ -1979,7 +1898,7 @@
           ],
           "twoCard": true,
           "tag": "R",
-          "earlyPct": 3.3,
+          "earlyPct": 3.6,
           "url": "https://commanderspellbook.com/combo/129-4131/"
         }
       ],
@@ -1989,7 +1908,7 @@
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "10 (no limit)"
+          "detail": "11 (no limit)"
         },
         {
           "label": "Mass land denial",
@@ -2043,7 +1962,7 @@
       {
         "name": "Seedborn Muse",
         "score": 0.72,
-        "inDeck": false
+        "inDeck": true
       },
       {
         "name": "Drannith Magistrate",
@@ -2099,18 +2018,6 @@
       "image": "https://cards.scryfall.io/normal/front/a/6/a6222cc6-996e-4b73-af87-e837bf1eb921.jpg?1783941186",
       "scryfallUri": "https://scryfall.com/card/cmd/182/aura-shards?utm_source=api",
       "priceUsd": 26.99,
-      "isNew": false,
-      "delta": 0
-    },
-    {
-      "name": "Azami, Lady of Scrolls",
-      "manaCost": "{2}{U}{U}{U}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 5,
-      "image": "https://cards.scryfall.io/normal/front/f/a/fa727656-fb33-485b-9378-18b80cad42b9.jpg?1783915706",
-      "scryfallUri": "https://scryfall.com/card/cmm/74/azami-lady-of-scrolls?utm_source=api",
-      "priceUsd": 0.49,
       "isNew": false,
       "delta": 0
     },
@@ -2259,6 +2166,18 @@
       "delta": 0
     },
     {
+      "name": "Exotic Orchard",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
+      "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
+      "priceUsd": 0.23,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Faeburrow Elder",
       "manaCost": "{1}{G}{W}",
       "qty": 1,
@@ -2279,6 +2198,18 @@
       "image": "https://cards.scryfall.io/normal/front/8/f/8f4ab639-b439-462e-acc3-69b5d6bb29da.jpg?1783936205",
       "scryfallUri": "https://scryfall.com/card/cma/248/faerie-conclave?utm_source=api",
       "priceUsd": 0.64,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Fierce Guardianship",
+      "manaCost": "{2}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+      "scryfallUri": "https://scryfall.com/card/cmm/94/fierce-guardianship?utm_source=api",
+      "priceUsd": 64.97,
       "isNew": false,
       "delta": 0
     },
@@ -2655,18 +2586,6 @@
       "delta": 0
     },
     {
-      "name": "Sejiri Refuge",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/b/4/b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06.jpg?1783928291",
-      "scryfallUri": "https://scryfall.com/card/khc/118/sejiri-refuge?utm_source=api",
-      "priceUsd": 0.36,
-      "isNew": false,
-      "delta": 0
-    },
-    {
       "name": "Selesnya Guildgate",
       "manaCost": "",
       "qty": 1,
@@ -2811,6 +2730,18 @@
       "delta": 0
     },
     {
+      "name": "Sylvan Library",
+      "manaCost": "{1}{G}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/6/a/6ada256f-2e55-4c1f-b4d3-d7b10b498956.jpg?1783918436",
+      "scryfallUri": "https://scryfall.com/card/dmr/179/sylvan-library?utm_source=api",
+      "priceUsd": 27.48,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Temple of the False God",
       "manaCost": "",
       "qty": 1,
@@ -2943,14 +2874,14 @@
       "delta": 0
     },
     {
-      "name": "Fierce Guardianship",
-      "manaCost": "{2}{U}",
+      "name": "Seedborn Muse",
+      "manaCost": "{3}{G}{G}",
       "qty": 1,
-      "group": "Instant",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
-      "scryfallUri": "https://scryfall.com/card/cmm/94/fierce-guardianship?utm_source=api",
-      "priceUsd": 64.97,
+      "group": "Creature",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041",
+      "scryfallUri": "https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api",
+      "priceUsd": 18.19,
       "isNew": false,
       "delta": 0
     },
@@ -3011,18 +2942,6 @@
       "image": "https://cards.scryfall.io/normal/front/9/8/98b0a4a8-9319-451b-9b79-b0bca7a41e91.jpg?1783931091",
       "scryfallUri": "https://scryfall.com/card/iko/11/drannith-magistrate?utm_source=api",
       "priceUsd": 11.55,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Mystic Remora",
-      "manaCost": "{U}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
-      "scryfallUri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
-      "priceUsd": 12.19,
       "isNew": true,
       "delta": 1
     },
@@ -3098,18 +3017,6 @@
         "image": "https://cards.scryfall.io/normal/front/a/6/a6222cc6-996e-4b73-af87-e837bf1eb921.jpg?1783941186",
         "scryfallUri": "https://scryfall.com/card/cmd/182/aura-shards?utm_source=api",
         "priceUsd": 26.99,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Azami, Lady of Scrolls",
-        "manaCost": "{2}{U}{U}{U}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 5,
-        "image": "https://cards.scryfall.io/normal/front/f/a/fa727656-fb33-485b-9378-18b80cad42b9.jpg?1783915706",
-        "scryfallUri": "https://scryfall.com/card/cmm/74/azami-lady-of-scrolls?utm_source=api",
-        "priceUsd": 0.49,
         "isNew": false,
         "delta": 0
       },
@@ -3270,18 +3177,6 @@
         "delta": 0
       },
       {
-        "name": "Energy Flux",
-        "manaCost": "{2}{U}",
-        "qty": 1,
-        "group": "Enchantment",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/7/8/78ae772e-cd54-4860-b8a8-94c934853772.jpg?1783941452",
-        "scryfallUri": "https://scryfall.com/card/me4/48/energy-flux?utm_source=api",
-        "priceUsd": 0.26,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Enlightened Tutor",
         "manaCost": "{W}",
         "qty": 1,
@@ -3314,6 +3209,18 @@
         "image": "https://cards.scryfall.io/normal/front/6/e/6e01ec28-d815-47a8-ab0f-d383a4736ebe.jpg?1793021295",
         "scryfallUri": "https://scryfall.com/card/trc/527/evolving-wilds?utm_source=api",
         "priceUsd": 0.32,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Exotic Orchard",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
+        "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
+        "priceUsd": 0.23,
         "isNew": false,
         "delta": 0
       },
@@ -3750,14 +3657,14 @@
         "delta": 0
       },
       {
-        "name": "Sejiri Refuge",
-        "manaCost": "",
+        "name": "Seedborn Muse",
+        "manaCost": "{3}{G}{G}",
         "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/b/4/b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06.jpg?1783928291",
-        "scryfallUri": "https://scryfall.com/card/khc/118/sejiri-refuge?utm_source=api",
-        "priceUsd": 0.36,
+        "group": "Creature",
+        "cmc": 5,
+        "image": "https://cards.scryfall.io/normal/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041",
+        "scryfallUri": "https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api",
+        "priceUsd": 18.19,
         "isNew": false,
         "delta": 0
       },
@@ -3914,6 +3821,18 @@
         "image": "https://cards.scryfall.io/normal/front/4/6/4645eebf-c9fc-4ee7-b646-61dc1205b4b0.jpg?1793111861",
         "scryfallUri": "https://scryfall.com/card/trc/429/swords-to-plowshares?utm_source=api",
         "priceUsd": 1.05,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Sylvan Library",
+        "manaCost": "{1}{G}",
+        "qty": 1,
+        "group": "Enchantment",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/6/a/6ada256f-2e55-4c1f-b4d3-d7b10b498956.jpg?1783918436",
+        "scryfallUri": "https://scryfall.com/card/dmr/179/sylvan-library?utm_source=api",
+        "priceUsd": 27.48,
         "isNew": false,
         "delta": 0
       },
@@ -4206,7 +4125,7 @@
         "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/513-5034--46/",
-        "popularity": 373710
+        "popularity": 374243
       },
       {
         "id": "4131-4547",
@@ -4223,7 +4142,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-4547/",
-        "popularity": 68509
+        "popularity": 68622
       },
       {
         "id": "4131-4235",
@@ -4240,7 +4159,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}.\nRings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability.\nResolve the copy of Basalt Monolith's last ability, untapping it.\nActivate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nResolve the Basalt Monolith ability from step 2, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-4235/",
-        "popularity": 54994
+        "popularity": 55098
       },
       {
         "id": "542-5034",
@@ -4258,7 +4177,7 @@
         "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/542-5034/",
-        "popularity": 38437
+        "popularity": 38482
       },
       {
         "id": "4131-5390",
@@ -4275,7 +4194,7 @@
         "description": "Activate Basalt Monolith's first activated ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {2}, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-5390/",
-        "popularity": 26911
+        "popularity": 26934
       },
       {
         "id": "4222-5168",
@@ -4293,7 +4212,7 @@
         "description": "Activate Bloom Tender by tapping it, adding at least {G}{U}.\nActivate Freed from the Real's second ability by paying {U}, untapping Bloom Tender.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/4222-5168/",
-        "popularity": 24779
+        "popularity": 24832
       },
       {
         "id": "129-4222--140",
@@ -4312,7 +4231,7 @@
         "description": "Activate the mana dork by tapping it, adding at least {U}.\nKinnan triggers, adding {1}.\nActivate Freed from the Real by paying {U}, untapping the mana dork.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/129-4222--140/",
-        "popularity": 19783
+        "popularity": 19813
       },
       {
         "id": "2404-2608-4499",
@@ -4335,7 +4254,7 @@
         "description": "Activate Gaea's Cradle by tapping it, adding at least {G}{G}{G}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Gaea's Cradle.\nRepeat.",
         "bracketTag": "P",
         "url": "https://commanderspellbook.com/combo/2404-2608-4499/",
-        "popularity": 18407
+        "popularity": 18429
       },
       {
         "id": "2364-2608-4499",
@@ -4354,7 +4273,7 @@
         "description": "Activate Mana Vault by tapping it, adding {C}{C}{C}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Mana Vault.\nRepeat.",
         "bracketTag": "P",
         "url": "https://commanderspellbook.com/combo/2364-2608-4499/",
-        "popularity": 16496
+        "popularity": 16511
       },
       {
         "id": "3430-4131",
@@ -4371,7 +4290,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {9}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/3430-4131/",
-        "popularity": 15365
+        "popularity": 15379
       },
       {
         "id": "2645-5168",
@@ -4395,7 +4314,7 @@
         "description": "Activate Bloom Tender by tapping it, adding {W}{U}{B}{R}{G}.\nActivate Staff of Domination's third ability by paying {3} and tapping it, untapping Bloom Tender.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/2645-5168/",
-        "popularity": 15224
+        "popularity": 15256
       },
       {
         "id": "3525-5168",
@@ -4413,7 +4332,7 @@
         "description": "Activate Bloom Tender by tapping it, adding at least {G}{U}.\nActivate Pemmin's Aura's first ability by paying {U}, untapping Bloom Tender.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/3525-5168/",
-        "popularity": 15019
+        "popularity": 15059
       },
       {
         "id": "864-5352",
@@ -4438,7 +4357,7 @@
         "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/864-5352/",
-        "popularity": 12737
+        "popularity": 12753
       },
       {
         "id": "3779-6323",
@@ -4455,7 +4374,7 @@
         "description": "Declare Jumbo Cactuar as an attacker, triggering its ability, giving it +9999/+0 until end of turn.\nCast Swords to Plowshares by paying {W}, exiling Jumbo Cactuar and causing you to gain 10,000 life.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/3779-6323/",
-        "popularity": 12671
+        "popularity": 12700
       },
       {
         "id": "129-3525--140",
@@ -4474,7 +4393,7 @@
         "description": "Activate the mana dork by tapping it, adding at least {U}.\nKinnan triggers, adding {1}.\nActivate Pemmin's Aura by paying {U}, untapping the mana dork.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/129-3525--140/",
-        "popularity": 12486
+        "popularity": 12514
       },
       {
         "id": "4131-5149",
@@ -4491,7 +4410,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/4131-5149/",
-        "popularity": 11253
+        "popularity": 11274
       },
       {
         "id": "67-2034-4681",
@@ -4514,7 +4433,7 @@
         "description": "Activate Ashnod's Altar by sacrificing Karmic Guide.\nActivate Ashnod's Altar by sacrificing Reveillark.\nWhen Reveillark dies, it triggers, returning Karmic Guide and up to one other creature with power 2 or less from your graveyard to the battlefield.\nWhen Karmic Guide enters the battlefield, it triggers, returning Reveillark from your graveyard to the battlefield.\nRepeat.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/67-2034-4681/",
-        "popularity": 11217
+        "popularity": 11232
       },
       {
         "id": "570-4222",
@@ -4532,7 +4451,7 @@
         "description": "Activate Faeburrow Elder by tapping it, adding {W}{U}{G}.\nActivate Freed from the Real's second ability by paying {U}, untapping Faeburrow Elder.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/570-4222/",
-        "popularity": 10433
+        "popularity": 10450
       },
       {
         "id": "527-2608-4499",
@@ -4555,7 +4474,7 @@
         "description": "Activate Selvala by paying {G} and tapping it, adding at least {3}{G}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Selvala.\nRepeat.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/527-2608-4499/",
-        "popularity": 10241
+        "popularity": 10256
       },
       {
         "id": "4131-4684",
@@ -4572,91 +4491,13 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-4684/",
-        "popularity": 10211
+        "popularity": 10210
       }
     ]
   },
   "manaSuggestions": [
     {
-      "id": "a622ab07-a9b7-42d5-848c-d9994d9a634a",
-      "reason": "[[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped.",
-      "changes": [
-        {
-          "action": "remove",
-          "name": "Sejiri Refuge",
-          "qty": 1,
-          "reason": "[[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped.",
-          "card": {
-            "name": "Sejiri Refuge",
-            "oracleId": "73b3e242-075d-4c4d-9b09-6fef1633c348",
-            "manaCost": "",
-            "cmc": 0,
-            "typeLine": "Land",
-            "oracleText": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {W} or {U}.",
-            "colors": [],
-            "colorIdentity": [
-              "U",
-              "W"
-            ],
-            "producedMana": [
-              "U",
-              "W"
-            ],
-            "isLand": true,
-            "isMdfcLand": false,
-            "entersTapped": true,
-            "legalCommander": true,
-            "gameChanger": false,
-            "canBeCommander": false,
-            "priceUsd": 0.36,
-            "image": "https://cards.scryfall.io/normal/front/b/4/b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06.jpg?1783928291",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/b/4/b474bfdd-e0b2-4b96-b8eb-84ced9ac5a06.jpg?1783928291",
-            "scryfallUri": "https://scryfall.com/card/khc/118/sejiri-refuge?utm_source=api",
-            "roles": [
-              "land"
-            ]
-          }
-        },
-        {
-          "action": "add",
-          "name": "Exotic Orchard",
-          "qty": 1,
-          "reason": "[[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped.",
-          "card": {
-            "name": "Exotic Orchard",
-            "oracleId": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
-            "manaCost": "",
-            "cmc": 0,
-            "typeLine": "Land",
-            "oracleText": "{T}: Add one mana of any color that a land an opponent controls could produce.",
-            "colors": [],
-            "colorIdentity": [],
-            "producedMana": [
-              "B",
-              "G",
-              "R",
-              "U",
-              "W"
-            ],
-            "isLand": true,
-            "isMdfcLand": false,
-            "entersTapped": false,
-            "legalCommander": true,
-            "gameChanger": false,
-            "canBeCommander": false,
-            "priceUsd": 0.23,
-            "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-            "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
-            "roles": [
-              "land"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "79e08ca4-850e-4547-83bf-b4db7eab06df",
+      "id": "71f9aaa5-1f18-4153-982d-6e7ae20ca61a",
       "reason": "[[Selesnya Guildgate]] always enters tapped; [[Glacial Fortress]] makes blue and white untapped.",
       "changes": [
         {
@@ -4734,7 +4575,7 @@
       ]
     },
     {
-      "id": "dd1d42e7-a26c-4e55-9256-ccf4995c8d07",
+      "id": "9c8288c4-bb73-4f01-9e06-ec790096ee31",
       "reason": "[[Selesnya Sanctuary]] always enters tapped; [[City of Brass]] makes green and blue and white untapped.",
       "changes": [
         {
@@ -4810,6 +4651,84 @@
           }
         }
       ]
+    },
+    {
+      "id": "c1684bfe-0773-463a-bcbc-0850820e12f5",
+      "reason": "[[Simic Guildgate]] always enters tapped; [[Prairie Stream]] makes blue and white untapped.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Simic Guildgate",
+          "qty": 1,
+          "reason": "[[Simic Guildgate]] always enters tapped; [[Prairie Stream]] makes blue and white untapped.",
+          "card": {
+            "name": "Simic Guildgate",
+            "oracleId": "e8705df9-6439-4930-91b6-229f818559af",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land — Gate",
+            "oracleText": "This land enters tapped.\n{T}: Add {G} or {U}.",
+            "colors": [],
+            "colorIdentity": [
+              "G",
+              "U"
+            ],
+            "producedMana": [
+              "G",
+              "U"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": true,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.18,
+            "image": "https://cards.scryfall.io/normal/front/9/6/96590855-1ee5-4d69-9070-776e23f71976.jpg?1783908898",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/9/6/96590855-1ee5-4d69-9070-776e23f71976.jpg?1783908898",
+            "scryfallUri": "https://scryfall.com/card/fdn/695/simic-guildgate?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "Prairie Stream",
+          "qty": 1,
+          "reason": "[[Simic Guildgate]] always enters tapped; [[Prairie Stream]] makes blue and white untapped.",
+          "card": {
+            "name": "Prairie Stream",
+            "oracleId": "5330e24a-8568-446e-840a-594cd08bd1bc",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land — Plains Island",
+            "oracleText": "({T}: Add {W} or {U}.)\nThis land enters tapped unless you control two or more basic lands.",
+            "colors": [],
+            "colorIdentity": [
+              "U",
+              "W"
+            ],
+            "producedMana": [
+              "U",
+              "W"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.29,
+            "image": "https://cards.scryfall.io/normal/front/d/d/dd3d841f-9bac-4b4d-bf21-2dfadd1397fc.jpg?1793021358",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/d/d/dd3d841f-9bac-4b4d-bf21-2dfadd1397fc.jpg?1793021358",
+            "scryfallUri": "https://scryfall.com/card/trc/548/prairie-stream?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
     }
   ],
   "synergies": [
@@ -4840,7 +4759,7 @@
         "Selesnya Sanctuary",
         "Mana Vault"
       ],
-      "explanation": "[[Hokori, Dust Drinker]] keeps lands from untapping normally, but [[Derevi, Empyrial Tactician]] turns combat hits into extra untaps of [[Selesnya Sanctuary]] for two mana or [[Mana Vault]] for three. The artifact also keeps your mana production from depending entirely on lands."
+      "explanation": "[[Hokori, Dust Drinker]] keeps lands from untapping normally, but [[Derevi, Empyrial Tactician]] turns combat hits into extra untaps of [[Selesnya Sanctuary]] for two mana or, in the suggested deck, [[Mana Vault]] for three. The artifact also keeps your mana production from depending entirely on lands."
     },
     {
       "title": "Untap and Tax",
@@ -4924,7 +4843,7 @@
         "Island",
         "Hallowed Fountain"
       ],
-      "explanation": "Each time [[Sun Titan]] enters or attacks, it can return a sacrificed [[Flooded Strand]] directly to the battlefield. Sacrifice it again to build your mana base with [[Island]] or [[Hallowed Fountain]], leaving it ready for the next trigger."
+      "explanation": "Each time [[Sun Titan]] enters or attacks, it can return a sacrificed [[Flooded Strand]] directly to the battlefield. Sacrifice it again to build your mana base with [[Island]] or, in the suggested deck, [[Hallowed Fountain]], leaving it ready for the next trigger."
     },
     {
       "title": "Nest on Repeat",
@@ -4944,94 +4863,216 @@
         "Fierce Guardianship"
       ],
       "explanation": "[[Rising Waters]] restricts land untaps, but combat damage triggers from [[Derevi, Empyrial Tactician]] let you untap lands outside your untap step. With your commander in play, [[Fierce Guardianship]] lets you spend that mana developing your board and still counter a noncreature spell aimed at breaking the lock."
+    },
+    {
+      "title": "Find the Lock",
+      "cards": [
+        "Sylvan Library",
+        "Enlightened Tutor",
+        "Opposition",
+        "Derevi, Empyrial Tactician"
+      ],
+      "explanation": "Put [[Opposition]] on top with [[Enlightened Tutor]], then use [[Sylvan Library]] to keep it and see two more cards without paying life. Once [[Opposition]] is down, combat-damage triggers from [[Derevi, Empyrial Tactician]] can untap attackers so you can use them to tap opposing permanents."
+    },
+    {
+      "title": "Shuffle Away the Rejects",
+      "cards": [
+        "Sylvan Library",
+        "Flooded Strand"
+      ],
+      "explanation": "After [[Sylvan Library]] puts two unwanted cards back, crack [[Flooded Strand]] to shuffle them away so your next draw step can see fresh cards."
+    },
+    {
+      "title": "Your Lands, Their Turns",
+      "cards": [
+        "Seedborn Muse",
+        "Winter Orb",
+        "Derevi, Empyrial Tactician"
+      ],
+      "explanation": "An untapped [[Winter Orb]] limits players to one land during their own untap steps, but [[Seedborn Muse]] untaps all your lands during each opponent’s untap step. If you spend that mana before your turn, combat damage triggers from [[Derevi, Empyrial Tactician]] can untap those lands again."
+    },
+    {
+      "title": "No Rest for Blockers",
+      "cards": [
+        "Seedborn Muse",
+        "Stoic Angel",
+        "Glare of Subdual",
+        "Derevi, Empyrial Tactician"
+      ],
+      "explanation": "[[Stoic Angel]] lets each opponent untap at most one creature during their untap step, while [[Seedborn Muse]] untaps your whole team during that same step. Use [[Glare of Subdual]] to tap the creature they just untapped, then use [[Derevi, Empyrial Tactician]] to untap your attackers when they connect so they can help keep blockers tapped."
+    },
+    {
+      "title": "Turn Tokens into Counters",
+      "cards": [
+        "Seedborn Muse",
+        "Opposition",
+        "Stonybrook Schoolmaster",
+        "Voidmage Prodigy"
+      ],
+      "explanation": "Tap [[Stonybrook Schoolmaster]] to pay for [[Opposition]], making a Wizard token while tapping down an opposing permanent. [[Seedborn Muse]] resets your creatures and mana sources on each opponent’s turn, letting you repeat the play and hold up blue mana for [[Voidmage Prodigy]] to turn those tokens into counterspells."
+    },
+    {
+      "title": "Slime Around the Table",
+      "cards": [
+        "Seedborn Muse",
+        "Roon of the Hidden Realm",
+        "Acidic Slime"
+      ],
+      "explanation": "[[Seedborn Muse]] untaps [[Roon of the Hidden Realm]] and the mana sources that pay for its ability on each opponent’s turn. Blink [[Acidic Slime]] before that turn’s end step to destroy another land, artifact, or enchantment when it returns."
+    },
+    {
+      "title": "Tap Their Land, Keep Its Colors",
+      "cards": [
+        "Exotic Orchard",
+        "Derevi, Empyrial Tactician",
+        "Hokori, Dust Drinker",
+        "Opposition"
+      ],
+      "explanation": "Use [[Opposition]] to tap the land an opponent untaps with [[Hokori, Dust Drinker]]; even tapped, it still counts toward the colors [[Exotic Orchard]] can produce. On your turn, combat damage triggers from [[Derevi, Empyrial Tactician]] let you untap [[Exotic Orchard]] for additional colored mana."
+    },
+    {
+      "title": "Bant on Two Lands",
+      "cards": [
+        "Exotic Orchard",
+        "Selesnya Sanctuary",
+        "Land Equilibrium"
+      ],
+      "explanation": "[[Selesnya Sanctuary]] taps for two mana but returns a land when it enters, keeping your land count low so [[Land Equilibrium]] catches more opponents. [[Exotic Orchard]] can supply blue from lands opponents already control, covering all three deck colors across just two lands."
+    },
+    {
+      "title": "When the Orchard Makes Squirrels",
+      "cards": [
+        "Exotic Orchard",
+        "Squirrel Nest",
+        "Seedborn Muse",
+        "Glare of Subdual"
+      ],
+      "explanation": "[[Squirrel Nest]] lets [[Exotic Orchard]] make a token for [[Glare of Subdual]] when you don't need the mana or the table can't supply the right color. [[Seedborn Muse]] untaps the enchanted land on each opponent's turn, giving you that choice again."
+    },
+    {
+      "title": "Removal That Can Fix Your Mana",
+      "cards": [
+        "Exotic Orchard",
+        "Path to Exile"
+      ],
+      "explanation": "[[Exotic Orchard]] can borrow white from one opponent's land to cast [[Path to Exile]] on another opponent's creature. If that player searches for a basic that adds a new color to the table's mana options, [[Exotic Orchard]] can produce that color immediately, even though the basic enters tapped."
+    },
+    {
+      "title": "Upkeep Squeeze",
+      "cards": [
+        "Seedborn Muse",
+        "Rising Waters",
+        "Opposition"
+      ],
+      "explanation": "[[Rising Waters]] stops lands from untapping on their controllers' turns, but [[Seedborn Muse]] untaps your lands and creatures on every opponent's turn. Use those creatures with [[Opposition]] to tap the land that opponent untaps in upkeep, forcing them to use any mana they float from it before their main phase."
+    },
+    {
+      "title": "Send Them Elsewhere",
+      "cards": [
+        "Seedborn Muse",
+        "Bident of Thassa",
+        "Windborn Muse",
+        "Derevi, Empyrial Tactician"
+      ],
+      "explanation": "[[Seedborn Muse]] readies [[Bident of Thassa]] on each opponent's turn so you can force their creatures to attack, while [[Windborn Muse]] makes it costly to send those attackers at you. Creatures that stay tapped leave fewer blockers for your next swing, when combat hits draw cards and trigger [[Derevi, Empyrial Tactician]]."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "Use combat damage triggers from [[Derevi, Empyrial Tactician]] to untap your mana while [[Opposition]] squeezes opposing lands. Close with a huge [[Finale of Devastation]] attack or make opponents draw out with [[Stroke of Genius]].",
+      "summary": "Slow opponents with [[Winter Orb]] while [[Derevi, Empyrial Tactician]] turns combat hits into extra mana. Pour infinite mana into [[Finale of Devastation]] to finish with one big attack.",
       "early": [
-        "Play [[Bloom Tender]] early so it can tap for three mana once your commander arrives.",
-        "Use [[Cultivate]] to fix your colors before [[Winter Orb]] slows down land untaps.",
-        "Attack with [[Lu Xun, Scholar General]] for cards and an untap once your commander arrives."
+        "Play [[Bloom Tender]] early for three mana per tap once [[Derevi, Empyrial Tactician]] arrives.",
+        "Find [[Basalt Monolith]] with [[Enlightened Tutor]] if you already have [[Kinnan, Bonder Prodigy]]."
       ],
       "mid": [
-        "Use [[Opposition]] to tap [[Winter Orb]] during the end step before your turn.",
-        "Tap [[Stonybrook Schoolmaster]] with [[Opposition]] to make tokens that can tap more opposing lands.",
-        "Use combat damage triggers from [[Derevi, Empyrial Tactician]] to untap [[The One Ring]] for extra draws."
+        "Use [[Derevi, Empyrial Tactician]] triggers to untap [[Bloom Tender]] after your attackers connect.",
+        "Tap [[Stonybrook Schoolmaster]] with [[Opposition]], then use the new token to tap something else.",
+        "Tap [[Winter Orb]] with [[Opposition]] during the end step before your turn to untap freely."
       ],
       "late": [
         "Overload [[Cyclonic Rift]] before your turn to clear blockers for [[Finale of Devastation]].",
-        "Blink [[Eternal Witness]] with [[Emiel the Blessed]] to recover a spent [[Finale of Devastation]]."
+        "Blink [[Eternal Witness]] with [[Emiel the Blessed]] to recover a countered [[Finale of Devastation]]."
       ],
       "winConditions": [
-        "Pair [[Kinnan, Bonder Prodigy]] with [[Basalt Monolith]] for unlimited colorless mana.",
-        "Use that mana and one blue to deck an opponent with [[Stroke of Genius]].",
-        "Equip [[Faeburrow Elder]] with [[Sword of the Paruns]] alongside [[Kinnan, Bonder Prodigy]] to fuel [[Finale of Devastation]]."
+        "Pair [[Kinnan, Bonder Prodigy]] and [[Basalt Monolith]] to power a lethal [[Finale of Devastation]].",
+        "Pump [[Squirrel Nest]] tokens with [[Mirror Entity]] and tap blockers with [[Opposition]] before attacking.",
+        "Use infinite colorless and one blue to deck the last opponent with [[Stroke of Genius]]."
       ],
       "keyCards": [
         {
           "name": "Derevi, Empyrial Tactician",
-          "why": "Turns combat damage into extra mana or tapped blockers."
+          "why": "Untaps your mana sources whenever your creatures hit a player."
         },
         {
           "name": "Opposition",
-          "why": "Turns spare creatures into ways to tap opposing lands."
-        },
-        {
-          "name": "Emiel the Blessed",
-          "why": "Blinks [[Derevi, Empyrial Tactician]] to untap permanents again."
-        }
-      ],
-      "mulligan": "Keep a hand with access to all three colors, early mana from [[Bloom Tender]] or [[Cultivate]], and a creature that can connect in combat.",
-      "watchOut": [
-        "Don't play [[Winter Orb]] until you can keep your own mana flowing.",
-        "[[Lightning Greaves]] prevents [[Emiel the Blessed]] from blinking the equipped creature.",
-        "[[Energy Flux]] taxes your own [[Basalt Monolith]] and [[Winter Orb]] too."
-      ]
-    },
-    "optimized": {
-      "summary": "This deck uses combat hits to untap its own mana sources while restricting opponents’ mana. It wins with boosted attackers or by making an opponent draw more cards than they have left.",
-      "early": [
-        "Lead with [[Birds of Paradise]] to fix your colors.",
-        "Play [[Bloom Tender]] before [[Derevi, Empyrial Tactician]] so it can tap for three colors."
-      ],
-      "mid": [
-        "Attack with [[Lu Xun, Scholar General]] to draw cards and trigger [[Derevi, Empyrial Tactician]].",
-        "Use [[Opposition]] to tap [[Winter Orb]] before your untap step.",
-        "Tap [[Stonybrook Schoolmaster]] with [[Opposition]] to make another creature you can tap."
-      ],
-      "late": [
-        "Overload [[Cyclonic Rift]] to clear blockers before your big attack.",
-        "Loop [[Basalt Monolith]] with [[Kinnan, Bonder Prodigy]] for unlimited colorless mana.",
-        "Give your creatures haste and a huge boost with [[Finale of Devastation]] at ten or more."
-      ],
-      "winConditions": [
-        "Spend unlimited colorless mana on [[Stroke of Genius]] to deck one opponent.",
-        "Use [[Finale of Devastation]] to turn your [[Squirrel Nest]] tokens into lethal attackers."
-      ],
-      "keyCards": [
-        {
-          "name": "Derevi, Empyrial Tactician",
-          "why": "Turns combat hits into extra mana or tapped blockers."
-        },
-        {
-          "name": "Opposition",
-          "why": "Turns spare creatures into ways to tap opposing lands."
+          "why": "Lets spare creatures tap lands during opponents' upkeeps."
         },
         {
           "name": "Winter Orb",
-          "why": "Restricts land untaps while it stays untapped."
+          "why": "Limits land untaps until [[Opposition]] taps it."
+        },
+        {
+          "name": "Seedborn Muse",
+          "why": "Untaps your creatures for [[Opposition]] on every opponent's turn."
         },
         {
           "name": "Kinnan, Bonder Prodigy",
-          "why": "Lets [[Basalt Monolith]] produce more mana than it costs to untap."
+          "why": "Boosts your mana creatures and goes infinite with [[Basalt Monolith]]."
+        },
+        {
+          "name": "Finale of Devastation",
+          "why": "Finds combo creatures and turns excess mana into lethal attacks."
         }
       ],
-      "mulligan": "Keep lands that cover all three colors and early acceleration like [[Birds of Paradise]] or [[Bloom Tender]].",
+      "mulligan": "Keep early green, a path to all three colors, and [[Bloom Tender]] or [[Cultivate]].",
       "watchOut": [
-        "Three mana from [[Bloom Tender]] only breaks even with [[Sword of the Paruns]].",
-        "Use the command-zone ability of [[Derevi, Empyrial Tactician]] to bypass [[Drannith Magistrate]].",
-        "Save [[Fierce Guardianship]] for removal aimed at [[Opposition]] or your combo pieces."
+        "Save two green mana for [[Finale of Devastation]] when looping [[Basalt Monolith]].",
+        "At three colors, [[Bloom Tender]] alone only breaks even with [[Sword of the Paruns]]."
+      ]
+    },
+    "optimized": {
+      "summary": "[[Derevi, Empyrial Tactician]] untaps your mana sources while [[Opposition]] and [[Winter Orb]] slow opponents down. Win with token attacks or pour infinite mana into [[Finale of Devastation]].",
+      "early": [
+        "Lead with [[Birds of Paradise]] or [[Bloom Tender]] to bring [[Derevi, Empyrial Tactician]] out early.",
+        "Find [[Opposition]] with [[Enlightened Tutor]] when you have creatures to tap."
+      ],
+      "mid": [
+        "Use combat hits to untap [[Mana Vault]] with [[Derevi, Empyrial Tactician]].",
+        "Tap [[Stonybrook Schoolmaster]] with [[Opposition]], then use its fresh token to tap something else.",
+        "Tap [[Winter Orb]] with [[Opposition]] during the end step before your turn."
+      ],
+      "late": [
+        "[[Kinnan, Bonder Prodigy]] makes [[Basalt Monolith]] tap for four, so each untap nets one mana.",
+        "Overload [[Cyclonic Rift]] before your turn to clear blockers for your [[Squirrel Nest]] tokens.",
+        "Blink [[Eternal Witness]] with [[Emiel the Blessed]] to recover [[Finale of Devastation]] after a counterspell."
+      ],
+      "winConditions": [
+        "Set X to ten or more on [[Finale of Devastation]], then attack with oversized creatures.",
+        "Tap blockers with [[Opposition]] before combat, then swing with your [[Squirrel Nest]] tokens.",
+        "Make the last opponent draw their library plus one with [[Stroke of Genius]]."
+      ],
+      "keyCards": [
+        {
+          "name": "Derevi, Empyrial Tactician",
+          "why": "Its command zone ability dodges commander tax and spell counters."
+        },
+        {
+          "name": "Opposition",
+          "why": "It uses spare creatures to tap opposing lands during upkeep."
+        },
+        {
+          "name": "Seedborn Muse",
+          "why": "It untaps your creatures each opposing turn for more [[Opposition]] activations."
+        },
+        {
+          "name": "Bloom Tender",
+          "why": "It makes three colors once [[Derevi, Empyrial Tactician]] is out."
+        }
+      ],
+      "mulligan": "Keep two or three lands and early color fixing like [[Birds of Paradise]].",
+      "watchOut": [
+        "Save two green for [[Finale of Devastation]] or one blue for [[Stroke of Genius]].",
+        "Save [[Fierce Guardianship]] for board wipes that would leave [[Opposition]] without creatures to tap."
       ]
     }
   },
@@ -5516,11 +5557,6 @@
       "scryfallUri": "https://scryfall.com/card/iko/11/drannith-magistrate?utm_source=api",
       "priceUsd": 11.55
     },
-    "Mystic Remora": {
-      "image": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
-      "scryfallUri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
-      "priceUsd": 12.19
-    },
     "Hallowed Fountain": {
       "image": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
       "scryfallUri": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
@@ -5560,11 +5596,6 @@
       "image": "https://cards.scryfall.io/normal/front/b/d/bd1d13f7-fd38-4f0b-a8e0-1eac78668117.jpg?1783911233",
       "scryfallUri": "https://scryfall.com/card/mh3/235/windswept-heath?utm_source=api",
       "priceUsd": 12.11
-    },
-    "Force of Will": {
-      "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-      "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
-      "priceUsd": 56.35
     },
     "Crop Rotation": {
       "image": "https://cards.scryfall.io/normal/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448",
@@ -5720,6 +5751,16 @@
       "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
       "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
       "priceUsd": 10.48
+    },
+    "Sylvan Library": {
+      "image": "https://cards.scryfall.io/normal/front/6/a/6ada256f-2e55-4c1f-b4d3-d7b10b498956.jpg?1783918436",
+      "scryfallUri": "https://scryfall.com/card/dmr/179/sylvan-library?utm_source=api",
+      "priceUsd": 27.48
+    },
+    "Prairie Stream": {
+      "image": "https://cards.scryfall.io/normal/front/d/d/dd3d841f-9bac-4b4d-bf21-2dfadd1397fc.jpg?1793021358",
+      "scryfallUri": "https://scryfall.com/card/trc/548/prairie-stream?utm_source=api",
+      "priceUsd": 0.29
     }
   },
   "edits": [
@@ -5948,6 +5989,81 @@
           "name": "Fierce Guardianship",
           "qty": 1,
           "reason": "[[Fierce Guardianship]] protects your engine or stops an opposing noncreature spell even after you've tapped out, as long as you control [[Derevi, Empyrial Tactician]]. [[Condemn]] can only answer a creature that's already attacking."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T11:24:52.564Z",
+      "request": "for now replace energy flux with sylvan library",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Energy Flux",
+          "qty": 1,
+          "reason": "[[Energy Flux]] taxes your own artifacts as well as your opponents’."
+        },
+        {
+          "action": "add",
+          "name": "Sylvan Library",
+          "qty": 1,
+          "reason": "[[Sylvan Library]] improves draw quality starting on turn two if cast before that turn’s draw step, and lets you pay life to keep extra cards."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T11:28:26.176Z",
+      "request": "ok, fine replace azami",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Azami, Lady of Scrolls",
+          "qty": 1,
+          "reason": "The deck has few Wizards and already has other repeatable draw engines."
+        },
+        {
+          "action": "add",
+          "name": "Seedborn Muse",
+          "qty": 1,
+          "reason": "Untaps your lands and creatures during each opponent’s untap step, giving you mana for interaction and creatures to tap for [[Opposition]]."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T11:34:55.746Z",
+      "request": "Mana base: [[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped.",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Sejiri Refuge",
+          "qty": 1,
+          "reason": "[[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped."
+        },
+        {
+          "action": "add",
+          "name": "Exotic Orchard",
+          "qty": 1,
+          "reason": "[[Sejiri Refuge]] always enters tapped; [[Exotic Orchard]] makes green and blue and white untapped."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T15:59:17.125Z",
+      "request": "Swap: Azami, Lady of Scrolls → Seedborn Muse",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Azami, Lady of Scrolls",
+          "qty": 1,
+          "reason": "Untaps your lands and creatures during each opponent’s untap step, giving you mana for interaction and creatures to tap for [[Opposition]]."
+        },
+        {
+          "action": "add",
+          "name": "Seedborn Muse",
+          "qty": 1,
+          "reason": "Untaps your lands and creatures during each opponent’s untap step, giving you mana for interaction and creatures to tap for [[Opposition]]."
         }
       ]
     }
