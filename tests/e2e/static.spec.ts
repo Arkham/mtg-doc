@@ -51,6 +51,51 @@ test.describe("static site", () => {
     await expectNoHorizontalOverflow(page);
   });
 
+  test("the wishlist lists the cards the swaps bring in, with a count, a price and the decks that want them", async ({
+    page,
+    isMobile,
+  }) => {
+    await page.goto(STATIC_URL);
+    const tab = page.getByRole("tab", { name: /Wishlist/ });
+    await (isMobile ? tab.tap() : tab.click());
+    await expect(page.locator(".deck-card")).toHaveCount(0);
+    const rows = page.locator(".wishlist-cards li");
+    expect(await rows.count()).toBeGreaterThan(6);
+    await expect(tab.locator(".count")).toHaveText(String(await rows.count()));
+    await expect(page.locator(".wishlist > p").first()).toHaveText(
+      /^\d+ cards the suggested swaps bring in, \d+ copies in all · \$\d+\.\d\d/,
+    );
+    const first = rows.first();
+    await expect(first.locator(".wish-count")).toHaveText("1×");
+    await expect(first.locator(".wish-price")).toHaveText(/^\$\d+\.\d\d$/);
+    // The deck published without suggestions wishes for nothing.
+    const chips = page.locator(".wishlist-cards .deck-chip");
+    await expect(chips).toHaveCount(await rows.count());
+    for (const href of await chips.evaluateAll((as) => as.map((a) => a.getAttribute("href"))))
+      expect(href).toBe(`decks/${OPTIMIZED}/`);
+    await expectNoHorizontalOverflow(page);
+
+    const name = (await first.locator(".card-name a").textContent())!;
+    await page.getByPlaceholder("Search cards or commanders…").fill(name);
+    await expect(rows).toHaveCount(1);
+    await page.getByPlaceholder("Search cards or commanders…").fill("nothing like this");
+    await expect(page.getByText("No card on the wishlist matches.")).toBeVisible();
+    await page.getByPlaceholder("Search cards or commanders…").fill("");
+
+    const link = first.locator(".card-name a");
+    if (isMobile) {
+      await link.tap();
+      await expect(page.getByRole("dialog")).toHaveAttribute("aria-label", name);
+      await page.getByRole("button", { name: "Close" }).tap();
+    } else {
+      await link.hover();
+      await expect(page.locator(".card-preview")).toHaveAttribute("src", /cards\.scryfall\.io/);
+    }
+
+    await (isMobile ? first.locator(".deck-chip").tap() : first.locator(".deck-chip").click());
+    await expect(page.getByRole("heading", { name: "Optimized deck" })).toBeVisible();
+  });
+
   test("back from a deck, the deck list is where it was left, by the browser or the Back button", async ({
     page,
   }) => {

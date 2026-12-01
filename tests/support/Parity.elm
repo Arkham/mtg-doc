@@ -13,6 +13,7 @@ import Route
 import RunCopy
 import Site
 import Types
+import Wishlist
 
 
 port request : (D.Value -> msg) -> Sub msg
@@ -77,6 +78,21 @@ run value =
                 (\site routes -> E.list (Route.href site >> E.string) routes)
                 (field "isStatic" Site.decoder)
                 (field "routes" (D.list Route.decoder))
+                |> Result.withDefault E.null
+
+        Ok "wishlist" ->
+            field "decks" (D.list Types.deckSummaryDecoder)
+                |> Result.map
+                    (Wishlist.fromDecks
+                        >> E.list
+                            (\w ->
+                                E.list identity
+                                    [ E.string w.name
+                                    , Maybe.map E.float w.preview.priceUsd |> Maybe.withDefault E.null
+                                    , E.list (.slug >> Types.encodeSlug) w.decks
+                                    ]
+                            )
+                    )
                 |> Result.withDefault E.null
 
         Ok "taskLabels" ->

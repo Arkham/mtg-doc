@@ -139,6 +139,8 @@ export interface DeckSummary {
   cards: string[];
   /** The commanders' cards, so the deck list can show what they do. */
   commanderPreviews?: Record<string, CardPreview>;
+  /** The cards the suggested swaps bring in, with their prices: what the owner would have to get. */
+  wishlist?: Record<string, CardPreview>;
 }
 
 export interface Swap {

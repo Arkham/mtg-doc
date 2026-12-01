@@ -1,11 +1,12 @@
-module Page.Home exposing (Mode, Model, Msg, Out(..), Photo, Reading, init, update, view)
+module Page.Home exposing (Mode, Model, Msg, Out(..), Photo, Reading, Showing, init, update, view)
 
 import Api
 import Dict
 import Env exposing (Env)
 import File exposing (File)
 import File.Select
-import Html exposing (Html, a, button, div, figure, h1, h2, img, input, node, p, section, span, strong, text, textarea)
+import Format
+import Html exposing (Html, a, button, div, figure, h1, h2, img, input, li, node, p, section, span, strong, text, textarea, ul)
 import Html.Attributes exposing (accept, attribute, disabled, height, hidden, multiple, style, value, width)
 import Html.Events exposing (on, onClick, onInput, preventDefaultOn)
 import Json.Decode as D
@@ -22,11 +23,19 @@ import Ui.Click as Click
 import Ui.Icons as Icons
 import Ui.Mana as Mana
 import Ui.Style exposing (ariaSelected, aura)
+import Wishlist exposing (Wish)
 
 
 type Mode
     = Image
     | TextList
+
+
+{-| What the decks section lists: the decks, or the cards their suggested swaps bring in.
+-}
+type Showing
+    = Decks
+    | Wishes
 
 
 {-| Reading the deck: not asked to; sent (a list is read at once); photos being read, as far as
@@ -51,6 +60,7 @@ type alias Model =
     , reading : Reading
     , drag : Bool
     , filter : String
+    , showing : Showing
     }
 
 
@@ -72,6 +82,7 @@ type Msg
     | PollDue String
     | GotJob String (Result String RecognitionJob)
     | ChangedFilter String
+    | ChoseShowing Showing
 
 
 {-| A deck read from photos or a list, ready for review.
@@ -93,6 +104,7 @@ init env decks =
       , reading = Idle
       , drag = False
       , filter = ""
+      , showing = Decks
       }
     , Api.decksUnlessKnown env.site decks GotDecks
     )
@@ -245,6 +257,9 @@ update config msg model =
         ChangedFilter f ->
             ( { model | filter = f }, Cmd.none, Nothing )
 
+        ChoseShowing showing ->
+            ( { model | showing = showing }, Cmd.none, Nothing )
+
 
 done : Loadable AppConfig -> Recognition -> Model -> ( Model, Cmd Msg, Maybe Out )
 done config result model =
@@ -310,13 +325,32 @@ welcome env decks =
         ]
 
 
-deckGallery : Env -> String -> List DeckSummary -> Html Msg
-deckGallery env filter decks =
+deckGallery : Env -> Model -> List DeckSummary -> Html Msg
+deckGallery env model decks =
     let
-        shown =
-            List.filter
-                (\d -> String.contains (String.toLower filter) (String.toLower (slugToString d.slug ++ " " ++ String.join " " d.commanders)))
-                decks
+        matches haystack =
+            String.contains (String.toLower model.filter) (String.toLower haystack)
+
+        deckWords d =
+            slugToString d.slug ++ " " ++ String.join " " d.commanders
+
+        wishes =
+            Wishlist.fromDecks decks
+
+        showing =
+            if List.isEmpty wishes then
+                Decks
+
+            else
+                model.showing
+
+        searchable =
+            case showing of
+                Decks ->
+                    List.length decks
+
+                Wishes ->
+                    List.length wishes
     in
     section []
         [ div [ class "section-head" ]
@@ -329,13 +363,30 @@ deckGallery env filter decks =
                         "Your decks"
                     )
                 ]
-            , if List.length decks > 6 then
+            , if List.isEmpty wishes then
+                text ""
+
+              else
+                div [ class "segmented", attribute "role" "tablist", attribute "aria-label" "What to list" ]
+                    [ button [ attribute "role" "tab", ariaSelected (showing == Decks), onClick (ChoseShowing Decks) ]
+                        [ span [] [ text "Decks", span [ class "count" ] [ text (String.fromInt (List.length decks)) ] ] ]
+                    , button [ attribute "role" "tab", ariaSelected (showing == Wishes), onClick (ChoseShowing Wishes) ]
+                        [ span [] [ text "Wishlist", span [ class "count" ] [ text (String.fromInt (List.length wishes)) ] ] ]
+                    ]
+            , if searchable > 6 then
                 input
                     [ type_ "search"
                     , class "deck-filter"
-                    , placeholder "Search commanders…"
-                    , value filter
-                    , Ui.Attr.valueAttr filter
+                    , placeholder
+                        (case showing of
+                            Decks ->
+                                "Search commanders…"
+
+                            Wishes ->
+                                "Search cards or commanders…"
+                        )
+                    , value model.filter
+                    , Ui.Attr.valueAttr model.filter
                     , onInput ChangedFilter
                     ]
                     []
@@ -355,8 +406,103 @@ deckGallery env filter decks =
 
           else
             text ""
-        , div [ class "deck-grid" ] (List.map (deckCard env) shown)
+        , case showing of
+            Decks ->
+                div [ class "deck-grid" ] (List.map (deckCard env) (List.filter (deckWords >> matches) decks))
+
+            Wishes ->
+                wishlist env
+                    wishes
+                    (List.filter (\w -> matches (w.name ++ " " ++ String.join " " (List.map deckWords w.decks))) wishes)
         ]
+
+
+{-| The cards every deck's swaps bring in, each with how many decks want it (one copy each) and
+which: the chips open those decks' suggestions.
+-}
+wishlist : Env -> List Wish -> List Wish -> Html Msg
+wishlist env wishes shown =
+    let
+        copies =
+            List.sum (List.map (.decks >> List.length) wishes)
+
+        priced =
+            List.filterMap (\w -> Maybe.map (\price -> price * toFloat (List.length w.decks)) w.preview.priceUsd) wishes
+
+        unpriced =
+            List.length (List.filter (\w -> w.preview.priceUsd == Nothing) wishes)
+
+        card w =
+            Just { image = w.preview.image, scryfallUri = w.preview.scryfallUri }
+
+        ctx =
+            Card.withGallery (Card.galleryItems Dict.empty (List.map (\w -> ( w.name, card w )) shown))
+                { index = Dict.empty, gallery = Nothing, canHover = env.canHover, lift = CardMsg }
+    in
+    div [ class "panel wishlist" ]
+        [ p [ class "muted small" ]
+            [ text
+                (plural (List.length wishes) "card" "cards"
+                    ++ " the suggested swaps bring in, "
+                    ++ plural copies "copy" "copies"
+                    ++ " in all · "
+                    ++ Format.money (Just (List.sum priced))
+                    ++ (if unpriced > 0 then
+                            " (" ++ String.fromInt unpriced ++ " without a price)"
+
+                        else
+                            ""
+                       )
+                )
+            ]
+        , ul [ class "card-hits wishlist-cards" ]
+            (List.map
+                (\w ->
+                    li []
+                        [ div [ class "card-hit-name" ]
+                            [ span [ class "wish-count", attribute "title" (plural (List.length w.decks) "deck wants it" "decks want it") ]
+                                [ text (String.fromInt (List.length w.decks) ++ "×") ]
+                            , Card.nameWith ctx { name = w.name, card = card w, label = Nothing, class = Just "grow", key = Nothing }
+                            , span [ class "wish-price" ] [ text (Format.money w.preview.priceUsd) ]
+                            ]
+                        , div [ class "card-hit-decks" ]
+                            (List.map
+                                (\d ->
+                                    a [ class "deck-chip", href (Route.deckHref env.site d.slug Route.Optimized), aura d.colorIdentity ]
+                                        [ Mana.colorIdentity env.base 14 d.colorIdentity
+                                        , text
+                                            (if List.isEmpty d.commanders then
+                                                slugToString d.slug
+
+                                             else
+                                                String.join " + " d.commanders
+                                            )
+                                        ]
+                                )
+                                w.decks
+                            )
+                        ]
+                )
+                shown
+            )
+        , if List.isEmpty shown then
+            p [ class "muted small" ] [ text "No card on the wishlist matches." ]
+
+          else
+            text ""
+        ]
+
+
+plural : Int -> String -> String -> String
+plural n one many =
+    String.fromInt n
+        ++ " "
+        ++ (if n == 1 then
+                one
+
+            else
+                many
+           )
 
 
 {-| The whole card opens the deck, through a link stretched over it; the commanders' names over
@@ -643,7 +789,7 @@ view env config model =
 
             Loaded decks ->
                 if not (List.isEmpty decks) || env.site == Published then
-                    deckGallery env model.filter decks
+                    deckGallery env model decks
 
                 else
                     text ""

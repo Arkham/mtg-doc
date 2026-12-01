@@ -4,6 +4,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import {
   type Card,
+  type CardPreview,
   COLORS,
   type DeckEntry,
   type DeckSummary,
@@ -296,7 +297,24 @@ async function summarize(slug: string): Promise<DeckSummary> {
           ]),
         )
       : undefined,
+    wishlist: report ? wishlist(report) : undefined,
   };
+}
+
+function wishlist(report: Report): Record<string, CardPreview> {
+  return Object.fromEntries(
+    report.swaps.map((s) => {
+      const known = report.cardIndex[s.in];
+      return [
+        s.in,
+        {
+          image: known?.image ?? s.inCard?.image ?? null,
+          scryfallUri: known?.scryfallUri ?? s.inCard?.scryfallUri ?? "",
+          priceUsd: s.inCard?.priceUsd ?? known?.priceUsd ?? null,
+        },
+      ];
+    }),
+  );
 }
 
 /** Consistency problems in a deck folder's saved report and list (see `checkReport`). */

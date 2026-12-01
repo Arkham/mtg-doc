@@ -1044,6 +1044,48 @@ textarea.decklist {
   text-decoration: none;
 }
 
+/* ---------- home: wishlist ---------- */
+
+/* With the search, on the right of the section's title. */
+.section-head > .home-section-title + .segmented {
+  margin-left: auto;
+}
+.wishlist > p {
+  margin: 0 0 4px;
+}
+.wishlist-cards {
+  columns: 2 340px;
+  column-gap: 32px;
+}
+.wishlist-cards li {
+  break-inside: avoid;
+  border-top: none;
+  border-bottom: 1px solid var(--line);
+}
+.wishlist-cards .card-hit-name {
+  align-items: center;
+}
+.wishlist-cards .card-name a {
+  color: var(--text);
+}
+.wish-count {
+  min-width: 2.6em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-hi);
+  font-size: var(--fs-xs);
+  font-weight: 650;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.wish-price {
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
 /* ---------- home: deck gallery ---------- */
 
 .deck-grid {

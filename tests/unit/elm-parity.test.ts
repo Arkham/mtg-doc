@@ -16,6 +16,7 @@ import { listDecks } from "../../src/server/storage.ts";
 import { type Route, routeHref } from "../../src/web/routes.ts";
 import { TASK_LABELS } from "../../src/shared/run-copy.ts";
 import { isBasicLand } from "../../src/shared/basics.ts";
+import { collectWishlist } from "../../src/server/analysis/wishlist.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const DECKS = path.join(ROOT, "decks");
@@ -84,6 +85,22 @@ describe("Elm decoders", () => {
     config.decksDir = DECKS;
     try {
       await decodes("decks", JSON.parse(JSON.stringify(await listDecks())), "listDecks()");
+    } finally {
+      config.decksDir = previous;
+    }
+  });
+});
+
+describe("Elm wishlist", () => {
+  test("lists the same cards, prices and decks as the published pages, in the same order", async () => {
+    const previous = config.decksDir;
+    config.decksDir = DECKS;
+    try {
+      const decks = JSON.parse(JSON.stringify(await listDecks()));
+      const wishes = collectWishlist(decks);
+      assert.ok(wishes.some((w) => w.decks.length > 1));
+      const js = wishes.map((w) => [w.name, w.priceUsd, w.decks.map((d) => d.slug)]);
+      assert.deepEqual(JSON.parse(JSON.stringify(await ask({ kind: "wishlist", decks }))), js);
     } finally {
       config.decksDir = previous;
     }

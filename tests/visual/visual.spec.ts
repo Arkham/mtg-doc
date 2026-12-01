@@ -189,6 +189,13 @@ test.describe("static site", () => {
     await shot(page, "static-home");
   });
 
+  test("home: wishlist", async ({ page, isMobile }) => {
+    await page.goto(STATIC_URL);
+    await tap(page.getByRole("tab", { name: /Wishlist/ }), isMobile);
+    await expect(page.locator(".wishlist-cards li").first()).toBeVisible();
+    await shot(page, "static-home-wishlist");
+  });
+
   test("deck as submitted", async ({ page }) => {
     await page.goto(`${STATIC_URL}decks/${DECK}/`);
     await expect(page.getByRole("heading", { name: "Your deck", level: 2 })).toBeVisible();

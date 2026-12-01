@@ -1,0 +1,271 @@
+<div id="root">
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img alt="" height="32" src="./icon-64.png" width="32">
+        "mtg doc"
+      <div class="topbar-slot" id="topbar-slot">
+      <button aria-label="Find a card" class="icon topbar-search" title="Find a card (/)">
+        <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+          <circle cx="11" cy="11" r="7">
+          <path d="m20 20-3.5-3.5">
+    <main>
+      <div class="stack">
+        <section class="home-hero">
+          <div class="home-hero-text">
+            <span class="hero-role">
+              <span aria-hidden="true">
+                "♛"
+              " The mtg doc"
+            <h1>
+              "The doc will see your deck now."
+            <p>
+              "Check-ups for Commander decks: what each one does today, its bracket and combos, and the swaps the doc prescribes."
+            <p class="home-hero-count">
+              "2 decks examined so far"
+          <div aria-hidden="true" class="home-hero-doc">
+            <img alt="" height="360" src="./doc.webp" width="360">
+        <section>
+          <div class="section-head">
+            <h2 class="home-section-title">
+              "Decks"
+            <div aria-label="What to list" class="segmented" role="tablist">
+              <button aria-selected="false" role="tab">
+                <span>
+                  "Decks"
+                  <span class="count">
+                    "2"
+              <button aria-selected="true" role="tab">
+                <span>
+                  "Wishlist"
+                  <span class="count">
+                    "14"
+            <input class="deck-filter" placeholder="Search cards or commanders…" type="search" .value="">
+          <div class="panel wishlist">
+            <p class="muted small">
+              "14 cards the suggested swaps bring in, 14 copies in all · $37.98"
+            <ul class="card-hits wishlist-cards">
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/khm/254/darkbore-pathway-slitherbore-pathway?utm_source=api" rel="noreferrer" target="_blank">
+                      "Darkbore Pathway // Slitherbore Pathway"
+                  <span class="wish-price">
+                    "$5.89"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/fdn/218/dwynens-elite?utm_source=api" rel="noreferrer" target="_blank">
+                      "Dwynen's Elite"
+                  <span class="wish-price">
+                    "$0.19"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/hob/181/elven-passage?utm_source=api" rel="noreferrer" target="_blank">
+                      "Elven Passage"
+                  <span class="wish-price">
+                    "$1.16"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/khc/59/elvish-promenade?utm_source=api" rel="noreferrer" target="_blank">
+                      "Elvish Promenade"
+                  <span class="wish-price">
+                    "$7.28"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/lrw/268/gilt-leaf-palace?utm_source=api" rel="noreferrer" target="_blank">
+                      "Gilt-Leaf Palace"
+                  <span class="wish-price">
+                    "$8.93"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/trc/464/harmonize?utm_source=api" rel="noreferrer" target="_blank">
+                      "Harmonize"
+                  <span class="wish-price">
+                    "$0.16"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/khc/51/miara-thorn-of-the-glade?utm_source=api" rel="noreferrer" target="_blank">
+                      "Miara, Thorn of the Glade"
+                  <span class="wish-price">
+                    "$0.33"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/khc/70/nullmage-shepherd?utm_source=api" rel="noreferrer" target="_blank">
+                      "Nullmage Shepherd"
+                  <span class="wish-price">
+                    "$0.72"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/msc/265/secluded-courtyard?utm_source=api" rel="noreferrer" target="_blank">
+                      "Secluded Courtyard"
+                  <span class="wish-price">
+                    "$0.29"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/ecl/193/selfless-safewright?utm_source=api" rel="noreferrer" target="_blank">
+                      "Selfless Safewright"
+                  <span class="wish-price">
+                    "$0.78"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/khm/109/skemfar-avenger?utm_source=api" rel="noreferrer" target="_blank">
+                      "Skemfar Avenger"
+                  <span class="wish-price">
+                    "$0.41"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
+                      "Staff of Domination"
+                  <span class="wish-price">
+                    "$11.34"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/mh3/288/wirewood-symbiote?utm_source=api" rel="noreferrer" target="_blank">
+                      "Wirewood Symbiote"
+                  <span class="wish-price">
+                    "$0.28"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"
+              <li>
+                <div class="card-hit-name">
+                  <span class="wish-count" title="1 deck wants it">
+                    "1×"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/hob/142/wood-elves?utm_source=api" rel="noreferrer" target="_blank">
+                      "Wood Elves"
+                  <span class="wish-price">
+                    "$0.22"
+                <div class="card-hit-decks">
+                  <a class="deck-chip" href="decks/lathril-blade-of-the-elves/optimized/" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+                    <span aria-label="{B}{G}" class="mana-cost">
+                      <span class="mana-face">
+                        <img alt="{B}" height="14" src="./symbols/B.svg" width="14">
+                        <img alt="{G}" height="14" src="./symbols/G.svg" width="14">
+                    "Lathril, Blade of the Elves"

@@ -1722,6 +1722,8 @@ cards: Every card in the deck as submitted, commanders included, for the card se
 
 commanderPreviews: The commanders' cards, so the deck list can show what they do.
 
+wishlist: The cards the suggested swaps bring in, with their prices: what the owner would have to get.
+
 -}
 type alias DeckSummary =
     { slug : Slug
@@ -1742,6 +1744,7 @@ type alias DeckSummary =
     , targetBracket : Maybe Bracket
     , cards : List String
     , commanderPreviews : Maybe (Dict String CardPreview)
+    , wishlist : Maybe (Dict String CardPreview)
     }
 
 
@@ -1766,6 +1769,7 @@ deckSummaryDecoder =
         |> P.optional "targetBracket" (D.map Just bracketDecoder) Nothing
         |> P.required "cards" (D.list D.string)
         |> P.optional "commanderPreviews" (D.map Just (D.dict cardPreviewDecoder)) Nothing
+        |> P.optional "wishlist" (D.map Just (D.dict cardPreviewDecoder)) Nothing
 
 
 encodeDeckSummary : DeckSummary -> E.Value
@@ -1790,6 +1794,7 @@ encodeDeckSummary value =
             , Maybe.map (\v -> ( "targetBracket", encodeBracket v )) value.targetBracket
             , Just ( "cards", E.list E.string value.cards )
             , Maybe.map (\v -> ( "commanderPreviews", E.dict identity encodeCardPreview v )) value.commanderPreviews
+            , Maybe.map (\v -> ( "wishlist", E.dict identity encodeCardPreview v )) value.wishlist
             ]
         )
 

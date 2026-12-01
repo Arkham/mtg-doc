@@ -43,6 +43,6 @@ export function withoutSuggestions(r: Report): Report {
 }
 
 export function withoutSuggestionCounts(d: DeckSummary): DeckSummary {
-  const { swapCount: _, targetBracket: __, ...rest } = d;
+  const { swapCount: _, targetBracket: __, wishlist: ___, ...rest } = d;
   return rest;
 }

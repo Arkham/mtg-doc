@@ -6,6 +6,7 @@
 import { Marked } from "marked";
 import { taskLabel } from "../shared/run-copy.ts";
 import type { DeckSummary, Report, RunRecord, Service } from "../shared/types.ts";
+import { collectWishlist, type Wish } from "./analysis/wishlist.ts";
 
 const escapeHtml = (s: string) =>
   s.replace(
@@ -36,6 +37,12 @@ const deckLine = (d: DeckSummary) =>
 
 const title = (d: DeckSummary) => d.commanders.join(" + ") || d.slug;
 
+const WISHLIST_INTRO =
+  "Every card the doc's suggested swaps bring in, across all decks, wanted by the most decks first.";
+
+const wishLine = (w: Wish) =>
+  `${w.priceUsd === null ? "" : `$${w.priceUsd.toFixed(2)}, `}${w.decks.length} deck${w.decks.length === 1 ? "" : "s"}`;
+
 /** llms.txt: the index agents look for at the site root. */
 export function llmsTxt(decks: DeckSummary[]): string {
   return [
@@ -52,7 +59,23 @@ export function llmsTxt(decks: DeckSummary[]): string {
         `- [${title(d)}](decks/${d.slug}/): ${deckLine(d)} ([markdown](data/decks/${d.slug}/report.md))`,
     ),
     "",
+    ...wishlistMd(collectWishlist(decks)),
   ].join("\n");
+}
+
+function wishlistMd(wishes: Wish[]): string[] {
+  if (!wishes.length) return [];
+  return [
+    "## Wishlist",
+    "",
+    WISHLIST_INTRO,
+    "",
+    ...wishes.map(
+      (w) =>
+        `- ${w.name} (${wishLine(w)}): ${w.decks.map((d) => `[${title(d)}](decks/${d.slug}/optimized/)`).join(", ")}`,
+    ),
+    "",
+  ];
 }
 
 /** Readable content placed inside the app's root element; the app replaces it once it starts. */
@@ -63,7 +86,18 @@ export function indexFallback(decks: DeckSummary[]): string {
         `<li><a href="decks/${d.slug}/">${escapeHtml(title(d))}</a>: ${escapeHtml(deckLine(d))} (<a href="data/decks/${d.slug}/report.md">markdown</a>)</li>`,
     )
     .join("");
-  return `<main class="agent-fallback"><h1>mtg doc</h1><p>${escapeHtml(SITE_INTRO)}</p><p>Each deck below links to its full report as a plain page and as markdown. An older link like <code>#/deck/&lt;slug&gt;</code> is the same deck as <code>decks/&lt;slug&gt;/</code>. There's also an <a href="llms.txt">llms.txt</a> index.</p><h2>Decks</h2><ul>${items}</ul></main>`;
+  return `<main class="agent-fallback"><h1>mtg doc</h1><p>${escapeHtml(SITE_INTRO)}</p><p>Each deck below links to its full report as a plain page and as markdown. An older link like <code>#/deck/&lt;slug&gt;</code> is the same deck as <code>decks/&lt;slug&gt;/</code>. There's also an <a href="llms.txt">llms.txt</a> index.</p><h2>Decks</h2><ul>${items}</ul>${wishlistHtml(collectWishlist(decks))}</main>`;
+}
+
+function wishlistHtml(wishes: Wish[]): string {
+  if (!wishes.length) return "";
+  const items = wishes
+    .map(
+      (w) =>
+        `<li>${escapeHtml(w.name)} (${escapeHtml(wishLine(w))}): ${w.decks.map((d) => `<a href="decks/${d.slug}/optimized/">${escapeHtml(title(d))}</a>`).join(", ")}</li>`,
+    )
+    .join("");
+  return `<h2>Wishlist</h2><p>${escapeHtml(WISHLIST_INTRO)}</p><ul>${items}</ul>`;
 }
 
 /**

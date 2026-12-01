@@ -24,6 +24,8 @@ import {
   writeDeck,
 } from "../../src/server/storage.ts";
 import type { DeckSummary, OptimizeOptions } from "../../src/shared/types.ts";
+import { collectWishlist } from "../../src/server/analysis/wishlist.ts";
+import { withoutSuggestionCounts } from "../../src/server/publish.ts";
 import { card, forest, solverCard, spell, swamp, testDeck } from "../support/cards.ts";
 
 const OPTIONS: OptimizeOptions = {
@@ -244,6 +246,31 @@ describe("storage", () => {
     );
   });
 
+  test("the wishlist counts each card once per deck whose swaps bring it in", () => {
+    const preview = (priceUsd: number | null) => ({ image: null, scryfallUri: "", priceUsd });
+    const deck = (slug: string, wishlist?: DeckSummary["wishlist"]) =>
+      ({ slug, commanders: [slug], wishlist }) as DeckSummary;
+    const decks = [
+      deck("a", { "Sol Ring": preview(null), "Birds of Paradise": preview(9) }),
+      deck("b", { "Sol Ring": preview(2), Arcane: preview(1) }),
+      deck("c"),
+      deck("d", { "Sol Ring": preview(3), "Birds of Paradise": preview(8) }),
+    ];
+    assert.deepEqual(
+      collectWishlist(decks).map((w) => [w.name, w.priceUsd, w.decks.map((d) => d.slug)]),
+      [
+        ["Sol Ring", 2, ["a", "b", "d"]],
+        ["Birds of Paradise", 9, ["a", "d"]],
+        ["Arcane", 1, ["b"]],
+      ],
+    );
+    assert.equal(
+      withoutSuggestionCounts(decks[0]).wishlist,
+      undefined,
+      "a deck published without suggestions wishes for nothing",
+    );
+  });
+
   test("rejects path traversal in slugs", async () => {
     await assert.rejects(readMeta("../etc"), /Invalid deck slug/);
   });
@@ -289,6 +316,7 @@ describe("agent pages", () => {
       swapCount: 2,
       targetBracket: 2,
       cards: [],
+      wishlist: { "Sol Ring": { image: null, scryfallUri: "", priceUsd: 1.5 } },
     };
     const shell =
       '<html><head><title>mtg doc</title><script type="module" src="./assets/app.js"></script></head><body><div id="root"></div></body></html>';
@@ -310,6 +338,10 @@ describe("agent pages", () => {
     assert.match(
       llmsTxt([summary]),
       /bracket 3, 1 Game Changer, 36 lands, 10 ramp, average mana value 3.21, 2 suggested swaps for bracket 2/,
+    );
+    assert.match(
+      llmsTxt([summary]),
+      /## Wishlist\n\n.*\n\n- Sol Ring \(\$1\.50, 1 deck\): \[Some <Commander>\]\(decks\/x\/optimized\/\)/,
     );
   });
 });

@@ -29,6 +29,17 @@
           <div class="section-head">
             <h2 class="home-section-title">
               "Decks"
+            <div aria-label="What to list" class="segmented" role="tablist">
+              <button aria-selected="true" role="tab">
+                <span>
+                  "Decks"
+                  <span class="count">
+                    "2"
+              <button aria-selected="false" role="tab">
+                <span>
+                  "Wishlist"
+                  <span class="count">
+                    "14"
           <div class="deck-grid">
             <div class="deck-card" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
               <a aria-label="Lathril, Blade of the Elves" class="deck-card-link" href="decks/lathril-blade-of-the-elves/">

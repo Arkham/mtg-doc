@@ -13,7 +13,7 @@ import { optimizeFixtureDeck } from "../support/sample.ts";
 
 describe("static site export", () => {
   test("builds a self-contained site with relative paths and deck data", async () => {
-    const { slug } = await optimizeFixtureDeck("lathril-overpowered.txt", {
+    const { slug, report } = await optimizeFixtureDeck("lathril-overpowered.txt", {
       bracket: 3,
       tone: "max",
       budgetTotal: 300,
@@ -49,6 +49,15 @@ describe("static site export", () => {
       new RegExp(`<div id="root"><main class="agent-fallback">.*href="decks/${slug}/"`),
     );
     assert.match(html, /rel="alternate" type="text\/plain" href="llms.txt"/);
+    // So does the wishlist: the cards the swaps bring in, and the decks that want them.
+    const wished = report.swaps[0].in;
+    assert.match(llms, /^## Wishlist$/m);
+    assert.ok(
+      llms.includes(`- ${wished} (`) &&
+        llms.includes(`[Lathril, Blade of the Elves](decks/${slug}/optimized/)`),
+    );
+    assert.match(html, /<h2>Wishlist<\/h2>/);
+    assert.ok(html.includes(wished.replace(/'/g, "&#39;")));
     for (const [route, base] of [
       [`decks/${slug}`, "../../"],
       [`decks/${slug}/optimized`, "../../../"],
@@ -69,6 +78,10 @@ describe("static site export", () => {
         (d: { slug: string; targetBracket: number; swapCount: number }) =>
           d.slug === slug && d.targetBracket === 3 && d.swapCount > 0,
       ),
+    );
+    assert.deepEqual(
+      Object.keys(decks.find((d: { slug: string }) => d.slug === slug).wishlist).sort(),
+      report.swaps.map((s) => s.in).sort(),
     );
     const detail = JSON.parse(
       fs.readFileSync(path.join(out, `data/decks/${slug}/detail.json`), "utf8"),
@@ -135,6 +148,9 @@ describe("static site export", () => {
         ["detail.json", raw],
         ["report.md", markdown],
         ["index.html", page],
+        ["data/decks.json", fs.readFileSync(path.join(out, "data/decks.json"), "utf8")],
+        ["llms.txt", fs.readFileSync(path.join(out, "llms.txt"), "utf8")],
+        ["the home page", fs.readFileSync(path.join(out, "index.html"), "utf8")],
       ])
         assert.ok(!text.includes(JSON.stringify(name).slice(1, -1)), `${name} leaks in ${file}`);
     assert.ok(!fs.existsSync(path.join(dir, "optimized.txt")));
