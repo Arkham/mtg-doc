@@ -1340,19 +1340,12 @@ manaAdvice env ctx model shown =
                 (List.map
                     (\s ->
                         ( s.out ++ ">" ++ s.in_
-                        , li []
-                            [ div [ class "mana-swap" ]
-                                [ span [ class "mana-swap-chips" ]
-                                    [ span [ class "edit-chip remove" ]
-                                        [ text "− ", Card.nameWith ctx { name = s.out, card = Maybe.map cardLike s.outCard, label = Nothing, class = Nothing, key = Nothing } ]
-                                    , muted "→"
-                                    , span [ class "edit-chip add" ]
-                                        [ text "+ ", Card.nameWith ctx { name = s.in_, card = Maybe.map cardLike s.inCard, label = Nothing, class = Nothing, key = Nothing } ]
-                                    ]
-                                , swapButtons env ManaApplier model.manaSwaps s
-                                ]
-                            , div [ class "muted small" ] (Card.prose ctx s.reason)
-                            ]
+                        , manaSwapRow ctx
+                            { removes = [ ( s.out, s.outCard ) ]
+                            , adds = [ ( s.in_, s.inCard ) ]
+                            , buttons = swapButtons env ManaApplier model.manaSwaps s
+                            , reason = s.reason
+                            }
                         )
                     )
                     changed
@@ -1365,36 +1358,21 @@ manaAdvice env ctx model shown =
 
                 else
                     [ h3 [] [ text "Suggested swaps" ]
-                    , ul [ class "mana-changes" ]
+                    , Keyed.ul [ class "mana-changes" ]
                         (List.map
                             (\m ->
-                                li []
-                                    [ div [ class "mana-swap" ]
-                                        [ span [ class "mana-swap-chips" ]
-                                            (List.map
-                                                (\c ->
-                                                    span [ class ("edit-chip " ++ changeActionToString c.action) ]
-                                                        ([ text
-                                                            (if c.action == ChangeActionAdd then
-                                                                "+ "
-
-                                                             else
-                                                                "− "
-                                                            )
-                                                         , Card.nameWith ctx { name = c.name, card = Maybe.map cardLike c.card, label = Nothing, class = Nothing, key = Nothing }
-                                                         ]
-                                                            ++ (case ( c.action, c.card |> Maybe.andThen .priceUsd ) of
-                                                                    ( ChangeActionAdd, Just price ) ->
-                                                                        [ span [ class "muted small" ] [ text (" $" ++ toFixed 2 price) ] ]
-
-                                                                    _ ->
-                                                                        []
-                                                               )
-                                                        )
-                                                )
-                                                m.changes
-                                            )
-                                        , when (env.site == Local)
+                                let
+                                    named action =
+                                        m.changes
+                                            |> List.filter (\c -> c.action == action)
+                                            |> List.map (\c -> ( c.name, c.card ))
+                                in
+                                ( m.id
+                                , manaSwapRow ctx
+                                    { removes = named ChangeActionRemove
+                                    , adds = named ChangeActionAdd
+                                    , buttons =
+                                        when (env.site == Local)
                                             (button
                                                 [ class "small-btn"
                                                 , disabled (isBusy model.landSwaps)
@@ -1408,9 +1386,9 @@ manaAdvice env ctx model shown =
                                                     text "Apply"
                                                 ]
                                             )
-                                        ]
-                                    , div [ class "muted small" ] (Card.prose ctx m.reason)
-                                    ]
+                                    , reason = m.reason
+                                    }
+                                )
                             )
                             suggestions
                         )
@@ -1426,6 +1404,35 @@ manaAdvice env ctx model shown =
                     ]
                )
         )
+
+
+{-| One land swap: what goes, what comes in, its buttons and why.
+-}
+manaSwapRow :
+    Card.Ctx Msg
+    -> { removes : List ( String, Maybe Card ), adds : List ( String, Maybe Card ), buttons : Html Msg, reason : String }
+    -> Html Msg
+manaSwapRow ctx row =
+    let
+        chip kind sign ( name, card ) =
+            span [ class ("edit-chip " ++ kind) ]
+                [ text sign, Card.nameWith ctx { name = name, card = Maybe.map cardLike card, label = Nothing, class = Nothing, key = Nothing } ]
+
+        arrow =
+            if List.isEmpty row.removes || List.isEmpty row.adds then
+                []
+
+            else
+                [ muted "→" ]
+    in
+    li []
+        [ div [ class "mana-swap" ]
+            [ span [ class "mana-swap-chips" ]
+                (List.map (chip "remove" "− ") row.removes ++ arrow ++ List.map (chip "add" "+ ") row.adds)
+            , row.buttons
+            ]
+        , div [ class "muted small" ] (Card.prose ctx row.reason)
+        ]
 
 
 {-| The mana curve of `after`, against `before`'s when there's a deck to compare with.
