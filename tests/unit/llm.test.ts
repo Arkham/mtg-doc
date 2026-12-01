@@ -275,17 +275,7 @@ describe("decide without the Decisions API", () => {
 });
 
 describe("reasoning effort", () => {
-  test("is passed through when requested", async () => {
-    stub(() => ({ json: message('{"n": 1}') }));
-    await llm.chatJson(z.object({ n: z.number() }), [{ role: "user", content: "go" }], {
-      reasoning: "low",
-    });
-    assert.deepEqual(calls[0].body.reasoning, { effort: "low" });
-  });
-});
-
-describe("reasoning effort", () => {
-  test("every request thinks at LLM_REASONING, unless a call asks otherwise", async () => {
+  test("every request thinks at LLM_REASONING", async () => {
     const { config } = await import("../../src/server/config.ts");
     const schema = z.object({ n: z.number() });
     stub(() => ({ json: message('{"n": 7}') }));

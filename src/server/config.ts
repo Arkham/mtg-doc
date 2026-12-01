@@ -22,7 +22,7 @@ loadEnv(path.join(ROOT, ".env"));
 
 const env = (k: string) => process.env[k]?.trim() || undefined;
 
-export type ReasoningEffort = "low" | "medium" | "high";
+type ReasoningEffort = "low" | "medium" | "high";
 
 export const config = {
   root: ROOT,

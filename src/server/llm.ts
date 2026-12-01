@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { type ReasoningEffort, config } from "./config.ts";
+import { config } from "./config.ts";
 
 type ContentPart =
   { type: "text"; text: string } | { type: "image"; url: string; detail?: "low" | "high" | "auto" };
@@ -107,7 +107,6 @@ export function extractJson(text: string): unknown {
 export async function chatJson<T extends z.ZodType>(
   schema: T,
   messages: ChatMessage[],
-  opts: { reasoning?: ReasoningEffort } = {},
 ): Promise<z.infer<T>> {
   let lastError: unknown;
   const convo = [...messages];
@@ -116,7 +115,7 @@ export async function chatJson<T extends z.ZodType>(
       model: config.llm.model,
       input: toResponsesInput(convo),
       text: { format: { type: "json_object" } },
-      reasoning: { effort: opts.reasoning ?? config.llm.reasoning },
+      reasoning: { effort: config.llm.reasoning },
     });
     const content = outputText(res);
     try {
@@ -163,7 +162,6 @@ export async function chatJsonStream<T extends z.ZodType>(
   schema: T,
   messages: ChatMessage[],
   onText: (text: string) => void,
-  opts: { reasoning?: ReasoningEffort } = {},
 ): Promise<z.infer<T>> {
   const res = await request(
     "responses",
@@ -172,7 +170,7 @@ export async function chatJsonStream<T extends z.ZodType>(
       input: toResponsesInput(messages),
       text: { format: { type: "json_object" } },
       stream: true,
-      reasoning: { effort: opts.reasoning ?? config.llm.reasoning },
+      reasoning: { effort: config.llm.reasoning },
     },
     300_000,
   );
@@ -200,18 +198,14 @@ export async function chatJsonStream<T extends z.ZodType>(
     return schema.parse(extractJson(content));
   } catch (err) {
     // The same second chance `chatJson` gives, without streaming: the reply shown so far is replaced.
-    return chatJson(
-      schema,
-      [
-        ...messages,
-        { role: "assistant", content },
-        {
-          role: "user",
-          content: `That response did not match the required JSON shape: ${String(err).slice(0, 800)}. Reply again with only the corrected JSON object.`,
-        },
-      ],
-      opts,
-    );
+    return chatJson(schema, [
+      ...messages,
+      { role: "assistant", content },
+      {
+        role: "user",
+        content: `That response did not match the required JSON shape: ${String(err).slice(0, 800)}. Reply again with only the corrected JSON object.`,
+      },
+    ]);
   }
 }
 
