@@ -70,10 +70,12 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+      # A cache of its own: its paths are kept relative to the checkout, which (like ~) is somewhere
+      # else in the container, so the other job's would unpack where nothing looks for it.
       - uses: actions/cache@v4
         with:
           path: ~/.elm
-          key: elm-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
+          key: elm-playwright-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
       # The ubuntu runner's DejaVu fonts (fonts-dejavu-core), which the image lacks: the ♛ falls
       # back to DejaVu Sans, and the test that lines it up with its label measures its pixels.
       # Fetched from a CDN, as apt's mirrors can take minutes.
