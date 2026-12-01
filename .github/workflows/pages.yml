@@ -24,6 +24,11 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+      # CI's Elm cache (same key, same runner), so a deploy doesn't download the Elm tools.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elm
+          key: elm-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm build:static
