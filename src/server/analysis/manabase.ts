@@ -2,7 +2,7 @@
 import type { Card, Color } from "../../shared/types.ts";
 import { ref } from "../../shared/card-refs.ts";
 import { isBasicLand } from "../sources/scryfall.ts";
-import { type Deck, cloneDeck } from "./deck.ts";
+import { type Deck, cloneDeck, moveCard } from "./deck.ts";
 import { analyzeMana, landColors } from "./mana.ts";
 
 /** Rules-text lines that are only about producing mana or how the land enters. */
@@ -63,12 +63,7 @@ const COLOR_WORD: Record<Color, string> = {
 
 function swap(deck: Deck, out: Card, inCard: Card): Deck {
   const next = cloneDeck(deck);
-  const slot = next.slots.find((s) => s.card.name === out.name)!;
-  slot.qty--;
-  if (slot.qty === 0) next.slots.splice(next.slots.indexOf(slot), 1);
-  const existing = next.slots.find((s) => s.card.name === inCard.name);
-  if (existing) existing.qty++;
-  else next.slots.push({ card: inCard, qty: 1 });
+  moveCard(next, out, inCard);
   return next;
 }
 

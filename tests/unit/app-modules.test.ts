@@ -11,6 +11,7 @@ import {
   rebalanceBasics,
 } from "../../src/server/analysis/optimizer.ts";
 import { analyzeMana } from "../../src/server/analysis/mana.ts";
+import { moveCard } from "../../src/server/analysis/deck.ts";
 import { config } from "../../src/server/config.ts";
 import { recognizeText } from "../../src/server/ocr.ts";
 import {
@@ -87,6 +88,21 @@ describe("applyPlan", () => {
       deck.slots.some((s) => s.card.name === "Good"),
       false,
       "input deck is not mutated",
+    );
+  });
+});
+
+describe("moveCard", () => {
+  test("a card coming back joins its own slot, and a card going out leaves none behind", () => {
+    // Undoing a swap that cut a basic once gave the deck a second Forest slot, a report that
+    // lists Forest twice and refuses to save.
+    const piece = spell("Combo Piece");
+    const deck = testDeck(2, [piece]);
+    moveCard(deck, piece, forest);
+    const slots = deck.slots.filter((s) => s.card.name === "Forest" || s.card === piece);
+    assert.deepEqual(
+      slots.map((s) => [s.card.name, s.qty]),
+      [["Forest", 2]],
     );
   });
 });

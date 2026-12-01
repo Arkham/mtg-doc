@@ -1,6 +1,6 @@
 import { z } from "zod";
 import type { Combo, Synergy } from "../shared/types.ts";
-import type { Deck } from "./analysis/deck.ts";
+import { type Deck, cardsIn, commanderText, namesIn } from "./analysis/deck.ts";
 import { matchInDeck } from "./analysis/edits.ts";
 import { CARD_REFS_RULE, CardNameSchema } from "./analysis/prose.ts";
 import { chatJson, decide } from "./llm.ts";
@@ -33,9 +33,6 @@ export async function findSynergies(
   known: Synergy[] = [],
   focus: string[] = [],
 ): Promise<Synergy[]> {
-  const commander = deck.commanders
-    .map((c) => `${c.name} (${c.manaCost}) — ${c.typeLine}\n${c.oracleText}`)
-    .join("\n\n");
   const list = deck.slots
     .filter((s) => !s.card.isLand || s.card.oracleText.length > 40)
     .map(
@@ -56,7 +53,7 @@ export async function findSynergies(
 Exclude infinite combos (already covered: ${comboList}). Prefer interactions involving the commander and the deck's main plan. Use exact card names from the list. In "explanation": ${CARD_REFS_RULE} "cards" lists plain names.
 
 Commander:
-${commander}
+${commanderText(deck)}
 
 Deck:
 ${list}
@@ -95,9 +92,7 @@ const SYNERGY_THRESHOLD = 0.5;
  */
 async function verifySynergies(deck: Deck, synergies: Synergy[]): Promise<Synergy[]> {
   if (!synergies.length) return synergies;
-  const cards = new Map(
-    [...deck.commanders, ...deck.slots.map((s) => s.card)].map((c) => [c.name, c]),
-  );
+  const cards = new Map(cardsIn(deck).map((c) => [c.name, c]));
   const named = [...new Set(synergies.flatMap((s) => s.cards))];
   const context = `Cards in a Commander deck (commander: ${deck.commanders.map((c) => c.name).join(" + ")}), with their rules text:\n${named
     .map((n) => `- ${n}: ${cards.get(n)?.oracleText.replace(/\n/g, " ") ?? ""}`)
@@ -120,6 +115,6 @@ export function keepPresentSynergies(
   deck: Deck,
 ): Synergy[] | undefined {
   if (!synergies) return synergies;
-  const names = new Set([...deck.commanders, ...deck.slots.map((s) => s.card)].map((c) => c.name));
+  const names = namesIn(deck);
   return synergies.filter((s) => s.cards.every((n) => names.has(n)));
 }

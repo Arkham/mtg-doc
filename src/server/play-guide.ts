@@ -1,7 +1,7 @@
 import { z } from "zod";
 import type { BracketReport, Combo, PlayGuide, Report, Synergy } from "../shared/types.ts";
 import { BRACKETS } from "./analysis/bracket.ts";
-import type { Deck } from "./analysis/deck.ts";
+import { type Deck, cardsIn, commanderText, namesIn } from "./analysis/deck.ts";
 import { matchInDeck } from "./analysis/edits.ts";
 import { fitGuide } from "./analysis/play-guide.ts";
 import { CARD_REFS_RULE, CardNameSchema } from "./analysis/prose.ts";
@@ -28,9 +28,6 @@ async function writePlayGuide(
     lands: number;
   },
 ): Promise<PlayGuide> {
-  const commander = deck.commanders
-    .map((c) => `${c.name} (${c.manaCost}) — ${c.typeLine}\n${c.oracleText}`)
-    .join("\n\n");
   const list = deck.slots
     .filter((s) => !s.card.isLand || s.card.oracleText.length > 40)
     .map(
@@ -44,7 +41,7 @@ async function writePlayGuide(
       content: `Write a short, friendly guide to playing this Commander deck, for a player picking it up for the first time. Keep every bullet to one plain sentence of at most 15 words, name real cards from the list, and skip anything generic that would be true of any deck. ${CARD_REFS_RULE} In "keyCards", "name" is the plain card name.
 
 Commander:
-${commander}
+${commanderText(deck)}
 
 ${context.bracket ? `Bracket ${context.bracket.bracket} (${context.bracket.name}): games should last at least ${context.bracket.minTurns} turns.\n` : ""}${context.lands} lands.
 Combos in the deck: ${context.combos.map((c) => `${c.cards.join(" + ")} (${c.produces.slice(0, 2).join(", ")})`).join("; ") || "none"}
@@ -62,12 +59,7 @@ Reply with JSON only:
  "watchOut": ["1-3 bullets: what to be careful about, or what opponents will try"]}`,
     },
   ]);
-  const names = new Map(
-    [...deck.commanders, ...deck.slots.map((s) => s.card)].map((c) => [
-      c.name.toLowerCase(),
-      c.name,
-    ]),
-  );
+  const names = new Map(cardsIn(deck).map((c) => [c.name.toLowerCase(), c.name]));
   return fitGuide(
     res,
     (name) => names.get(name.toLowerCase()) ?? matchInDeck(name, deck)?.name ?? null,
@@ -84,7 +76,7 @@ export async function writeGuides(
   which: ("original" | "optimized")[] = ["original", "optimized"],
 ): Promise<Report["howToPlay"]> {
   const inDeck = (d: Deck) => {
-    const names = new Set([...d.commanders, ...d.slots.map((s) => s.card)].map((c) => c.name));
+    const names = namesIn(d);
     return (cards: string[]) => cards.every((n) => names.has(n));
   };
   const b = report.bracket;
@@ -122,9 +114,7 @@ export function keepGuidesTo(
   const fit = (key: "original" | "optimized") => {
     const guide = guides[key];
     if (!guide) return undefined;
-    const names = new Set(
-      [...decks[key].commanders, ...decks[key].slots.map((s) => s.card)].map((c) => c.name),
-    );
+    const names = namesIn(decks[key]);
     return fitGuide(guide, (n) => (names.has(n) ? n : null));
   };
   const out = { original: fit("original"), optimized: fit("optimized") };

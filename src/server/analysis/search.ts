@@ -13,7 +13,7 @@ import { isBasicLand } from "../sources/scryfall.ts";
 import type { CardFlags } from "../sources/spellbook.ts";
 import { BRACKETS, type BracketRules } from "./bracket.ts";
 import type { ScoredCard } from "./candidates.ts";
-import { type Deck, countRoles, totalPrice } from "./deck.ts";
+import { type Deck, cardsIn, cloneDeck, countRoles, moveCard, totalPrice } from "./deck.ts";
 
 export interface SolverCard extends ScoredCard {
   flags: CardFlags;
@@ -117,13 +117,9 @@ function deltaRoles(counts: Map<Role, number>, out: Card, inCard: Card) {
 export const CANDIDATE_LOOKUPS = 260;
 export const CANDIDATE_CLASSIFIED = 250;
 
+/** The deck's names, and each double-faced card's front too. */
 const namesIn = (deck: Deck) =>
-  new Set(
-    [...deck.commanders, ...deck.slots.map((s) => s.card)].flatMap((c) => [
-      c.name,
-      c.name.split(" // ")[0],
-    ]),
-  );
+  new Set(cardsIn(deck).flatMap((c) => [c.name, c.name.split(" // ")[0]]));
 
 /**
  * Names suggested as upgrades and where each was suggested, in the order they're tried (EDHREC's
@@ -336,10 +332,7 @@ export function trimToBudget(
     }
     if (!best) break;
     const pick = best.ranked[0];
-    const slot = deck.slots.find((s) => s.card.name === best!.out.name)!;
-    slot.qty--;
-    if (slot.qty === 0) deck.slots.splice(deck.slots.indexOf(slot), 1);
-    deck.slots.push({ card: pick.card, qty: 1 });
+    moveCard(deck, best.out, pick.card);
     used.add(pick.card.name);
     swaps.push({
       out: best.out,
@@ -372,22 +365,19 @@ export function makeViolation(opts: {
       return `${blocked.get(card.name)}, a two-card combo bracket ${target} doesn't allow`;
     if (f.massLandDenial && !rules.massLandDenial)
       return `mass land denial isn't allowed in bracket ${target}`;
-    const others = [...d.commanders, ...d.slots.map((s) => s.card)].filter(
-      (c) => c.name !== out?.name,
-    );
-    if (f.extraTurn && others.filter((c) => flagOf(c).extraTurn).length + 1 > rules.extraTurnCards)
+    // How many of the deck's other cards (`out` aside) are flagged so; most candidates never ask.
+    const othersFlagged = (flag: "extraTurn" | "gameChanger") =>
+      cardsIn(d).filter((c) => c.name !== out?.name && flagOf(c)[flag]).length;
+    if (f.extraTurn && othersFlagged("extraTurn") + 1 > rules.extraTurnCards)
       return `extra turns are limited in bracket ${target}`;
     if (budgetTotal !== null && priceOf(card) > (out ? priceOf(out) : 0)) {
       const next = totalPrice(d) - (out ? priceOf(out) : 0) + priceOf(card);
       if (next > budgetTotal) return `would put the deck over the $${budgetTotal} budget`;
     }
-    if (f.gameChanger) {
-      const used = others.filter((c) => flagOf(c).gameChanger).length;
-      if (used + 1 > rules.gameChangers)
-        return rules.gameChangers === 0
-          ? `Game Changers aren't allowed in bracket ${target}`
-          : `all ${rules.gameChangers} Game Changer slots are used`;
-    }
+    if (f.gameChanger && othersFlagged("gameChanger") + 1 > rules.gameChangers)
+      return rules.gameChangers === 0
+        ? `Game Changers aren't allowed in bracket ${target}`
+        : `all ${rules.gameChangers} Game Changer slots are used`;
     return null;
   };
 }
@@ -400,23 +390,13 @@ export function solve(
   extraForced: { card: Card; reason: string }[] = [],
 ): SolverResult {
   const locked = new Set([...options.locked, ...ctx.deck.commanders.map((c) => c.name)]);
-  const deck: Deck = {
-    commanders: [...ctx.deck.commanders],
-    slots: ctx.deck.slots.map((s) => ({ ...s })),
-  };
+  const deck = cloneDeck(ctx.deck);
   const value = new Map<string, number>();
   for (const s of [...ctx.scored, ...ctx.candidates]) value.set(s.card.name, s.score);
   const flags = new Map<string, CardFlags>();
   for (const s of [...ctx.scored, ...ctx.candidates]) flags.set(s.card.name, s.flags);
   const swaps: ProposedSwap[] = [];
   const used = new Set<string>();
-
-  const remove = (card: Card) => {
-    const slot = deck.slots.find((s) => s.card.name === card.name)!;
-    slot.qty--;
-    if (slot.qty === 0) deck.slots.splice(deck.slots.indexOf(slot), 1);
-  };
-  const insert = (card: Card) => deck.slots.push({ card, qty: 1 });
 
   const rankIns = (out: Card, counts: Map<Role, number>) => {
     const base = rolePenalty(counts, roleTargets);
@@ -473,8 +453,7 @@ export function solve(
     const ranked = rankIns(card, roleCounts(deck));
     const pick = ranked[0];
     if (!pick) continue;
-    remove(card);
-    insert(pick.card);
+    moveCard(deck, card, pick.card);
     used.add(pick.card.name);
     swaps.push({
       out: card,
@@ -507,8 +486,7 @@ export function solve(
     }
     if (!best || best.ranked[0].gain < MIN_GAIN) break;
     const pick = best.ranked[0];
-    remove(best.out);
-    insert(pick.card);
+    moveCard(deck, best.out, pick.card);
     used.add(pick.card.name);
     used.add(best.out.name);
     swaps.push({

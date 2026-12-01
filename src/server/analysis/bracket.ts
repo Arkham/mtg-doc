@@ -8,7 +8,7 @@ import type {
 } from "../../shared/types.ts";
 import { z } from "zod";
 import type { BracketEstimate, CardFlags, ClassifiedCombo } from "../sources/spellbook.ts";
-import type { Deck } from "./deck.ts";
+import { type Deck, cardsIn } from "./deck.ts";
 
 /**
  * Official Commander Brackets (beta, Oct 2025 / Feb 2026 updates).
@@ -116,6 +116,10 @@ export function comboViolates(
   return combo.tag === "R" || (early ?? 0) > EARLY_COMBO_PCT || combo.extraTurn || combo.lock;
 }
 
+/** Whether a combo breaks a bracket's rules, going by how early the simulation assembles it. */
+export const breaksBracket = (combo: ClassifiedCombo, bracket: Bracket, sim: SimResult | null) =>
+  comboViolates(combo, bracket, earlyPct(combo, sim, BRACKETS[bracket].minTurns));
+
 /** Heuristic 0-100 power score from the signals bracket checkers commonly use. */
 function powerScore(deck: Deck, gcCount: number, twoCardCombos: number, sim: SimResult | null) {
   const cards = deck.slots.flatMap((s) => Array(s.qty).fill(s.card) as Card[]);
@@ -153,8 +157,7 @@ export function assessBracket(
   sim: SimResult | null,
   target: Bracket | null,
 ): BracketAssessment {
-  const all = [...deck.commanders, ...deck.slots.map((s) => s.card)];
-  const flags = all.map((c) => ({ card: c, f: flagsFor(c, est) }));
+  const flags = cardsIn(deck).map((c) => ({ card: c, f: flagsFor(c, est) }));
   const gameChangers = flags.filter((x) => x.f.gameChanger).map((x) => x.card.name);
   const massLandDenial = flags.filter((x) => x.f.massLandDenial).map((x) => x.card.name);
   const extraTurns = flags.filter((x) => x.f.extraTurn).map((x) => x.card.name);
@@ -166,7 +169,7 @@ export function assessBracket(
       gameChangers.length <= r.gameChangers &&
       (r.massLandDenial || massLandDenial.length === 0) &&
       extraTurns.length <= r.extraTurnCards &&
-      relevantCombos.every((c) => !comboViolates(c, b, earlyPct(c, sim, r.minTurns)))
+      relevantCombos.every((c) => !breaksBracket(c, b, sim))
     );
   };
   let bracket: Bracket = ([1, 2, 3, 4] as const).find(fits) ?? 4;
@@ -185,9 +188,7 @@ export function assessBracket(
     earlyPct: earlyPct(c, sim, rules.minTurns),
     url: c.url,
   }));
-  const violating = relevantCombos.filter((c) =>
-    comboViolates(c, ref, earlyPct(c, sim, rules.minTurns)),
-  );
+  const violating = relevantCombos.filter((c) => breaksBracket(c, ref, sim));
 
   const checks: BracketCheck[] = [
     {

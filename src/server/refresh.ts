@@ -7,7 +7,7 @@
 import { randomUUID } from "node:crypto";
 import type { ChatAnswer, DeckChange, DeckChanges, Report } from "../shared/types.ts";
 import { BRACKETS, assessBracket, flagsFor } from "./analysis/bracket.ts";
-import { type Deck, identityOf, toDecklist, toEntries } from "./analysis/deck.ts";
+import { type Deck, identityOf, mainInIdentity, toDecklist, toEntries } from "./analysis/deck.ts";
 import {
   applicableManaSuggestions,
   fallbackCombos,
@@ -137,10 +137,7 @@ async function refreshed(
 ): Promise<Report> {
   const commanders = next.commanders.map((c) => c.name);
   const identity = identityOf(next.commanders);
-  const legalMain = (d: Deck) =>
-    d.slots
-      .filter((s) => s.card.colorIdentity.every((c) => identity.includes(c)))
-      .map((s) => s.card.name);
+  const legalMain = (d: Deck) => mainInIdentity(d, identity);
   const isCommander = meta.format === "commander";
   const avgLands = report.edhrec?.avgLands ?? null;
   const editedOriginal = pending.original;

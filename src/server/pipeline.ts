@@ -12,13 +12,15 @@ import type {
   Report,
   Swap,
 } from "../shared/types.ts";
-import { BRACKETS, assessBracket, comboViolates, flagsFor, isTwoCard } from "./analysis/bracket.ts";
+import { BRACKETS, assessBracket, breaksBracket, flagsFor, isTwoCard } from "./analysis/bracket.ts";
 import {
   type Deck,
   byName,
   cardsOf,
   countRoles,
   identityOf,
+  mainInIdentity,
+  moveCard,
   toDecklist,
   toEntries,
   totalCards,
@@ -301,10 +303,7 @@ async function run(job: Job, opts: RunOptions) {
           : { ...settings };
         const identity = identityOf(deck.commanders);
         const commanderNames = deck.commanders.map((c) => c.name);
-        const legalMain = (d: Deck) =>
-          d.slots
-            .filter((x) => x.card.colorIdentity.every((c) => identity.includes(c)))
-            .map((x) => x.card.name);
+        const legalMain = (d: Deck) => mainInIdentity(d, identity);
         const estimate = (at: Step, d: Deck) =>
           estimateBracket(commanderNames, legalMain(d)).catch((e) => {
             warn(at, `Commander Spellbook bracket check failed: ${e}`);
@@ -437,7 +436,7 @@ async function run(job: Job, opts: RunOptions) {
           const start = done[Task.Start];
           const { deck, identity, options } = start;
           const { combos, estBefore } = done[Task.Spellbook];
-          const { before, target, rules } = done[Task.Baseline];
+          const { before, target } = done[Task.Baseline];
           const known = done[Task.KnownUpgrades];
           // Web research and Game Changers come after EDHREC and combos, as they always did.
           const pool = upgradePool(
@@ -477,11 +476,7 @@ async function run(job: Job, opts: RunOptions) {
           // Combos that already break the target bracket must lose a piece.
           const locked = new Set([...options.locked, ...start.commanderNames]);
           const forcedCombo = (estBefore?.combos ?? [])
-            .filter((c) => c.relevant)
-            .filter((c) => {
-              const sim = before.sim.combos?.find((x) => x.cards.join("|") === c.cards.join("|"));
-              return comboViolates(c, target, sim?.byTurn[Math.min(8, rules.minTurns - 1)] ?? null);
-            })
+            .filter((c) => c.relevant && breaksBracket(c, target, before.sim))
             .flatMap((c) => {
               const piece = ctx.scored
                 .filter((x) => c.cards.includes(x.card.name) && !locked.has(x.card.name))
@@ -801,7 +796,7 @@ async function fixAndVerify(
   opts: {
     start: Start;
     combos: { present: Combo[]; oneAway: Combo[] };
-    baseline: { before: DeckSnapshot; target: Bracket; rules: (typeof BRACKETS)[Bracket] };
+    baseline: { before: DeckSnapshot; target: Bracket };
     avgLands: number | null;
     landPool: Card[];
     upgrades: { ctx: SolverContext; solver: SolverResult };
@@ -813,7 +808,7 @@ async function fixAndVerify(
 ) {
   const { start, combos, avgLands, landPool, plan, isCommander, pinned, warn } = opts;
   const { deck, options, identity, commanderNames, legalMain, estimate } = start;
-  const { before, target, rules } = opts.baseline;
+  const { before, target } = opts.baseline;
   const { ctx, solver } = opts.upgrades;
 
   const alternatives = new Map(solver.swaps.map((p) => [p.out.name, [p.in, ...p.alternatives]]));
@@ -931,12 +926,9 @@ async function fixAndVerify(
   let assessAfter = assessBracket(finalDeck, estAfter, after.sim, target);
   for (let i = 0; i < 3 && isCommander && assessAfter.bracket > target; i++) {
     const added = new Set(swaps.map((x) => x.in));
-    const offending = (estAfter?.combos ?? []).filter((c) => {
-      const sim = after.sim.combos?.find((x) => x.cards.join("|") === c.cards.join("|"));
-      return (
-        c.relevant && comboViolates(c, target, sim?.byTurn[Math.min(8, rules.minTurns - 1)] ?? null)
-      );
-    });
+    const offending = (estAfter?.combos ?? []).filter(
+      (c) => c.relevant && breaksBracket(c, target, after.sim),
+    );
     const revert = swaps.filter(
       (x) => offending.some((c) => c.cards.includes(x.in)) && added.has(x.in),
     );
@@ -944,9 +936,7 @@ async function fixAndVerify(
     for (const r of revert) {
       const slot = finalDeck.slots.find((x) => x.card.name === r.in);
       if (!slot || !r.outCard) continue;
-      slot.qty--;
-      if (slot.qty === 0) finalDeck.slots.splice(finalDeck.slots.indexOf(slot), 1);
-      finalDeck.slots.push({ card: r.outCard, qty: 1 });
+      moveCard(finalDeck, slot.card, r.outCard);
       warn(`Reverted ${r.out} → ${r.in}: it created a combo bracket ${target} doesn't allow.`);
     }
     swaps = swaps.filter((x) => !revert.includes(x));

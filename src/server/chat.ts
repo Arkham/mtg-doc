@@ -15,7 +15,9 @@ import { BRACKETS, BracketSchema, assessBracket, flagsFor } from "./analysis/bra
 import {
   type Deck,
   byName,
+  cardsIn,
   cardsOf,
+  commanderText,
   countRoles,
   identityOf,
   toDecklist,
@@ -133,7 +135,7 @@ function deckSummary(
       : target === "original"
         ? `The user is looking at their deck as submitted, before the doc's suggestions. The list below is that deck, and changes edit it; the suggested deck is then rebuilt from it, keeping the swaps that still apply. ${REAL_DECK} The doc's suggested deck is this list with the swaps below made; if the user asks to change the suggested deck instead, set "target" to "optimized" and write the changes against it.`
         : `The user is looking at the doc's suggested (optimized) deck. The list below is that deck, and changes edit it; their deck as submitted stays as it is. Their deck as submitted is this list with the swaps below undone (each swap's cut in place of its add). If the user asks to change their own deck as submitted ("my deck", "my original list", "the real deck"), or to apply the doc's swaps or suggested land swaps to it, set "target" to "original" and write the changes against that list: to apply a swap, remove its cut and add its add. ${REAL_DECK}`,
-    `Commander(s):\n${deck.commanders.map((c) => `${c.name} (${c.manaCost}) — ${c.typeLine}\n${c.oracleText}`).join("\n\n")}`,
+    `Commander(s):\n${commanderText(deck)}`,
     `Cards: ${totalCards(deck)} (Commander decks need exactly 100) · price $${totalPrice(deck)}`,
     `Roles (count/typical): ${roles}`,
     b
@@ -491,11 +493,7 @@ export async function refSettler(report: Report | null, deck: Deck, changes: Dec
   const known = indexResolver({
     ...report?.cardIndex,
     ...Object.fromEntries(
-      [
-        ...deck.commanders,
-        ...deck.slots.map((s) => s.card),
-        ...changes.flatMap((c) => c.card ?? []),
-      ].map((c) => [c.name, true]),
+      [...cardsIn(deck), ...changes.flatMap((c) => c.card ?? [])].map((c) => [c.name, true]),
     ),
   });
   const names = [

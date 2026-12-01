@@ -12,14 +12,40 @@ export interface Deck {
   slots: DeckSlot[];
 }
 
+/** The deck's cards, commanders first, one per slot. */
+export const cardsIn = (deck: Deck): Card[] => [
+  ...deck.commanders,
+  ...deck.slots.map((s) => s.card),
+];
+
+/** The names of the deck's cards, commanders included. */
+export const namesIn = (deck: Deck) => new Set(cardsIn(deck).map((c) => c.name));
+
 /** Every distinct card in some decks, commanders included. */
 export function cardsOf(...decks: Deck[]): Card[] {
-  const byName = new Map<string, Card>();
-  for (const d of decks)
-    for (const card of [...d.commanders, ...d.slots.map((s) => s.card)])
-      byName.set(card.name, card);
-  return [...byName.values()];
+  return [...new Map(decks.flatMap(cardsIn).map((c) => [c.name, c])).values()];
 }
+
+/** Takes one copy of `out` out of the deck and puts one of `inCard` in, in place. */
+export function moveCard(deck: Deck, out: Card, inCard: Card) {
+  const slot = deck.slots.find((s) => s.card.name === out.name);
+  if (slot && --slot.qty === 0) deck.slots.splice(deck.slots.indexOf(slot), 1);
+  const existing = deck.slots.find((s) => s.card.name === inCard.name);
+  if (existing) existing.qty++;
+  else deck.slots.push({ card: inCard, qty: 1 });
+}
+
+/** The main deck's cards inside the color identity: what Commander Spellbook is asked about. */
+export const mainInIdentity = (deck: Deck, identity: Color[]) =>
+  deck.slots
+    .filter((s) => s.card.colorIdentity.every((c) => identity.includes(c)))
+    .map((s) => s.card.name);
+
+/** The commanders with their rules text, for prompts. */
+export const commanderText = (deck: Deck) =>
+  deck.commanders
+    .map((c) => `${c.name} (${c.manaCost}) — ${c.typeLine}\n${c.oracleText}`)
+    .join("\n\n");
 
 /** Cards by name, and a double-faced card by each face's name too (lists often name only the front). */
 export function byName(cards: Iterable<Card>, key = (name: string) => name): Map<string, Card> {

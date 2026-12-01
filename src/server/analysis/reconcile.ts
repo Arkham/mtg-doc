@@ -15,7 +15,7 @@ import type {
 } from "../../shared/types.ts";
 import { isBasicLand } from "../sources/scryfall.ts";
 import type { BracketEstimate } from "../sources/spellbook.ts";
-import { type Deck, cloneDeck } from "./deck.ts";
+import { type Deck, cloneDeck, moveCard, namesIn } from "./deck.ts";
 
 const counts = (deck: Deck) => {
   const m = new Map<string, number>();
@@ -152,9 +152,7 @@ export function rebaseSwaps(
     const has = deck.slots.find((x) => x.card.name === s.in);
     const card = s.inCard ?? cards.get(s.in);
     if (!out || !card || (has && !isBasicLand(s.in))) continue;
-    if (--out.qty === 0) deck.slots.splice(deck.slots.indexOf(out), 1);
-    if (has) has.qty++;
-    else deck.slots.push({ card, qty: 1 });
+    moveCard(deck, out.card, card);
     kept.push(s);
   }
   return { deck, swaps: kept };
@@ -239,9 +237,7 @@ export function pinEdits(
 
 /** Bracket lists that say whether a card is in the deck, brought up to date with the list. */
 export function refreshBracketLists(bracket: BracketReport, current: Deck): BracketReport {
-  const names = new Set(
-    [...current.commanders, ...current.slots.map((s) => s.card)].map((c) => c.name),
-  );
+  const names = namesIn(current);
   return {
     ...bracket,
     gameChangerOptions: bracket.gameChangerOptions.map((g) => ({
@@ -264,7 +260,7 @@ export function fallbackCombos(
   deck: Deck,
   bracketCombos: BracketCombo[] = [],
 ): { present: Combo[]; oneAway: Combo[] } {
-  const names = new Set([...deck.commanders, ...deck.slots.map((s) => s.card)].map((c) => c.name));
+  const names = namesIn(deck);
   const present = previous.present.filter((c) => c.cards.every((n) => names.has(n)));
   const seen = new Set(present.map((c) => comboKey(c.cards)));
   for (const b of bracketCombos) {
@@ -287,9 +283,6 @@ export function fallbackCombos(
   );
   return { present, oneAway };
 }
-
-const namesIn = (deck: Deck) =>
-  new Set([...deck.commanders, ...deck.slots.map((s) => s.card)].map((c) => c.name));
 
 /**
  * Commander Spellbook's bracket estimate as the last one had it, for a deck edited since: the

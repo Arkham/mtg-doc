@@ -14,7 +14,7 @@ import { chatJson } from "../llm.ts";
 import { isBasicLand, lookupExact, lookupFuzzy } from "../sources/scryfall.ts";
 import type { BracketRules } from "./bracket.ts";
 import type { ScoredCard } from "./candidates.ts";
-import { type Deck, cloneDeck, countRoles, totalPrice } from "./deck.ts";
+import { type Deck, cloneDeck, commanderText, countRoles, moveCard, totalPrice } from "./deck.ts";
 import { BASIC_FOR, analyzeMana, landColors } from "./mana.ts";
 import type { ProposedSwap, SolverCard, SolverResult } from "./search.ts";
 import { CARD_REFS_RULE, CardNameSchema } from "./prose.ts";
@@ -103,9 +103,6 @@ const TONE_TEXT = {
 
 export async function planWithLlm(input: PlanInput): Promise<Plan> {
   const { deck, options, rules, target } = input;
-  const commander = deck.commanders
-    .map((c) => `${c.name} (${c.manaCost}) — ${c.typeLine}\n${c.oracleText}`)
-    .join("\n\n");
   const qty = new Map(deck.slots.map((s) => [s.card.name, s.qty]));
   const deckLines = [...input.scored]
     .sort((a, b) => a.score - b.score)
@@ -120,7 +117,7 @@ export async function planWithLlm(input: PlanInput): Promise<Plan> {
   const prompt = `You are an expert Commander (EDH) deckbuilder. A constraint solver has proposed swaps for this deck. Review them like a strong player would, then produce the final list with explanations.
 
 ## Commander
-${commander}
+${commanderText(deck)}
 
 ## Target: Bracket ${target} (${rules.name}), tone "${options.tone ?? "max"}"
 ${TONE_TEXT[options.tone ?? "max"]}
@@ -279,10 +276,7 @@ export async function applyPlan(
       warnings.push(`Skipped swap: ${inCard.name} (${why}).`);
       continue;
     }
-    outSlot.qty--;
-    if (outSlot.qty === 0) next.slots.splice(next.slots.indexOf(outSlot), 1);
-    if (existing) existing.qty++;
-    else next.slots.push({ card: inCard, qty: 1 });
+    moveCard(next, outSlot.card, inCard);
     swaps.push({
       out: outSlot.card.name,
       in: inCard.name,
@@ -335,11 +329,7 @@ export async function rebalanceBasics(
       break;
     const inCard = basicCards.get(BASIC_FOR[needy]);
     if (!inCard) break;
-    donor.slot!.qty--;
-    if (donor.slot!.qty === 0) next.slots.splice(next.slots.indexOf(donor.slot!), 1);
-    const target = next.slots.find((s) => s.card.name === inCard.name);
-    if (target) target.qty++;
-    else next.slots.push({ card: inCard, qty: 1 });
+    moveCard(next, donor.slot!.card, inCard);
     swaps.push({
       out: donor.slot!.card.name,
       in: inCard.name,
@@ -350,15 +340,6 @@ export async function rebalanceBasics(
     });
   }
   return { deck: next, swaps };
-}
-
-function moveCard(deck: Deck, out: Card, inCard: Card) {
-  const slot = deck.slots.find((s) => s.card.name === out.name)!;
-  slot.qty--;
-  if (slot.qty === 0) deck.slots.splice(deck.slots.indexOf(slot), 1);
-  const existing = deck.slots.find((s) => s.card.name === inCard.name);
-  if (existing) existing.qty++;
-  else deck.slots.push({ card: inCard, qty: 1 });
 }
 
 /** Enforces the recommended land count after the plan, since LLM plans don't always balance it. */
