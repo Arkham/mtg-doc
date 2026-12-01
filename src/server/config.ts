@@ -36,9 +36,6 @@ export const config = {
     model: env("LLM_MODEL"),
     /** How hard the model thinks, on every request. */
     reasoning: (env("LLM_REASONING") ?? "low") as ReasoningEffort,
-    visionModel: env("LLM_VISION_MODEL") ?? env("LLM_MODEL"),
-    /** Model used with the Responses API web_search tool. */
-    searchModel: env("LLM_SEARCH_MODEL") ?? env("LLM_MODEL"),
     webSearch: (env("LLM_WEB_SEARCH") ?? "true") !== "false",
     /** Classifier for yes/no checks via the Decisions API (POST /decisions). */
     decisionModel: env("LLM_DECISION_MODEL"),

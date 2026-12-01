@@ -10,7 +10,6 @@ import {
   splitByVotes,
   tallySightings,
 } from "./analysis/vision.ts";
-import { config } from "./config.ts";
 import { parseDecklist } from "./decklist.ts";
 import { chatJson, decide } from "./llm.ts";
 import {
@@ -158,10 +157,10 @@ async function runPass(task: PassTask): Promise<PassResult> {
     tile: task.tile,
   });
   if (task.prompt === "full") {
-    const full = await chatJson(FullSchema, messages, { model: config.llm.visionModel });
+    const full = await chatJson(FullSchema, messages);
     return { task, full, sightings: full.cards.map(toSighting) };
   }
-  const tile = await chatJson(TileSchema, messages, { model: config.llm.visionModel });
+  const tile = await chatJson(TileSchema, messages);
   return { task, sightings: tile.cards.map(toSighting) };
 }
 

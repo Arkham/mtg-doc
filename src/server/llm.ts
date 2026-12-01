@@ -107,14 +107,13 @@ export function extractJson(text: string): unknown {
 export async function chatJson<T extends z.ZodType>(
   schema: T,
   messages: ChatMessage[],
-  opts: { model?: string; reasoning?: ReasoningEffort } = {},
+  opts: { reasoning?: ReasoningEffort } = {},
 ): Promise<z.infer<T>> {
-  const model = opts.model ?? config.llm.model;
   let lastError: unknown;
   const convo = [...messages];
   for (let attempt = 0; attempt < 2; attempt++) {
     const res = await respond({
-      model,
+      model: config.llm.model,
       input: toResponsesInput(convo),
       text: { format: { type: "json_object" } },
       reasoning: { effort: opts.reasoning ?? config.llm.reasoning },
@@ -164,12 +163,12 @@ export async function chatJsonStream<T extends z.ZodType>(
   schema: T,
   messages: ChatMessage[],
   onText: (text: string) => void,
-  opts: { model?: string; reasoning?: ReasoningEffort } = {},
+  opts: { reasoning?: ReasoningEffort } = {},
 ): Promise<z.infer<T>> {
   const res = await request(
     "responses",
     {
-      model: opts.model ?? config.llm.model,
+      model: config.llm.model,
       input: toResponsesInput(messages),
       text: { format: { type: "json_object" } },
       stream: true,
@@ -219,10 +218,9 @@ export async function chatJsonStream<T extends z.ZodType>(
 /** Runs a prompt with the built-in web_search tool and returns the answer with its cited sources. */
 export async function webSearch(
   prompt: string,
-  model = config.llm.searchModel,
 ): Promise<{ text: string; citations: { title: string; url: string }[] }> {
   const res = await respond({
-    model,
+    model: config.llm.model,
     tools: [{ type: "web_search" }],
     input: toResponsesInput([{ role: "user", content: prompt }]),
     reasoning: { effort: config.llm.reasoning },
@@ -318,27 +316,23 @@ const ModelDecisionSchema = z.object({
 /** The same questions through the regular model, asked for a probability per predicate. */
 async function decideWithModel(context: string, images: string[], batch: Predicate[]) {
   const questions = batch.map((p) => `- ${p.name}: ${p.instructions}`).join("\n");
-  const res = await chatJson(
-    ModelDecisionSchema,
-    [
-      {
-        role: "system",
-        content:
-          "You answer yes/no questions about the input. For each question, give the probability (0 to 1) that the answer is yes: near 1 or 0 only when the input makes it clear, around 0.5 when it doesn't. Reply with JSON only.",
-      },
-      {
-        role: "user",
-        content: [
-          {
-            type: "text",
-            text: `${context}\n\nQuestions:\n${questions}\n\nReply with {"answers": [{"name": string, "probability": number}]}, one per question, using the names above.`,
-          },
-          ...images.map((url) => ({ type: "image" as const, url })),
-        ],
-      },
-    ],
-    { model: images.length ? config.llm.visionModel : config.llm.model },
-  );
+  const res = await chatJson(ModelDecisionSchema, [
+    {
+      role: "system",
+      content:
+        "You answer yes/no questions about the input. For each question, give the probability (0 to 1) that the answer is yes: near 1 or 0 only when the input makes it clear, around 0.5 when it doesn't. Reply with JSON only.",
+    },
+    {
+      role: "user",
+      content: [
+        {
+          type: "text",
+          text: `${context}\n\nQuestions:\n${questions}\n\nReply with {"answers": [{"name": string, "probability": number}]}, one per question, using the names above.`,
+        },
+        ...images.map((url) => ({ type: "image" as const, url })),
+      ],
+    },
+  ]);
   const names = new Set(batch.map((p) => p.name));
   const out = new Map<string, number>();
   for (const a of res.answers)

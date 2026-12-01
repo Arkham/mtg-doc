@@ -255,10 +255,9 @@ describe("decide without the Decisions API", () => {
     assert.deepEqual([answers.get("in-deck"), answers.get("red")], [0.97, 0.2]);
   });
 
-  test("goes straight to the model when decisions are turned off, with images on the vision model", async () => {
+  test("goes straight to the model when decisions are turned off, images included", async () => {
     const { config } = await import("../../src/server/config.ts");
     config.llm.decisions = false;
-    config.llm.visionModel = "vision-model";
     try {
       stub((_body, _call, url) => modelAnswers(url));
       const answers = await llm.decide("a photo", ["data:image/jpeg;base64,x"], predicates);
@@ -266,12 +265,11 @@ describe("decide without the Decisions API", () => {
         calls.map((c) => c.url.split("/").at(-1)),
         ["responses"],
       );
-      assert.equal(calls[0].body.model, "vision-model");
+      assert.equal(calls[0].body.model, config.llm.model);
       assert.match(JSON.stringify(calls[0].body.input), /input_image/);
       assert.equal(answers.get("in-deck"), 0.97);
     } finally {
       config.llm.decisions = true;
-      config.llm.visionModel = config.llm.model;
     }
   });
 });
