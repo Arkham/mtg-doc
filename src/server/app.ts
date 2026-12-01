@@ -96,7 +96,6 @@ export function createApp() {
     const body: AppConfig = {
       llm: llmEnabled(),
       model: config.llm.model ?? "",
-      visionModel: config.llm.visionModel ?? "",
       webResearch: llmEnabled() && config.llm.webSearch,
     };
     res.json(body);

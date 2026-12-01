@@ -20,7 +20,6 @@ export interface GraphWatcher {
 
 export class TaskGraph<Results extends Record<string, unknown> = Record<never, never>> {
   private readonly running = new Map<string, Promise<unknown>>();
-  private readonly needs = new Map<string, readonly string[]>();
 
   constructor(private readonly watch: GraphWatcher = {}) {}
 
@@ -38,14 +37,8 @@ export class TaskGraph<Results extends Record<string, unknown> = Record<never, n
     // Whoever needs the result sees the failure; this stops it counting as unhandled meanwhile.
     promise.catch(() => {});
     this.running.set(name, promise);
-    this.needs.set(name, needs);
     this.watch.added?.(name, needs);
     return this as never;
-  }
-
-  /** One task's result, once it's done. */
-  get<Name extends keyof Results & string>(name: Name): Promise<Results[Name]> {
-    return this.running.get(name) as Promise<Results[Name]>;
   }
 
   /** Every task's result, once all are done; rejects with the first failure. */
@@ -53,10 +46,5 @@ export class TaskGraph<Results extends Record<string, unknown> = Record<never, n
     const names = [...this.running.keys()];
     const values = await Promise.all(names.map((n) => this.running.get(n)!));
     return Object.fromEntries(names.map((n, i) => [n, values[i]])) as Results;
-  }
-
-  /** What each task needs, in the order they were added: the graph itself, for reading or tests. */
-  edges(): [string, readonly string[]][] {
-    return [...this.needs];
   }
 }

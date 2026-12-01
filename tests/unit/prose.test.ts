@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
-import { plainText, proseParts, refsIn, resolveRefs } from "../../src/shared/card-refs.ts";
+import { plainText, refsIn, resolveRefs } from "../../src/shared/card-refs.ts";
 import { settleRefs } from "../../src/server/analysis/prose.ts";
 import type { Report } from "../../src/shared/types.ts";
 import { isNamedCard, looksLikeNickname } from "../../src/server/card-index.ts";
@@ -11,15 +11,8 @@ const preview = (slug: string) => ({
   scryfallUri: `https://scryfall.test/${slug}`,
 });
 describe("card references in copy", () => {
-  test("parts, plain text and the names referenced", () => {
+  test("plain text and the names referenced", () => {
     const text = "Pair [[Sol Ring]] with [[ Mind Stone ]].";
-    assert.deepEqual(proseParts(text), [
-      "Pair ",
-      { card: "Sol Ring" },
-      " with ",
-      { card: "Mind Stone" },
-      ".",
-    ]);
     assert.equal(plainText(text), "Pair Sol Ring with Mind Stone.");
     assert.deepEqual(refsIn(text), ["Sol Ring", "Mind Stone"]);
   });

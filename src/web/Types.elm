@@ -302,7 +302,6 @@ import Json.Encode as E
 type alias AppConfig =
     { llm : Bool
     , model : String
-    , visionModel : String
     , webResearch : Bool
     }
 
@@ -312,7 +311,6 @@ appConfigDecoder =
     D.succeed AppConfig
         |> P.required "llm" D.bool
         |> P.required "model" D.string
-        |> P.required "visionModel" D.string
         |> P.required "webResearch" D.bool
 
 
@@ -322,7 +320,6 @@ encodeAppConfig value =
         (List.filterMap identity
             [ Just ( "llm", E.bool value.llm )
             , Just ( "model", E.string value.model )
-            , Just ( "visionModel", E.string value.visionModel )
             , Just ( "webResearch", E.bool value.webResearch )
             ]
         )

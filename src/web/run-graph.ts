@@ -56,12 +56,6 @@ export function criticalChain(tasks: TraceTask[]): string[] {
   return chain;
 }
 
-/** The same chain, as pairs (need → task). */
-export function criticalEdges(tasks: TraceTask[]): Set<string> {
-  const chain = criticalChain(tasks);
-  return new Set(chain.slice(1).map((name, i) => `${chain[i]}>${name}`));
-}
-
 /**
  * The lines worth drawing: a task's needs, less those it already waits for through another of
  * them. Review waits for the deck loading, but it waits for it through everything else too.

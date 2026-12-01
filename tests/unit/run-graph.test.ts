@@ -6,7 +6,6 @@ import { describe, test } from "node:test";
 import {
   completion,
   criticalChain,
-  criticalEdges,
   depths,
   directNeeds,
   stateAt,
@@ -41,7 +40,6 @@ describe("a run's graph, for drawing", () => {
 
   test("the critical chain runs back from the last task through whatever ended latest", () => {
     assert.deepEqual(criticalChain(diamond), ["a", "b", "d"]);
-    assert.deepEqual([...criticalEdges(diamond)].sort(), ["a>b", "b>d"]);
   });
 
   test("a task's state at a moment comes from its times, so a replay shows it as it was", () => {

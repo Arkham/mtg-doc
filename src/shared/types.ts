@@ -507,7 +507,6 @@ export interface Trace {
 export interface AppConfig {
   llm: boolean;
   model: string;
-  visionModel: string;
   webResearch: boolean;
 }
 

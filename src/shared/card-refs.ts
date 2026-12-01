@@ -6,23 +6,8 @@
 
 const REF = /\[\[([^[\]]+)\]\]/g;
 
-type ProsePart = string | { card: string };
-
 /** A reference to a card, for code that writes copy. */
 export const ref = (name: string) => `[[${name}]]`;
-
-/** The text as parts: plain strings and the cards it references, in order. */
-export function proseParts(text: string): ProsePart[] {
-  const parts: ProsePart[] = [];
-  let last = 0;
-  for (const m of text.matchAll(REF)) {
-    if (m.index > last) parts.push(text.slice(last, m.index));
-    parts.push({ card: m[1].trim() });
-    last = m.index + m[0].length;
-  }
-  if (last < text.length) parts.push(text.slice(last));
-  return parts;
-}
 
 /** The text as a reader sees it, with the reference markers taken out. */
 export const plainText = (text: string) => text.replace(REF, (_, name: string) => name.trim());

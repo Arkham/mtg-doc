@@ -54,18 +54,11 @@ describe("TaskGraph", () => {
       });
     const results = await graph.all();
     assert.equal(results[Task.Sum], "100 s af");
-    assert.equal(await graph.get(Task.Fast), "f");
+    assert.equal(results[Task.Fast], "f");
     // Independent tasks overlapped: the fast branch finished while the slow one ran.
     assert.ok(log.indexOf("after fast end") < log.indexOf("slow end"));
     assert.ok(log.indexOf("slow start") < log.indexOf("fast end"));
     assert.equal(log.at(-1), "sum");
-    assert.deepEqual(graph.edges(), [
-      ["deck", []],
-      ["slow", ["deck"]],
-      ["fast", ["deck"]],
-      ["after fast", ["fast"]],
-      ["sum", ["deck", "slow", "after fast"]],
-    ]);
   });
 
   test("a watcher sees each task added and wraps each run", async () => {
@@ -93,19 +86,22 @@ describe("TaskGraph", () => {
   });
 
   test("a failure fails what needs it and the whole graph, but not unrelated tasks", async () => {
+    let ran = false;
     let unrelated = false;
     const graph = new TaskGraph()
       .task("broken", [], async () => {
         throw new Error("no such card");
       })
-      .task("needs broken", ["broken"], () => "never")
+      .task("needs broken", ["broken"], () => {
+        ran = true;
+      })
       .task("unrelated", [], async () => {
         await tick(5);
         unrelated = true;
       });
-    await assert.rejects(graph.get("needs broken"), /no such card/);
     await assert.rejects(graph.all(), /no such card/);
-    await graph.get("unrelated");
+    await tick(20);
+    assert.ok(!ran);
     assert.ok(unrelated);
   });
 });

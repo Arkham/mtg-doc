@@ -60,12 +60,10 @@ export function optimizationGaps(r: Report): Gap[] {
   return gaps;
 }
 
-/** Gaps the change opened or widened; ones the deck already had aren't the change's doing. */
-export function worsenedGaps(before: Report, after: Report): Gap[] {
-  return worsenedSince(optimizationGaps(before), after);
-}
-
-/** The same, from the gaps the deck had before (kept while edits wait to be worked out). */
+/**
+ * Gaps the change opened or widened, from the gaps the deck had before it (kept while edits wait
+ * to be worked out); ones the deck already had aren't the change's doing.
+ */
 export function worsenedSince(before: Gap[], after: Report): Gap[] {
   const was = new Map(before.map((g) => [g.key, g.size]));
   return optimizationGaps(after).filter((g) => g.size > (was.get(g.key) ?? 0));

@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { describe, test } from "node:test";
-import sharp from "sharp";
 import type { Plan } from "../../src/server/analysis/optimizer.ts";
 import {
   applyPlan,
@@ -13,7 +12,7 @@ import {
 } from "../../src/server/analysis/optimizer.ts";
 import { analyzeMana } from "../../src/server/analysis/mana.ts";
 import { config } from "../../src/server/config.ts";
-import { prepareImage, recognizeText } from "../../src/server/ocr.ts";
+import { recognizeText } from "../../src/server/ocr.ts";
 import {
   createDeckFolder,
   byPower,
@@ -246,18 +245,6 @@ describe("ocr", () => {
   test("recognizeText warns when the list isn't 100 cards", async () => {
     const r = await recognizeText("Commander\n1 Lathril, Blade of the Elves\n\nDeck\n1 Sol Ring");
     assert.ok(r.notes.some((n) => n.includes("needs exactly 100")));
-  });
-
-  test("prepareImage normalizes photos to a bounded JPEG data URL", async () => {
-    const png = await sharp({
-      create: { width: 4000, height: 3000, channels: 3, background: "#123" },
-    })
-      .png()
-      .toBuffer();
-    const url = await prepareImage(png);
-    assert.match(url, /^data:image\/jpeg;base64,/);
-    const meta = await sharp(Buffer.from(url.split(",")[1], "base64")).metadata();
-    assert.equal(meta.width, 3072);
   });
 });
 

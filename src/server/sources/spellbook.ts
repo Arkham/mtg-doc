@@ -36,7 +36,7 @@ export async function findCombos(
   commanders: string[],
   main: string[],
   identity: string[],
-): Promise<{ present: Combo[]; oneAway: (Combo & { popularity: number })[] }> {
+): Promise<{ present: Combo[]; oneAway: Combo[] }> {
   const res = await fetch("https://backend.commanderspellbook.com/find-my-combos", {
     method: "POST",
     headers: { "content-type": "application/json", "user-agent": config.userAgent },
@@ -56,9 +56,9 @@ export async function findCombos(
     present: data.results.included.filter(legal).map((v) => toCombo(v, deck)),
     oneAway: data.results.almostIncluded
       .filter(legal)
-      .map((v) => ({ ...toCombo(v, deck), popularity: v.popularity ?? 0 }))
-      .filter((c) => c.missing.length === 1)
-      .sort((a, b) => b.popularity - a.popularity),
+      .sort((a, b) => (b.popularity ?? 0) - (a.popularity ?? 0))
+      .map((v) => toCombo(v, deck))
+      .filter((c) => c.missing.length === 1),
   };
 }
 

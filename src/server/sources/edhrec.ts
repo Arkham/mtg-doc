@@ -4,7 +4,6 @@ interface EdhrecCard {
   name: string;
   synergy: number;
   inclusion: number;
-  numDecks: number;
   list: string;
 }
 
@@ -12,7 +11,6 @@ export interface EdhrecData {
   url: string;
   numDecks: number | null;
   avgLands: number | null;
-  avgBasics: number | null;
   themes: string[];
   /** Keyed by `edhrecKey`. */
   cards: Map<string, EdhrecCard>;
@@ -41,7 +39,6 @@ interface CardView {
 
 interface EdhrecPage {
   land?: number;
-  basic?: number;
   panels?: { taglinks?: { value: string; count: number }[] };
   container?: {
     json_dict?: {
@@ -98,7 +95,6 @@ export async function getCommanderData(
           name: cv.name,
           synergy: cv.synergy ?? 0,
           inclusion,
-          numDecks: cv.num_decks ?? 0,
           list: list.header,
         });
       }
@@ -107,7 +103,6 @@ export async function getCommanderData(
       url: `https://edhrec.com/commanders/${slug}${variant ? `/${variant}` : ""}`,
       numDecks: page.container.json_dict.card?.num_decks ?? null,
       avgLands: page.land ?? null,
-      avgBasics: page.basic ?? null,
       themes: (page.panels?.taglinks ?? []).slice(0, 8).map((t) => t.value),
       cards,
     };

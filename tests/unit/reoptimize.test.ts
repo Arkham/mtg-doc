@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 import type { Report } from "../../src/shared/types.ts";
-import { optimizationGaps, worsenedGaps } from "../../src/server/analysis/reoptimize.ts";
+import { optimizationGaps, worsenedSince } from "../../src/server/analysis/reoptimize.ts";
 
 function report(over: {
   lands?: number;
@@ -58,17 +58,24 @@ describe("optimizationGaps", () => {
   });
 });
 
-describe("worsenedGaps", () => {
+describe("worsenedSince", () => {
   test("only gaps the change opened or widened count", () => {
     const before = report({ lands: 33, removal: 5 });
-    assert.deepEqual(worsenedGaps(before, report({ lands: 33, removal: 5 })), []);
     assert.deepEqual(
-      worsenedGaps(before, report({ lands: 31, removal: 5 })).map((g) => g.key),
+      worsenedSince(optimizationGaps(before), report({ lands: 33, removal: 5 })),
+      [],
+    );
+    assert.deepEqual(
+      worsenedSince(optimizationGaps(before), report({ lands: 31, removal: 5 })).map((g) => g.key),
       ["lands"],
     );
-    assert.deepEqual(worsenedGaps(before, report({ lands: 35, removal: 5 })), [], "it improved");
     assert.deepEqual(
-      worsenedGaps(report({}), report({ checks: [false] })).map((g) => g.key),
+      worsenedSince(optimizationGaps(before), report({ lands: 35, removal: 5 })),
+      [],
+      "it improved",
+    );
+    assert.deepEqual(
+      worsenedSince(optimizationGaps(report({})), report({ checks: [false] })).map((g) => g.key),
       ["bracket:Check 0"],
     );
   });

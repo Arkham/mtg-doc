@@ -95,15 +95,6 @@ Reply with JSON only: {"cards": [{"name": string, "printed": string, "lang": str
 
 const toDataUrl = (buf: Buffer) => `data:image/jpeg;base64,${buf.toString("base64")}`;
 
-export async function prepareImage(buf: Buffer): Promise<string> {
-  const jpeg = await sharp(buf)
-    .rotate()
-    .resize({ width: 3072, height: 3072, fit: "inside", withoutEnlargement: true })
-    .jpeg({ quality: 90 })
-    .toBuffer();
-  return toDataUrl(jpeg);
-}
-
 interface PassTask {
   pass: string;
   tile: string | null;
