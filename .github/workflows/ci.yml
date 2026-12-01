@@ -74,9 +74,25 @@ jobs:
         with:
           path: ~/.elm
           key: elm-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
-      # The fallback font the ubuntu runner draws the ♛ with, which the image lacks; the test that
-      # lines it up with its label measures its pixels.
-      - run: apt-get update && apt-get install -y --no-install-recommends fonts-dejavu-core
+      # The ubuntu runner's DejaVu fonts (fonts-dejavu-core), which the image lacks: the ♛ falls
+      # back to DejaVu Sans, and the test that lines it up with its label measures its pixels.
+      # Fetched from a CDN, as apt's mirrors can take minutes.
+      - name: Install DejaVu fonts
+        working-directory: /usr/share/fonts/truetype
+        run: |
+          mkdir -p dejavu && cd dejavu
+          for f in DejaVuSans DejaVuSans-Bold DejaVuSansMono DejaVuSansMono-Bold DejaVuSerif DejaVuSerif-Bold; do
+            curl -fsSL -O "https://cdn.jsdelivr.net/npm/dejavu-fonts-ttf@2.37.3/ttf/$f.ttf"
+          done
+          sha256sum -c <<'SUMS'
+          7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954  DejaVuSans.ttf
+          e6476c1b80502924294eed40894c5b18e06c181444ca953e5334262df9c27724  DejaVuSans-Bold.ttf
+          b4a6c3e4faab8773f4ff761d56451646409f29abedd68f05d38c2df667d3c582  DejaVuSansMono.ttf
+          bce60f1b4421acd9ea51ba6623d7024ecbe6817a953e3654df62a5e6bdf8f769  DejaVuSansMono-Bold.ttf
+          42d1edeb7952f31b1f96d767ed7030b08a39e0c372b0071641518864e2bffb51  DejaVuSerif.ttf
+          c47b5527bcdc8dcf9ea8c77054454c5a884beaca2f44851a2a823ee639cbf07f  DejaVuSerif-Bold.ttf
+          SUMS
+          fc-cache -f
       - run: pnpm install --frozen-lockfile
       - run: pnpm test:e2e --project ${{ matrix.project }}
       - uses: actions/upload-artifact@v4
