@@ -8,7 +8,6 @@ Deck
 1 Arcane Signet
 1 Assassin's Trophy
 1 Bane of Progress
-1 Barren Moor
 1 Beast Within
 1 Buried Alive
 1 Command Tower
@@ -18,6 +17,7 @@ Deck
 1 Decree of Pain
 1 Dreadship Reef
 1 Dreamborn Muse
+1 Drowned Catacomb
 1 Entomb
 1 Eternal Witness
 1 Exotic Orchard
@@ -36,7 +36,6 @@ Deck
 8 Island
 1 Jarad, Golgari Lich Lord
 1 Jarad's Orders
-1 Jwar Isle Refuge
 1 Kodama's Reach
 1 Life from the Loam
 1 Life's Finale
@@ -62,6 +61,7 @@ Deck
 1 Sol Ring
 1 Solemn Simulacrum
 1 Stitch Together
+1 Sunken Hollow
 1 Survival of the Fittest
 8 Swamp
 1 Sylvan Safekeeper

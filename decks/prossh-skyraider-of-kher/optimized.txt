@@ -16,10 +16,10 @@ Deck
 1 City of Brass
 1 Command Tower
 1 Cultivate
+1 Death Pits of Rath
 1 Deathbringer Thoctar
 1 Deglamer
-1 Demonic Tutor
-1 Diabolic Intent
+1 Diabolic Revelation
 1 Diabolic Tutor
 1 Eternal Witness
 1 Evolving Wilds
@@ -28,6 +28,7 @@ Deck
 1 Food Chain
 7 Forest
 1 Fresh Meat
+1 Gaze of Granite
 1 Goblin Bombardment
 1 Goblin Sharpshooter
 1 Golgari Guildgate
@@ -36,6 +37,7 @@ Deck
 1 Harmonize
 1 Hull Breach
 1 Ignoble Hierarch
+1 Infernal Genesis
 1 Jund Panorama
 1 Kessig Wolf Run
 1 Khalni Garden
@@ -43,13 +45,13 @@ Deck
 1 Kodama's Reach
 1 Lightning Greaves
 1 Mana Confluence
+1 Mass Mutiny
 1 Mind Slash
 5 Mountain
 1 Night Soil
 1 Ogre Battledriver
 1 Opal Palace
 1 Ophiomancer
-1 Orcish Bowmasters
 1 Overgrown Tomb
 1 Overrun
 1 Parallel Lives
@@ -73,16 +75,14 @@ Deck
 1 Tears of Rage
 1 Tempt with Vengeance
 1 Terminate
-1 The One Ring
 1 Time of Need
 1 Tooth and Claw
 1 Toxic Deluge
 1 Triumph of the Hordes
-1 Vampiric Tutor
-1 Verdant Catacombs
 1 Viridian Emissary
 1 Viscera Seer
 1 Vivid Grove
+1 Wooded Foothills
 1 Xenagos, God of Revels
 1 Xenagos, the Reveler
 1 Zulaport Cutthroat

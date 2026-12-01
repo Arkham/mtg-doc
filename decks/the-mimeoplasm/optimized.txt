@@ -17,6 +17,7 @@ Deck
 1 Counterspell
 1 Cultivate
 1 Cyclonic Rift
+1 Drowned Catacomb
 1 Entomb
 1 Eternal Witness
 1 Exotic Orchard
@@ -42,7 +43,6 @@ Deck
 1 Lord of Extinction
 1 Mesmeric Orb
 1 Mindcrank
-1 Morphic Pool
 1 Nature's Lore
 1 Overgrown Tomb
 1 Phyrexian Reclamation
@@ -60,6 +60,7 @@ Deck
 1 Skyshroud Claim
 1 Sol Ring
 1 Stitch Together
+1 Sunken Hollow
 1 Survival of the Fittest
 8 Swamp
 1 Sylvan Safekeeper
@@ -72,7 +73,6 @@ Deck
 1 Victimize
 1 Vorel of the Hull Clade
 1 Vulturous Zombie
-1 Watery Grave
 1 Whispersilk Cloak
 1 Windfall
 1 Wonder

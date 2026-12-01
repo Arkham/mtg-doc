@@ -278,89 +278,6 @@
       ]
     },
     {
-      "out": "Jwar Isle Refuge",
-      "in": "Watery Grave",
-      "category": "mana",
-      "reason": "[[Watery Grave]] provides the same colors without forcing you to give up an untapped land drop, and its land types make it fetchable. [[Jwar Isle Refuge]] trades that flexibility for one life.",
-      "outCard": {
-        "name": "Jwar Isle Refuge",
-        "oracleId": "8b96f837-7c32-473a-b5ae-1d66527eaf7b",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {B}.",
-        "colors": [],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [
-          "B",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.39,
-        "image": "https://cards.scryfall.io/normal/front/6/d/6d103181-25a1-4928-ac37-adf11038d5b5.jpg?1783929441",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/d/6d103181-25a1-4928-ac37-adf11038d5b5.jpg?1783929441",
-        "scryfallUri": "https://scryfall.com/card/znc/133/jwar-isle-refuge?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Watery Grave",
-        "oracleId": "fc9ec820-4245-4a96-b009-5308a818ca58",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land — Island Swamp",
-        "oracleText": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
-        "colors": [],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [
-          "B",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 7.63,
-        "image": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
-        "scryfallUri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Hedge Maze",
-          "image": "https://cards.scryfall.io/normal/front/5/2/5260f8ae-805b-4eae-badf-62de0f768867.jpg?1783912824",
-          "scryfallUri": "https://scryfall.com/card/mkm/262/hedge-maze?utm_source=api"
-        },
-        {
-          "name": "Zagoth Triome",
-          "image": "https://cards.scryfall.io/normal/front/c/c/cc520518-2063-4b57-a0d4-10cf62a7175e.jpg?1783930997",
-          "scryfallUri": "https://scryfall.com/card/iko/259/zagoth-triome?utm_source=api"
-        },
-        {
-          "name": "Underground Mortuary",
-          "image": "https://cards.scryfall.io/normal/front/f/6/f6ca59cd-8779-4a84-a54b-e863b79c61f0.jpg?1783912822",
-          "scryfallUri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Dreamborn Muse",
       "in": "Ripples of Undeath",
       "category": "synergy",
@@ -629,77 +546,6 @@
       ]
     },
     {
-      "out": "Barren Moor",
-      "in": "Morphic Pool",
-      "category": "mana",
-      "reason": "[[Morphic Pool]] adds blue without giving up black and usually enters untapped in multiplayer. [[Barren Moor]] can cycle later, but it cannot cast a turn-one [[Entomb]].",
-      "outCard": {
-        "name": "Barren Moor",
-        "oracleId": "326ba371-124c-4949-a048-3a0c8962e567",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\n{T}: Add {B}.\nCycling {B} ({B}, Discard this card: Draw a card.)",
-        "colors": [],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [
-          "B"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.34,
-        "image": "https://cards.scryfall.io/normal/front/3/8/380eb7fd-bc79-4cad-9c2b-9b2b10761a72.jpg?1783909580",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/8/380eb7fd-bc79-4cad-9c2b-9b2b10761a72.jpg?1783909580",
-        "scryfallUri": "https://scryfall.com/card/dsc/262/barren-moor?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Morphic Pool",
-        "oracleId": "bd004c9d-771e-4e63-a97d-a2259c096af8",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {B}.",
-        "colors": [],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [
-          "B",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 8.09,
-        "image": "https://cards.scryfall.io/normal/front/5/6/5667b84e-38d1-4583-80ec-2c4584a81ee8.jpg?1793021331",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/6/5667b84e-38d1-4583-80ec-2c4584a81ee8.jpg?1793021331",
-        "scryfallUri": "https://scryfall.com/card/trc/540/morphic-pool?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Undercity Sewers",
-          "image": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1786507741",
-          "scryfallUri": "https://scryfall.com/card/mkm/270/undercity-sewers?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Solemn Simulacrum",
       "in": "Nature's Lore",
       "category": "ramp",
@@ -848,7 +694,7 @@
           "color": "U",
           "pips": 18,
           "pipShare": 0.18,
-          "landSources": 15,
+          "landSources": 16,
           "rampSources": [
             {
               "name": "Arcane Signet",
@@ -871,7 +717,7 @@
               "share": 0.75
             }
           ],
-          "sources": 18,
+          "sources": 19,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -955,9 +801,7 @@
         }
       ],
       "tappedLands": [
-        "Barren Moor",
-        "Golgari Rot Farm",
-        "Jwar Isle Refuge"
+        "Golgari Rot Farm"
       ],
       "colorlessLands": [],
       "basics": {
@@ -970,32 +814,32 @@
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 20.9,
+      "mulliganRate": 20.8,
       "landDropByTurn": {
-        "1": 99.9,
-        "2": 99.7,
+        "1": 100,
+        "2": 99.8,
         "3": 89.3,
-        "4": 72.3,
-        "5": 53,
-        "6": 36,
-        "7": 22.3,
-        "8": 13.1
+        "4": 71.6,
+        "5": 52.3,
+        "6": 35.7,
+        "7": 22.1,
+        "8": 13
       },
-      "commanderOnCurve": 67.4,
+      "commanderOnCurve": 69.4,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
         "3": 2.2,
-        "4": 33.6,
-        "5": 67.4,
-        "6": 79,
+        "4": 35.7,
+        "5": 69.4,
+        "6": 79.2,
         "7": 85.7,
-        "8": 90.4
+        "8": 90.5
       },
-      "allColorsByTurn3": 82.2,
-      "avgManaTurn4": 4.39,
-      "screwRate": 6.8,
-      "floodRate": 0.4,
+      "allColorsByTurn3": 83.7,
+      "avgManaTurn4": 4.38,
+      "screwRate": 6.5,
+      "floodRate": 0.3,
       "combos": []
     },
     "roles": [
@@ -1056,7 +900,7 @@
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 344.84
+    "totalPriceUsd": 344.78
   },
   "after": {
     "mana": {
@@ -1212,32 +1056,32 @@
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 20.8,
+      "mulliganRate": 20.6,
       "landDropByTurn": {
         "1": 99.9,
-        "2": 99.7,
-        "3": 88.8,
-        "4": 71.4,
+        "2": 99.6,
+        "3": 89.1,
+        "4": 72,
         "5": 52.8,
-        "6": 35.6,
-        "7": 21.9,
-        "8": 12.9
+        "6": 36,
+        "7": 21.8,
+        "8": 12.8
       },
-      "commanderOnCurve": 71.8,
+      "commanderOnCurve": 72,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 4.8,
-        "4": 40.4,
-        "5": 71.8,
-        "6": 79.8,
+        "3": 4.5,
+        "4": 41.2,
+        "5": 72,
+        "6": 80.3,
         "7": 86.1,
-        "8": 90.6
+        "8": 90.8
       },
-      "allColorsByTurn3": 87.9,
+      "allColorsByTurn3": 87.8,
       "avgManaTurn4": 4.41,
-      "screwRate": 6.8,
-      "floodRate": 0.3,
+      "screwRate": 6.7,
+      "floodRate": 0.4,
       "combos": []
     },
     "roles": [
@@ -1298,7 +1142,7 @@
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 447.86
+    "totalPriceUsd": 432.81
   },
   "combosPresent": [],
   "combosOneAway": [
@@ -2112,6 +1956,18 @@
       "delta": 0
     },
     {
+      "name": "Fauna Shaman",
+      "manaCost": "{1}{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
+      "scryfallUri": "https://scryfall.com/card/bro/179/fauna-shaman?utm_source=api",
+      "priceUsd": 4.32,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Forest",
       "manaCost": "",
       "qty": 8,
@@ -2688,14 +2544,26 @@
       "delta": 0
     },
     {
-      "name": "Fauna Shaman",
-      "manaCost": "{1}{G}",
+      "name": "Sunken Hollow",
+      "manaCost": "",
       "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/b/8/b8b906eb-3223-474c-9b74-eda2c280f9c5.jpg?1783920047",
-      "scryfallUri": "https://scryfall.com/card/bro/179/fauna-shaman?utm_source=api",
-      "priceUsd": 4.32,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
+      "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
+      "priceUsd": 0.32,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Drowned Catacomb",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/7/f/7f6615d6-4307-43fe-a9a1-d2ef956246d0.jpg?1793021277",
+      "scryfallUri": "https://scryfall.com/card/trc/525/drowned-catacomb?utm_source=api",
+      "priceUsd": 0.35,
       "isNew": false,
       "delta": 0
     },
@@ -2732,18 +2600,6 @@
       "image": "https://cards.scryfall.io/normal/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg?1784036820",
       "scryfallUri": "https://scryfall.com/card/trk/279/breeding-pool?utm_source=api",
       "priceUsd": 6.69,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Watery Grave",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
-      "scryfallUri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
-      "priceUsd": 7.63,
       "isNew": true,
       "delta": 1
     },
@@ -2792,18 +2648,6 @@
       "image": "https://cards.scryfall.io/normal/front/c/c/cc950b6c-0346-4939-b36b-9f10a75f7a32.jpg?1783921916",
       "scryfallUri": "https://scryfall.com/card/2x2/51/gifts-ungiven?utm_source=api",
       "priceUsd": 4.59,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Morphic Pool",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/5/6/5667b84e-38d1-4583-80ec-2c4584a81ee8.jpg?1793021331",
-      "scryfallUri": "https://scryfall.com/card/trc/540/morphic-pool?utm_source=api",
-      "priceUsd": 8.09,
       "isNew": true,
       "delta": 1
     },
@@ -2919,18 +2763,6 @@
         "delta": 0
       },
       {
-        "name": "Barren Moor",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/3/8/380eb7fd-bc79-4cad-9c2b-9b2b10761a72.jpg?1783909580",
-        "scryfallUri": "https://scryfall.com/card/dsc/262/barren-moor?utm_source=api",
-        "priceUsd": 0.34,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Beast Within",
         "manaCost": "{2}{G}",
         "qty": 1,
@@ -3035,6 +2867,18 @@
         "image": "https://cards.scryfall.io/normal/front/8/3/83ad2ba9-ab54-4abc-805d-dc9fe31bac7f.jpg?1783934765",
         "scryfallUri": "https://scryfall.com/card/cm2/41/dreamborn-muse?utm_source=api",
         "priceUsd": 3.21,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Drowned Catacomb",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/7/f/7f6615d6-4307-43fe-a9a1-d2ef956246d0.jpg?1793021277",
+        "scryfallUri": "https://scryfall.com/card/trc/525/drowned-catacomb?utm_source=api",
+        "priceUsd": 0.35,
         "isNew": false,
         "delta": 0
       },
@@ -3251,18 +3095,6 @@
         "image": "https://cards.scryfall.io/normal/front/c/5/c59171ce-7dc6-4dd9-a124-3c2c3028d93d.jpg?1783940337",
         "scryfallUri": "https://scryfall.com/card/rtr/175/jarads-orders?utm_source=api",
         "priceUsd": 0.8,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Jwar Isle Refuge",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/6/d/6d103181-25a1-4928-ac37-adf11038d5b5.jpg?1783929441",
-        "scryfallUri": "https://scryfall.com/card/znc/133/jwar-isle-refuge?utm_source=api",
-        "priceUsd": 0.39,
         "isNew": false,
         "delta": 0
       },
@@ -3563,6 +3395,18 @@
         "image": "https://cards.scryfall.io/normal/front/8/4/8423c98d-4cb6-4a70-8bf2-3ac24c025c4e.jpg?1783934297",
         "scryfallUri": "https://scryfall.com/card/c18/119/stitch-together?utm_source=api",
         "priceUsd": 1.42,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Sunken Hollow",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
+        "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
+        "priceUsd": 0.32,
         "isNew": false,
         "delta": 0
       },
@@ -4172,84 +4016,7 @@
       }
     ]
   },
-  "manaSuggestions": [
-    {
-      "id": "a26e427b-b29b-42e8-aedf-65912862a88e",
-      "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
-      "changes": [
-        {
-          "action": "remove",
-          "name": "Island",
-          "qty": 1,
-          "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
-          "card": {
-            "name": "Island",
-            "oracleId": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-            "manaCost": "",
-            "cmc": 0,
-            "typeLine": "Basic Land — Island",
-            "oracleText": "({T}: Add {U}.)",
-            "colors": [],
-            "colorIdentity": [
-              "U"
-            ],
-            "producedMana": [
-              "U"
-            ],
-            "isLand": true,
-            "isMdfcLand": false,
-            "entersTapped": false,
-            "legalCommander": true,
-            "gameChanger": false,
-            "canBeCommander": false,
-            "priceUsd": null,
-            "image": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
-            "scryfallUri": "https://scryfall.com/card/mdd/294/island?utm_source=api",
-            "roles": [
-              "land"
-            ]
-          }
-        },
-        {
-          "action": "add",
-          "name": "City of Brass",
-          "qty": 1,
-          "reason": "You have plenty of blue sources; [[City of Brass]] makes black and green and blue untapped, helping green, which is short.",
-          "card": {
-            "name": "City of Brass",
-            "oracleId": "f25351e3-539b-4bbc-b92d-6480acf4d722",
-            "manaCost": "",
-            "cmc": 0,
-            "typeLine": "Land",
-            "oracleText": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color.",
-            "colors": [],
-            "colorIdentity": [],
-            "producedMana": [
-              "B",
-              "G",
-              "R",
-              "U",
-              "W"
-            ],
-            "isLand": true,
-            "isMdfcLand": false,
-            "entersTapped": false,
-            "legalCommander": true,
-            "gameChanger": false,
-            "canBeCommander": false,
-            "priceUsd": 10.48,
-            "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
-            "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
-            "roles": [
-              "land"
-            ]
-          }
-        }
-      ]
-    }
-  ],
+  "manaSuggestions": [],
   "synergies": [
     {
       "title": "One Tutor, Two Lethal Swings",
@@ -4488,107 +4255,116 @@
         "Greater Good"
       ],
       "explanation": "Discard [[Yargle and Multani]] to [[Fauna Shaman]] to find [[Sheoldred, Whispering One]], which can reanimate the 18-power creature on your upkeep. Sacrifice it to [[Greater Good]] to draw eighteen cards and discard three, leaving it in the graveyard for your next upkeep."
+    },
+    {
+      "title": "Fetch the Turn-Four Ooze",
+      "cards": [
+        "Farseek",
+        "Sunken Hollow",
+        "Drowned Catacomb",
+        "The Mimeoplasm"
+      ],
+      "explanation": "[[Farseek]] finds [[Sunken Hollow]], whose Island and Swamp types let [[Drowned Catacomb]] enter untapped. With a green source and your usual land drops, a turn-two [[Farseek]] sets up a turn-four cast of [[The Mimeoplasm]] with blue and black covered."
+    },
+    {
+      "title": "Two Lands Buy Back Jarad",
+      "cards": [
+        "Sunken Hollow",
+        "Breeding Pool",
+        "Jarad, Golgari Lich Lord",
+        "Life from the Loam"
+      ],
+      "explanation": "Sacrifice [[Sunken Hollow]] as the Swamp and [[Breeding Pool]] as the Forest to return [[Jarad, Golgari Lich Lord]] from your graveyard to your hand. [[Life from the Loam]] returns both lands to your hand so you can replay them and use the same pair again later."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "Fill graveyards, then reanimate threats or turn them into one huge attacker with [[The Mimeoplasm]]. Win with commander damage, poison, or a big sacrifice to [[Jarad, Golgari Lich Lord]].",
+      "summary": "Fill graveyards, then use [[The Mimeoplasm]] to turn the best creatures into oversized threats. Win with huge attacks or drain the table with [[Jarad, Golgari Lich Lord]].",
       "early": [
-        "Use [[Skull Prophet]] for mana early, then mill yourself when you can spare it.",
-        "Discard [[Golgari Grave-Troll]] to [[Frantic Search]], then dredge it on your next draw.",
-        "Discard [[Wonder]] to [[Survival of the Fittest]], then find [[Titanoth Rex]] to cycle."
+        "Fetch [[Sunken Hollow]] with [[Farseek]] so [[Wonder]] can give your team flying later.",
+        "Use [[Skull Prophet]] for mana early, then mill yourself once you have enough mana."
       ],
       "mid": [
-        "Bury [[Titanoth Rex]], [[Yargle and Multani]], and [[Skithiryx, the Blight Dragon]] with [[Buried Alive]].",
-        "Sacrifice [[Sakura-Tribe Elder]] to [[Victimize]] for [[Sheoldred, Whispering One]] and [[Eternal Witness]].",
-        "Use opposing graveyards for [[The Mimeoplasm]] to save your own creatures for [[Victimize]]."
+        "Put [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]] into your graveyard with [[Buried Alive]].",
+        "Bring back [[Acidic Slime]] and [[Eternal Witness]] together with [[Victimize]], then recover [[Victimize]]."
       ],
       "late": [
-        "Double [[The Mimeoplasm]]'s counters with [[Vorel of the Hull Clade]] before equipping [[Lightning Greaves]].",
-        "Protect [[The Mimeoplasm]] with [[Sylvan Safekeeper]] and recover sacrificed lands with [[Life from the Loam]].",
-        "Turn a doomed [[The Mimeoplasm]] into a fresh hand and stocked graveyard with [[Greater Good]]."
+        "Exile opposing threats with [[Scavenging Ooze]] before casting [[Living Death]].",
+        "Protect [[The Mimeoplasm]] with [[Sylvan Safekeeper]] and recover sacrificed lands with [[Life from the Loam]]."
       ],
       "winConditions": [
-        "Deal lethal commander damage with [[The Mimeoplasm]] as [[Titanoth Rex]], boosted by [[Yargle and Multani]].",
-        "Copy [[Skithiryx, the Blight Dragon]] with [[The Mimeoplasm]], using [[Titanoth Rex]] for lethal poison.",
-        "Finish the table by feeding a huge [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]]."
-      ],
-      "keyCards": [
-        {
-          "name": "Buried Alive",
-          "why": "Stocks your graveyard for commander damage, poison, or reanimation."
-        },
-        {
-          "name": "Survival of the Fittest",
-          "why": "Discards reanimation targets while finding your next creature."
-        },
-        {
-          "name": "Victimize",
-          "why": "Trades one expendable creature for two threats from your graveyard."
-        },
-        {
-          "name": "Yargle and Multani",
-          "why": "Adds eighteen counters when [[The Mimeoplasm]] uses its power."
-        },
-        {
-          "name": "Wonder",
-          "why": "Grants flying from your graveyard while you control an Island."
-        }
-      ],
-      "mulligan": "Keep three lands including a green source, ramp like [[Farseek]], and setup like [[Buried Alive]].",
-      "watchOut": [
-        "Keep some threats in hand because graveyard exile can blank [[The Mimeoplasm]] or [[Victimize]].",
-        "Exile opposing threats with [[Scavenging Ooze]] before [[Living Death]] can bring them back."
-      ]
-    },
-    "optimized": {
-      "summary": "Fill graveyards to build a huge [[The Mimeoplasm]] or bring threats back with [[Victimize]]. Win with commander damage, poison, or a big drain from [[Jarad, Golgari Lich Lord]].",
-      "early": [
-        "Fetch [[Breeding Pool]] with [[Nature's Lore]] so [[Wonder]] can grant flying from your graveyard.",
-        "Use [[Skull Prophet]] for mana first, then mill to stock your graveyard.",
-        "Put [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]] into your graveyard with [[Buried Alive]]."
-      ],
-      "mid": [
-        "Copy [[Titanoth Rex]] with [[The Mimeoplasm]], exiling [[Yargle and Multani]] for eighteen +1/+1 counters.",
-        "Trade a spare creature for [[Sheoldred, Whispering One]] and [[Eternal Witness]] with [[Victimize]].",
-        "Protect [[The Mimeoplasm]] with [[Sylvan Safekeeper]], then recover sacrificed lands with [[Life from the Loam]]."
-      ],
-      "late": [
-        "Turn [[Lord of Extinction]] into counters for [[The Mimeoplasm]] after [[Mesmeric Orb]] fills graveyards.",
-        "Double [[The Mimeoplasm]]'s counters with [[Vorel of the Hull Clade]] before equipping [[Lightning Greaves]]."
-      ],
-      "winConditions": [
-        "Connect with your 29-power [[The Mimeoplasm]] to knock someone out with commander damage.",
-        "Copy [[Skithiryx, the Blight Dragon]] with counters from [[Titanoth Rex]] for a lethal poison hit.",
-        "Drain every opponent by sacrificing your oversized [[The Mimeoplasm]] to [[Jarad, Golgari Lich Lord]]."
+        "Attack with [[The Mimeoplasm]] copying [[Titanoth Rex]] and boosted by [[Yargle and Multani]].",
+        "Threaten lethal poison by copying [[Skithiryx, the Blight Dragon]] and exiling [[Yargle and Multani]].",
+        "Have [[Jarad, Golgari Lich Lord]] sacrifice [[The Mimeoplasm]] to drain every opponent."
       ],
       "keyCards": [
         {
           "name": "The Mimeoplasm",
-          "why": "Copies from any graveyard and converts another creature's power into counters."
+          "why": "It can use creatures from opponents’ graveyards too."
         },
         {
           "name": "Buried Alive",
-          "why": "Bins a creature to copy, one for counters, and [[Wonder]]."
+          "why": "It stocks your graveyard with the exact creatures you need."
         },
         {
           "name": "Survival of the Fittest",
-          "why": "Discards creatures for reanimation while finding your next threat."
-        },
-        {
-          "name": "Mesmeric Orb",
-          "why": "Fills every graveyard and grows [[Lord of Extinction]]."
+          "why": "It loads your graveyard while finding your next creature."
         },
         {
           "name": "Victimize",
-          "why": "Trades one expendable creature for two from your graveyard."
+          "why": "It turns one expendable creature into two reanimated threats."
         }
       ],
-      "mulligan": "Keep two or three lands with green mana, ramp like [[Nature's Lore]], and graveyard setup like [[Grisly Salvage]] or [[Buried Alive]].",
+      "mulligan": "Keep three lands, early mana from [[Farseek]] or [[Skull Prophet]], and setup like [[Grisly Salvage]].",
       "watchOut": [
-        "Remove graveyard hate with [[Assassin's Trophy]] before loading up with [[Buried Alive]].",
-        "Check opposing graveyards before casting [[Living Death]], especially after [[Mesmeric Orb]] fills them.",
-        "Keep [[Wonder]] in your graveyard when choosing creatures to exile with [[The Mimeoplasm]]."
+        "Hold [[Buried Alive]] until you can use those creatures if opponents threaten graveyard exile.",
+        "Double counters with [[Vorel of the Hull Clade]] before equipping [[Lightning Greaves]]."
+      ]
+    },
+    "optimized": {
+      "summary": "Fill graveyards, then use [[The Mimeoplasm]] to copy a creature and make it huge. Win with commander damage, poison, or life loss for every opponent through [[Jarad, Golgari Lich Lord]].",
+      "early": [
+        "Fetch [[Sunken Hollow]] with [[Farseek]] to set up blue and black mana.",
+        "Use [[Skull Prophet]] for mana early, then mill once your mana is set.",
+        "Use [[Frantic Search]] to discard expensive creatures and untap lands."
+      ],
+      "mid": [
+        "Put [[Titanoth Rex]], [[Yargle and Multani]], and [[Wonder]] into your graveyard with [[Buried Alive]].",
+        "Trade [[Birds of Paradise]] for [[Sheoldred, Whispering One]] and [[Eternal Witness]] with [[Victimize]].",
+        "Let [[Mesmeric Orb]] fill everyone's graveyards to grow [[Lord of Extinction]]."
+      ],
+      "late": [
+        "Copy [[Titanoth Rex]] with [[The Mimeoplasm]], exiling [[Yargle and Multani]] for a 29-power trampler.",
+        "Protect [[The Mimeoplasm]] with [[Sylvan Safekeeper]], then recover sacrificed lands with [[Life from the Loam]]."
+      ],
+      "winConditions": [
+        "Trample over blockers with [[The Mimeoplasm]] to deal 21 commander damage to each opponent.",
+        "A boosted [[The Mimeoplasm]] copying [[Skithiryx, the Blight Dragon]] can deliver ten poison counters.",
+        "Sacrifice [[Lord of Extinction]] to [[Jarad, Golgari Lich Lord]] to finish opponents without attacking."
+      ],
+      "keyCards": [
+        {
+          "name": "The Mimeoplasm",
+          "why": "Copies one creature and turns another's power into counters."
+        },
+        {
+          "name": "Buried Alive",
+          "why": "Stocks your graveyard with three creatures for copying or reanimation."
+        },
+        {
+          "name": "Lord of Extinction",
+          "why": "Turns every card in every graveyard into more power."
+        },
+        {
+          "name": "Jarad, Golgari Lich Lord",
+          "why": "Turns one huge creature into life loss for every opponent."
+        }
+      ],
+      "mulligan": "Keep three lands with green mana, early ramp, and graveyard setup like [[Grisly Salvage]].",
+      "watchOut": [
+        "If opponents exile your graveyard, [[The Mimeoplasm]] can still use theirs.",
+        "Keep [[Wonder]] in your graveyard and an Island in play to give your creatures flying.",
+        "[[Living Death]] also returns opposing creatures, so check their graveyards before casting it."
       ]
     }
   },
@@ -5028,11 +4804,6 @@
       "scryfallUri": "https://scryfall.com/card/trk/279/breeding-pool?utm_source=api",
       "priceUsd": 6.69
     },
-    "Watery Grave": {
-      "image": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
-      "scryfallUri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
-      "priceUsd": 7.63
-    },
     "Arcane Signet": {
       "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
       "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
@@ -5108,11 +4879,6 @@
       "scryfallUri": "https://scryfall.com/card/soc/425/yavimaya-coast?utm_source=api",
       "priceUsd": 0.36
     },
-    "Morphic Pool": {
-      "image": "https://cards.scryfall.io/normal/front/5/6/5667b84e-38d1-4583-80ec-2c4584a81ee8.jpg?1793021331",
-      "scryfallUri": "https://scryfall.com/card/trc/540/morphic-pool?utm_source=api",
-      "priceUsd": 8.09
-    },
     "Nature's Lore": {
       "image": "https://cards.scryfall.io/normal/front/6/a/6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d.jpg?1793281413",
       "scryfallUri": "https://scryfall.com/card/trc/467/natures-lore?utm_source=api",
@@ -5162,16 +4928,6 @@
       "image": "https://cards.scryfall.io/normal/front/a/c/acc3557d-49c6-49cd-a540-1b24897f4e86.jpg?1783921901",
       "scryfallUri": "https://scryfall.com/card/2x2/83/necrotic-ooze?utm_source=api",
       "priceUsd": 3.23
-    },
-    "Underground Mortuary": {
-      "image": "https://cards.scryfall.io/normal/front/f/6/f6ca59cd-8779-4a84-a54b-e863b79c61f0.jpg?1783912822",
-      "scryfallUri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api",
-      "priceUsd": 15.61
-    },
-    "Undercity Sewers": {
-      "image": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1786507741",
-      "scryfallUri": "https://scryfall.com/card/mkm/270/undercity-sewers?utm_source=api",
-      "priceUsd": 15.81
     },
     "Death's Shadow": {
       "image": "https://cards.scryfall.io/normal/front/5/5/5526ff6e-c079-4ad4-ac8d-5e26ecacf50d.jpg?1783930184",
@@ -5383,11 +5139,6 @@
       "scryfallUri": "https://scryfall.com/card/dft/80/cryptcaller-chariot?utm_source=api",
       "priceUsd": 0.38
     },
-    "City of Brass": {
-      "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
-      "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
-      "priceUsd": 10.48
-    },
     "Scavenging Ooze": {
       "image": "https://cards.scryfall.io/normal/front/8/c/8c504c23-1e9a-411b-9cfe-4180d0c744f6.jpg?1783909056",
       "scryfallUri": "https://scryfall.com/card/fdn/232/scavenging-ooze?utm_source=api",
@@ -5397,6 +5148,16 @@
       "image": "https://cards.scryfall.io/normal/front/0/8/086afafe-6b6c-4a54-8ce7-0040295d309c.jpg?1783913879",
       "scryfallUri": "https://scryfall.com/card/lcc/178/timestream-navigator?utm_source=api",
       "priceUsd": 0.38
+    },
+    "Sunken Hollow": {
+      "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
+      "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
+      "priceUsd": 0.32
+    },
+    "Drowned Catacomb": {
+      "image": "https://cards.scryfall.io/normal/front/7/f/7f6615d6-4307-43fe-a9a1-d2ef956246d0.jpg?1793021277",
+      "scryfallUri": "https://scryfall.com/card/trc/525/drowned-catacomb?utm_source=api",
+      "priceUsd": 0.35
     }
   },
   "edits": [
@@ -5814,6 +5575,37 @@
           "name": "Fauna Shaman",
           "qty": 1,
           "reason": "[[Fauna Shaman]] turns a creature in hand into both graveyard setup and the next creature you need. [[Duplicant]] is useful removal, but six mana is too much for that job here."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T12:03:28.967Z",
+      "request": "swap jwa isle refuge with sunken hollow and barren moor with drowned catacomb",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Jwar Isle Refuge",
+          "qty": 1,
+          "reason": "Always enters tapped; the 1 life rarely makes up for the lost tempo."
+        },
+        {
+          "action": "remove",
+          "name": "Barren Moor",
+          "qty": 1,
+          "reason": "Cycling is useful late, but it always enters tapped and only produces black mana."
+        },
+        {
+          "action": "add",
+          "name": "Sunken Hollow",
+          "qty": 1,
+          "reason": "Enters untapped once you control two basic lands, and [[Farseek]] can find it."
+        },
+        {
+          "action": "add",
+          "name": "Drowned Catacomb",
+          "qty": 1,
+          "reason": "Produces blue or black and enters untapped if you already control an Island or Swamp."
         }
       ]
     }

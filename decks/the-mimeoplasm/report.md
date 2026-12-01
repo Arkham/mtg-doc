@@ -1,6 +1,6 @@
 # The Mimeoplasm: Commander deck report
 
-> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 11 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
+> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 9 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
 
 - Commander: The Mimeoplasm
 - Deck as submitted: 100 cards, about $345
@@ -97,15 +97,15 @@
 
 #### Land (36)
 
-- 1 Barren Moor
 - 1 Command Tower
 - 1 Dreadship Reef
+- 1 Drowned Catacomb
 - 1 Exotic Orchard
 - 1 Fabled Passage
 - 1 Golgari Rot Farm
-- 1 Jwar Isle Refuge
 - 1 Overgrown Tomb
 - 1 Rejuvenating Springs
+- 1 Sunken Hollow
 - 1 Undergrowth Stadium
 - 1 Verdant Catacombs
 - 1 Yavimaya Coast
@@ -115,46 +115,42 @@
 
 ### How to play
 
-Fill graveyards, then reanimate threats or turn them into one huge attacker with The Mimeoplasm. Win with commander damage, poison, or a big sacrifice to Jarad, Golgari Lich Lord.
+Fill graveyards, then use The Mimeoplasm to turn the best creatures into oversized threats. Win with huge attacks or drain the table with Jarad, Golgari Lich Lord.
 
 **Early game**
 
-- Use Skull Prophet for mana early, then mill yourself when you can spare it.
-- Discard Golgari Grave-Troll to Frantic Search, then dredge it on your next draw.
-- Discard Wonder to Survival of the Fittest, then find Titanoth Rex to cycle.
+- Fetch Sunken Hollow with Farseek so Wonder can give your team flying later.
+- Use Skull Prophet for mana early, then mill yourself once you have enough mana.
 
 **Mid game**
 
-- Bury Titanoth Rex, Yargle and Multani, and Skithiryx, the Blight Dragon with Buried Alive.
-- Sacrifice Sakura-Tribe Elder to Victimize for Sheoldred, Whispering One and Eternal Witness.
-- Use opposing graveyards for The Mimeoplasm to save your own creatures for Victimize.
+- Put Titanoth Rex, Yargle and Multani, and Wonder into your graveyard with Buried Alive.
+- Bring back Acidic Slime and Eternal Witness together with Victimize, then recover Victimize.
 
 **Late game**
 
-- Double The Mimeoplasm's counters with Vorel of the Hull Clade before equipping Lightning Greaves.
+- Exile opposing threats with Scavenging Ooze before casting Living Death.
 - Protect The Mimeoplasm with Sylvan Safekeeper and recover sacrificed lands with Life from the Loam.
-- Turn a doomed The Mimeoplasm into a fresh hand and stocked graveyard with Greater Good.
 
 **How it wins**
 
-- Deal lethal commander damage with The Mimeoplasm as Titanoth Rex, boosted by Yargle and Multani.
-- Copy Skithiryx, the Blight Dragon with The Mimeoplasm, using Titanoth Rex for lethal poison.
-- Finish the table by feeding a huge Lord of Extinction to Jarad, Golgari Lich Lord.
+- Attack with The Mimeoplasm copying Titanoth Rex and boosted by Yargle and Multani.
+- Threaten lethal poison by copying Skithiryx, the Blight Dragon and exiling Yargle and Multani.
+- Have Jarad, Golgari Lich Lord sacrifice The Mimeoplasm to drain every opponent.
 
 **Key cards**
 
-- Buried Alive: Stocks your graveyard for commander damage, poison, or reanimation.
-- Survival of the Fittest: Discards reanimation targets while finding your next creature.
-- Victimize: Trades one expendable creature for two threats from your graveyard.
-- Yargle and Multani: Adds eighteen counters when The Mimeoplasm uses its power.
-- Wonder: Grants flying from your graveyard while you control an Island.
+- The Mimeoplasm: It can use creatures from opponents’ graveyards too.
+- Buried Alive: It stocks your graveyard with the exact creatures you need.
+- Survival of the Fittest: It loads your graveyard while finding your next creature.
+- Victimize: It turns one expendable creature into two reanimated threats.
 
-**Mulligan:** Keep three lands including a green source, ramp like Farseek, and setup like Buried Alive.
+**Mulligan:** Keep three lands, early mana from Farseek or Skull Prophet, and setup like Grisly Salvage.
 
 **Watch out for**
 
-- Keep some threats in hand because graveyard exile can blank The Mimeoplasm or Victimize.
-- Exile opposing threats with Scavenging Ooze before Living Death can bring them back.
+- Hold Buried Alive until you can use those creatures if opponents threaten graveyard exile.
+- Double counters with Vorel of the Hull Clade before equipping Lightning Greaves.
 
 ### Stats
 
@@ -165,20 +161,20 @@ Fill graveyards, then reanimate threats or turn them into one huge attacker with
 | Lands | 36 (recommended 37) |
 | Average mana value of spells | 3.41 |
 | Ramp pieces | 9 |
-| Lands that enter tapped | 3 |
-| Sources of U | 18 (15 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) |
+| Lands that enter tapped | 1 |
+| Sources of U | 19 (16 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) |
 | Sources of B | 22 (18 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 18) |
 | Sources of G | 20 (17 lands, Arcane Signet, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 19) |
-| Mulligan rate | 20.9% |
-| Land drop on turn 2 | 99.7% |
+| Mulligan rate | 20.8% |
+| Land drop on turn 2 | 99.8% |
 | Land drop on turn 3 | 89.3% |
-| Land drop on turn 4 | 72.3% |
-| Land drop on turn 5 | 53% |
-| Commander cast on curve | 67.4% |
-| All colors by turn 3 | 82.2% |
-| Mana available on turn 4 | 4.39 |
-| Mana screw (under 3 lands on turn 4) | 6.8% |
-| Flood (10+ lands seen by turn 7) | 0.4% |
+| Land drop on turn 4 | 71.6% |
+| Land drop on turn 5 | 52.3% |
+| Commander cast on curve | 69.4% |
+| All colors by turn 3 | 83.7% |
+| Mana available on turn 4 | 4.38 |
+| Mana screw (under 3 lands on turn 4) | 6.5% |
+| Flood (10+ lands seen by turn 7) | 0.3% |
 | Role: land | 36 |
 | Role: ramp | 9 (target 10) |
 | Role: draw | 12 (target 10) |
@@ -191,7 +187,7 @@ Fill graveyards, then reanimate threats or turn them into one huge attacker with
 | Role: wincon | 0 |
 | Role: other | 18 |
 
-Lands that enter tapped: Barren Moor, Golgari Rot Farm, Jwar Isle Refuge
+Lands that enter tapped: Golgari Rot Farm
 
 Goldfish numbers come from 10,000 solo games with a free mulligan and greedy land and ramp plays.
 
@@ -245,6 +241,7 @@ None found.
 - **Big Ooze, Bigger Counters** (Scavenging Ooze + The Mimeoplasm + Yargle and Multani + Vorel of the Hull Clade): Have The Mimeoplasm copy Scavenging Ooze and exile Yargle and Multani for 18 additional +1/+1 counters. It can grow further by exiling expendable creature cards, and Vorel of the Hull Clade doubles the whole stack.
 - **No Reanimate for You** (Scavenging Ooze + Sheoldred, Whispering One): Sheoldred, Whispering One makes each opponent sacrifice a creature on their upkeep, giving Scavenging Ooze fresh targets when they sacrifice nontoken creatures. Exile the ones opponents could reuse while leaving your own graveyard stocked for Sheoldred, Whispering One to reanimate from.
 - **Draw 18, Reanimate, Repeat** (Fauna Shaman + Yargle and Multani + Sheoldred, Whispering One + Greater Good): Discard Yargle and Multani to Fauna Shaman to find Sheoldred, Whispering One, which can reanimate the 18-power creature on your upkeep. Sacrifice it to Greater Good to draw eighteen cards and discard three, leaving it in the graveyard for your next upkeep.
+- **Fetch the Turn-Four Ooze** (Farseek + Sunken Hollow + Drowned Catacomb + The Mimeoplasm): Farseek finds Sunken Hollow, whose Island and Swamp types let Drowned Catacomb enter untapped. With a green source and your usual land drops, a turn-two Farseek sets up a turn-four cast of The Mimeoplasm with blue and black covered.
 
 ## Part 2: The doc's suggestions (not in the deck yet)
 
@@ -256,75 +253,66 @@ Use cheap ramp, looting, and self-mill to stock the graveyard, then turn that se
 
 ### How to play the suggested deck
 
-Fill graveyards to build a huge The Mimeoplasm or bring threats back with Victimize. Win with commander damage, poison, or a big drain from Jarad, Golgari Lich Lord.
+Fill graveyards, then use The Mimeoplasm to copy a creature and make it huge. Win with commander damage, poison, or life loss for every opponent through Jarad, Golgari Lich Lord.
 
 **Early game**
 
-- Fetch Breeding Pool with Nature's Lore so Wonder can grant flying from your graveyard.
-- Use Skull Prophet for mana first, then mill to stock your graveyard.
-- Put Titanoth Rex, Yargle and Multani, and Wonder into your graveyard with Buried Alive.
+- Fetch Sunken Hollow with Farseek to set up blue and black mana.
+- Use Skull Prophet for mana early, then mill once your mana is set.
+- Use Frantic Search to discard expensive creatures and untap lands.
 
 **Mid game**
 
-- Copy Titanoth Rex with The Mimeoplasm, exiling Yargle and Multani for eighteen +1/+1 counters.
-- Trade a spare creature for Sheoldred, Whispering One and Eternal Witness with Victimize.
-- Protect The Mimeoplasm with Sylvan Safekeeper, then recover sacrificed lands with Life from the Loam.
+- Put Titanoth Rex, Yargle and Multani, and Wonder into your graveyard with Buried Alive.
+- Trade Birds of Paradise for Sheoldred, Whispering One and Eternal Witness with Victimize.
+- Let Mesmeric Orb fill everyone's graveyards to grow Lord of Extinction.
 
 **Late game**
 
-- Turn Lord of Extinction into counters for The Mimeoplasm after Mesmeric Orb fills graveyards.
-- Double The Mimeoplasm's counters with Vorel of the Hull Clade before equipping Lightning Greaves.
+- Copy Titanoth Rex with The Mimeoplasm, exiling Yargle and Multani for a 29-power trampler.
+- Protect The Mimeoplasm with Sylvan Safekeeper, then recover sacrificed lands with Life from the Loam.
 
 **How it wins**
 
-- Connect with your 29-power The Mimeoplasm to knock someone out with commander damage.
-- Copy Skithiryx, the Blight Dragon with counters from Titanoth Rex for a lethal poison hit.
-- Drain every opponent by sacrificing your oversized The Mimeoplasm to Jarad, Golgari Lich Lord.
+- Trample over blockers with The Mimeoplasm to deal 21 commander damage to each opponent.
+- A boosted The Mimeoplasm copying Skithiryx, the Blight Dragon can deliver ten poison counters.
+- Sacrifice Lord of Extinction to Jarad, Golgari Lich Lord to finish opponents without attacking.
 
 **Key cards**
 
-- The Mimeoplasm: Copies from any graveyard and converts another creature's power into counters.
-- Buried Alive: Bins a creature to copy, one for counters, and Wonder.
-- Survival of the Fittest: Discards creatures for reanimation while finding your next threat.
-- Mesmeric Orb: Fills every graveyard and grows Lord of Extinction.
-- Victimize: Trades one expendable creature for two from your graveyard.
+- The Mimeoplasm: Copies one creature and turns another's power into counters.
+- Buried Alive: Stocks your graveyard with three creatures for copying or reanimation.
+- Lord of Extinction: Turns every card in every graveyard into more power.
+- Jarad, Golgari Lich Lord: Turns one huge creature into life loss for every opponent.
 
-**Mulligan:** Keep two or three lands with green mana, ramp like Nature's Lore, and graveyard setup like Grisly Salvage or Buried Alive.
+**Mulligan:** Keep three lands with green mana, early ramp, and graveyard setup like Grisly Salvage.
 
 **Watch out for**
 
-- Remove graveyard hate with Assassin's Trophy before loading up with Buried Alive.
-- Check opposing graveyards before casting Living Death, especially after Mesmeric Orb fills them.
-- Keep Wonder in your graveyard when choosing creatures to exile with The Mimeoplasm.
+- If opponents exile your graveyard, The Mimeoplasm can still use theirs.
+- Keep Wonder in your graveyard and an Island in play to give your creatures flying.
+- Living Death also returns opposing creatures, so check their graveyards before casting it.
 
-### Suggested swaps (11)
+### Suggested swaps (9)
 
 | # | Cut | Add | Category | Why |
 |---|---|---|---|---|
 | 1 | Decree of Pain | Toxic Deluge | interaction | Toxic Deluge resets a threatening board for three mana and can answer indestructible creatures. Decree of Pain asks you to wait much longer for a full reset. |
 | 2 | Extractor Demon | Birds of Paradise | ramp | Birds of Paradise fixes all three colors from turn one and can become sacrifice fodder once you have enough mana. Extractor Demon asks for six mana before it can start milling repeatedly. |
 | 3 | Dreadship Reef | Breeding Pool | mana | Breeding Pool gives you immediate green or blue when tempo matters and is fetchable as a Forest. Dreadship Reef needs charging before it can produce colored mana. |
-| 4 | Jwar Isle Refuge | Watery Grave | mana | Watery Grave provides the same colors without forcing you to give up an untapped land drop, and its land types make it fetchable. Jwar Isle Refuge trades that flexibility for one life. |
-| 5 | Dreamborn Muse | Ripples of Undeath | synergy | Ripples of Undeath starts stocking your graveyard at two mana and lets you recover a key card from each batch. Dreamborn Muse costs twice as much and also feeds opponents who want cards in their own graveyards. |
-| 6 | Genesis | Cyclonic Rift | bracket | Cyclonic Rift doubles as cheap emergency interaction and a one-sided board reset that opens attack lanes. Genesis takes repeated mana payments to return creatures to hand rather than putting them back onto the battlefield. |
-| 7 | Mimic Vat | Mesmeric Orb | synergy | Mesmeric Orb fills graveyards as players untap, supplying both your reanimation targets and opposing creatures for The Mimeoplasm. Mimic Vat needs a creature to die first and exiles the card you imprint, taking it out of reach of your graveyard payoffs. |
-| 8 | Perplex | Gifts Ungiven | bracket | Gifts Ungiven can find exactly two creatures and guarantee that both go to the graveyard, or find four cards when you need a mix of setup and resources. Perplex is unreliable as a counter and only tutors for cards with mana value three. |
-| 9 | Barren Moor | Morphic Pool | mana | Morphic Pool adds blue without giving up black and usually enters untapped in multiplayer. Barren Moor can cycle later, but it cannot cast a turn-one Entomb. |
-| 10 | Solemn Simulacrum | Nature's Lore | ramp | Nature's Lore ramps two turns earlier and can fetch a shock land to fix a second color. Solemn Simulacrum offers a body and a delayed card, but at four mana it does little to speed up your opening. |
-| 11 | Golgari Rot Farm | Reflecting Pool | mana | Golgari Rot Farm always enters tapped; Reflecting Pool enters untapped and can make black, green, or blue if another land you control could produce that color, helping blue and black, which are short. |
+| 4 | Dreamborn Muse | Ripples of Undeath | synergy | Ripples of Undeath starts stocking your graveyard at two mana and lets you recover a key card from each batch. Dreamborn Muse costs twice as much and also feeds opponents who want cards in their own graveyards. |
+| 5 | Genesis | Cyclonic Rift | bracket | Cyclonic Rift doubles as cheap emergency interaction and a one-sided board reset that opens attack lanes. Genesis takes repeated mana payments to return creatures to hand rather than putting them back onto the battlefield. |
+| 6 | Mimic Vat | Mesmeric Orb | synergy | Mesmeric Orb fills graveyards as players untap, supplying both your reanimation targets and opposing creatures for The Mimeoplasm. Mimic Vat needs a creature to die first and exiles the card you imprint, taking it out of reach of your graveyard payoffs. |
+| 7 | Perplex | Gifts Ungiven | bracket | Gifts Ungiven can find exactly two creatures and guarantee that both go to the graveyard, or find four cards when you need a mix of setup and resources. Perplex is unreliable as a counter and only tutors for cards with mana value three. |
+| 8 | Solemn Simulacrum | Nature's Lore | ramp | Nature's Lore ramps two turns earlier and can fetch a shock land to fix a second color. Solemn Simulacrum offers a body and a delayed card, but at four mana it does little to speed up your opening. |
+| 9 | Golgari Rot Farm | Reflecting Pool | mana | Golgari Rot Farm always enters tapped; Reflecting Pool enters untapped and can make black, green, or blue if another land you control could produce that color, helping blue and black, which are short. |
 
 Other cards that could take the same slot:
 
 - Instead of Birds of Paradise: Hermit Druid, Brawn
 - Instead of Breeding Pool: Hedge Maze, Zagoth Triome
-- Instead of Watery Grave: Hedge Maze, Zagoth Triome, Underground Mortuary
 - Instead of Mesmeric Orb: Necrotic Ooze
 - Instead of Gifts Ungiven: Death's Shadow, Cruel Somnophage // Can't Wake Up
-- Instead of Morphic Pool: Undercity Sewers
-
-### More land swaps to consider
-
-- Cut Island, Add City of Brass: You have plenty of blue sources; City of Brass makes black and green and blue untapped, helping green, which is short.
 
 ### What the swaps change
 
@@ -333,24 +321,24 @@ Other cards that could take the same slot:
 | Bracket | 3 | 3 |
 | Power (0-100) | 41 | 51 |
 | Cards | 100 | 100 |
-| Price | $345 | $448 |
+| Price | $345 | $433 |
 | Lands | 36 (recommended 37) | 36 (recommended 37) |
 | Average mana value of spells | 3.41 | 3.14 |
 | Ramp pieces | 9 | 10 |
-| Lands that enter tapped | 3 | 0 |
-| Sources of U | 18 (15 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) | 21 (17 lands, Arcane Signet, Birds of Paradise, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) |
+| Lands that enter tapped | 1 | 0 |
+| Sources of U | 19 (16 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) | 21 (17 lands, Arcane Signet, Birds of Paradise, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder; target 17) |
 | Sources of B | 22 (18 lands, Arcane Signet, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 18) | 21 (17 lands, Arcane Signet, Birds of Paradise, Cultivate, Farseek, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 17) |
 | Sources of G | 20 (17 lands, Arcane Signet, Cultivate, Kodama's Reach, Sakura-Tribe Elder, Skull Prophet; target 19) | 22 (18 lands, Arcane Signet, Birds of Paradise, Cultivate, Kodama's Reach, Nature's Lore, Sakura-Tribe Elder, Skull Prophet; target 19) |
-| Mulligan rate | 20.9% | 20.8% |
-| Land drop on turn 2 | 99.7% | 99.7% |
-| Land drop on turn 3 | 89.3% | 88.8% |
-| Land drop on turn 4 | 72.3% | 71.4% |
-| Land drop on turn 5 | 53% | 52.8% |
-| Commander cast on curve | 67.4% | 71.8% |
-| All colors by turn 3 | 82.2% | 87.9% |
-| Mana available on turn 4 | 4.39 | 4.41 |
-| Mana screw (under 3 lands on turn 4) | 6.8% | 6.8% |
-| Flood (10+ lands seen by turn 7) | 0.4% | 0.3% |
+| Mulligan rate | 20.8% | 20.6% |
+| Land drop on turn 2 | 99.8% | 99.6% |
+| Land drop on turn 3 | 89.3% | 89.1% |
+| Land drop on turn 4 | 71.6% | 72% |
+| Land drop on turn 5 | 52.3% | 52.8% |
+| Commander cast on curve | 69.4% | 72% |
+| All colors by turn 3 | 83.7% | 87.8% |
+| Mana available on turn 4 | 4.38 | 4.41 |
+| Mana screw (under 3 lands on turn 4) | 6.5% | 6.7% |
+| Flood (10+ lands seen by turn 7) | 0.3% | 0.4% |
 | Role: land | 36 | 36 |
 | Role: ramp | 9 (target 10) | 10 (target 10) |
 | Role: draw | 12 (target 10) | 10 (target 10) |
@@ -398,6 +386,7 @@ Checked against the rules of bracket 3:
 - **Cash In the Untap** (Fabled Passage + Mesmeric Orb + Lord of Extinction + The Mimeoplasm): If you control four or more lands after fetching with Fabled Passage, the basic untaps and triggers Mesmeric Orb. The sacrificed land and the milled card both grow Lord of Extinction, which can supply more +1/+1 counters when The Mimeoplasm exiles it.
 - **Loot, Untap, Mill** (Rejuvenating Springs + Frantic Search + Mesmeric Orb + The Mimeoplasm): Tap Rejuvenating Springs for blue to cast Frantic Search, then untap it and up to two other tapped lands to trigger Mesmeric Orb for each. The discards and extra mill help stock the graveyard for The Mimeoplasm, and the untapped lands can pay toward casting it.
 - **Turn Grave Hate into a Drain** (Scavenging Ooze + Mesmeric Orb + Jarad, Golgari Lich Lord): Mesmeric Orb stocks opposing graveyards with creatures for Scavenging Ooze to exile, letting it grow without consuming your own reanimation targets. Once it's big enough, sacrifice it to Jarad, Golgari Lich Lord to make each opponent lose life equal to its power.
+- **Two Lands Buy Back Jarad** (Sunken Hollow + Breeding Pool + Jarad, Golgari Lich Lord + Life from the Loam): Sacrifice Sunken Hollow as the Swamp and Breeding Pool as the Forest to return Jarad, Golgari Lich Lord from your graveyard to your hand. Life from the Loam returns both lands to your hand so you can replay them and use the same pair again later.
 
 ### Suggested decklist (100 cards)
 
@@ -487,15 +476,15 @@ Checked against the rules of bracket 3:
 
 - 1 Breeding Pool _(new)_
 - 1 Command Tower
+- 1 Drowned Catacomb
 - 1 Exotic Orchard
 - 1 Fabled Passage
-- 1 Morphic Pool _(new)_
 - 1 Overgrown Tomb
 - 1 Reflecting Pool _(new)_
 - 1 Rejuvenating Springs
+- 1 Sunken Hollow
 - 1 Undergrowth Stadium
 - 1 Verdant Catacombs
-- 1 Watery Grave _(new)_
 - 1 Yavimaya Coast
 - 8 Forest
 - 8 Island
@@ -527,6 +516,7 @@ Cards marked _(new)_ are the ones the swaps add.
 - 2026-11-30 (made in the deck as submitted) “Swap: Lonely Sandbar → Rejuvenating Springs”: −Lonely Sandbar, +Rejuvenating Springs
 - 2026-11-30 (made in the deck as submitted) “ok replace it then”: −Mortivore, +Scavenging Ooze
 - 2026-11-30 (made in the deck as submitted) “Swap: Duplicant → Fauna Shaman”: −Duplicant, +Fauna Shaman
+- 2026-12-01 (made in the deck as submitted) “swap jwa isle refuge with sunken hollow and barren moor with drowned catacomb”: −Jwar Isle Refuge, −Barren Moor, +Sunken Hollow, +Drowned Catacomb
 
 ## Background
 

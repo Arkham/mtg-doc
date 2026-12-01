@@ -4,14 +4,13 @@ Commander
 Deck
 1 Academy Ruins
 1 Animate Dead
+1 Arcane Signet
 1 Baleful Strix
-1 Barren Moor
 1 Basalt Monolith
 1 Beacon of Unrest
 1 Black Sun's Zenith
-1 Blatant Thievery
+1 Bloodchief Ascension
 1 Blue Sun's Zenith
-1 Body Double
 1 Bribery
 1 Burnished Hart
 1 Cabal Coffers
@@ -30,26 +29,28 @@ Deck
 1 Dimir Signet
 1 Dreadship Reef
 1 Dreamborn Muse
-1 Duplicant
+1 Drown in the Loch
+1 Drowned Catacomb
 1 Everflowing Chalice
+1 Exotic Orchard
 1 Expedition Map
 1 Exsanguinate
 1 Fellwar Stone
-1 Hinder
+1 Force of Will
+1 Hullbreaker Horror
 11 Island
-1 Ixidron
 1 Jin-Gitaxias, Core Augur
 1 Lightning Greaves
-1 Lonely Sandbar
+1 Mana Drain
 1 Mana Vault
-1 Mimic Vat
 1 Mind Stone
 1 Mindcrank
-1 Miren, the Moaning Well
 1 Mystical Tutor
+1 Narset, Parter of Veils
 1 Necropotence
 1 Oblivion Stone
 1 Phyrexian Metamorph
+1 Polluted Delta
 1 Ponder
 1 Praetor's Grasp
 1 Quicksilver Elemental
@@ -64,12 +65,12 @@ Deck
 1 Snuff Out
 1 Sol Ring
 1 Spell Crumple
-1 Spinal Embrace
 1 Steel Hellkite
 1 Stormtide Leviathan
 1 Strip Mine
 1 Submerge
 1 Sudden Death
+1 Sunken Hollow
 7 Swamp
 1 Terramorphic Expanse
 1 Tezzeret the Seeker
@@ -80,7 +81,6 @@ Deck
 1 Toxic Deluge
 1 Trinket Mage
 1 Urborg, Tomb of Yawgmoth
-1 Urza's Factory
 1 Vampiric Tutor
 1 Wash Out
 1 Watery Grave

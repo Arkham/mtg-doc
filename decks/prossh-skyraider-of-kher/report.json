@@ -187,217 +187,6 @@
       "alternatives": []
     },
     {
-      "out": "Diabolic Revelation",
-      "in": "Demonic Tutor",
-      "category": "curve",
-      "reason": "[[Demonic Tutor]] finds the missing engine, payoff, or answer for two mana, leaving room to deploy it or hold up interaction. [[Diabolic Revelation]] needs six mana just to find its first card.",
-      "outCard": {
-        "name": "Diabolic Revelation",
-        "oracleId": "dcf438a7-adc4-4658-b75a-2dd633f595a7",
-        "manaCost": "{X}{3}{B}{B}",
-        "cmc": 5,
-        "typeLine": "Sorcery",
-        "oracleText": "Search your library for up to X cards, put those cards into your hand, then shuffle.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 2.61,
-        "image": "https://cards.scryfall.io/normal/front/1/4/145d6d7b-1e87-47b7-baf3-d201458ad996.jpg?1783940497",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/1/4/145d6d7b-1e87-47b7-baf3-d201458ad996.jpg?1783940497",
-        "scryfallUri": "https://scryfall.com/card/m13/87/diabolic-revelation?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Demonic Tutor",
-        "oracleId": "82004860-e589-4e38-8d61-8c0210e4ea39",
-        "manaCost": "{1}{B}",
-        "cmc": 2,
-        "typeLine": "Sorcery",
-        "oracleText": "Search your library for a card, put that card into your hand, then shuffle.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 66.77,
-        "image": "https://cards.scryfall.io/normal/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
-        "scryfallUri": "https://scryfall.com/card/cmm/150/demonic-tutor?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Mayhem Devil",
-          "image": "https://cards.scryfall.io/normal/front/6/7/674f3a8a-4552-4289-b92a-06ce158f115c.jpg?1783906026",
-          "scryfallUri": "https://scryfall.com/card/eoc/121/mayhem-devil?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Homura, Human Ascendant // Homura's Essence",
-      "in": "Phyrexian Altar",
-      "category": "combo",
-      "reason": "[[Phyrexian Altar]] turns Kobolds into whichever colors the next commander cast needs and goes infinite with [[Chatterfang, Squirrel General]], [[Parallel Lives]], or [[Ashnod's Altar]] alongside your commander. [[Homura, Human Ascendant // Homura's Essence]] mainly helps a token army that's already positioned to attack.",
-      "outCard": {
-        "name": "Homura, Human Ascendant // Homura's Essence",
-        "oracleId": "fa023c32-2cec-416c-90b7-07b7a19c82d4",
-        "manaCost": "{4}{R}{R}",
-        "cmc": 6,
-        "typeLine": "Legendary Creature — Human Monk // Legendary Enchantment",
-        "oracleText": "Homura can't block.\nWhen Homura dies, return it to the battlefield flipped.\n//\nCreatures you control get +2/+2 and have flying and \"{R}: This creature gets +1/+0 until end of turn.\"",
-        "colors": [
-          "R"
-        ],
-        "colorIdentity": [
-          "R"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": true,
-        "priceUsd": 4.45,
-        "power": "4",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/8/4/84920a21-ee2a-41ac-a369-347633d10371.jpg?1783944146",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/4/84920a21-ee2a-41ac-a369-347633d10371.jpg?1783944146",
-        "scryfallUri": "https://scryfall.com/card/sok/103/homura-human-ascendant-homuras-essence?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Phyrexian Altar",
-        "oracleId": "8d02b297-97c4-4379-9862-0a462400f66f",
-        "manaCost": "{3}",
-        "cmc": 3,
-        "typeLine": "Artifact",
-        "oracleText": "Sacrifice a creature: Add one mana of any color.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 57.08,
-        "image": "https://cards.scryfall.io/normal/front/9/5/95d9f93c-50a8-41a9-be98-d1900bf1c12f.jpg?1783921789",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/5/95d9f93c-50a8-41a9-be98-d1900bf1c12f.jpg?1783921789",
-        "scryfallUri": "https://scryfall.com/card/2x2/311/phyrexian-altar?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Impact Tremors",
-          "image": "https://cards.scryfall.io/normal/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.jpg?1783908891",
-          "scryfallUri": "https://scryfall.com/card/fdn/717/impact-tremors?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Infernal Genesis",
-      "in": "Vampiric Tutor",
-      "category": "curve",
-      "reason": "[[Vampiric Tutor]] sets up your next draw at instant speed, finding a missing combo piece or a timely answer. [[Infernal Genesis]] costs six mana and gives opponents tokens too.",
-      "outCard": {
-        "name": "Infernal Genesis",
-        "oracleId": "c3ce3473-e3bc-4b7c-ae57-957e6c40dc7a",
-        "manaCost": "{4}{B}{B}",
-        "cmc": 6,
-        "typeLine": "Enchantment",
-        "oracleText": "At the beginning of each player's upkeep, that player mills a card. Then they create X 1/1 black Minion creature tokens, where X is the milled card's mana value.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 5.7,
-        "image": "https://cards.scryfall.io/normal/front/1/a/1a63d16e-319d-46f4-a28c-895b36605ee6.jpg?1783945783",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/1/a/1a63d16e-319d-46f4-a28c-895b36605ee6.jpg?1783945783",
-        "scryfallUri": "https://scryfall.com/card/pcy/68/infernal-genesis?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Vampiric Tutor",
-        "oracleId": "ededbdae-d9dc-4206-9335-d7158f2d7700",
-        "manaCost": "{B}",
-        "cmc": 1,
-        "typeLine": "Instant",
-        "oracleText": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 52.25,
-        "image": "https://cards.scryfall.io/normal/front/3/4/34a0203f-9cce-43a4-9cb7-8ce6647895cd.jpg?1783918468",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/4/34a0203f-9cce-43a4-9cb7-8ce6647895cd.jpg?1783918468",
-        "scryfallUri": "https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Impact Tremors",
-          "image": "https://cards.scryfall.io/normal/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.jpg?1783908891",
-          "scryfallUri": "https://scryfall.com/card/fdn/717/impact-tremors?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Butcher of Malakir",
       "in": "Zulaport Cutthroat",
       "category": "synergy",
@@ -554,159 +343,6 @@
       ]
     },
     {
-      "out": "Citanul Hierophants",
-      "in": "Ashnod's Altar",
-      "category": "combo",
-      "reason": "[[Ashnod's Altar]] converts fresh Kobolds into mana immediately and pairs with [[Phyrexian Altar]] to cover both the colored and generic costs of repeated commander casts. [[Citanul Hierophants]] asks those same tokens to survive summoning sickness before they can make mana.",
-      "outCard": {
-        "name": "Citanul Hierophants",
-        "oracleId": "f67df84f-667e-41cf-80f9-911abafe70ac",
-        "manaCost": "{3}{G}",
-        "cmc": 4,
-        "typeLine": "Creature — Human Druid",
-        "oracleText": "Creatures you control have \"{T}: Add {G}.\"",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [
-          "G"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.34,
-        "power": "3",
-        "toughness": "2",
-        "image": "https://cards.scryfall.io/normal/front/f/3/f378ee17-bf8b-4a83-b42e-86da10817dba.jpg?1783909640",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/3/f378ee17-bf8b-4a83-b42e-86da10817dba.jpg?1783909640",
-        "scryfallUri": "https://scryfall.com/card/dsc/81/citanul-hierophants?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "inCard": {
-        "name": "Ashnod's Altar",
-        "oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
-        "manaCost": "{3}",
-        "cmc": 3,
-        "typeLine": "Artifact",
-        "oracleText": "Sacrifice a creature: Add {C}{C}.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "C"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 16.15,
-        "image": "https://cards.scryfall.io/normal/front/3/c/3c0f7157-a375-499c-92c7-d47d2e95dbad.jpg?1783915605",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/c/3c0f7157-a375-499c-92c7-d47d2e95dbad.jpg?1783915605",
-        "scryfallUri": "https://scryfall.com/card/cmm/368/ashnods-altar?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Pitiless Plunderer",
-          "image": "https://cards.scryfall.io/normal/front/1/a/1ac61e84-94d6-4ff7-a00f-29de93f09a38.jpg?1783908715",
-          "scryfallUri": "https://scryfall.com/card/j25/476/pitiless-plunderer?utm_source=api"
-        },
-        {
-          "name": "Blood Artist",
-          "image": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg?1783903786",
-          "scryfallUri": "https://scryfall.com/card/soc/209/blood-artist?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Death Pits of Rath",
-      "in": "Orcish Bowmasters",
-      "category": "interaction",
-      "reason": "[[Orcish Bowmasters]] can pick off a mana creature at instant speed, punish extra draws, and leave behind an Army to sacrifice. [[Death Pits of Rath]] costs five mana and does nothing until something else deals damage.",
-      "outCard": {
-        "name": "Death Pits of Rath",
-        "oracleId": "aead53ef-ffcf-4ae2-ab81-40aa9627adc9",
-        "manaCost": "{3}{B}{B}",
-        "cmc": 5,
-        "typeLine": "Enchantment",
-        "oracleText": "Whenever a creature is dealt damage, destroy it. It can't be regenerated.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.86,
-        "image": "https://cards.scryfall.io/normal/front/a/d/ad19107e-9b31-40c1-9b5d-22f4727d4d2a.jpg?1783938482",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/a/d/ad19107e-9b31-40c1-9b5d-22f4727d4d2a.jpg?1783938482",
-        "scryfallUri": "https://scryfall.com/card/tpr/99/death-pits-of-rath?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Orcish Bowmasters",
-        "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
-        "manaCost": "{1}{B}",
-        "cmc": 2,
-        "typeLine": "Creature — Orc Archer",
-        "oracleText": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 38.35,
-        "power": "1",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
-        "scryfallUri": "https://scryfall.com/card/ltr/103/orcish-bowmasters?utm_source=api",
-        "roles": [
-          "removal",
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Pitiless Plunderer",
-          "image": "https://cards.scryfall.io/normal/front/1/a/1ac61e84-94d6-4ff7-a00f-29de93f09a38.jpg?1783908715",
-          "scryfallUri": "https://scryfall.com/card/j25/476/pitiless-plunderer?utm_source=api"
-        },
-        {
-          "name": "Blood Artist",
-          "image": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg?1783903786",
-          "scryfallUri": "https://scryfall.com/card/soc/209/blood-artist?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Blasphemous Act",
       "in": "Toxic Deluge",
       "category": "interaction",
@@ -841,87 +477,6 @@
       "alternatives": []
     },
     {
-      "out": "Gaze of Granite",
-      "in": "Diabolic Intent",
-      "category": "synergy",
-      "reason": "[[Diabolic Intent]] turns a spare Kobold into whichever card completes your line. [[Gaze of Granite]] gets expensive when it needs to hit larger threats and can sweep away your own cheap engines in the process.",
-      "outCard": {
-        "name": "Gaze of Granite",
-        "oracleId": "103d9ad0-d655-4bd5-a899-e9f8869e333d",
-        "manaCost": "{X}{B}{B}{G}",
-        "cmc": 3,
-        "typeLine": "Sorcery",
-        "oracleText": "Destroy each nonland permanent with mana value X or less.",
-        "colors": [
-          "B",
-          "G"
-        ],
-        "colorIdentity": [
-          "B",
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.22,
-        "image": "https://cards.scryfall.io/normal/front/9/7/97cf4cd8-9cb5-482e-92ca-da657b410e48.jpg?1783906029",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/7/97cf4cd8-9cb5-482e-92ca-da657b410e48.jpg?1783906029",
-        "scryfallUri": "https://scryfall.com/card/eoc/116/gaze-of-granite?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Diabolic Intent",
-        "oracleId": "038519b9-bca8-4b27-b5ac-2409595469d0",
-        "manaCost": "{1}{B}",
-        "cmc": 2,
-        "typeLine": "Sorcery",
-        "oracleText": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a card, put that card into your hand, then shuffle.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 16.26,
-        "image": "https://cards.scryfall.io/normal/front/d/7/d72ab698-de67-4ca8-8e42-b05346bf52fa.jpg?1783920094",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/7/d72ab698-de67-4ca8-8e42-b05346bf52fa.jpg?1783920094",
-        "scryfallUri": "https://scryfall.com/card/bro/89/diabolic-intent?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Mayhem Devil",
-          "image": "https://cards.scryfall.io/normal/front/6/7/674f3a8a-4552-4289-b92a-06ce158f115c.jpg?1783906026",
-          "scryfallUri": "https://scryfall.com/card/eoc/121/mayhem-devil?utm_source=api"
-        },
-        {
-          "name": "Korvold, Fae-Cursed King",
-          "image": "https://cards.scryfall.io/normal/front/6/0/607c1793-8e5a-4ebf-87c6-7f9c99bbd29a.jpg?1783906027",
-          "scryfallUri": "https://scryfall.com/card/eoc/120/korvold-fae-cursed-king?utm_source=api"
-        },
-        {
-          "name": "Worldly Tutor",
-          "image": "https://cards.scryfall.io/normal/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg?1783918434",
-          "scryfallUri": "https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Kyren Negotiations",
       "in": "Ignoble Hierarch",
       "category": "ramp",
@@ -1007,261 +562,6 @@
           "scryfallUri": "https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api"
         }
       ]
-    },
-    {
-      "out": "Mass Mutiny",
-      "in": "The One Ring",
-      "category": "draw",
-      "reason": "[[The One Ring]] buys a turn against combat damage when cast and keeps drawing into tutors, interaction, or the next combo attempt. [[Mass Mutiny]] is strongest only when opponents already have creatures worth stealing.",
-      "outCard": {
-        "name": "Mass Mutiny",
-        "oracleId": "d96763a0-6a6e-4520-899a-468b4bb307c8",
-        "manaCost": "{3}{R}{R}",
-        "cmc": 5,
-        "typeLine": "Sorcery",
-        "oracleText": "For each opponent, gain control of up to one target creature that player controls until end of turn. Untap those creatures. They gain haste until end of turn.",
-        "colors": [
-          "R"
-        ],
-        "colorIdentity": [
-          "R"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.39,
-        "image": "https://cards.scryfall.io/normal/front/b/8/b817473f-599d-45bb-a3b0-a96986ec5102.jpg?1783911917",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/b/8/b817473f-599d-45bb-a3b0-a96986ec5102.jpg?1783911917",
-        "scryfallUri": "https://scryfall.com/card/otc/174/mass-mutiny?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "The One Ring",
-        "oracleId": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
-        "manaCost": "{4}",
-        "cmc": 4,
-        "typeLine": "Legendary Artifact",
-        "oracleText": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 104.43,
-        "image": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
-        "scryfallUri": "https://scryfall.com/card/ltr/246/the-one-ring?utm_source=api",
-        "roles": [
-          "draw",
-          "protection"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Korvold, Fae-Cursed King",
-          "image": "https://cards.scryfall.io/normal/front/6/0/607c1793-8e5a-4ebf-87c6-7f9c99bbd29a.jpg?1783906027",
-          "scryfallUri": "https://scryfall.com/card/eoc/120/korvold-fae-cursed-king?utm_source=api"
-        },
-        {
-          "name": "Worldly Tutor",
-          "image": "https://cards.scryfall.io/normal/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg?1783918434",
-          "scryfallUri": "https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Terramorphic Expanse",
-      "in": "Bloodstained Mire",
-      "category": "mana",
-      "reason": "[[Bloodstained Mire]] can find any of your three shock lands and give you access to green on turn one or the missing color for your commander later. [[Terramorphic Expanse]] always makes you wait a turn to use the land it finds.",
-      "outCard": {
-        "name": "Terramorphic Expanse",
-        "oracleId": "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.29,
-        "image": "https://cards.scryfall.io/normal/front/5/8/58ebd718-982d-4370-b4af-ef49b978d97d.jpg?1793021389",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/8/58ebd718-982d-4370-b4af-ef49b978d97d.jpg?1793021389",
-        "scryfallUri": "https://scryfall.com/card/trc/571/terramorphic-expanse?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Bloodstained Mire",
-        "oracleId": "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 18.9,
-        "image": "https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1783911241",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1783911241",
-        "scryfallUri": "https://scryfall.com/card/mh3/216/bloodstained-mire?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Wooded Foothills",
-          "image": "https://cards.scryfall.io/normal/front/4/e/4e11ea8a-f895-438d-a3b7-f070238e4161.jpg?1783911232",
-          "scryfallUri": "https://scryfall.com/card/mh3/236/wooded-foothills?utm_source=api"
-        },
-        {
-          "name": "Ancient Tomb",
-          "image": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1783933762",
-          "scryfallUri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Mountain",
-      "in": "Forest",
-      "category": "mana",
-      "reason": "G is short on sources (17/21) while R has 18/17.",
-      "outCard": {
-        "name": "Mountain",
-        "oracleId": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Basic Land — Mountain",
-        "oracleText": "({T}: Add {R}.)",
-        "colors": [],
-        "colorIdentity": [
-          "R"
-        ],
-        "producedMana": [
-          "R"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": null,
-        "image": "https://cards.scryfall.io/normal/front/8/5/85177bd7-6c50-48da-b692-ae5fe7bd357c.jpg?1791578439",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/5/85177bd7-6c50-48da-b692-ae5fe7bd357c.jpg?1791578439",
-        "scryfallUri": "https://scryfall.com/card/mdd/298/mountain?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Forest",
-        "oracleId": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Basic Land — Forest",
-        "oracleText": "({T}: Add {G}.)",
-        "colors": [],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [
-          "G"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": null,
-        "image": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
-        "scryfallUri": "https://scryfall.com/card/mdd/301/forest?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      }
-    },
-    {
-      "out": "Temple of the False God",
-      "in": "Verdant Catacombs",
-      "category": "mana",
-      "reason": "[[Temple of the False God]] only makes colorless mana; [[Verdant Catacombs]] makes black and green untapped, helping black and green, which are short.",
-      "outCard": {
-        "name": "Temple of the False God",
-        "oracleId": "cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add {C}{C}. Activate only if you control five or more lands.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "C"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.3,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644",
-        "scryfallUri": "https://scryfall.com/card/trc/570/temple-of-the-false-god?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Verdant Catacombs",
-        "oracleId": "67d60b24-d429-4ded-90d9-06e49f28c396",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 30.1,
-        "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-        "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      }
     },
     {
       "out": "Akoum Refuge",
@@ -1467,21 +767,21 @@
       "landCount": 37,
       "mdfcLands": 0,
       "recommendedLands": 39,
-      "avgCmc": 3.66,
+      "avgCmc": 3.6,
       "curve": {
         "1": 4,
         "2": 15,
-        "3": 12,
-        "4": 14,
+        "3": 14,
+        "4": 13,
         "5": 9,
-        "6": 3,
+        "6": 2,
         "7+": 5
       },
       "colors": [
         {
           "color": "B",
           "pips": 31,
-          "pipShare": 0.29,
+          "pipShare": 0.298,
           "landSources": 18,
           "rampSources": [
             {
@@ -1511,8 +811,8 @@
         },
         {
           "color": "R",
-          "pips": 33,
-          "pipShare": 0.308,
+          "pips": 31,
+          "pipShare": 0.298,
           "landSources": 18,
           "rampSources": [
             {
@@ -1542,9 +842,9 @@
         },
         {
           "color": "G",
-          "pips": 43,
-          "pipShare": 0.402,
-          "landSources": 18,
+          "pips": 42,
+          "pipShare": 0.404,
+          "landSources": 19,
           "rampSources": [
             {
               "name": "Cultivate",
@@ -1563,7 +863,7 @@
               "share": 0.75
             }
           ],
-          "sources": 20,
+          "sources": 21,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1584,50 +884,118 @@
       "colorlessLands": [
         "Grim Backwoods",
         "Kessig Wolf Run",
-        "Kher Keep",
-        "Temple of the False God"
+        "Kher Keep"
       ],
       "basics": {
-        "Forest": 6,
-        "Mountain": 6,
+        "Forest": 7,
+        "Mountain": 5,
         "Swamp": 6
       },
-      "rampCount": 10,
+      "rampCount": 11,
       "issues": [
-        "Only 37 lands; about 39 recommended for an average mana value of 3.66.",
+        "Only 37 lands; about 39 recommended for an average mana value of 3.60.",
         "7 lands enter tapped unconditionally; aim for 4 or fewer.",
-        "4 colorless-only lands strain a 3-color mana base."
+        "3 colorless-only lands strain a 3-color mana base."
       ]
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 19.1,
+      "mulliganRate": 19.4,
       "landDropByTurn": {
-        "1": 100,
+        "1": 99.9,
         "2": 99.8,
         "3": 90.2,
-        "4": 74.2,
-        "5": 56.5,
-        "6": 38.9,
-        "7": 24.9,
-        "8": 15
+        "4": 73.8,
+        "5": 55.5,
+        "6": 38.7,
+        "7": 24.5,
+        "8": 14.6
       },
-      "commanderOnCurve": 54.9,
+      "commanderOnCurve": 56.5,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
         "3": 0,
-        "4": 4.4,
-        "5": 27.1,
-        "6": 54.9,
-        "7": 70.1,
-        "8": 78.6
+        "4": 5.4,
+        "5": 30.9,
+        "6": 56.5,
+        "7": 71.7,
+        "8": 80.1
       },
-      "allColorsByTurn3": 81.9,
-      "avgManaTurn4": 4.38,
-      "screwRate": 6,
+      "allColorsByTurn3": 82.2,
+      "avgManaTurn4": 4.48,
+      "screwRate": 6.4,
       "floodRate": 0.4,
-      "combos": []
+      "combos": [
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Purphoros, God of the Forge"
+          ],
+          "byTurn": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.2,
+            "6": 1.3,
+            "7": 3.1,
+            "8": 4.8
+          }
+        },
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Primal Vigor"
+          ],
+          "byTurn": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0.6,
+            "7": 1.9,
+            "8": 3.8
+          }
+        },
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Parallel Lives"
+          ],
+          "byTurn": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.2,
+            "6": 1.1,
+            "7": 2.8,
+            "8": 4.6
+          }
+        },
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Ashnod's Altar"
+          ],
+          "byTurn": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0.8,
+            "6": 3.3,
+            "7": 5.4,
+            "8": 7
+          }
+        }
+      ]
     },
     "roles": [
       {
@@ -1637,7 +1005,7 @@
       },
       {
         "role": "ramp",
-        "count": 10,
+        "count": 11,
         "target": 10
       },
       {
@@ -1682,34 +1050,34 @@
       },
       {
         "role": "other",
-        "count": 31,
+        "count": 30,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 265.15
+    "totalPriceUsd": 370.55
   },
   "after": {
     "mana": {
       "landCount": 37,
       "mdfcLands": 0,
-      "recommendedLands": 37,
-      "avgCmc": 2.9,
+      "recommendedLands": 38,
+      "avgCmc": 3.11,
       "curve": {
-        "1": 7,
-        "2": 20,
-        "3": 16,
-        "4": 13,
-        "5": 4,
-        "6": 1,
+        "1": 6,
+        "2": 17,
+        "3": 17,
+        "4": 12,
+        "5": 7,
+        "6": 2,
         "7+": 1
       },
       "colors": [
         {
           "color": "B",
-          "pips": 27,
-          "pipShare": 0.303,
-          "landSources": 20,
+          "pips": 31,
+          "pipShare": 0.323,
+          "landSources": 19,
           "rampSources": [
             {
               "name": "Birds of Paradise",
@@ -1736,7 +1104,7 @@
               "share": 0.75
             }
           ],
-          "sources": 23,
+          "sources": 22,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1746,9 +1114,9 @@
         },
         {
           "color": "R",
-          "pips": 21,
-          "pipShare": 0.236,
-          "landSources": 17,
+          "pips": 23,
+          "pipShare": 0.24,
+          "landSources": 18,
           "rampSources": [
             {
               "name": "Birds of Paradise",
@@ -1775,18 +1143,18 @@
               "share": 0.75
             }
           ],
-          "sources": 20,
+          "sources": 21,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
-            "name": "Ogre Battledriver",
-            "manaCost": "{2}{R}{R}"
+            "name": "Mass Mutiny",
+            "manaCost": "{3}{R}{R}"
           }
         },
         {
           "color": "G",
-          "pips": 41,
-          "pipShare": 0.461,
+          "pips": 42,
+          "pipShare": 0.438,
           "landSources": 21,
           "rampSources": [
             {
@@ -1846,31 +1214,31 @@
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 18.9,
+      "mulliganRate": 18.8,
       "landDropByTurn": {
-        "1": 99.9,
+        "1": 100,
         "2": 99.8,
-        "3": 90.2,
-        "4": 74.3,
-        "5": 55.2,
-        "6": 37.9,
-        "7": 24,
-        "8": 14.4
+        "3": 89.8,
+        "4": 74.2,
+        "5": 56.1,
+        "6": 38.5,
+        "7": 24.1,
+        "8": 14.7
       },
-      "commanderOnCurve": 69.1,
+      "commanderOnCurve": 68.9,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
         "3": 0.3,
-        "4": 13,
-        "5": 46.2,
-        "6": 69.1,
-        "7": 80.8,
-        "8": 87.4
+        "4": 12.6,
+        "5": 46.5,
+        "6": 68.9,
+        "7": 80,
+        "8": 87
       },
-      "allColorsByTurn3": 90.5,
-      "avgManaTurn4": 4.82,
-      "screwRate": 5.8,
+      "allColorsByTurn3": 90,
+      "avgManaTurn4": 4.79,
+      "screwRate": 6.2,
       "floodRate": 0.4,
       "combos": [
         {
@@ -1884,10 +1252,10 @@
             "2": 0,
             "3": 0,
             "4": 0,
-            "5": 1.2,
-            "6": 5.7,
-            "7": 10.8,
-            "8": 16.1
+            "5": 0.4,
+            "6": 2.1,
+            "7": 4,
+            "8": 5.9
           }
         },
         {
@@ -1901,10 +1269,10 @@
             "2": 0,
             "3": 0,
             "4": 0,
-            "5": 0.3,
-            "6": 2.9,
-            "7": 7.9,
-            "8": 13.2
+            "5": 0.2,
+            "6": 1.1,
+            "7": 3,
+            "8": 5
           }
         },
         {
@@ -1918,10 +1286,10 @@
             "2": 0,
             "3": 0,
             "4": 0,
-            "5": 1.2,
-            "6": 5.8,
-            "7": 11.1,
-            "8": 16.3
+            "5": 0.4,
+            "6": 2,
+            "7": 4,
+            "8": 5.8
           }
         },
         {
@@ -1934,11 +1302,11 @@
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 0.2,
-            "5": 3,
-            "6": 9.1,
-            "7": 15.2,
-            "8": 20.1
+            "4": 0.1,
+            "5": 1,
+            "6": 3.2,
+            "7": 5.3,
+            "8": 7.1
           }
         },
         {
@@ -1949,12 +1317,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 0.2,
-            "4": 6.3,
-            "5": 23.6,
-            "6": 37.3,
-            "7": 46.3,
-            "8": 52.9
+            "3": 0.1,
+            "4": 3.5,
+            "5": 14.1,
+            "6": 21.9,
+            "7": 27.4,
+            "8": 31.7
           }
         },
         {
@@ -1967,11 +1335,11 @@
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 0.4,
-            "5": 4,
-            "6": 10.4,
-            "7": 16.1,
-            "8": 20.8
+            "4": 0.2,
+            "5": 1.8,
+            "6": 4.4,
+            "7": 6.3,
+            "8": 8
           }
         }
       ]
@@ -1989,12 +1357,12 @@
       },
       {
         "role": "draw",
-        "count": 5,
+        "count": 3,
         "target": 10
       },
       {
         "role": "removal",
-        "count": 12,
+        "count": 11,
         "target": 8
       },
       {
@@ -2009,12 +1377,12 @@
       },
       {
         "role": "tutor",
-        "count": 5,
+        "count": 2,
         "target": 0
       },
       {
         "role": "protection",
-        "count": 4,
+        "count": 3,
         "target": 3
       },
       {
@@ -2029,12 +1397,12 @@
       },
       {
         "role": "other",
-        "count": 23,
+        "count": 28,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 733.06
+    "totalPriceUsd": 453.33
   },
   "combosPresent": [
     {
@@ -2235,7 +1603,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Gravecrawler, adding {B}.\nCast Gravecrawler from your graveyard by paying {B}.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/2577-4050/",
-      "popularity": 81139
+      "popularity": 82254
     },
     {
       "id": "1580-2034-4871",
@@ -2257,7 +1625,7 @@
       "description": "Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}.\nWhen Reassembling Skeleton dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/1580-2034-4871/",
-      "popularity": 66847
+      "popularity": 67570
     },
     {
       "id": "3000-4871",
@@ -2284,28 +1652,7 @@
       "description": "Activate Chatterfang by paying {B} and sacrificing another Squirrel.\nWhen the Squirrel dies, Pitiless Plunderer triggers, creating a 1/1 Squirrel creature token and a Treasure token.\nActivate a Treasure token by tapping and sacrificing it, adding {B}.\nRepeat.\nResolve all Chatterfang abilities, causing any number of target creatures to get +1/-1 until end of turn any number of times.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/3000-4871/",
-      "popularity": 64718
-    },
-    {
-      "id": "1561-3862",
-      "cards": [
-        "Orcish Bowmasters",
-        "Peer into the Abyss"
-      ],
-      "missing": [
-        "Peer into the Abyss"
-      ],
-      "produces": [
-        "Infinite +1/+1 counters on a creature",
-        "Near-infinite card draw for target opponent",
-        "Near-infinite damage",
-        "Near-infinite draw triggers for target opponent",
-        "Target opponent loses the game"
-      ],
-      "description": "Cast Peer into the Abyss by paying {4}{B}{B}{B}, targeting an opponent whose library size is larger than or equal to their life total.\nResolve Peer into the Abyss, causing that opponent to draw cards equal to half their library size and causing them to lose half their life total, rounded up.\nOrcish Bowmasters triggers for each card drawn, dealing 1 damage to the opponent for each card drawn this way and putting that many +1/+1 counters on an Army you control.\nThe opponent loses the game due to having zero or less life.\n",
-      "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/1561-3862/",
-      "popularity": 47069
+      "popularity": 65177
     },
     {
       "id": "1580-4050-4871",
@@ -2326,7 +1673,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {1}.\nWhen Reassembling Skeleton dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/1580-4050-4871/",
-      "popularity": 43372
+      "popularity": 43850
     },
     {
       "id": "3519-3705",
@@ -2346,7 +1693,7 @@
       "description": "Activate Food Chain by exiling Squee, adding {R}{R}{R}{R} that can only be spent to cast creature spells.\nCast Squee from exile by paying its mana cost, leaving one mana of that color unspent.\nRepeat, altering the color of mana added in Step 1 every few loops as desired.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/3519-3705/",
-      "popularity": 36469
+      "popularity": 36692
     },
     {
       "id": "1385-3000-5670",
@@ -2375,7 +1722,7 @@
       "description": "Activate Warren Soultrader by paying 1 life and sacrificing another creature.\nWhen the creature dies, Zulaport Cutthroat triggers, causing you to gain 1 life and each opponent to lose 1 life.\nResolve the Warren Soultrader ability, creating a Treasure token and a 1/1 Squirrel creature token.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/1385-3000-5670/",
-      "popularity": 28043
+      "popularity": 28281
     },
     {
       "id": "1580-4050-4314",
@@ -2396,7 +1743,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}\nPawn of Ulamog triggers, creating a 0/1 Eldrazi Spawn creature token with \"Sacrifice this creature: add {C}\"\nActivate the Eldrazi Spawn by sacrificing it, adding {C}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/1580-4050-4314/",
-      "popularity": 24247
+      "popularity": 24497
     },
     {
       "id": "1806-3519",
@@ -2416,7 +1763,7 @@
       "description": "Activate Food Chain by exiling Eternal Scourge, adding four mana of any one color that can only be spent to cast creature spells.\nCast Eternal Scourge from exile by paying its mana cost, leaving one mana of that color unspent.\nRepeat, altering the color of mana added in Step 1 every few loops as desired.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/1806-3519/",
-      "popularity": 19563
+      "popularity": 19701
     },
     {
       "id": "1228-3500",
@@ -2435,7 +1782,7 @@
       "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1228-3500/",
-      "popularity": 16306
+      "popularity": 16417
     },
     {
       "id": "864-2596-4050",
@@ -2458,7 +1805,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Eternal Witness and all other creatures you control, adding {B} for each creature sacrificed.\nCast Living Death by paying {3}{B}{B}, causing each player to exile all creatures from their graveyard, sacrifice all creatures they control, then return the exiled cards to the battlefield.\nWhen Eternal Witness enters the battlefield, it triggers, returning Living Death from your graveyard to your hand.\nRepeat any number of times.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-2596-4050/",
-      "popularity": 10347
+      "popularity": 10458
     },
     {
       "id": "1580-2393-4050",
@@ -2479,7 +1826,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}\nSifter of Skulls triggers, creating a 1/1 Eldrazi Scion creature token with \"Sacrifice this creature: add {C}\"\nActivate the Eldrazi Scion by sacrificing it, adding {C}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/1580-2393-4050/",
-      "popularity": 8663
+      "popularity": 8709
     },
     {
       "id": "2034-2557-2775",
@@ -2503,7 +1850,7 @@
       "description": "Activate Slimefoot by paying {4}, creating two 1/1 Saproling creature tokens.\nActivate Ashnod's Altar twice by sacrificing both Saproling tokens, adding {C}{C}{C}{C}.\nSlimefoot triggers twice, dealing 2 damage to each opponent and causing you to gain two life.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/2034-2557-2775/",
-      "popularity": 6498
+      "popularity": 6527
     },
     {
       "id": "598-4050",
@@ -2524,7 +1871,7 @@
       "description": "Activate Liliana's third loyalty ability by removing three loyalty counters from it, allowing you to cast Zombie spells from your graveyard this turn.\nActivate Phyrexian Altar by sacrificing a nontoken Zombie or nontoken creature with changeling with mana value one or less, adding one mana of any color.\nCast the Zombie from your graveyard by paying its mana cost.\nRepeat from step 2.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/598-4050/",
-      "popularity": 5631
+      "popularity": 5655
     },
     {
       "id": "1228-3523",
@@ -2543,7 +1890,29 @@
       "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1228-3523/",
-      "popularity": 5119
+      "popularity": 5136
+    },
+    {
+      "id": "4050-7686",
+      "cards": [
+        "The Unbeatable Squirrel Girl",
+        "Phyrexian Altar"
+      ],
+      "missing": [
+        "The Unbeatable Squirrel Girl"
+      ],
+      "produces": [
+        "Infinite creature ETB",
+        "Infinite creature LTB",
+        "Infinite colored mana",
+        "Infinite creature tokens",
+        "Infinite death triggers",
+        "Infinite creature sacrifice triggers"
+      ],
+      "description": "Activate The Unbeatable Squirrel Girl by paying {1}{G}{G}{G}, creating a 1/1 Squirrel creature token for each Squirrel you control.\nActivate Phyrexian Altar four times by sacrificing four Squirrels, adding {1}{G}{G}{G}.\nRepeat.",
+      "bracketTag": "S",
+      "url": "https://commanderspellbook.com/combo/4050-7686/",
+      "popularity": 4563
     },
     {
       "id": "1580-4050-4556",
@@ -2566,29 +1935,7 @@
       "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}.\nWhen Reassembling Skeleton dies, Blight Mound triggers, creating a 1/1 Pest creature token.\nActivate Phyrexian Altar by sacrificing the Pest, adding {1}.\nWhen the Pest dies, it triggers, causing you to gain 1 life.\nActivate Reassembling Skeleton by paying {1}{B}, returning it to the battlefield from your graveyard.\nRepeat.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/1580-4050-4556/",
-      "popularity": 4513
-    },
-    {
-      "id": "4050-7686",
-      "cards": [
-        "The Unbeatable Squirrel Girl",
-        "Phyrexian Altar"
-      ],
-      "missing": [
-        "The Unbeatable Squirrel Girl"
-      ],
-      "produces": [
-        "Infinite creature ETB",
-        "Infinite creature LTB",
-        "Infinite colored mana",
-        "Infinite creature tokens",
-        "Infinite death triggers",
-        "Infinite creature sacrifice triggers"
-      ],
-      "description": "Activate The Unbeatable Squirrel Girl by paying {1}{G}{G}{G}, creating a 1/1 Squirrel creature token for each Squirrel you control.\nActivate Phyrexian Altar four times by sacrificing four Squirrels, adding {1}{G}{G}{G}.\nRepeat.",
-      "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/4050-7686/",
-      "popularity": 4444
+      "popularity": 4526
     },
     {
       "id": "2034-2775-3000",
@@ -2612,7 +1959,7 @@
       "description": "Activate Slimefoot by paying {4}, creating a 1/1 Saproling and a 1/1 Squirrel creature token.\nActivate Ashnod's Altar twice by sacrificing the Saproling and Squirrel, adding {C}{C}{C}{C}.\nThe Saproling dies, triggering Slimefoot, dealing 1 damage to each opponent and causing you to gain 1 life.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/2034-2775-3000/",
-      "popularity": 4217
+      "popularity": 4234
     },
     {
       "id": "876-4944",
@@ -2629,7 +1976,7 @@
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
       "bracketTag": "O",
       "url": "https://commanderspellbook.com/combo/876-4944/",
-      "popularity": 4048
+      "popularity": 4087
     },
     {
       "id": "3356-5147",
@@ -2649,7 +1996,32 @@
       "description": "Deal damage to Polyraptor.\nPolyraptor triggers, creating a token copy of itself.\nActivate Goblin Bombardment by sacrificing the damaged Polyraptor, dealing 1 damage to the remaining Polyraptor.\nRepeat from step 2.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/3356-5147/",
-      "popularity": 3679
+      "popularity": 3718
+    },
+    {
+      "id": "864-2080-4050",
+      "cards": [
+        "Rise of the Dark Realms",
+        "Phyrexian Altar",
+        "Eternal Witness"
+      ],
+      "missing": [
+        "Rise of the Dark Realms"
+      ],
+      "produces": [
+        "Infinite creature LTB",
+        "Infinite creature ETB",
+        "Infinite colored mana",
+        "Infinite creature sacrifice triggers",
+        "Infinite death triggers",
+        "Infinite storm count",
+        "Infinite magecraft triggers",
+        "Return all creature cards from all graveyards to the battlefield under your control"
+      ],
+      "description": "Activate Phyrexian Altar twice by sacrificing Eternal Witness, adding {B}.\nRepeat step 1 for each other nontoken creature you control.\nCast Rise of the Dark Realms by paying {7}{B}{B}, returning all creature cards from all graveyards to the battlefield under your control.\nWhen Eternal Witness enters the battlefield, it triggers, returning Rise of the Dark Realms to your hand from your graveyard.\nRepeat.",
+      "bracketTag": "E",
+      "url": "https://commanderspellbook.com/combo/864-2080-4050/",
+      "popularity": 3184
     }
   ],
   "research": {
@@ -2715,8 +2087,88 @@
         "Shivan Harvest"
       ],
       "extraTurns": [],
-      "combos": [],
-      "power": 25,
+      "combos": [
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Purphoros, God of the Forge"
+          ],
+          "produces": [
+            "Near-infinite damage",
+            "Near-infinite death triggers",
+            "Near-infinite creature ETB",
+            "Near-infinite creature LTB",
+            "Near-infinite creature sacrifice triggers"
+          ],
+          "twoCard": true,
+          "tag": "S",
+          "earlyPct": 0,
+          "url": "https://commanderspellbook.com/combo/366-1864-4050/"
+        },
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Primal Vigor"
+          ],
+          "produces": [
+            "Infinite colored mana",
+            "Infinite commander casts",
+            "Infinite creature tokens",
+            "Infinite death triggers",
+            "Infinite creature ETB",
+            "Infinite creature LTB",
+            "Infinite creature sacrifice triggers"
+          ],
+          "twoCard": true,
+          "tag": "R",
+          "earlyPct": 0,
+          "url": "https://commanderspellbook.com/combo/1864-3129-4050/"
+        },
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Parallel Lives"
+          ],
+          "produces": [
+            "Infinite colored mana",
+            "Infinite commander casts",
+            "Infinite creature tokens",
+            "Infinite death triggers",
+            "Infinite creature ETB",
+            "Infinite creature LTB",
+            "Infinite creature sacrifice triggers"
+          ],
+          "twoCard": true,
+          "tag": "R",
+          "earlyPct": 0,
+          "url": "https://commanderspellbook.com/combo/1864-2557-4050/"
+        },
+        {
+          "cards": [
+            "Prossh, Skyraider of Kher",
+            "Phyrexian Altar",
+            "Ashnod's Altar"
+          ],
+          "produces": [
+            "Infinite colored mana",
+            "Infinite colorless mana",
+            "Infinite commander casts",
+            "Infinite creature tokens",
+            "Infinite death triggers",
+            "Infinite creature ETB",
+            "Infinite creature LTB",
+            "Infinite creature sacrifice triggers"
+          ],
+          "twoCard": true,
+          "tag": "R",
+          "earlyPct": 0,
+          "url": "https://commanderspellbook.com/combo/1864-2034-4050/"
+        }
+      ],
+      "power": 41,
       "position": "low",
       "checks": [
         {
@@ -2744,12 +2196,7 @@
     "after": {
       "bracket": 4,
       "spellbookTag": "R",
-      "gameChangers": [
-        "Demonic Tutor",
-        "Vampiric Tutor",
-        "Orcish Bowmasters",
-        "The One Ring"
-      ],
+      "gameChangers": [],
       "massLandDenial": [
         "Shivan Harvest"
       ],
@@ -2851,7 +2298,7 @@
           ],
           "twoCard": true,
           "tag": "R",
-          "earlyPct": 0.2,
+          "earlyPct": 0.1,
           "url": "https://commanderspellbook.com/combo/1864-3519/"
         },
         {
@@ -2876,13 +2323,13 @@
           "url": "https://commanderspellbook.com/combo/1864-2034-4050/"
         }
       ],
-      "power": 74,
-      "position": "mid",
+      "power": 51,
+      "position": "low",
       "checks": [
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "4 (no limit)"
+          "detail": "0 (no limit)"
         },
         {
           "label": "Mass land denial",
@@ -2906,12 +2353,12 @@
       {
         "name": "Demonic Tutor",
         "score": 1,
-        "inDeck": true
+        "inDeck": false
       },
       {
         "name": "Vampiric Tutor",
         "score": 0.87,
-        "inDeck": true
+        "inDeck": false
       },
       {
         "name": "Worldly Tutor",
@@ -2931,7 +2378,7 @@
       {
         "name": "Orcish Bowmasters",
         "score": 0.54,
-        "inDeck": true
+        "inDeck": false
       },
       {
         "name": "Necropotence",
@@ -2941,7 +2388,7 @@
       {
         "name": "The One Ring",
         "score": 0.49,
-        "inDeck": true
+        "inDeck": false
       }
     ],
     "excluded": []
@@ -2980,6 +2427,18 @@
       "image": "https://cards.scryfall.io/normal/front/f/e/fed09083-a259-4ab5-bb85-aeab9d0b1f7c.jpg?1783923233",
       "scryfallUri": "https://scryfall.com/card/ncc/326/artifact-mutation?utm_source=api",
       "priceUsd": 1.99,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Ashnod's Altar",
+      "manaCost": "{3}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/3/c/3c0f7157-a375-499c-92c7-d47d2e95dbad.jpg?1783915605",
+      "scryfallUri": "https://scryfall.com/card/cmm/368/ashnods-altar?utm_source=api",
+      "priceUsd": 16.15,
       "isNew": false,
       "delta": 0
     },
@@ -3032,6 +2491,18 @@
       "delta": 0
     },
     {
+      "name": "Bloodstained Mire",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1783911241",
+      "scryfallUri": "https://scryfall.com/card/mh3/216/bloodstained-mire?utm_source=api",
+      "priceUsd": 18.9,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Command Tower",
       "manaCost": "",
       "qty": 1,
@@ -3056,6 +2527,18 @@
       "delta": 0
     },
     {
+      "name": "Death Pits of Rath",
+      "manaCost": "{3}{B}{B}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/a/d/ad19107e-9b31-40c1-9b5d-22f4727d4d2a.jpg?1783938482",
+      "scryfallUri": "https://scryfall.com/card/tpr/99/death-pits-of-rath?utm_source=api",
+      "priceUsd": 0.86,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Deathbringer Thoctar",
       "manaCost": "{4}{B}{R}",
       "qty": 1,
@@ -3076,6 +2559,18 @@
       "image": "https://cards.scryfall.io/normal/front/9/8/985b43aa-58f0-42fc-9ef0-a7925727d58f.jpg?1783942780",
       "scryfallUri": "https://scryfall.com/card/mor/118/deglamer?utm_source=api",
       "priceUsd": 1.5,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Diabolic Revelation",
+      "manaCost": "{X}{3}{B}{B}",
+      "qty": 1,
+      "group": "Sorcery",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/1/4/145d6d7b-1e87-47b7-baf3-d201458ad996.jpg?1783940497",
+      "scryfallUri": "https://scryfall.com/card/m13/87/diabolic-revelation?utm_source=api",
+      "priceUsd": 2.61,
       "isNew": false,
       "delta": 0
     },
@@ -3137,7 +2632,7 @@
       "scryfallUri": "https://scryfall.com/card/mdd/301/forest?utm_source=api",
       "priceUsd": null,
       "isNew": false,
-      "delta": 1
+      "delta": 0
     },
     {
       "name": "Fresh Meat",
@@ -3148,6 +2643,18 @@
       "image": "https://cards.scryfall.io/normal/front/7/8/78bbdc81-d47f-4f0a-b359-c146cc07931d.jpg?1783932747",
       "scryfallUri": "https://scryfall.com/card/c19/166/fresh-meat?utm_source=api",
       "priceUsd": 0.31,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Gaze of Granite",
+      "manaCost": "{X}{B}{B}{G}",
+      "qty": 1,
+      "group": "Sorcery",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/9/7/97cf4cd8-9cb5-482e-92ca-da657b410e48.jpg?1783906029",
+      "scryfallUri": "https://scryfall.com/card/eoc/116/gaze-of-granite?utm_source=api",
+      "priceUsd": 0.22,
       "isNew": false,
       "delta": 0
     },
@@ -3236,6 +2743,18 @@
       "delta": 0
     },
     {
+      "name": "Infernal Genesis",
+      "manaCost": "{4}{B}{B}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 6,
+      "image": "https://cards.scryfall.io/normal/front/1/a/1a63d16e-319d-46f4-a28c-895b36605ee6.jpg?1783945783",
+      "scryfallUri": "https://scryfall.com/card/pcy/68/infernal-genesis?utm_source=api",
+      "priceUsd": 5.7,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Jund Panorama",
       "manaCost": "",
       "qty": 1,
@@ -3308,6 +2827,18 @@
       "delta": 0
     },
     {
+      "name": "Mass Mutiny",
+      "manaCost": "{3}{R}{R}",
+      "qty": 1,
+      "group": "Sorcery",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/b/8/b817473f-599d-45bb-a3b0-a96986ec5102.jpg?1783911917",
+      "scryfallUri": "https://scryfall.com/card/otc/174/mass-mutiny?utm_source=api",
+      "priceUsd": 0.39,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Mind Slash",
       "manaCost": "{1}{B}{B}",
       "qty": 1,
@@ -3329,7 +2860,7 @@
       "scryfallUri": "https://scryfall.com/card/mdd/298/mountain?utm_source=api",
       "priceUsd": null,
       "isNew": false,
-      "delta": -1
+      "delta": 0
     },
     {
       "name": "Night Soil",
@@ -3412,6 +2943,18 @@
       "image": "https://cards.scryfall.io/normal/front/0/1/01033dae-fec1-41f2-b7f2-cc6a43331790.jpg?1783940912",
       "scryfallUri": "https://scryfall.com/card/isd/199/parallel-lives?utm_source=api",
       "priceUsd": 35.5,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Phyrexian Altar",
+      "manaCost": "{3}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/9/5/95d9f93c-50a8-41a9-be98-d1900bf1c12f.jpg?1783921789",
+      "scryfallUri": "https://scryfall.com/card/2x2/311/phyrexian-altar?utm_source=api",
+      "priceUsd": 57.08,
       "isNew": false,
       "delta": 0
     },
@@ -3675,7 +3218,7 @@
       "cmc": 4,
       "image": "https://cards.scryfall.io/normal/front/0/a/0a0f64d3-187c-41ff-a771-3a65da995341.jpg?1783941263",
       "scryfallUri": "https://scryfall.com/card/td2/78/triumph-of-the-hordes?utm_source=api",
-      "priceUsd": 10.28,
+      "priceUsd": 10.17,
       "isNew": false,
       "delta": 0
     },
@@ -3712,6 +3255,18 @@
       "image": "https://cards.scryfall.io/normal/front/1/2/12ccc686-bbaa-4c34-a7b8-a1e763fe0ad0.jpg?1783923181",
       "scryfallUri": "https://scryfall.com/card/ncc/445/vivid-grove?utm_source=api",
       "priceUsd": 0.38,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Wooded Foothills",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/4/e/4e11ea8a-f895-438d-a3b7-f070238e4161.jpg?1783911232",
+      "scryfallUri": "https://scryfall.com/card/mh3/236/wooded-foothills?utm_source=api",
+      "priceUsd": 18.76,
       "isNew": false,
       "delta": 0
     },
@@ -3764,42 +3319,6 @@
       "delta": 1
     },
     {
-      "name": "Demonic Tutor",
-      "manaCost": "{1}{B}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
-      "scryfallUri": "https://scryfall.com/card/cmm/150/demonic-tutor?utm_source=api",
-      "priceUsd": 66.77,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Phyrexian Altar",
-      "manaCost": "{3}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/9/5/95d9f93c-50a8-41a9-be98-d1900bf1c12f.jpg?1783921789",
-      "scryfallUri": "https://scryfall.com/card/2x2/311/phyrexian-altar?utm_source=api",
-      "priceUsd": 57.08,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Vampiric Tutor",
-      "manaCost": "{B}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/3/4/34a0203f-9cce-43a4-9cb7-8ce6647895cd.jpg?1783918468",
-      "scryfallUri": "https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api",
-      "priceUsd": 52.25,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Zulaport Cutthroat",
       "manaCost": "{1}{B}",
       "qty": 1,
@@ -3820,30 +3339,6 @@
       "image": "https://cards.scryfall.io/normal/front/7/2/72de7010-3449-4fe1-bf2a-f4bd8feb74e9.jpg?1787677381",
       "scryfallUri": "https://scryfall.com/card/plst/BLC-21/agate-instigator?utm_source=api",
       "priceUsd": 6.27,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Ashnod's Altar",
-      "manaCost": "{3}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/3/c/3c0f7157-a375-499c-92c7-d47d2e95dbad.jpg?1783915605",
-      "scryfallUri": "https://scryfall.com/card/cmm/368/ashnods-altar?utm_source=api",
-      "priceUsd": 16.15,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Orcish Bowmasters",
-      "manaCost": "{1}{B}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
-      "scryfallUri": "https://scryfall.com/card/ltr/103/orcish-bowmasters?utm_source=api",
-      "priceUsd": 38.35,
       "isNew": true,
       "delta": 1
     },
@@ -3872,18 +3367,6 @@
       "delta": 1
     },
     {
-      "name": "Diabolic Intent",
-      "manaCost": "{1}{B}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/d/7/d72ab698-de67-4ca8-8e42-b05346bf52fa.jpg?1783920094",
-      "scryfallUri": "https://scryfall.com/card/bro/89/diabolic-intent?utm_source=api",
-      "priceUsd": 16.26,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Ignoble Hierarch",
       "manaCost": "{G}",
       "qty": 1,
@@ -3892,42 +3375,6 @@
       "image": "https://cards.scryfall.io/normal/front/e/8/e802cfe1-45e0-47cd-8745-363ccc0f2af8.jpg?1783911524",
       "scryfallUri": "https://scryfall.com/card/ecc/52/ignoble-hierarch?utm_source=api",
       "priceUsd": 1.2,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "The One Ring",
-      "manaCost": "{4}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 4,
-      "image": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
-      "scryfallUri": "https://scryfall.com/card/ltr/246/the-one-ring?utm_source=api",
-      "priceUsd": 104.43,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Bloodstained Mire",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1783911241",
-      "scryfallUri": "https://scryfall.com/card/mh3/216/bloodstained-mire?utm_source=api",
-      "priceUsd": 18.9,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Verdant Catacombs",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-      "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
-      "priceUsd": 30.1,
       "isNew": true,
       "delta": 1
     },
@@ -4031,6 +3478,18 @@
         "delta": 0
       },
       {
+        "name": "Ashnod's Altar",
+        "manaCost": "{3}",
+        "qty": 1,
+        "group": "Artifact",
+        "cmc": 3,
+        "image": "https://cards.scryfall.io/normal/front/3/c/3c0f7157-a375-499c-92c7-d47d2e95dbad.jpg?1783915605",
+        "scryfallUri": "https://scryfall.com/card/cmm/368/ashnods-altar?utm_source=api",
+        "priceUsd": 16.15,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Avenger of Zendikar",
         "manaCost": "{5}{G}{G}",
         "qty": 1,
@@ -4091,6 +3550,18 @@
         "delta": 0
       },
       {
+        "name": "Bloodstained Mire",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1783911241",
+        "scryfallUri": "https://scryfall.com/card/mh3/216/bloodstained-mire?utm_source=api",
+        "priceUsd": 18.9,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Butcher of Malakir",
         "manaCost": "{5}{B}{B}",
         "qty": 1,
@@ -4111,18 +3582,6 @@
         "image": "https://cards.scryfall.io/normal/front/d/d/dd3520a7-a55f-4c00-b4f1-c1c154adfc8f.jpg?1783941309",
         "scryfallUri": "https://scryfall.com/card/nph/81/chancellor-of-the-forge?utm_source=api",
         "priceUsd": 0.91,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Citanul Hierophants",
-        "manaCost": "{3}{G}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 4,
-        "image": "https://cards.scryfall.io/normal/front/f/3/f378ee17-bf8b-4a83-b42e-86da10817dba.jpg?1783909640",
-        "scryfallUri": "https://scryfall.com/card/dsc/81/citanul-hierophants?utm_source=api",
-        "priceUsd": 0.34,
         "isNew": false,
         "delta": 0
       },
@@ -4249,7 +3708,7 @@
       {
         "name": "Forest",
         "manaCost": "",
-        "qty": 6,
+        "qty": 7,
         "group": "Land",
         "cmc": 0,
         "image": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
@@ -4351,18 +3810,6 @@
         "image": "https://cards.scryfall.io/normal/front/4/e/4e9c9e24-7f41-402c-b346-e553cee90c58.jpg?1793281397",
         "scryfallUri": "https://scryfall.com/card/trc/464/harmonize?utm_source=api",
         "priceUsd": 0.33,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Homura, Human Ascendant // Homura's Essence",
-        "manaCost": "{4}{R}{R}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 6,
-        "image": "https://cards.scryfall.io/normal/front/8/4/84920a21-ee2a-41ac-a369-347633d10371.jpg?1783944146",
-        "scryfallUri": "https://scryfall.com/card/sok/103/homura-human-ascendant-homuras-essence?utm_source=api",
-        "priceUsd": 4.45,
         "isNew": false,
         "delta": 0
       },
@@ -4525,7 +3972,7 @@
       {
         "name": "Mountain",
         "manaCost": "",
-        "qty": 6,
+        "qty": 5,
         "group": "Land",
         "cmc": 0,
         "image": "https://cards.scryfall.io/normal/front/8/5/85177bd7-6c50-48da-b692-ae5fe7bd357c.jpg?1791578439",
@@ -4627,6 +4074,18 @@
         "image": "https://cards.scryfall.io/normal/front/4/2/4210a148-d16c-42de-b0d6-83c05c553dd4.jpg?1783943634",
         "scryfallUri": "https://scryfall.com/card/rav/176/perilous-forays?utm_source=api",
         "priceUsd": 2.55,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Phyrexian Altar",
+        "manaCost": "{3}",
+        "qty": 1,
+        "group": "Artifact",
+        "cmc": 3,
+        "image": "https://cards.scryfall.io/normal/front/9/5/95d9f93c-50a8-41a9-be98-d1900bf1c12f.jpg?1783921789",
+        "scryfallUri": "https://scryfall.com/card/2x2/311/phyrexian-altar?utm_source=api",
+        "priceUsd": 57.08,
         "isNew": false,
         "delta": 0
       },
@@ -4847,18 +4306,6 @@
         "delta": 0
       },
       {
-        "name": "Temple of the False God",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644",
-        "scryfallUri": "https://scryfall.com/card/trc/570/temple-of-the-false-god?utm_source=api",
-        "priceUsd": 0.3,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Tempt with Vengeance",
         "manaCost": "{X}{R}",
         "qty": 1,
@@ -4879,18 +4326,6 @@
         "image": "https://cards.scryfall.io/normal/front/a/3/a3666439-e859-417b-b39e-5f14dbef81d8.jpg?1793197541",
         "scryfallUri": "https://scryfall.com/card/trc/481/terminate?utm_source=api",
         "priceUsd": 0.25,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Terramorphic Expanse",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/5/8/58ebd718-982d-4370-b4af-ef49b978d97d.jpg?1793021389",
-        "scryfallUri": "https://scryfall.com/card/trc/571/terramorphic-expanse?utm_source=api",
-        "priceUsd": 0.29,
         "isNew": false,
         "delta": 0
       },
@@ -4926,7 +4361,7 @@
         "cmc": 4,
         "image": "https://cards.scryfall.io/normal/front/0/a/0a0f64d3-187c-41ff-a771-3a65da995341.jpg?1783941263",
         "scryfallUri": "https://scryfall.com/card/td2/78/triumph-of-the-hordes?utm_source=api",
-        "priceUsd": 10.28,
+        "priceUsd": 10.17,
         "isNew": false,
         "delta": 0
       },
@@ -4967,6 +4402,18 @@
         "delta": 0
       },
       {
+        "name": "Wooded Foothills",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/4/e/4e11ea8a-f895-438d-a3b7-f070238e4161.jpg?1783911232",
+        "scryfallUri": "https://scryfall.com/card/mh3/236/wooded-foothills?utm_source=api",
+        "priceUsd": 18.76,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Xenagos, God of Revels",
         "manaCost": "{3}{R}{G}",
         "qty": 1,
@@ -4992,6 +4439,68 @@
       }
     ],
     "combosPresent": [
+      {
+        "id": "1864-2034-4050",
+        "cards": [
+          "Prossh, Skyraider of Kher",
+          "Phyrexian Altar",
+          "Ashnod's Altar"
+        ],
+        "missing": [],
+        "produces": [
+          "Infinite colored mana",
+          "Infinite colorless mana",
+          "Infinite commander casts",
+          "Infinite creature tokens",
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Cast Prossh from the command zone by paying {3}{B}{R}{G} plus commander tax, if applicable.\nProssh triggers, creating a 0/1 Kobold of Kher Keep token for each mana spent to cast Prossh.\nActivate Ashnod's Altar by sacrificing Prossh, adding {C}{C}.\nChoose to have Prossh returned to the command zone.\nActivate Phyrexian Altar by sacrificing three Kobold of Kher Keep tokens, adding {B}{R}{G}.\nActivate Ashnod's Altar by sacrificing a Kobold of Kher Keep token, adding {C}{C}.\nRepeat step 6 until you have enough mana to cast Prossh.\nRepeat from step 1.",
+        "bracketTag": "R",
+        "url": "https://commanderspellbook.com/combo/1864-2034-4050/"
+      },
+      {
+        "id": "366-1864-4050",
+        "cards": [
+          "Prossh, Skyraider of Kher",
+          "Phyrexian Altar",
+          "Purphoros, God of the Forge"
+        ],
+        "missing": [],
+        "produces": [
+          "Near-infinite damage",
+          "Near-infinite death triggers",
+          "Near-infinite creature ETB",
+          "Near-infinite creature LTB",
+          "Near-infinite creature sacrifice triggers"
+        ],
+        "description": "Cast Prossh from the command zone by paying {3}{R}{G} and commander tax, if applicable.\nProssh triggers, creating a 0/1 Kobolds of Kher Keep token for each mana spent to cast it.\nThe Kobolds enter the battlefield, triggering Purphoros that many times, dealing 2 damage to each opponent for each Kobold.\nProssh enters the battlefield, triggering Purphoros, dealing 2 damage to each opponent.\nActivate Phyrexian Altar three times by sacrificing Prossh and two Kobolds, adding {B}{R}{G}.\nChoose to return Prossh from your graveyard to the command zone.\nActivate Phyrexian Altar by sacrificing all remaining Kobolds, adding {1} for each Kobold sacrificed this way.\n Repeat for each {1} additional mana you have available.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/366-1864-4050/"
+      },
+      {
+        "id": "1864-2557-4050",
+        "cards": [
+          "Prossh, Skyraider of Kher",
+          "Phyrexian Altar",
+          "Parallel Lives"
+        ],
+        "missing": [],
+        "produces": [
+          "Infinite colored mana",
+          "Infinite commander casts",
+          "Infinite creature tokens",
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Cast Prossh from the command zone by paying {3}{B}{R}{G} and commander tax, if applicable.\nProssh triggers, creating a number of 0/1 Kobolds of Kher Keep creature tokens equal to twice the amount of mana spent to cast Prossh.\nActivate Phyrexian Altar three times by sacrificing Prossh and two Kobolds, adding {B}{R}{G}.\nChoose to return Prossh to the command zone from your graveyard.\nActivate Phyrexian Altar by sacrificing a Kobold, adding {1}.\nRepeat step 5 until you have enough mana to cast Prossh.\nRepeat from step 1.",
+        "bracketTag": "R",
+        "url": "https://commanderspellbook.com/combo/1864-2557-4050/"
+      },
       {
         "id": "1245-2557",
         "cards": [
@@ -5025,9 +4534,94 @@
         "description": "Activate Tooth and Claw by sacrificing two creatures, creating two 3/1 Carnivore creature tokens.\nRepeat.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/1245-3129/"
+      },
+      {
+        "id": "1864-3129-4050",
+        "cards": [
+          "Prossh, Skyraider of Kher",
+          "Phyrexian Altar",
+          "Primal Vigor"
+        ],
+        "missing": [],
+        "produces": [
+          "Infinite colored mana",
+          "Infinite commander casts",
+          "Infinite creature tokens",
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Cast Prossh from the command zone by paying {3}{B}{R}{G} and commander tax, if applicable.\nProssh triggers, creating a number of 0/1 Kobolds of Kher Keep creature tokens equal to twice the amount of mana spent to cast Prossh.\nActivate Phyrexian Altar three times by sacrificing Prossh and two Kobolds, adding {B}{R}{G}.\nChoose to return Prossh to the command zone from your graveyard.\nActivate Phyrexian Altar by sacrificing a Kobold, adding {1}.\nRepeat step 5 until you have enough mana to cast Prossh.\nRepeat from step 1.",
+        "bracketTag": "R",
+        "url": "https://commanderspellbook.com/combo/1864-3129-4050/"
       }
     ],
     "combosOneAway": [
+      {
+        "id": "2577-4050",
+        "cards": [
+          "Gravecrawler",
+          "Phyrexian Altar"
+        ],
+        "missing": [
+          "Gravecrawler"
+        ],
+        "produces": [
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers",
+          "Infinite storm count"
+        ],
+        "description": "Activate Phyrexian Altar by sacrificing Gravecrawler, adding {B}.\nCast Gravecrawler from your graveyard by paying {B}.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/2577-4050/",
+        "popularity": 82254
+      },
+      {
+        "id": "1580-2034-4871",
+        "cards": [
+          "Pitiless Plunderer",
+          "Ashnod's Altar",
+          "Reassembling Skeleton"
+        ],
+        "missing": [
+          "Pitiless Plunderer"
+        ],
+        "produces": [
+          "Infinite colorless mana",
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}.\nWhen Reassembling Skeleton dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/1580-2034-4871/",
+        "popularity": 67570
+      },
+      {
+        "id": "1580-4050-4871",
+        "cards": [
+          "Pitiless Plunderer",
+          "Reassembling Skeleton",
+          "Phyrexian Altar"
+        ],
+        "missing": [
+          "Pitiless Plunderer"
+        ],
+        "produces": [
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {1}.\nWhen Reassembling Skeleton dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/1580-4050-4871/",
+        "popularity": 43850
+      },
       {
         "id": "2484-4083",
         "cards": [
@@ -5043,7 +4637,28 @@
         "description": "Cast Blasphemous Act by paying at most {8}{R}, dealing 13 damage to each creature.\nRepercussion triggers for each creature dealt damage this way.\nResolve the first Repercussion trigger, dealing 13 damage to an opponent.\nRepeat step 3 for each Repercussion trigger, ensuring to resolve all triggers that would damage your opponent(s) first.",
         "bracketTag": "C",
         "url": "https://commanderspellbook.com/combo/2484-4083/",
-        "popularity": 40483
+        "popularity": 40856
+      },
+      {
+        "id": "1580-4050-4314",
+        "cards": [
+          "Reassembling Skeleton",
+          "Phyrexian Altar",
+          "Pawn of Ulamog"
+        ],
+        "missing": [
+          "Pawn of Ulamog"
+        ],
+        "produces": [
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}\nPawn of Ulamog triggers, creating a 0/1 Eldrazi Spawn creature token with \"Sacrifice this creature: add {C}\"\nActivate the Eldrazi Spawn by sacrificing it, adding {C}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/1580-4050-4314/",
+        "popularity": 24497
       },
       {
         "id": "1775-2484",
@@ -5060,7 +4675,7 @@
         "description": "Cast Blasphemous Act by paying at most {7}{R}, dealing 13 damage to each creature.\nEach creature an opponent controls who was dealt dealt excess damage this way causes Toralf to trigger.\nResolve the first Toralf trigger, dealing an amount of damage to an opponent.\nRepeat step 3 for each remaining trigger.",
         "bracketTag": "P",
         "url": "https://commanderspellbook.com/combo/1775-2484/",
-        "popularity": 22505
+        "popularity": 22627
       },
       {
         "id": "1228-3500",
@@ -5079,7 +4694,7 @@
         "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/1228-3500/",
-        "popularity": 16306
+        "popularity": 16417
       },
       {
         "id": "1823-2484",
@@ -5097,7 +4712,96 @@
         "description": "Cast Blasphemous Act by paying at most {7}{R}, dealing 13 damage to each creature.\nFor each creature opponents control that is dealt excess damage, Fall of Cair Andros triggers, creating a 0/0 Army if you dont control one, and putting a number of +1/+1 counters on an Army you control equal to the excess damage.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/1823-2484/",
-        "popularity": 14499
+        "popularity": 14663
+      },
+      {
+        "id": "864-2596-4050",
+        "cards": [
+          "Living Death",
+          "Eternal Witness",
+          "Phyrexian Altar"
+        ],
+        "missing": [
+          "Living Death"
+        ],
+        "produces": [
+          "Infinite blinking",
+          "Infinite colored mana",
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Phyrexian Altar by sacrificing Eternal Witness and all other creatures you control, adding {B} for each creature sacrificed.\nCast Living Death by paying {3}{B}{B}, causing each player to exile all creatures from their graveyard, sacrifice all creatures they control, then return the exiled cards to the battlefield.\nWhen Eternal Witness enters the battlefield, it triggers, returning Living Death from your graveyard to your hand.\nRepeat any number of times.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/864-2596-4050/",
+        "popularity": 10458
+      },
+      {
+        "id": "1580-2393-4050",
+        "cards": [
+          "Reassembling Skeleton",
+          "Phyrexian Altar",
+          "Sifter of Skulls"
+        ],
+        "missing": [
+          "Sifter of Skulls"
+        ],
+        "produces": [
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}\nSifter of Skulls triggers, creating a 1/1 Eldrazi Scion creature token with \"Sacrifice this creature: add {C}\"\nActivate the Eldrazi Scion by sacrificing it, adding {C}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/1580-2393-4050/",
+        "popularity": 8709
+      },
+      {
+        "id": "2034-2557-2775",
+        "cards": [
+          "Slimefoot, the Stowaway",
+          "Ashnod's Altar",
+          "Parallel Lives"
+        ],
+        "missing": [
+          "Slimefoot, the Stowaway"
+        ],
+        "produces": [
+          "Infinite damage",
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite lifegain",
+          "Infinite lifegain triggers",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Slimefoot by paying {4}, creating two 1/1 Saproling creature tokens.\nActivate Ashnod's Altar twice by sacrificing both Saproling tokens, adding {C}{C}{C}{C}.\nSlimefoot triggers twice, dealing 2 damage to each opponent and causing you to gain two life.\nRepeat.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/2034-2557-2775/",
+        "popularity": 6527
+      },
+      {
+        "id": "598-4050",
+        "cards": [
+          "Liliana, Untouched by Death",
+          "Phyrexian Altar"
+        ],
+        "missing": [
+          "Liliana, Untouched by Death"
+        ],
+        "produces": [
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers",
+          "Infinite storm count"
+        ],
+        "description": "Activate Liliana's third loyalty ability by removing three loyalty counters from it, allowing you to cast Zombie spells from your graveyard this turn.\nActivate Phyrexian Altar by sacrificing a nontoken Zombie or nontoken creature with changeling with mana value one or less, adding one mana of any color.\nCast the Zombie from your graveyard by paying its mana cost.\nRepeat from step 2.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/598-4050/",
+        "popularity": 5655
       },
       {
         "id": "2484-7502",
@@ -5115,7 +4819,7 @@
         "description": "Cast Blasphemous Act by paying at most {7}{R}, dealing 13 damage to each creature.\nExpedited Inheritance triggers for each creature dealt damage.\nResolve the first trigger, allowing the creature's controller to exile 13 cards from the top of their library with the ability until the end of their next turn\nRepeat step 3 as needed for any remaining triggers.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/2484-7502/",
-        "popularity": 5299
+        "popularity": 5396
       },
       {
         "id": "1228-3523",
@@ -5134,7 +4838,52 @@
         "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/1228-3523/",
-        "popularity": 5119
+        "popularity": 5136
+      },
+      {
+        "id": "4050-7686",
+        "cards": [
+          "The Unbeatable Squirrel Girl",
+          "Phyrexian Altar"
+        ],
+        "missing": [
+          "The Unbeatable Squirrel Girl"
+        ],
+        "produces": [
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite colored mana",
+          "Infinite creature tokens",
+          "Infinite death triggers",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate The Unbeatable Squirrel Girl by paying {1}{G}{G}{G}, creating a 1/1 Squirrel creature token for each Squirrel you control.\nActivate Phyrexian Altar four times by sacrificing four Squirrels, adding {1}{G}{G}{G}.\nRepeat.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/4050-7686/",
+        "popularity": 4563
+      },
+      {
+        "id": "1580-4050-4556",
+        "cards": [
+          "Phyrexian Altar",
+          "Reassembling Skeleton",
+          "Blight Mound"
+        ],
+        "missing": [
+          "Blight Mound"
+        ],
+        "produces": [
+          "Infinite death triggers",
+          "Infinite creature ETB",
+          "Infinite lifegain",
+          "Infinite lifegain triggers",
+          "Infinite creature LTB",
+          "Infinite creature sacrifice triggers"
+        ],
+        "description": "Activate Phyrexian Altar by sacrificing Reassembling Skeleton, adding {B}.\nWhen Reassembling Skeleton dies, Blight Mound triggers, creating a 1/1 Pest creature token.\nActivate Phyrexian Altar by sacrificing the Pest, adding {1}.\nWhen the Pest dies, it triggers, causing you to gain 1 life.\nActivate Reassembling Skeleton by paying {1}{B}, returning it to the battlefield from your graveyard.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/1580-4050-4556/",
+        "popularity": 4526
       },
       {
         "id": "876-4944",
@@ -5151,7 +4900,7 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/876-4944/",
-        "popularity": 4048
+        "popularity": 4087
       },
       {
         "id": "3356-5147",
@@ -5171,7 +4920,32 @@
         "description": "Deal damage to Polyraptor.\nPolyraptor triggers, creating a token copy of itself.\nActivate Goblin Bombardment by sacrificing the damaged Polyraptor, dealing 1 damage to the remaining Polyraptor.\nRepeat from step 2.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/3356-5147/",
-        "popularity": 3679
+        "popularity": 3718
+      },
+      {
+        "id": "864-2080-4050",
+        "cards": [
+          "Rise of the Dark Realms",
+          "Phyrexian Altar",
+          "Eternal Witness"
+        ],
+        "missing": [
+          "Rise of the Dark Realms"
+        ],
+        "produces": [
+          "Infinite creature LTB",
+          "Infinite creature ETB",
+          "Infinite colored mana",
+          "Infinite creature sacrifice triggers",
+          "Infinite death triggers",
+          "Infinite storm count",
+          "Infinite magecraft triggers",
+          "Return all creature cards from all graveyards to the battlefield under your control"
+        ],
+        "description": "Activate Phyrexian Altar twice by sacrificing Eternal Witness, adding {B}.\nRepeat step 1 for each other nontoken creature you control.\nCast Rise of the Dark Realms by paying {7}{B}{B}, returning all creature cards from all graveyards to the battlefield under your control.\nWhen Eternal Witness enters the battlefield, it triggers, returning Rise of the Dark Realms to your hand from your graveyard.\nRepeat.",
+        "bracketTag": "E",
+        "url": "https://commanderspellbook.com/combo/864-2080-4050/",
+        "popularity": 3184
       },
       {
         "id": "1864-3519",
@@ -5195,309 +4969,20 @@
         "description": "Cast Prossh by paying {3}{B}{R}{G} plus commander tax (if applicable).\nProssh triggers, creating at least six 0/1 Kobold creature tokens.\nActivate Food Chain by exiling Prossh, adding seven mana of any one color that can only be spent on creature spells.\nPut Prossh from exile into the command zone.\nActivate Food Chain by exiling a Kobold token, adding {1} that can only be spent on creature spells.\nRepeat step 5 until you have enough mana to recast Prossh.\nRepeat any number of times.\nOnce you have infinite creature tokens, you may activate Prossh any number of times.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/1864-3519/",
-        "popularity": 3024
-      },
-      {
-        "id": "4179-5610",
-        "cards": [
-          "Hydra Omnivore",
-          "Triumph of the Hordes"
-        ],
-        "missing": [
-          "Hydra Omnivore"
-        ],
-        "produces": [
-          "Each opponent loses the game"
-        ],
-        "description": "Cast Triumph of the Hordes by paying {2}{G}{G}, giving creatures you control +1/+1, trample and infect until end of turn.\nDeal combat damage to an opponent using Hydra Omnivore, causing them to get at least nine poison counters.\nThe opponent loses the game as a state-based action due to having ten or more poison counters.\nHydra Omnivore triggers, causing each other opponent to get at least nine poison counters.\nEach remaining opponent loses the game as a state-based action due to having ten or more poison counters.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/4179-5610/",
-        "popularity": 3015
-      },
-      {
-        "id": "1228-4227",
-        "cards": [
-          "Goblin Sharpshooter",
-          "Gorgon Flail"
-        ],
-        "missing": [
-          "Gorgon Flail"
-        ],
-        "produces": [
-          "Destroy all creatures opponents control",
-          "From now on, destroy any creatures opponents control at instant speed",
-          "Lock"
-        ],
-        "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/1228-4227/",
-        "popularity": 2390
-      },
-      {
-        "id": "3500-4968",
-        "cards": [
-          "Deathbringer Thoctar",
-          "Basilisk Collar"
-        ],
-        "missing": [
-          "Basilisk Collar"
-        ],
-        "produces": [
-          "Destroy all creatures opponents control",
-          "Destroy each creature that enters the battlefield under an opponent's control",
-          "Lock"
-        ],
-        "description": "Activate Deathbringer Thoctar by removing a +1/+1 counter from it, dealing 1 damage to any creature an opponent controls and causing you to gain 1 life.\nThe creature dies as a state-based action due to Deathbringer Thoctar's deathtouch.\nDeathbringer Thoctar triggers, putting a +1/+1 counter on itself.\nRepeat as desired.\nYou may also repeat this combo whenever a creature enters the battlefield under an opponent's control.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/3500-4968/",
-        "popularity": 1883
-      },
-      {
-        "id": "1228-5136",
-        "cards": [
-          "Goblin Sharpshooter",
-          "Quietus Spike"
-        ],
-        "missing": [
-          "Quietus Spike"
-        ],
-        "produces": [
-          "Destroy all creatures opponents control",
-          "From now on, destroy any creatures opponents control at instant speed",
-          "Lock"
-        ],
-        "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/1228-5136/",
-        "popularity": 1863
-      },
-      {
-        "id": "366-1864-4050",
-        "cards": [
-          "Prossh, Skyraider of Kher",
-          "Phyrexian Altar",
-          "Purphoros, God of the Forge"
-        ],
-        "missing": [
-          "Phyrexian Altar"
-        ],
-        "produces": [
-          "Near-infinite damage",
-          "Near-infinite death triggers",
-          "Near-infinite creature ETB",
-          "Near-infinite creature LTB",
-          "Near-infinite creature sacrifice triggers"
-        ],
-        "description": "Cast Prossh from the command zone by paying {3}{R}{G} and commander tax, if applicable.\nProssh triggers, creating a 0/1 Kobolds of Kher Keep token for each mana spent to cast it.\nThe Kobolds enter the battlefield, triggering Purphoros that many times, dealing 2 damage to each opponent for each Kobold.\nProssh enters the battlefield, triggering Purphoros, dealing 2 damage to each opponent.\nActivate Phyrexian Altar three times by sacrificing Prossh and two Kobolds, adding {B}{R}{G}.\nChoose to return Prossh from your graveyard to the command zone.\nActivate Phyrexian Altar by sacrificing all remaining Kobolds, adding {1} for each Kobold sacrificed this way.\n Repeat for each {1} additional mana you have available.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/366-1864-4050/",
-        "popularity": 1775
-      },
-      {
-        "id": "1228-5779",
-        "cards": [
-          "Goblin Sharpshooter",
-          "Maha, Its Feathers Night"
-        ],
-        "missing": [
-          "Maha, Its Feathers Night"
-        ],
-        "produces": [
-          "Destroy each creature that enters the battlefield under an opponent's control",
-          "Destroy all creatures opponents control",
-          "Lock"
-        ],
-        "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to a creature an opponent controls.\nThe creature dealt damage dies as a state based action due to having 1 toughness and 1 damage dealt to it, triggering Goblin Sharpshooter, untapping Goblin Sharpshooter.\nRepeat as desired.\nYou may also repeat this loop whenever a creature enters the battlefield under an opponent's control.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/1228-5779/",
-        "popularity": 1653
-      },
-      {
-        "id": "1228-4702",
-        "cards": [
-          "Goblin Sharpshooter",
-          "Splinter Twin"
-        ],
-        "missing": [
-          "Splinter Twin"
-        ],
-        "produces": [
-          "Infinite creature ETB",
-          "Infinite death triggers",
-          "Infinite creature LTB",
-          "Infinite creature sacrifice triggers"
-        ],
-        "description": "Activate Goblin Sharpshooter's ability from Splinter Twin by tapping it, creating a token copy of Goblin Sharpshooter with haste.\nActivate the token copy of Goblin Sharpshooter by tapping it, dealing 1 damage to itself.\nThe token copy of Goblin Sharpshooter dies, triggering the nontoken Goblin Sharpshooter, untapping it.\nRepeat.\nAlternatively, if you have a way to cause any creature besides the Goblin Sharpshooters to die, for instance by targeting a 1-toughness creature in step 2, you can untap Goblin Sharpshooter an additional time and repeat step 1 one additional time before continuing the combo.\nThis will leave you with one additional surviving Goblin Sharpshooter token, which can activate itself once per loop for infinite damage to any targets.",
-        "bracketTag": "E",
-        "url": "https://commanderspellbook.com/combo/1228-4702/",
-        "popularity": 1505
-      },
-      {
-        "id": "4179-6714",
-        "cards": [
-          "Super State",
-          "Triumph of the Hordes"
-        ],
-        "missing": [
-          "Super State"
-        ],
-        "produces": [
-          "Each opponent loses the game"
-        ],
-        "description": "Cast Triumph of the Hordes by paying {2}{G}{G}, giving creatures you control +1/+1, trample and infect until end of turn.\nDeal combat damage using the creature that has Super State and Triumph of the Hordes attached, causing the opponent it was attacking to get at least ten poison counters. The opponent loses the game as a state-based action due to having ten or more poison counters.\nSuper State triggers, causing the creature to cause each opponent to get at least ten poison counters. The opponents lose the game as a state-based action due to having ten or more poison counters.",
-        "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/4179-6714/",
-        "popularity": 1294
-      },
-      {
-        "id": "2822-4179",
-        "cards": [
-          "Kediss, Emberclaw Familiar",
-          "Triumph of the Hordes"
-        ],
-        "missing": [
-          "Kediss, Emberclaw Familiar"
-        ],
-        "produces": [
-          "Each opponent loses the game"
-        ],
-        "description": "Cast Triumph of the Hordes by paying {2}{G}{G}\nDeal combat damage to an opponent using your commander, which will get at least ten poison counters due to its infect. This will cause the opponent to lose the game due to having ten or more poison counters.\nKediss triggers, causing your commander to give each other opponent at least ten poison counters due to its infect. This will cause each opponent to lose the game due to having ten or more poison counters.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/2822-4179/",
-        "popularity": 1127
-      },
-      {
-        "id": "1864-2557-4050",
-        "cards": [
-          "Prossh, Skyraider of Kher",
-          "Phyrexian Altar",
-          "Parallel Lives"
-        ],
-        "missing": [
-          "Phyrexian Altar"
-        ],
-        "produces": [
-          "Infinite colored mana",
-          "Infinite commander casts",
-          "Infinite creature tokens",
-          "Infinite death triggers",
-          "Infinite creature ETB",
-          "Infinite creature LTB",
-          "Infinite creature sacrifice triggers"
-        ],
-        "description": "Cast Prossh from the command zone by paying {3}{B}{R}{G} and commander tax, if applicable.\nProssh triggers, creating a number of 0/1 Kobolds of Kher Keep creature tokens equal to twice the amount of mana spent to cast Prossh.\nActivate Phyrexian Altar three times by sacrificing Prossh and two Kobolds, adding {B}{R}{G}.\nChoose to return Prossh to the command zone from your graveyard.\nActivate Phyrexian Altar by sacrificing a Kobold, adding {1}.\nRepeat step 5 until you have enough mana to cast Prossh.\nRepeat from step 1.",
-        "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/1864-2557-4050/",
-        "popularity": 1109
-      },
-      {
-        "id": "2143-2557",
-        "cards": [
-          "Spawnsire of Ulamog",
-          "Parallel Lives"
-        ],
-        "missing": [
-          "Spawnsire of Ulamog"
-        ],
-        "produces": [
-          "Infinite death triggers",
-          "Infinite creature ETB",
-          "Infinite creature LTB",
-          "Infinite creature sacrifice triggers"
-        ],
-        "description": "Activate Spawnsire of Ulamog by paying {4}, creating four 0/1 Eldrazi Spawn creature tokens.\nActivate the Eldrazi Spawns by sacrificing them, adding {C}{C}{C}{C}.\nRepeat.",
-        "bracketTag": "E",
-        "url": "https://commanderspellbook.com/combo/2143-2557/",
-        "popularity": 1039
+        "popularity": 3049
       }
     ]
   },
   "manaSuggestions": [
     {
-      "id": "20fa21fe-a52c-4458-9857-f30c2fdf73e7",
-      "reason": "You have plenty of green sources; [[Undergrowth Stadium]] makes black and green untapped, helping black, which is short.",
-      "changes": [
-        {
-          "action": "remove",
-          "name": "Forest",
-          "qty": 1,
-          "reason": "You have plenty of green sources; [[Undergrowth Stadium]] makes black and green untapped, helping black, which is short.",
-          "card": {
-            "name": "Forest",
-            "oracleId": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-            "manaCost": "",
-            "cmc": 0,
-            "typeLine": "Basic Land — Forest",
-            "oracleText": "({T}: Add {G}.)",
-            "colors": [],
-            "colorIdentity": [
-              "G"
-            ],
-            "producedMana": [
-              "G"
-            ],
-            "isLand": true,
-            "isMdfcLand": false,
-            "entersTapped": false,
-            "legalCommander": true,
-            "gameChanger": false,
-            "canBeCommander": false,
-            "priceUsd": null,
-            "image": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
-            "scryfallUri": "https://scryfall.com/card/mdd/301/forest?utm_source=api",
-            "roles": [
-              "land"
-            ]
-          }
-        },
-        {
-          "action": "add",
-          "name": "Undergrowth Stadium",
-          "qty": 1,
-          "reason": "You have plenty of green sources; [[Undergrowth Stadium]] makes black and green untapped, helping black, which is short.",
-          "card": {
-            "name": "Undergrowth Stadium",
-            "oracleId": "7c69f718-acc8-4851-8e5d-0cbaaa86192c",
-            "manaCost": "",
-            "cmc": 0,
-            "typeLine": "Land",
-            "oracleText": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {G}.",
-            "colors": [],
-            "colorIdentity": [
-              "B",
-              "G"
-            ],
-            "producedMana": [
-              "B",
-              "G"
-            ],
-            "isLand": true,
-            "isMdfcLand": false,
-            "entersTapped": false,
-            "legalCommander": true,
-            "gameChanger": false,
-            "canBeCommander": false,
-            "priceUsd": 5.61,
-            "image": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
-            "scryfallUri": "https://scryfall.com/card/tmc/80/undergrowth-stadium?utm_source=api",
-            "roles": [
-              "land"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "id": "d43ed766-5c00-4d51-9316-5070a792f67e",
-      "reason": "[[Golgari Guildgate]] always enters tapped; [[Bayou]] makes black and green untapped.",
+      "id": "f8524c1c-916c-4bfd-bf1e-c2799dc434c2",
+      "reason": "[[Golgari Guildgate]] always enters tapped; [[Urborg, Tomb of Yawgmoth]] makes black untapped.",
       "changes": [
         {
           "action": "remove",
           "name": "Golgari Guildgate",
           "qty": 1,
-          "reason": "[[Golgari Guildgate]] always enters tapped; [[Bayou]] makes black and green untapped.",
+          "reason": "[[Golgari Guildgate]] always enters tapped; [[Urborg, Tomb of Yawgmoth]] makes black untapped.",
           "card": {
             "name": "Golgari Guildgate",
             "oracleId": "fa2da325-6859-45bb-b185-35526b01bcc1",
@@ -5531,24 +5016,20 @@
         },
         {
           "action": "add",
-          "name": "Bayou",
+          "name": "Urborg, Tomb of Yawgmoth",
           "qty": 1,
-          "reason": "[[Golgari Guildgate]] always enters tapped; [[Bayou]] makes black and green untapped.",
+          "reason": "[[Golgari Guildgate]] always enters tapped; [[Urborg, Tomb of Yawgmoth]] makes black untapped.",
           "card": {
-            "name": "Bayou",
-            "oracleId": "b76d1ae6-ad1d-4bac-b4c3-2e03e0e84d9b",
+            "name": "Urborg, Tomb of Yawgmoth",
+            "oracleId": "db6174d7-211d-4817-b8e4-8384594c83f9",
             "manaCost": "",
             "cmc": 0,
-            "typeLine": "Land — Swamp Forest",
-            "oracleText": "({T}: Add {B} or {G}.)",
+            "typeLine": "Legendary Land",
+            "oracleText": "Each land is a Swamp in addition to its other land types.",
             "colors": [],
-            "colorIdentity": [
-              "B",
-              "G"
-            ],
+            "colorIdentity": [],
             "producedMana": [
-              "B",
-              "G"
+              "B"
             ],
             "isLand": true,
             "isMdfcLand": false,
@@ -5556,10 +5037,10 @@
             "legalCommander": true,
             "gameChanger": false,
             "canBeCommander": false,
-            "priceUsd": 249,
-            "image": "https://cards.scryfall.io/normal/front/b/d/bd7567df-b4d8-41a8-8eac-c05afa784bfe.jpg?1783939226",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/b/d/bd7567df-b4d8-41a8-8eac-c05afa784bfe.jpg?1783939226",
-            "scryfallUri": "https://scryfall.com/card/vma/293/bayou?utm_source=api",
+            "priceUsd": 53.78,
+            "image": "https://cards.scryfall.io/normal/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg?1783927747",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg?1783927747",
+            "scryfallUri": "https://scryfall.com/card/tsr/287/urborg-tomb-of-yawgmoth?utm_source=api",
             "roles": [
               "land"
             ]
@@ -5568,14 +5049,14 @@
       ]
     },
     {
-      "id": "7bf1d9ee-d0bf-4970-b747-b90cd78442e8",
-      "reason": "[[Savage Lands]] always enters tapped; [[Reflecting Pool]] makes black and green and red untapped.",
+      "id": "97b262a0-fec2-4830-a06f-91de9762cbb8",
+      "reason": "[[Savage Lands]] always enters tapped; [[Dragonskull Summit]] makes black and red untapped.",
       "changes": [
         {
           "action": "remove",
           "name": "Savage Lands",
           "qty": 1,
-          "reason": "[[Savage Lands]] always enters tapped; [[Reflecting Pool]] makes black and green and red untapped.",
+          "reason": "[[Savage Lands]] always enters tapped; [[Dragonskull Summit]] makes black and red untapped.",
           "card": {
             "name": "Savage Lands",
             "oracleId": "a3292406-3f49-42d6-a547-e43dd5797f84",
@@ -5611,18 +5092,62 @@
         },
         {
           "action": "add",
-          "name": "Reflecting Pool",
+          "name": "Dragonskull Summit",
           "qty": 1,
-          "reason": "[[Savage Lands]] always enters tapped; [[Reflecting Pool]] makes black and green and red untapped.",
+          "reason": "[[Savage Lands]] always enters tapped; [[Dragonskull Summit]] makes black and red untapped.",
           "card": {
-            "name": "Reflecting Pool",
-            "oracleId": "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+            "name": "Dragonskull Summit",
+            "oracleId": "63398c02-6fb1-481d-9d9f-81063532fbc0",
             "manaCost": "",
             "cmc": 0,
             "typeLine": "Land",
-            "oracleText": "{T}: Add one mana of any type that a land you control could produce.",
+            "oracleText": "This land enters tapped unless you control a Swamp or a Mountain.\n{T}: Add {B} or {R}.",
             "colors": [],
-            "colorIdentity": [],
+            "colorIdentity": [
+              "B",
+              "R"
+            ],
+            "producedMana": [
+              "B",
+              "R"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.36,
+            "image": "https://cards.scryfall.io/normal/front/3/3/33e29673-5cf3-4b63-b526-0d9865873d64.jpg?1793197589",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/3/3/33e29673-5cf3-4b63-b526-0d9865873d64.jpg?1793197589",
+            "scryfallUri": "https://scryfall.com/card/trc/524/dragonskull-summit?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "b08fe103-e237-498b-8dc6-4e850ebc3a22",
+      "reason": "[[Vivid Grove]] always enters tapped; [[Smoldering Marsh]] makes black and red untapped.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Vivid Grove",
+          "qty": 1,
+          "reason": "[[Vivid Grove]] always enters tapped; [[Smoldering Marsh]] makes black and red untapped.",
+          "card": {
+            "name": "Vivid Grove",
+            "oracleId": "b7a68899-c0d3-49e0-854b-19268ae9b89d",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "This land enters tapped with two charge counters on it.\n{T}: Add {G}.\n{T}, Remove a charge counter from this land: Add one mana of any color.",
+            "colors": [],
+            "colorIdentity": [
+              "G"
+            ],
             "producedMana": [
               "B",
               "G",
@@ -5632,14 +5157,50 @@
             ],
             "isLand": true,
             "isMdfcLand": false,
+            "entersTapped": true,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.38,
+            "image": "https://cards.scryfall.io/normal/front/1/2/12ccc686-bbaa-4c34-a7b8-a1e763fe0ad0.jpg?1783923181",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/1/2/12ccc686-bbaa-4c34-a7b8-a1e763fe0ad0.jpg?1783923181",
+            "scryfallUri": "https://scryfall.com/card/ncc/445/vivid-grove?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "Smoldering Marsh",
+          "qty": 1,
+          "reason": "[[Vivid Grove]] always enters tapped; [[Smoldering Marsh]] makes black and red untapped.",
+          "card": {
+            "name": "Smoldering Marsh",
+            "oracleId": "390f1b56-264e-4336-83be-dc1fe79bfdcf",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land — Swamp Mountain",
+            "oracleText": "({T}: Add {B} or {R}.)\nThis land enters tapped unless you control two or more basic lands.",
+            "colors": [],
+            "colorIdentity": [
+              "B",
+              "R"
+            ],
+            "producedMana": [
+              "B",
+              "R"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
             "entersTapped": false,
             "legalCommander": true,
             "gameChanger": false,
             "canBeCommander": false,
-            "priceUsd": 6.36,
-            "image": "https://cards.scryfall.io/normal/front/c/b/cbc4281a-b70d-4f96-b309-38e986484829.jpg?1789644471",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/c/b/cbc4281a-b70d-4f96-b309-38e986484829.jpg?1789644471",
-            "scryfallUri": "https://scryfall.com/card/frc/23/reflecting-pool?utm_source=api",
+            "priceUsd": 0.26,
+            "image": "https://cards.scryfall.io/normal/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613",
+            "scryfallUri": "https://scryfall.com/card/trc/560/smoldering-marsh?utm_source=api",
             "roles": [
               "land"
             ]
@@ -5710,101 +5271,166 @@
         "Triumph of the Hordes"
       ],
       "explanation": "[[Chatterfang, Squirrel General]] adds a 1/1 Squirrel for each Kobold created by [[Prossh, Skyraider of Kher]]. Once the swarm can attack, [[Triumph of the Hordes]] gives it infect and trample, and spare Squirrels can shrink or remove key blockers."
+    },
+    {
+      "title": "Borrowed, Never Returned",
+      "cards": [
+        "Mass Mutiny",
+        "Prossh, Skyraider of Kher",
+        "Grave Pact"
+      ],
+      "explanation": "Attack with the creatures you steal using [[Mass Mutiny]], then sacrifice the survivors to [[Prossh, Skyraider of Kher]] before they go back. Each death triggers [[Grave Pact]], forcing every opponent to sacrifice a creature for each one you cash in."
+    },
+    {
+      "title": "Kobolds Buy the Answers",
+      "cards": [
+        "Diabolic Revelation",
+        "Prossh, Skyraider of Kher",
+        "Ashnod's Altar"
+      ],
+      "explanation": "Six Kobolds from [[Prossh, Skyraider of Kher]] produce twelve colorless mana through [[Ashnod's Altar]]. Add two black mana from other sources and you can cast [[Diabolic Revelation]] for X = 9, putting up to nine cards of your choice into your hand."
+    },
+    {
+      "title": "Six Bodies, Six Cards",
+      "cards": [
+        "Prossh, Skyraider of Kher",
+        "Phyrexian Altar",
+        "Fecundity"
+      ],
+      "explanation": "With [[Fecundity]] out, each Kobold from [[Prossh, Skyraider of Kher]] that you sacrifice to [[Phyrexian Altar]] gives you a card and one mana of any color. A six-mana cast can turn into six fresh cards and six mana to start casting them."
+    },
+    {
+      "title": "The Skeleton on Payroll",
+      "cards": [
+        "Reassembling Skeleton",
+        "Ashnod's Altar",
+        "Zulaport Cutthroat"
+      ],
+      "explanation": "Sacrifice [[Reassembling Skeleton]] to [[Ashnod's Altar]], then spend one of the two colorless mana plus one black mana to return it tapped. Each pass drains every opponent through [[Zulaport Cutthroat]] and leaves one colorless mana to spend elsewhere, but you still need fresh black mana each time."
+    },
+    {
+      "title": "Fetch Green, Fix Black",
+      "cards": [
+        "Bloodstained Mire",
+        "Stomping Ground",
+        "Ignoble Hierarch",
+        "Prossh, Skyraider of Kher"
+      ],
+      "explanation": "[[Bloodstained Mire]] can fetch [[Stomping Ground]] because it’s a Mountain, letting you cast [[Ignoble Hierarch]] on turn one if you pay to have the land enter untapped. The Hierarch ramps you toward [[Prossh, Skyraider of Kher]] and can supply the black mana that the land can’t."
+    },
+    {
+      "title": "Ramp Pays the Tax",
+      "cards": [
+        "Skyshroud Claim",
+        "Forest",
+        "Overgrown Tomb",
+        "Prossh, Skyraider of Kher"
+      ],
+      "explanation": "[[Skyshroud Claim]] can find both [[Forest]] and [[Overgrown Tomb]], adding two lands and a black source without using your land drop. That extra mana helps pay the commander tax on later casts of [[Prossh, Skyraider of Kher]], which makes an extra Kobold for each additional mana spent."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "[[Prossh, Skyraider of Kher]] brings Kobolds even if countered, and commander tax makes later batches bigger. Turn that swarm into direct damage with [[Purphoros, God of the Forge]] or lethal attacks with [[Triumph of the Hordes]].",
+      "summary": "Make Kobolds with [[Prossh, Skyraider of Kher]], then trade them for mana, cards, or damage. Finish with a swarm attack or burn from [[Purphoros, God of the Forge]].",
       "early": [
-        "Use [[Sakura-Tribe Elder]] or [[Cultivate]] to find missing colors for [[Prossh, Skyraider of Kher]].",
-        "Set up [[Skullclamp]] early so your first Kobolds can become cards right away."
+        "Use [[Sol Ring]] to cast [[Awakening Zone]] on turn two.",
+        "Find missing colors with [[Cultivate]] so you can cast [[Prossh, Skyraider of Kher]]."
       ],
       "mid": [
-        "Equip [[Skullclamp]] to an unbuffed Kobold to draw two cards for one mana.",
-        "Sacrifice your [[Ophiomancer]] Snake to [[Goblin Bombardment]] before each upkeep to get another.",
-        "After feeding your swarm to [[Goblin Bombardment]], cast [[Fresh Meat]] that turn to rebuild."
+        "Fetch [[Overgrown Tomb]] and [[Stomping Ground]] with [[Skyshroud Claim]] to cover all three colors.",
+        "[[Skullclamp]] turns each Kobold into two cards for one mana.",
+        "Feed [[Ophiomancer]] Snakes to [[Goblin Bombardment]] before each upkeep to get a fresh Snake."
       ],
       "late": [
-        "With [[Parallel Lives]] and [[Purphoros, God of the Forge]], six-mana [[Prossh, Skyraider of Kher]] deals 24.",
-        "Use [[Xenagos, the Reveler]] to turn your swarm into mana for [[Tempt with Vengeance]]."
+        "Set up [[Parallel Lives]] or [[Primal Vigor]] before starting the [[Phyrexian Altar]] loop.",
+        "Feed doubled Kobolds and [[Prossh, Skyraider of Kher]] to [[Phyrexian Altar]], then recast your commander.",
+        "Steal blockers with [[Mass Mutiny]], then feed them to [[Prossh, Skyraider of Kher]] after combat."
       ],
       "winConditions": [
-        "Loop two creatures through [[Tooth and Claw]] with [[Parallel Lives]] or [[Primal Vigor]].",
-        "Use [[Purphoros, God of the Forge]] to turn that loop into lethal damage to everyone else.",
-        "Send a wide swarm through blockers with [[Triumph of the Hordes]] for lethal poison."
+        "Play [[Purphoros, God of the Forge]] before looping [[Prossh, Skyraider of Kher]] for lethal damage.",
+        "Loop two creatures through [[Tooth and Claw]] and [[Parallel Lives]], untapping [[Goblin Sharpshooter]] for lethal.",
+        "Send a big Kobold swarm through blockers with [[Triumph of the Hordes]] for lethal poison."
       ],
       "keyCards": [
         {
           "name": "Prossh, Skyraider of Kher",
-          "why": "Makes sacrifice fodder on cast and turns it into flying power."
+          "why": "Commander tax buys extra Kobolds even if the spell gets countered."
         },
         {
-          "name": "Skullclamp",
-          "why": "Turns each unbuffed Kobold into two cards."
+          "name": "Phyrexian Altar",
+          "why": "Your Kobolds pay the colored costs of recasting your commander."
         },
         {
-          "name": "Tooth and Claw",
-          "why": "Loops creature entries and deaths with a token doubler."
+          "name": "Ashnod's Altar",
+          "why": "Pair it with [[Phyrexian Altar]] to loop without doubling tokens."
+        },
+        {
+          "name": "Parallel Lives",
+          "why": "Extra Kobolds cover commander tax and keep your recast loop going."
         },
         {
           "name": "Purphoros, God of the Forge",
-          "why": "Turns every creature entry into damage to each opponent."
+          "why": "Each new Kobold means two damage to every opponent."
         },
         {
-          "name": "Goblin Bombardment",
-          "why": "Turns spare tokens into removal or reach."
+          "name": "Goblin Sharpshooter",
+          "why": "Ping between untap triggers to turn repeated deaths into damage."
         }
       ],
-      "mulligan": "Keep three lands and early ramp like [[Cultivate]], with a path to all three colors for [[Prossh, Skyraider of Kher]].",
+      "mulligan": "Keep three lands, early green mana, and ramp like [[Cultivate]] that finds your missing colors.",
       "watchOut": [
-        "[[Primal Vigor]] doubles opponents’ tokens too, especially if they accept [[Tempt with Vengeance]].",
-        "Save mana for [[Fresh Meat]] when a sweeper threatens your swarm.",
-        "The [[Tooth and Claw]] loop does not win by itself without a payoff."
+        "[[Primal Vigor]] doubles opponents' tokens too, unlike [[Parallel Lives]].",
+        "Sacrifice Kobolds to [[Goblin Bombardment]] before exile wipes, then rebuild that turn with [[Fresh Meat]]."
       ]
     },
     "optimized": {
-      "summary": "[[Prossh, Skyraider of Kher]] makes Kobolds you can trade for cards, mana, or damage. Win by looping creature casts, burning opponents with token arrivals, or attacking with a swarm.",
+      "summary": "[[Prossh, Skyraider of Kher]] makes Kobolds you can turn into cards, mana, or damage. Win by looping tokens for damage or sending a boosted swarm into combat.",
       "early": [
-        "Lead with [[Birds of Paradise]] or [[Ignoble Hierarch]] to fix your commander’s colors.",
-        "Play [[Ophiomancer]] early to supply blockers and fodder for [[Goblin Bombardment]]."
+        "Fetch [[Stomping Ground]] untapped with [[Bloodstained Mire]] to cast [[Ignoble Hierarch]].",
+        "Use [[Cultivate]] to find missing colors before casting [[Prossh, Skyraider of Kher]].",
+        "Feed Snakes from [[Ophiomancer]] to [[Goblin Bombardment]] before each upkeep to keep them coming."
       ],
       "mid": [
-        "Equip [[Skullclamp]] to a Kobold to draw two cards immediately.",
-        "Land [[Grave Pact]] before sacrificing Kobolds to thin opposing boards.",
-        "Sacrifice a spare token to [[Diabolic Intent]] to find [[Food Chain]] or a payoff."
+        "Play [[Parallel Lives]] before casting [[Prossh, Skyraider of Kher]] to make twice as many Kobolds.",
+        "Equip [[Skullclamp]] to unbuffed Kobolds to draw two cards apiece.",
+        "With [[Grave Pact]] out, sacrifice spare Kobolds to make each opponent sacrifice creatures."
       ],
       "late": [
-        "Set up [[Purphoros, God of the Forge]] before casting [[Prossh, Skyraider of Kher]].",
-        "Use [[Goblin Bombardment]] in response to a wipe, then rebuild with [[Fresh Meat]]."
+        "Exile [[Prossh, Skyraider of Kher]] and enough Kobolds to [[Food Chain]] for each recast.",
+        "Feed doubled Kobolds to [[Phyrexian Altar]] to keep paying for commander recasts."
       ],
       "winConditions": [
-        "Exile [[Prossh, Skyraider of Kher]] and Kobolds to [[Food Chain]], then recast from command repeatedly.",
-        "Turn repeated token arrivals into lethal damage with [[Purphoros, God of the Forge]].",
-        "Use [[Chatterfang, Squirrel General]] to widen your swarm, then attack with [[Triumph of the Hordes]]."
+        "Burn out opponents with [[Purphoros, God of the Forge]] by looping token creation.",
+        "Loop [[Tooth and Claw]] Beasts with [[Parallel Lives]] to drain opponents through [[Zulaport Cutthroat]].",
+        "Send your Kobold swarm in with [[Triumph of the Hordes]] for lethal poison."
       ],
       "keyCards": [
         {
           "name": "Prossh, Skyraider of Kher",
-          "why": "Makes more Kobolds as commander tax rises."
+          "why": "His cast trigger makes more Kobolds as commander tax rises."
         },
         {
           "name": "Food Chain",
-          "why": "Turns your commander and Kobolds into repeatable creature mana."
+          "why": "It exiles your creatures to fund repeated commander casts."
         },
         {
-          "name": "Skullclamp",
-          "why": "Turns each spare Kobold into two cards."
+          "name": "Phyrexian Altar",
+          "why": "It turns Kobolds into whichever colors you need for recasts."
+        },
+        {
+          "name": "Parallel Lives",
+          "why": "It doubles each new batch of tokens."
         },
         {
           "name": "Purphoros, God of the Forge",
-          "why": "Turns each token arrival into damage to every opponent."
+          "why": "He deals two damage to each opponent per new Kobold."
         }
       ],
-      "mulligan": "Keep three lands with green access, early ramp like [[Birds of Paradise]], and a payoff like [[Skullclamp]].",
+      "mulligan": "Keep two or three lands with early green and fixing like [[Ignoble Hierarch]].",
       "watchOut": [
-        "Countering [[Prossh, Skyraider of Kher]] doesn’t stop the separate Kobold trigger.",
-        "[[Food Chain]] mana can cast creatures but can’t pay to equip [[Skullclamp]].",
-        "[[Primal Vigor]] doubles opponents’ tokens too, especially the ones from [[Tempt with Vengeance]]."
+        "[[Food Chain]] exiles creatures, so it won't trigger [[Zulaport Cutthroat]] or [[Grave Pact]].",
+        "[[Primal Vigor]] doubles opponents' tokens and +1/+1 counters too.",
+        "Cast [[Fresh Meat]] right after a wipe that kills your creatures instead of exiling them."
       ]
     }
   },
@@ -6304,11 +5930,6 @@
       "scryfallUri": "https://scryfall.com/card/mh3/216/bloodstained-mire?utm_source=api",
       "priceUsd": 18.9
     },
-    "Verdant Catacombs": {
-      "image": "https://cards.scryfall.io/normal/front/9/4/94c229ea-90da-4aa0-bfda-b162fb3b5b8b.jpg?1783926791",
-      "scryfallUri": "https://scryfall.com/card/mh2/260/verdant-catacombs?utm_source=api",
-      "priceUsd": 30.1
-    },
     "City of Brass": {
       "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
       "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
@@ -6334,11 +5955,6 @@
       "scryfallUri": "https://scryfall.com/card/j25/476/pitiless-plunderer?utm_source=api",
       "priceUsd": 4
     },
-    "Blood Artist": {
-      "image": "https://cards.scryfall.io/normal/front/b/5/b5275d76-2947-4219-be21-614c7421614a.jpg?1783903786",
-      "scryfallUri": "https://scryfall.com/card/soc/209/blood-artist?utm_source=api",
-      "priceUsd": 3.76
-    },
     "Mayhem Devil": {
       "image": "https://cards.scryfall.io/normal/front/6/7/674f3a8a-4552-4289-b92a-06ce158f115c.jpg?1783906026",
       "scryfallUri": "https://scryfall.com/card/eoc/121/mayhem-devil?utm_source=api",
@@ -6348,11 +5964,6 @@
       "image": "https://cards.scryfall.io/normal/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg?1783918434",
       "scryfallUri": "https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api",
       "priceUsd": 29.12
-    },
-    "Wooded Foothills": {
-      "image": "https://cards.scryfall.io/normal/front/4/e/4e11ea8a-f895-438d-a3b7-f070238e4161.jpg?1783911232",
-      "scryfallUri": "https://scryfall.com/card/mh3/236/wooded-foothills?utm_source=api",
-      "priceUsd": 16.89
     },
     "Ancient Tomb": {
       "image": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1783933762",
@@ -6384,11 +5995,6 @@
       "scryfallUri": "https://scryfall.com/card/ima/98/necropotence?utm_source=api",
       "priceUsd": 35.8
     },
-    "Undergrowth Stadium": {
-      "image": "https://cards.scryfall.io/normal/front/f/2/f25aa8aa-e2f7-4634-8a96-2082e76c6503.jpg?1783904148",
-      "scryfallUri": "https://scryfall.com/card/tmc/80/undergrowth-stadium?utm_source=api",
-      "priceUsd": 5.61
-    },
     "Nature's Lore": {
       "image": "https://cards.scryfall.io/normal/front/6/a/6a55cafa-cb5c-482c-b3c9-1b1f4f0c698d.jpg?1793281413",
       "scryfallUri": "https://scryfall.com/card/trc/467/natures-lore?utm_source=api",
@@ -6399,20 +6005,10 @@
       "scryfallUri": "https://scryfall.com/card/msc/181/three-visits?utm_source=api",
       "priceUsd": 5.67
     },
-    "Bayou": {
-      "image": "https://cards.scryfall.io/normal/front/b/d/bd7567df-b4d8-41a8-8eac-c05afa784bfe.jpg?1783939226",
-      "scryfallUri": "https://scryfall.com/card/vma/293/bayou?utm_source=api",
-      "priceUsd": 249
-    },
     "Eternal Scourge": {
       "image": "https://cards.scryfall.io/normal/front/1/3/13ce52f5-6d49-4d44-a3d7-925340de8406.jpg?1783937526",
       "scryfallUri": "https://scryfall.com/card/emn/7/eternal-scourge?utm_source=api",
       "priceUsd": 1.56
-    },
-    "Reflecting Pool": {
-      "image": "https://cards.scryfall.io/normal/front/c/b/cbc4281a-b70d-4f96-b309-38e986484829.jpg?1789644471",
-      "scryfallUri": "https://scryfall.com/card/frc/23/reflecting-pool?utm_source=api",
-      "priceUsd": 6.36
     },
     "Mazirek, Kraul Death Priest": {
       "image": "https://cards.scryfall.io/normal/front/9/4/940ae3c2-7ac2-412b-afd0-c8b0099bc3aa.jpg?1783903748",
@@ -6428,11 +6024,6 @@
       "image": "https://cards.scryfall.io/normal/front/6/9/6987d609-ba0f-42bf-9b61-bdfb943c03b5.jpg?1783907138",
       "scryfallUri": "https://scryfall.com/card/tdc/93/gravecrawler?utm_source=api",
       "priceUsd": 1.36
-    },
-    "Peer into the Abyss": {
-      "image": "https://cards.scryfall.io/normal/front/a/a/aac00055-640e-4749-8d23-d242e6d0b23a.jpg?1783930701",
-      "scryfallUri": "https://scryfall.com/card/m21/117/peer-into-the-abyss?utm_source=api",
-      "priceUsd": 3.46
     },
     "Pawn of Ulamog": {
       "image": "https://cards.scryfall.io/normal/front/c/1/c1b0377c-efd6-4fab-89f0-b219ca2c4c22.jpg?1783903781",
@@ -6509,45 +6100,217 @@
       "scryfallUri": "https://scryfall.com/card/mkm/123/expedited-inheritance?utm_source=api",
       "priceUsd": 0.33
     },
-    "Hydra Omnivore": {
-      "image": "https://cards.scryfall.io/normal/front/a/6/a6abde7a-da2a-4631-9db6-9d0ffe1e1105.jpg?1783909604",
-      "scryfallUri": "https://scryfall.com/card/dsc/185/hydra-omnivore?utm_source=api",
-      "priceUsd": 1.27
+    "Rise of the Dark Realms": {
+      "image": "https://cards.scryfall.io/normal/front/8/6/8645bf0c-631f-4003-bd24-3e069ae23513.jpg?1783909071",
+      "scryfallUri": "https://scryfall.com/card/fdn/183/rise-of-the-dark-realms?utm_source=api",
+      "priceUsd": 6.92
     },
-    "Gorgon Flail": {
-      "image": "https://cards.scryfall.io/normal/front/4/7/4794fe0f-0403-4c42-89e3-88e2b1e99f3a.jpg?1783908608",
-      "scryfallUri": "https://scryfall.com/card/j25/752/gorgon-flail?utm_source=api",
-      "priceUsd": 0.39
+    "Urborg, Tomb of Yawgmoth": {
+      "image": "https://cards.scryfall.io/normal/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg?1783927747",
+      "scryfallUri": "https://scryfall.com/card/tsr/287/urborg-tomb-of-yawgmoth?utm_source=api",
+      "priceUsd": 53.78
     },
-    "Quietus Spike": {
-      "image": "https://cards.scryfall.io/normal/front/7/d/7dc8e9cc-1aac-4709-9629-9f4318c86cb0.jpg?1783923211",
-      "scryfallUri": "https://scryfall.com/card/ncc/377/quietus-spike?utm_source=api",
-      "priceUsd": 2.18
+    "Dragonskull Summit": {
+      "image": "https://cards.scryfall.io/normal/front/3/3/33e29673-5cf3-4b63-b526-0d9865873d64.jpg?1793197589",
+      "scryfallUri": "https://scryfall.com/card/trc/524/dragonskull-summit?utm_source=api",
+      "priceUsd": 0.36
     },
-    "Maha, Its Feathers Night": {
-      "image": "https://cards.scryfall.io/normal/front/c/f/cf3320ec-c4e8-405a-982d-e009c58c9e21.jpg?1783910833",
-      "scryfallUri": "https://scryfall.com/card/blb/100/maha-its-feathers-night?utm_source=api",
-      "priceUsd": 17.75
+    "Smoldering Marsh": {
+      "image": "https://cards.scryfall.io/normal/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613",
+      "scryfallUri": "https://scryfall.com/card/trc/560/smoldering-marsh?utm_source=api",
+      "priceUsd": 0.26
     },
-    "Splinter Twin": {
-      "image": "https://cards.scryfall.io/normal/front/5/8/580fbbf8-ba7e-4889-a5ea-d066f3ea8cea.jpg?1783938401",
-      "scryfallUri": "https://scryfall.com/card/mm2/129/splinter-twin?utm_source=api",
-      "priceUsd": 7.36
-    },
-    "Super State": {
-      "image": "https://cards.scryfall.io/normal/front/a/6/a6a39919-a521-4e96-a47a-e09ac4d783bf.jpg?1783906091",
-      "scryfallUri": "https://scryfall.com/card/sld/2081/super-state?utm_source=api",
-      "priceUsd": 20.53
-    },
-    "Kediss, Emberclaw Familiar": {
-      "image": "https://cards.scryfall.io/normal/front/f/6/f606ebf1-483d-4331-b16a-9fb6f591a39f.jpg?1783928811",
-      "scryfallUri": "https://scryfall.com/card/cmr/188/kediss-emberclaw-familiar?utm_source=api",
-      "priceUsd": 5.34
-    },
-    "Spawnsire of Ulamog": {
-      "image": "https://cards.scryfall.io/normal/front/9/f/9ff46819-bfb3-4448-ab4f-f22ff9e2b2b4.jpg?1783942012",
-      "scryfallUri": "https://scryfall.com/card/roe/11/spawnsire-of-ulamog?utm_source=api",
-      "priceUsd": 9.34
+    "Wooded Foothills": {
+      "image": "https://cards.scryfall.io/normal/front/4/e/4e11ea8a-f895-438d-a3b7-f070238e4161.jpg?1783911232",
+      "scryfallUri": "https://scryfall.com/card/mh3/236/wooded-foothills?utm_source=api",
+      "priceUsd": 18.76
     }
-  }
+  },
+  "edits": [
+    {
+      "at": "2026-12-01T09:58:33.774Z",
+      "request": "Declined: Diabolic Revelation → Demonic Tutor",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Demonic Tutor",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Diabolic Revelation",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:58:37.855Z",
+      "request": "Declined: Infernal Genesis → Vampiric Tutor",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Vampiric Tutor",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Infernal Genesis",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:58:56.524Z",
+      "request": "Declined: Death Pits of Rath → Orcish Bowmasters",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Orcish Bowmasters",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Death Pits of Rath",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:59:19.353Z",
+      "request": "Declined: Gaze of Granite → Diabolic Intent",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Diabolic Intent",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Gaze of Granite",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:59:23.429Z",
+      "request": "Declined: Mass Mutiny → The One Ring",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "The One Ring",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Mass Mutiny",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T10:05:18.395Z",
+      "request": "Swap: Homura, Human Ascendant // Homura's Essence → Phyrexian Altar",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Homura, Human Ascendant // Homura's Essence",
+          "qty": 1,
+          "reason": "[[Phyrexian Altar]] turns Kobolds into whichever colors the next commander cast needs and goes infinite with [[Chatterfang, Squirrel General]], [[Parallel Lives]], or [[Ashnod's Altar]] alongside your commander. [[Homura, Human Ascendant // Homura's Essence]] mainly helps a token army that's already positioned to attack."
+        },
+        {
+          "action": "add",
+          "name": "Phyrexian Altar",
+          "qty": 1,
+          "reason": "[[Phyrexian Altar]] turns Kobolds into whichever colors the next commander cast needs and goes infinite with [[Chatterfang, Squirrel General]], [[Parallel Lives]], or [[Ashnod's Altar]] alongside your commander. [[Homura, Human Ascendant // Homura's Essence]] mainly helps a token army that's already positioned to attack."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T10:05:21.167Z",
+      "request": "Swap: Citanul Hierophants → Ashnod's Altar",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Citanul Hierophants",
+          "qty": 1,
+          "reason": "[[Ashnod's Altar]] converts fresh Kobolds into mana immediately and pairs with [[Phyrexian Altar]] to cover both the colored and generic costs of repeated commander casts. [[Citanul Hierophants]] asks those same tokens to survive summoning sickness before they can make mana."
+        },
+        {
+          "action": "add",
+          "name": "Ashnod's Altar",
+          "qty": 1,
+          "reason": "[[Ashnod's Altar]] converts fresh Kobolds into mana immediately and pairs with [[Phyrexian Altar]] to cover both the colored and generic costs of repeated commander casts. [[Citanul Hierophants]] asks those same tokens to survive summoning sickness before they can make mana."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T10:09:21.608Z",
+      "request": "Swap: Terramorphic Expanse → Bloodstained Mire",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Terramorphic Expanse",
+          "qty": 1,
+          "reason": "[[Bloodstained Mire]] can find any of your three shock lands and give you access to green on turn one or the missing color for your commander later. [[Terramorphic Expanse]] always makes you wait a turn to use the land it finds."
+        },
+        {
+          "action": "add",
+          "name": "Bloodstained Mire",
+          "qty": 1,
+          "reason": "[[Bloodstained Mire]] can find any of your three shock lands and give you access to green on turn one or the missing color for your commander later. [[Terramorphic Expanse]] always makes you wait a turn to use the land it finds."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T10:09:51.824Z",
+      "request": "replace temple of the false god with wooded foothills",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Temple of the False God",
+          "qty": 1,
+          "reason": "Produces no mana until you control at least five lands."
+        },
+        {
+          "action": "add",
+          "name": "Wooded Foothills",
+          "qty": 1,
+          "reason": "Fetches a Mountain or Forest for one life, including any of your three shock lands."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T10:11:07.293Z",
+      "request": "Swap: Mountain → Forest",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Mountain",
+          "qty": 1,
+          "reason": "G is short on sources (17/21) while R has 18/17."
+        },
+        {
+          "action": "add",
+          "name": "Forest",
+          "qty": 1,
+          "reason": "G is short on sources (17/21) while R has 18/17."
+        }
+      ]
+    }
+  ]
 }

@@ -39,7 +39,7 @@
   ],
   "generatedAt": "2026-11-21T22:25:31.960Z",
   "model": "gpt-6.2-sol",
-  "strategy": "Play Dimir control: use cheap interaction and tutors to set up [[Mindcrank]] with either [[Duskmantle Guildmage]] or [[Bloodchief Ascension]], so you can win without resolving your six-mana commander. [[Windfall]] stocks opposing graveyards for [[Wrexial, the Risen Deep]], while [[Lightning Greaves]] lets him attack before opponents untap. Free countermagic, fast mana, and compact combos put the deck firmly in Optimized Bracket 4, with a game plan that expects at least four turns rather than racing for a pre-turn-four win.",
+  "strategy": "Play Dimir control: use cheap interaction and tutors to set up [[Mindcrank]] with [[Bloodchief Ascension]], so you can win without resolving your six-mana commander. [[Windfall]] stocks opposing graveyards for [[Wrexial, the Risen Deep]], while [[Lightning Greaves]] lets him attack before opponents untap. Free countermagic, fast mana, and compact combos put the deck firmly in Optimized Bracket 4, with a game plan that expects at least four turns rather than racing for a pre-turn-four win.",
   "themes": [
     "Dimir control",
     "Graveyard theft",
@@ -112,159 +112,6 @@
         "scryfallUri": "https://scryfall.com/card/znc/96/notion-thief?utm_source=api",
         "roles": [
           "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Traumatize",
-          "image": "https://cards.scryfall.io/normal/front/9/b/9b8784dd-83f9-41f8-aedc-f0f81073ffcb.jpg?1783939929",
-          "scryfallUri": "https://scryfall.com/card/m14/77/traumatize?utm_source=api"
-        },
-        {
-          "name": "Propaganda",
-          "image": "https://cards.scryfall.io/normal/front/a/c/ac943e31-26bc-4b54-b73f-460e6e402d86.jpg?1783903239",
-          "scryfallUri": "https://scryfall.com/card/msc/151/propaganda?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Blatant Thievery",
-      "in": "Hullbreaker Horror",
-      "category": "combo",
-      "reason": "Unlike [[Blatant Thievery]], [[Hullbreaker Horror]] lets you hold up interaction and deploy your threat at the last opponent’s end step. It can then loop [[Sol Ring]] and [[Mana Vault]] to generate unlimited colorless mana for [[Exsanguinate]] if you have two black mana available.",
-      "outCard": {
-        "name": "Blatant Thievery",
-        "oracleId": "8bb51dd2-cc62-48ea-ae8e-52351073a8c9",
-        "manaCost": "{4}{U}{U}{U}",
-        "cmc": 7,
-        "typeLine": "Sorcery",
-        "oracleText": "For each opponent, gain control of target permanent that player controls.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 6.07,
-        "image": "https://cards.scryfall.io/normal/front/0/2/0210b3b4-d253-464f-b533-b79bf67d47a4.jpg?1783938095",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/0/2/0210b3b4-d253-464f-b533-b79bf67d47a4.jpg?1783938095",
-        "scryfallUri": "https://scryfall.com/card/c15/87/blatant-thievery?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Hullbreaker Horror",
-        "oracleId": "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
-        "manaCost": "{5}{U}{U}",
-        "cmc": 7,
-        "typeLine": "Creature — Kraken Horror",
-        "oracleText": "Flash\nThis spell can't be countered.\nWhenever you cast a spell, choose up to one —\n• Return target spell you don't control to its owner's hand.\n• Return target nonland permanent to its owner's hand.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 7.4,
-        "power": "7",
-        "toughness": "8",
-        "image": "https://cards.scryfall.io/normal/front/1/3/137acb70-a1fd-4ea9-a5d9-f4b438eb5e82.jpg?1783908162",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/1/3/137acb70-a1fd-4ea9-a5d9-f4b438eb5e82.jpg?1783908162",
-        "scryfallUri": "https://scryfall.com/card/inr/68/hullbreaker-horror?utm_source=api",
-        "roles": [
-          "removal",
-          "protection"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Traumatize",
-          "image": "https://cards.scryfall.io/normal/front/9/b/9b8784dd-83f9-41f8-aedc-f0f81073ffcb.jpg?1783939929",
-          "scryfallUri": "https://scryfall.com/card/m14/77/traumatize?utm_source=api"
-        },
-        {
-          "name": "Propaganda",
-          "image": "https://cards.scryfall.io/normal/front/a/c/ac943e31-26bc-4b54-b73f-460e6e402d86.jpg?1783903239",
-          "scryfallUri": "https://scryfall.com/card/msc/151/propaganda?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Spinal Embrace",
-      "in": "Fierce Guardianship",
-      "category": "interaction",
-      "reason": "[[Fierce Guardianship]] can stop a noncreature spell for free once [[Wrexial, the Risen Deep]] is on the battlefield, even if you tapped out to cast him. [[Spinal Embrace]] costs six mana and only works during combat.",
-      "outCard": {
-        "name": "Spinal Embrace",
-        "oracleId": "4cf3fb65-9107-428a-8853-029ec97112b5",
-        "manaCost": "{3}{U}{U}{B}",
-        "cmc": 6,
-        "typeLine": "Instant",
-        "oracleText": "Cast this spell only during combat.\nUntap target creature you don't control and gain control of it. It gains haste until end of turn. At the beginning of the next end step, sacrifice it. If you do, you gain life equal to its toughness.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.22,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cd12b2d6-3940-4d47-8c76-ae73b8a14b15.jpg?1783918427",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/d/cd12b2d6-3940-4d47-8c76-ae73b8a14b15.jpg?1783918427",
-        "scryfallUri": "https://scryfall.com/card/dmr/201/spinal-embrace?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Fierce Guardianship",
-        "oracleId": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
-        "manaCost": "{2}{U}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 64.97,
-        "image": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
-        "scryfallUri": "https://scryfall.com/card/cmm/94/fierce-guardianship?utm_source=api",
-        "roles": [
-          "counter"
         ]
       },
       "alternatives": [
@@ -355,82 +202,6 @@
       ]
     },
     {
-      "out": "Body Double",
-      "in": "Force of Will",
-      "category": "interaction",
-      "reason": "[[Force of Will]] can stop an opposing win attempt or protect [[Wrexial, the Risen Deep]] on the stack even when you’re tapped out. [[Body Double]] needs five mana and a worthwhile creature already in a graveyard.",
-      "outCard": {
-        "name": "Body Double",
-        "oracleId": "895527a6-e3b2-454d-a3be-c0036630ec73",
-        "manaCost": "{4}{U}",
-        "cmc": 5,
-        "typeLine": "Creature — Shapeshifter",
-        "oracleText": "You may have this creature enter as a copy of any creature card in a graveyard.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.26,
-        "power": "0",
-        "toughness": "0",
-        "image": "https://cards.scryfall.io/normal/front/6/d/6d434b49-c3e8-4b4d-b573-c144ba78e98b.jpg?1783915705",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/d/6d434b49-c3e8-4b4d-b573-c144ba78e98b.jpg?1783915705",
-        "scryfallUri": "https://scryfall.com/card/cmm/75/body-double?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Force of Will",
-        "oracleId": "956381ba-6d37-4a8a-846c-bad79222dbee",
-        "manaCost": "{3}{U}{U}",
-        "cmc": 5,
-        "typeLine": "Instant",
-        "oracleText": "You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target spell.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 56.35,
-        "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-        "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Jace's Archivist",
-          "image": "https://cards.scryfall.io/normal/front/3/c/3c21df8e-a24f-4ce1-aa8a-1467f9f9423a.jpg?1783938093",
-          "scryfallUri": "https://scryfall.com/card/c15/95/jaces-archivist?utm_source=api"
-        },
-        {
-          "name": "Whispering Madness",
-          "image": "https://cards.scryfall.io/normal/front/5/a/5a62cda0-34b2-42f0-83bd-c08eecf02fa4.jpg?1783937042",
-          "scryfallUri": "https://scryfall.com/card/c16/229/whispering-madness?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Bribery",
       "in": "Windfall",
       "category": "draw",
@@ -510,438 +281,6 @@
       ]
     },
     {
-      "out": "Clone",
-      "in": "Duskmantle Guildmage",
-      "category": "combo",
-      "reason": "[[Duskmantle Guildmage]] gives [[Mindcrank]] a win condition independent of combat: activate the first ability, then start the loop by making an opponent lose life or putting a card into their graveyard. Each opponent needs a trigger to start their loop, but you don’t need a strong creature on the battlefield the way [[Clone]] does.",
-      "outCard": {
-        "name": "Clone",
-        "oracleId": "42226b87-0746-4ebf-9fd0-108d508462af",
-        "manaCost": "{3}{U}",
-        "cmc": 4,
-        "typeLine": "Creature — Shapeshifter",
-        "oracleText": "You may have this creature enter as a copy of any creature on the battlefield.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.68,
-        "power": "0",
-        "toughness": "0",
-        "image": "https://cards.scryfall.io/normal/front/5/e/5e648262-3b9b-4c58-8e29-48356e3cb064.jpg?1783939937",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/e/5e648262-3b9b-4c58-8e29-48356e3cb064.jpg?1783939937",
-        "scryfallUri": "https://scryfall.com/card/m14/47/clone?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Duskmantle Guildmage",
-        "oracleId": "ec44ca05-6b10-4be2-b4df-967535967fce",
-        "manaCost": "{U}{B}",
-        "cmc": 2,
-        "typeLine": "Creature — Human Wizard",
-        "oracleText": "{1}{U}{B}: Whenever a card is put into an opponent's graveyard from anywhere this turn, that player loses 1 life.\n{2}{U}{B}: Target player mills two cards.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.67,
-        "power": "2",
-        "toughness": "2",
-        "image": "https://cards.scryfall.io/normal/front/9/a/9a1509ff-387e-4ccd-bda0-86e8738a98fb.jpg?1783940109",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/a/9a1509ff-387e-4ccd-bda0-86e8738a98fb.jpg?1783940109",
-        "scryfallUri": "https://scryfall.com/card/gtc/158/duskmantle-guildmage?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Nemesis of Reason",
-          "image": "https://cards.scryfall.io/normal/front/0/2/022aacc6-2d82-43c0-ac08-ba9b20578929.jpg?1783922396",
-          "scryfallUri": "https://scryfall.com/card/clb/850/nemesis-of-reason?utm_source=api"
-        },
-        {
-          "name": "Mind Funeral",
-          "image": "https://cards.scryfall.io/normal/front/5/c/5cbd667f-c330-474e-842b-49dfd3906375.jpg?1783939967",
-          "scryfallUri": "https://scryfall.com/card/mma/181/mind-funeral?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Hinder",
-      "in": "Mana Drain",
-      "category": "interaction",
-      "reason": "[[Mana Drain]] counters a spell for one less mana than [[Hinder]] and can fund the generic portion of [[Wrexial, the Risen Deep]] on your next main phase. Against an opposing instant or sorcery, it also leaves the card in the graveyard for Wrexial rather than putting it back in the library.",
-      "outCard": {
-        "name": "Hinder",
-        "oracleId": "c9db6b94-a7b1-4b93-b454-4dead8f85e34",
-        "manaCost": "{1}{U}{U}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell. If that spell is countered this way, put that card on your choice of the top or bottom of its owner's library instead of into that player's graveyard.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.31,
-        "image": "https://cards.scryfall.io/normal/front/6/e/6ebaedfd-3f65-4867-bb59-df548a6eb113.jpg?1783930198",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/e/6ebaedfd-3f65-4867-bb59-df548a6eb113.jpg?1783930198",
-        "scryfallUri": "https://scryfall.com/card/2xm/54/hinder?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "inCard": {
-        "name": "Mana Drain",
-        "oracleId": "74d3277a-38e5-4732-afed-084a56148f20",
-        "manaCost": "{U}{U}",
-        "cmc": 2,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [
-          "C"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 49.05,
-        "image": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1783921913",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1783921913",
-        "scryfallUri": "https://scryfall.com/card/2x2/57/mana-drain?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Psychic Strike",
-          "image": "https://cards.scryfall.io/normal/front/0/d/0d87927c-80a6-4146-92a5-58c510ce7958.jpg?1783940102",
-          "scryfallUri": "https://scryfall.com/card/gtc/189/psychic-strike?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Ixidron",
-      "in": "Drown in the Loch",
-      "category": "interaction",
-      "reason": "[[Drown in the Loch]] turns stocked graveyards into two-mana countermagic or creature removal. Unlike [[Ixidron]], it lets you answer a threat without turning your own commander face down.",
-      "outCard": {
-        "name": "Ixidron",
-        "oracleId": "a86587ea-14ec-45db-8bac-10b6b9eaeb25",
-        "manaCost": "{3}{U}{U}",
-        "cmc": 5,
-        "typeLine": "Creature — Illusion",
-        "oracleText": "As this creature enters, turn all other nontoken creatures face down. (They're 2/2 creatures.)\nIxidron's power and toughness are each equal to the number of face-down creatures on the battlefield.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.8,
-        "power": "*",
-        "toughness": "*",
-        "image": "https://cards.scryfall.io/normal/front/c/3/c30ec372-5cf7-471c-b3fd-411095fc249a.jpg?1783932779",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/3/c30ec372-5cf7-471c-b3fd-411095fc249a.jpg?1783932779",
-        "scryfallUri": "https://scryfall.com/card/c19/87/ixidron?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Drown in the Loch",
-        "oracleId": "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
-        "manaCost": "{U}{B}",
-        "cmc": 2,
-        "typeLine": "Instant",
-        "oracleText": "Choose one —\n• Counter target spell with mana value less than or equal to the number of cards in its controller's graveyard.\n• Destroy target creature with mana value less than or equal to the number of cards in its controller's graveyard.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 1.5,
-        "image": "https://cards.scryfall.io/normal/front/e/b/eb7b9762-740b-4c1c-a411-20dbf023aea5.jpg?1783922399",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/e/b/eb7b9762-740b-4c1c-a411-20dbf023aea5.jpg?1783922399",
-        "scryfallUri": "https://scryfall.com/card/clb/842/drown-in-the-loch?utm_source=api",
-        "roles": [
-          "counter",
-          "removal"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Psychic Strike",
-          "image": "https://cards.scryfall.io/normal/front/0/d/0d87927c-80a6-4146-92a5-58c510ce7958.jpg?1783940102",
-          "scryfallUri": "https://scryfall.com/card/gtc/189/psychic-strike?utm_source=api"
-        },
-        {
-          "name": "Memory Erosion",
-          "image": "https://cards.scryfall.io/normal/front/f/2/f2fedec9-d938-419b-91e1-b4d9ad970464.jpg?1783934764",
-          "scryfallUri": "https://scryfall.com/card/cm2/45/memory-erosion?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Mimic Vat",
-      "in": "Bloodchief Ascension",
-      "category": "combo",
-      "reason": "Once [[Bloodchief Ascension]] has three quest counters, it gives [[Mindcrank]] a redundant kill: a card going to an opponent’s graveyard causes life loss, which mills more cards. It costs one mana to deploy, while [[Mimic Vat]] needs a creature to die and repeated mana payments to generate value.",
-      "outCard": {
-        "name": "Mimic Vat",
-        "oracleId": "6ebdc9f3-6b23-4716-8011-48f00d7e30c8",
-        "manaCost": "{3}",
-        "cmc": 3,
-        "typeLine": "Artifact",
-        "oracleText": "Imprint — Whenever a nontoken creature dies, you may exile that card. If you do, return each other card exiled with this artifact to its owner's graveyard.\n{3}, {T}: Create a token that's a copy of a card exiled with this artifact. It gains haste. Exile it at the beginning of the next end step.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.63,
-        "image": "https://cards.scryfall.io/normal/front/d/f/dfa8757b-ef7d-44b8-ae80-45c436e85c1e.jpg?1783923213",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/f/dfa8757b-ef7d-44b8-ae80-45c436e85c1e.jpg?1783923213",
-        "scryfallUri": "https://scryfall.com/card/ncc/372/mimic-vat?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Bloodchief Ascension",
-        "oracleId": "d5ea905b-4bb6-48d0-9082-c472703db550",
-        "manaCost": "{B}",
-        "cmc": 1,
-        "typeLine": "Enchantment",
-        "oracleText": "At the beginning of each end step, if an opponent lost 2 or more life this turn, you may put a quest counter on this enchantment. (Damage causes loss of life.)\nWhenever a card is put into an opponent's graveyard from anywhere, if this enchantment has three or more quest counters on it, you may have that player lose 2 life. If you do, you gain 2 life.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 22.09,
-        "image": "https://cards.scryfall.io/normal/front/d/5/d56d1535-d9de-459f-bc31-0923f621e0e9.jpg?1783915683",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/5/d56d1535-d9de-459f-bc31-0923f621e0e9.jpg?1783915683",
-        "scryfallUri": "https://scryfall.com/card/cmm/139/bloodchief-ascension?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Psychic Strike",
-          "image": "https://cards.scryfall.io/normal/front/0/d/0d87927c-80a6-4146-92a5-58c510ce7958.jpg?1783940102",
-          "scryfallUri": "https://scryfall.com/card/gtc/189/psychic-strike?utm_source=api"
-        },
-        {
-          "name": "Memory Erosion",
-          "image": "https://cards.scryfall.io/normal/front/f/2/f2fedec9-d938-419b-91e1-b4d9ad970464.jpg?1783934764",
-          "scryfallUri": "https://scryfall.com/card/cm2/45/memory-erosion?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Oblivion Stone",
-      "in": "Imperial Seal",
-      "category": "combo",
-      "reason": "[[Imperial Seal]] puts whichever combo piece or answer you’re missing on top of your library for one mana. The deck already has cheaper sweepers, and cracking [[Oblivion Stone]] can take out your own rocks and combo pieces.",
-      "outCard": {
-        "name": "Oblivion Stone",
-        "oracleId": "2fd61c9f-44d2-48d7-a271-8e4208407cca",
-        "manaCost": "{3}",
-        "cmc": 3,
-        "typeLine": "Artifact",
-        "oracleText": "{4}, {T}: Put a fate counter on target permanent.\n{5}, {T}, Sacrifice this artifact: Destroy each nonland permanent without a fate counter on it, then remove all fate counters from all permanents.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.38,
-        "image": "https://cards.scryfall.io/normal/front/f/0/f0cd5548-ce7b-493a-8119-62f000839e4d.jpg?1783923213",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/0/f0cd5548-ce7b-493a-8119-62f000839e4d.jpg?1783923213",
-        "scryfallUri": "https://scryfall.com/card/ncc/373/oblivion-stone?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Imperial Seal",
-        "oracleId": "16cd0b90-f70c-4efa-b252-8de8784ef9a3",
-        "manaCost": "{B}",
-        "cmc": 1,
-        "typeLine": "Sorcery",
-        "oracleText": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 153.95,
-        "image": "https://cards.scryfall.io/normal/front/e/7/e71a6bd3-7478-4c3a-8ae0-98352ce28492.jpg?1783921904",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/e/7/e71a6bd3-7478-4c3a-8ae0-98352ce28492.jpg?1783921904",
-        "scryfallUri": "https://scryfall.com/card/2x2/79/imperial-seal?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Memory Erosion",
-          "image": "https://cards.scryfall.io/normal/front/f/2/f2fedec9-d938-419b-91e1-b4d9ad970464.jpg?1783934764",
-          "scryfallUri": "https://scryfall.com/card/cm2/45/memory-erosion?utm_source=api"
-        },
-        {
-          "name": "Thassa's Oracle",
-          "image": "https://cards.scryfall.io/normal/front/7/2/726e8b29-13e9-4138-b6a9-d2a0d8188d1c.jpg?1783931575",
-          "scryfallUri": "https://scryfall.com/card/thb/73/thassas-oracle?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Duplicant",
-      "in": "Narset, Parter of Veils",
-      "category": "interaction",
-      "reason": "[[Narset, Parter of Veils]] digs for interaction, tutors, or [[Mindcrank]] while restricting opposing draw engines. Paired with [[Windfall]], she leaves opponents with at most one replacement card, a stronger swing than spending six mana to exile one creature with [[Duplicant]].",
-      "outCard": {
-        "name": "Duplicant",
-        "oracleId": "ea86abfa-6cab-4ef0-8463-34136fc25b59",
-        "manaCost": "{6}",
-        "cmc": 6,
-        "typeLine": "Artifact Creature — Shapeshifter",
-        "oracleText": "Imprint — When this creature enters, you may exile target nontoken creature.\nAs long as a card exiled with this creature is a creature card, this creature has the power, toughness, and creature types of the last creature card exiled with it. It's still a Shapeshifter.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.33,
-        "power": "2",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/9/e/9ecb184f-c282-42f3-9576-09781a116352.jpg?1783915408",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/e/9ecb184f-c282-42f3-9576-09781a116352.jpg?1783915408",
-        "scryfallUri": "https://scryfall.com/card/cmm/946/duplicant?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "inCard": {
-        "name": "Narset, Parter of Veils",
-        "oracleId": "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
-        "manaCost": "{1}{U}{U}",
-        "cmc": 3,
-        "typeLine": "Legendary Planeswalker — Narset",
-        "oracleText": "Each opponent can't draw more than one card each turn.\n−2: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 1.2,
-        "loyalty": "5",
-        "image": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
-        "scryfallUri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "alternatives": []
-    },
-    {
       "out": "Stormtide Leviathan",
       "in": "Bolas's Citadel",
       "category": "draw",
@@ -1005,266 +344,6 @@
         ]
       },
       "alternatives": []
-    },
-    {
-      "out": "Spell Crumple",
-      "in": "Perplex",
-      "category": "combo",
-      "reason": "[[Perplex]] is less reliable than [[Spell Crumple]] as a counter, but transmute is the reason to play it: it finds [[Windfall]], [[Necropotence]], or [[Rhystic Study]] without relying on the opponent’s hand. That gives you a useful proactive play when there’s nothing worth countering.",
-      "outCard": {
-        "name": "Spell Crumple",
-        "oracleId": "d4ab7848-5c37-4c6b-be29-0bb703333e5b",
-        "manaCost": "{1}{U}{U}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell. If that spell is countered this way, put it on the bottom of its owner's library instead of into that player's graveyard. Put Spell Crumple on the bottom of its owner's library.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.68,
-        "image": "https://cards.scryfall.io/normal/front/5/2/522d6195-7660-42c0-848b-cc46e19fc4eb.jpg?1783934762",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/2/522d6195-7660-42c0-848b-cc46e19fc4eb.jpg?1783934762",
-        "scryfallUri": "https://scryfall.com/card/cm2/50/spell-crumple?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "inCard": {
-        "name": "Perplex",
-        "oracleId": "904f9e0c-cb7f-4611-8bf7-2e408e8ab237",
-        "manaCost": "{1}{U}{B}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Counter target spell unless its controller discards their hand.\nTransmute {1}{U}{B} ({1}{U}{B}, Discard this card: Search your library for a card with the same mana value as this card, reveal it, put it into your hand, then shuffle. Transmute only as a sorcery.)",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 1.68,
-        "image": "https://cards.scryfall.io/normal/front/0/d/0db57459-29f0-4ef6-b256-56955036c0ef.jpg?1783943616",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/0/d/0db57459-29f0-4ef6-b256-56955036c0ef.jpg?1783943616",
-        "scryfallUri": "https://scryfall.com/card/rav/217/perplex?utm_source=api",
-        "roles": [
-          "counter",
-          "tutor"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Quicksilver Elemental",
-      "in": "Insatiable Avarice",
-      "category": "draw",
-      "reason": "[[Insatiable Avarice]] sets up your next draw for one mana, draws three cards for three mana and three life, or combines both modes to find a card and draw it immediately. It advances your own plan without the five-mana investment and dependence on opposing abilities of [[Quicksilver Elemental]].",
-      "outCard": {
-        "name": "Quicksilver Elemental",
-        "oracleId": "c88e3aff-c539-4e8b-8ee1-a43b3d0962b4",
-        "manaCost": "{3}{U}{U}",
-        "cmc": 5,
-        "typeLine": "Creature — Elemental",
-        "oracleText": "{U}: This creature gains all activated abilities of target creature until end of turn. (If any of the abilities use that creature's name, use this creature's name instead.)\nYou may spend blue mana as though it were mana of any color to pay the activation costs of this creature's abilities.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 20.39,
-        "power": "3",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/2/9/2905f6ac-d054-454b-8e1a-9c32db13a581.jpg?1783944552",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/9/2905f6ac-d054-454b-8e1a-9c32db13a581.jpg?1783944552",
-        "scryfallUri": "https://scryfall.com/card/mrd/47/quicksilver-elemental?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Insatiable Avarice",
-        "oracleId": "ad3e705f-da57-4eff-84d7-2072522de988",
-        "manaCost": "{B}",
-        "cmc": 1,
-        "typeLine": "Sorcery",
-        "oracleText": "Spree (Choose one or more additional costs.)\n+ {2} — Search your library for a card, then shuffle and put that card on top.\n+ {B}{B} — Target player draws three cards and loses 3 life.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 4.98,
-        "image": "https://cards.scryfall.io/normal/front/a/1/a108b0e4-1b43-4659-9e91-facb0bd57ebb.jpg?1783911830",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/a/1/a108b0e4-1b43-4659-9e91-facb0bd57ebb.jpg?1783911830",
-        "scryfallUri": "https://scryfall.com/card/otj/91/insatiable-avarice?utm_source=api",
-        "roles": [
-          "draw",
-          "tutor"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Barren Moor",
-      "in": "Exotic Orchard",
-      "category": "mana",
-      "reason": "[[Barren Moor]] always enters tapped; [[Exotic Orchard]] makes black and blue untapped, helping blue and black, which are short.",
-      "outCard": {
-        "name": "Barren Moor",
-        "oracleId": "326ba371-124c-4949-a048-3a0c8962e567",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\n{T}: Add {B}.\nCycling {B} ({B}, Discard this card: Draw a card.)",
-        "colors": [],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [
-          "B"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.34,
-        "image": "https://cards.scryfall.io/normal/front/3/8/380eb7fd-bc79-4cad-9c2b-9b2b10761a72.jpg?1783909580",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/8/380eb7fd-bc79-4cad-9c2b-9b2b10761a72.jpg?1783909580",
-        "scryfallUri": "https://scryfall.com/card/dsc/262/barren-moor?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Exotic Orchard",
-        "oracleId": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add one mana of any color that a land an opponent controls could produce.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.32,
-        "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-        "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      }
-    },
-    {
-      "out": "Lonely Sandbar",
-      "in": "Sunken Hollow",
-      "category": "mana",
-      "reason": "[[Lonely Sandbar]] always enters tapped; [[Sunken Hollow]] makes black and blue untapped, helping black, which is short.",
-      "outCard": {
-        "name": "Lonely Sandbar",
-        "oracleId": "765863c8-1be0-4bb1-9e9c-db7701cffde3",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\n{T}: Add {U}.\nCycling {U} ({U}, Discard this card: Draw a card.)",
-        "colors": [],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.27,
-        "image": "https://cards.scryfall.io/normal/front/4/2/42f8591e-df30-49ec-962c-a75d32e6d9f5.jpg?1783906010",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/2/42f8591e-df30-49ec-962c-a75d32e6d9f5.jpg?1783906010",
-        "scryfallUri": "https://scryfall.com/card/eoc/166/lonely-sandbar?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Sunken Hollow",
-        "oracleId": "cd2c90ac-2b04-461c-92f3-939871b6b6a3",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land — Island Swamp",
-        "oracleText": "({T}: Add {U} or {B}.)\nThis land enters tapped unless you control two or more basic lands.",
-        "colors": [],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [
-          "B",
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.32,
-        "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
-        "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      }
     }
   ],
   "before": {
@@ -1272,24 +351,59 @@
       "landCount": 37,
       "mdfcLands": 0,
       "recommendedLands": 38,
-      "avgCmc": 3.34,
+      "avgCmc": 3.13,
       "curve": {
         "0": 1,
-        "1": 7,
-        "2": 13,
-        "3": 18,
+        "1": 8,
+        "2": 16,
+        "3": 17,
         "4": 9,
-        "5": 7,
-        "6": 4,
+        "5": 6,
+        "6": 2,
         "7+": 3
       },
       "colors": [
         {
           "color": "U",
-          "pips": 60.5,
-          "pipShare": 0.691,
+          "pips": 59.5,
+          "pipShare": 0.68,
+          "landSources": 24,
+          "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Burnished Hart",
+              "share": 0.375
+            },
+            {
+              "name": "Dimir Signet",
+              "share": 0.75
+            },
+            {
+              "name": "Fellwar Stone",
+              "share": 0.5
+            }
+          ],
+          "sources": 26,
+          "targetSources": 25,
+          "targetReason": "share",
+          "heaviestCard": {
+            "name": "Blue Sun's Zenith",
+            "manaCost": "{X}{U}{U}{U}"
+          }
+        },
+        {
+          "color": "B",
+          "pips": 28,
+          "pipShare": 0.32,
           "landSources": 21,
           "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
             {
               "name": "Burnished Hart",
               "share": 0.375
@@ -1304,33 +418,6 @@
             }
           ],
           "sources": 23,
-          "targetSources": 25,
-          "targetReason": "share",
-          "heaviestCard": {
-            "name": "Blatant Thievery",
-            "manaCost": "{4}{U}{U}{U}"
-          }
-        },
-        {
-          "color": "B",
-          "pips": 27,
-          "pipShare": 0.309,
-          "landSources": 18,
-          "rampSources": [
-            {
-              "name": "Burnished Hart",
-              "share": 0.375
-            },
-            {
-              "name": "Dimir Signet",
-              "share": 0.75
-            },
-            {
-              "name": "Fellwar Stone",
-              "share": 0.5
-            }
-          ],
-          "sources": 20,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1340,62 +427,74 @@
         }
       ],
       "tappedLands": [
-        "Barren Moor",
         "Creeping Tar Pit",
         "Dimir Aqueduct",
         "Dimir Guildgate",
-        "Lonely Sandbar",
         "Salt Marsh",
         "Tolaria West"
       ],
       "colorlessLands": [
         "Academy Ruins",
-        "Miren, the Moaning Well",
         "Reliquary Tower",
         "Strip Mine",
-        "Thespian's Stage",
-        "Urza's Factory"
+        "Thespian's Stage"
       ],
       "basics": {
         "Island": 11,
         "Swamp": 7
       },
-      "rampCount": 9,
+      "rampCount": 10,
       "issues": [
-        "Blue: 23 sources make it (21 lands, the rest ramp), about 25 wanted.",
-        "7 lands enter tapped unconditionally; aim for 4 or fewer.",
-        "6 colorless-only lands strain a 2-color mana base."
+        "5 lands enter tapped unconditionally; aim for 4 or fewer.",
+        "4 colorless-only lands strain a 2-color mana base."
       ]
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 19.4,
+      "mulliganRate": 19.6,
       "landDropByTurn": {
-        "1": 99.9,
+        "1": 100,
         "2": 99.8,
-        "3": 90.2,
-        "4": 74,
-        "5": 55.7,
-        "6": 38.2,
+        "3": 90,
+        "4": 73.8,
+        "5": 55.3,
+        "6": 38.7,
         "7": 24.3,
-        "8": 14.1
+        "8": 14.7
       },
-      "commanderOnCurve": 54.7,
+      "commanderOnCurve": 62,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 0.5,
-        "4": 8.1,
-        "5": 29.8,
-        "6": 54.7,
-        "7": 69.5,
-        "8": 77.8
+        "3": 0.8,
+        "4": 12,
+        "5": 37.5,
+        "6": 62,
+        "7": 75,
+        "8": 82.8
       },
-      "allColorsByTurn3": 87.9,
-      "avgManaTurn4": 4.56,
-      "screwRate": 6.1,
+      "allColorsByTurn3": 94,
+      "avgManaTurn4": 4.67,
+      "screwRate": 5.9,
       "floodRate": 0.5,
-      "combos": []
+      "combos": [
+        {
+          "cards": [
+            "Bloodchief Ascension",
+            "Mindcrank"
+          ],
+          "byTurn": {
+            "1": 0,
+            "2": 5,
+            "3": 9.2,
+            "4": 12.6,
+            "5": 16.1,
+            "6": 19.5,
+            "7": 22.6,
+            "8": 25.7
+          }
+        }
+      ]
     },
     "roles": [
       {
@@ -1405,7 +504,7 @@
       },
       {
         "role": "ramp",
-        "count": 9,
+        "count": 10,
         "target": 10
       },
       {
@@ -1415,7 +514,7 @@
       },
       {
         "role": "removal",
-        "count": 4,
+        "count": 5,
         "target": 8
       },
       {
@@ -1425,7 +524,7 @@
       },
       {
         "role": "counter",
-        "count": 3,
+        "count": 5,
         "target": 0
       },
       {
@@ -1435,7 +534,7 @@
       },
       {
         "role": "protection",
-        "count": 2,
+        "count": 3,
         "target": 3
       },
       {
@@ -1450,36 +549,40 @@
       },
       {
         "role": "other",
-        "count": 29,
+        "count": 26,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 828.18
+    "totalPriceUsd": 955.55
   },
   "after": {
     "mana": {
       "landCount": 37,
       "mdfcLands": 0,
       "recommendedLands": 37,
-      "avgCmc": 2.81,
+      "avgCmc": 2.92,
       "curve": {
         "0": 1,
-        "1": 10,
+        "1": 8,
         "2": 16,
         "3": 19,
-        "4": 9,
-        "5": 4,
+        "4": 10,
+        "5": 5,
         "6": 2,
         "7+": 1
       },
       "colors": [
         {
           "color": "U",
-          "pips": 52.5,
-          "pipShare": 0.587,
-          "landSources": 22,
+          "pips": 54.5,
+          "pipShare": 0.623,
+          "landSources": 24,
           "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
             {
               "name": "Burnished Hart",
               "share": 0.375
@@ -1493,8 +596,8 @@
               "share": 0.5
             }
           ],
-          "sources": 24,
-          "targetSources": 22,
+          "sources": 26,
+          "targetSources": 23,
           "targetReason": "share",
           "heaviestCard": {
             "name": "Blue Sun's Zenith",
@@ -1503,10 +606,14 @@
         },
         {
           "color": "B",
-          "pips": 37,
-          "pipShare": 0.413,
-          "landSources": 19,
+          "pips": 33,
+          "pipShare": 0.377,
+          "landSources": 21,
           "rampSources": [
+            {
+              "name": "Arcane Signet",
+              "share": 0.75
+            },
             {
               "name": "Burnished Hart",
               "share": 0.375
@@ -1520,7 +627,7 @@
               "share": 0.5
             }
           ],
-          "sources": 21,
+          "sources": 23,
           "targetSources": 21,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1538,50 +645,48 @@
       ],
       "colorlessLands": [
         "Academy Ruins",
-        "Miren, the Moaning Well",
         "Reliquary Tower",
         "Strip Mine",
-        "Thespian's Stage",
-        "Urza's Factory"
+        "Thespian's Stage"
       ],
       "basics": {
         "Island": 11,
         "Swamp": 7
       },
-      "rampCount": 9,
+      "rampCount": 10,
       "issues": [
         "5 lands enter tapped unconditionally; aim for 4 or fewer.",
-        "6 colorless-only lands strain a 2-color mana base."
+        "4 colorless-only lands strain a 2-color mana base."
       ]
     },
     "sim": {
       "games": 10000,
       "mulliganRate": 19.9,
       "landDropByTurn": {
-        "1": 99.9,
-        "2": 99.7,
-        "3": 90.4,
-        "4": 74.4,
-        "5": 55.9,
-        "6": 38.4,
-        "7": 24.9,
-        "8": 15
+        "1": 100,
+        "2": 99.8,
+        "3": 90.3,
+        "4": 74.8,
+        "5": 56.6,
+        "6": 39.4,
+        "7": 25.1,
+        "8": 15.1
       },
-      "commanderOnCurve": 56.6,
+      "commanderOnCurve": 62.3,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 0.4,
-        "4": 8.1,
-        "5": 31.8,
-        "6": 56.6,
-        "7": 70.5,
-        "8": 78.3
+        "3": 0.6,
+        "4": 11.7,
+        "5": 37.8,
+        "6": 62.3,
+        "7": 75.4,
+        "8": 83.1
       },
-      "allColorsByTurn3": 89.9,
-      "avgManaTurn4": 4.54,
-      "screwRate": 5.8,
-      "floodRate": 0.5,
+      "allColorsByTurn3": 94.1,
+      "avgManaTurn4": 4.67,
+      "screwRate": 5.5,
+      "floodRate": 0.6,
       "combos": [
         {
           "cards": [
@@ -1590,29 +695,13 @@
           ],
           "byTurn": {
             "1": 0,
-            "2": 9.9,
-            "3": 18.2,
-            "4": 23.8,
-            "5": 29.5,
-            "6": 34.6,
-            "7": 38.9,
-            "8": 43.2
-          }
-        },
-        {
-          "cards": [
-            "Duskmantle Guildmage",
-            "Mindcrank"
-          ],
-          "byTurn": {
-            "1": 0,
-            "2": 2.2,
-            "3": 17.5,
-            "4": 23.8,
-            "5": 29.3,
-            "6": 34.5,
-            "7": 38.8,
-            "8": 43.2
+            "2": 5.3,
+            "3": 9.1,
+            "4": 12.4,
+            "5": 16.4,
+            "6": 19.7,
+            "7": 22.6,
+            "8": 25.7
           }
         }
       ]
@@ -1625,12 +714,12 @@
       },
       {
         "role": "ramp",
-        "count": 9,
+        "count": 10,
         "target": 10
       },
       {
         "role": "draw",
-        "count": 11,
+        "count": 10,
         "target": 10
       },
       {
@@ -1645,12 +734,12 @@
       },
       {
         "role": "counter",
-        "count": 6,
+        "count": 5,
         "target": 0
       },
       {
         "role": "tutor",
-        "count": 8,
+        "count": 5,
         "target": 0
       },
       {
@@ -1670,12 +759,12 @@
       },
       {
         "role": "other",
-        "count": 21,
+        "count": 23,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 1181.55
+    "totalPriceUsd": 975.8
   },
   "combosPresent": [
     {
@@ -1724,22 +813,6 @@
       "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/936-1290/"
-    },
-    {
-      "id": "936-5069",
-      "cards": [
-        "Duskmantle Guildmage",
-        "Mindcrank"
-      ],
-      "missing": [],
-      "produces": [
-        "Each opponent loses the game",
-        "Infinite mill",
-        "Near-infinite lifeloss"
-      ],
-      "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
-      "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/936-5069/"
     }
   ],
   "combosOneAway": [
@@ -1761,7 +834,7 @@
       "description": "Activate Mox Amber by tapping it, adding {1}.\nCast the permanent by paying at most one colored mana.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Mox Amber by paying {0}\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/513-3682/",
-      "popularity": 68311
+      "popularity": 69082
     },
     {
       "id": "4131-4547",
@@ -1778,7 +851,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4547/",
-      "popularity": 67842
+      "popularity": 68622
     },
     {
       "id": "4131-4235",
@@ -1795,7 +868,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}.\nRings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability.\nResolve the copy of Basalt Monolith's last ability, untapping it.\nActivate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nResolve the Basalt Monolith ability from step 2, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4235/",
-      "popularity": 54626
+      "popularity": 55098
     },
     {
       "id": "2173-4740-5078",
@@ -1818,7 +891,7 @@
       "description": "Activate Sensei's Divining Top by tapping it, drawing a card and then putting Sensei's Divining Top on top of your library.\nCast Sensei's Divining Top from the top of your library by paying 1 life.\nAetherflux Reservoir triggers, gaining you 1 life for each spell you have cast this turn.\nRepeat until your life total is 52 or greater.\nActivate Aetherflux Reservoir by paying 50 life, dealing 50 damage to any target.\nRepeat.",
       "bracketTag": "P",
       "url": "https://commanderspellbook.com/combo/2173-4740-5078/",
-      "popularity": 52680
+      "popularity": 53085
     },
     {
       "id": "542-5034",
@@ -1836,7 +909,7 @@
       "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-5034/",
-      "popularity": 38230
+      "popularity": 38482
     },
     {
       "id": "4131-5390",
@@ -1853,7 +926,7 @@
       "description": "Activate Basalt Monolith's first activated ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {2}, untapping it.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-5390/",
-      "popularity": 26768
+      "popularity": 26934
     },
     {
       "id": "2173-2498-5078",
@@ -1875,26 +948,26 @@
       "description": "Activate Sense's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library from the battlefield.\nSheoldred triggers, causing you to gain 2 life\nCast Sensei's Divining Top from the top of your library by paying 1 life.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/2173-2498-5078/",
-      "popularity": 26622
+      "popularity": 26897
     },
     {
-      "id": "5069-5080",
+      "id": "936-5069",
       "cards": [
         "Duskmantle Guildmage",
-        "Maddening Cacophony"
+        "Mindcrank"
       ],
       "missing": [
-        "Maddening Cacophony"
+        "Duskmantle Guildmage"
       ],
       "produces": [
         "Each opponent loses the game",
-        "Near-infinite lifeloss",
-        "Near-infinite mill"
+        "Infinite mill",
+        "Near-infinite lifeloss"
       ],
-      "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}.\nCast Maddening Cacophony with kicker by paying {4}{U}{U}, causing each opponent to mill half their library, rounded up.\nDuskmantle Guildmage triggers for each card milled this way.\nResolve the first Duskmantle Guildmage trigger, causing the opponent to lose 1 life.\nRepeat step 4 until the opponent loses the game due to having zero or less life.\nRepeat from step 4 for each remaining trigger.",
-      "bracketTag": "E",
-      "url": "https://commanderspellbook.com/combo/5069-5080/",
-      "popularity": 16094
+      "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
+      "bracketTag": "S",
+      "url": "https://commanderspellbook.com/combo/936-5069/",
+      "popularity": 20141
     },
     {
       "id": "542-2364",
@@ -1912,7 +985,7 @@
       "description": "Cast Mana Vault by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C}{C} from the battlefield to your hand.\nActivate Mana Vault by tapping it, adding {C}{C}{C}\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Mana Vault from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-2364/",
-      "popularity": 13998
+      "popularity": 14030
     },
     {
       "id": "513-1636",
@@ -1933,7 +1006,7 @@
       "description": "Activate any number of creatures you control by tapping them, adding an amount of mana.\nCast the creature from your hand by paying its mana cost.\nHullbreaker Horror triggers, returning another creature from the battlefield to your hand.\nResolve the creature spell. When it enters, Intruder Alarm triggers, untapping all creatures.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/513-1636/",
-      "popularity": 12824
+      "popularity": 12982
     },
     {
       "id": "4131-5149",
@@ -1950,7 +1023,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/4131-5149/",
-      "popularity": 11155
+      "popularity": 11274
     },
     {
       "id": "4131-4684",
@@ -1967,7 +1040,7 @@
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/4131-4684/",
-      "popularity": 10150
+      "popularity": 10210
     },
     {
       "id": "1177-2286",
@@ -1986,7 +1059,7 @@
       "description": "During your opponent's draw step, they draw a card, and Teferi's Puzzle Box triggers.\nResolve the Teferi's Puzzle Box trigger, causing the opponent to put the cards in their hand onto the bottom of their library and draw no cards due to Narset.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1177-2286/",
-      "popularity": 8491
+      "popularity": 8558
     },
     {
       "id": "1211-4603",
@@ -2005,7 +1078,7 @@
       "description": "At the beginning of your draw step, Maralen triggers, causing you to lose three life, then search your library for a card and put it into your hand.\nDuring each opponent's draw step, Maralen triggers, causing them to lose three life, then causing you to search their library for a card and exile it.\nYou may play cards exiled this way due to Opposition Agent.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1211-4603/",
-      "popularity": 8145
+      "popularity": 8234
     },
     {
       "id": "5078-5849",
@@ -2024,7 +1097,7 @@
       "description": "Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top from the battlefield on top of your library.\nCast Sensei's Divining Top from the top of your library by paying {0} due to Fortune Teller's Talent.\nRepeat.",
       "bracketTag": "R",
       "url": "https://commanderspellbook.com/combo/5078-5849/",
-      "popularity": 7878
+      "popularity": 7964
     },
     {
       "id": "1167-1384",
@@ -2042,7 +1115,7 @@
       "description": "Use Mindslaver's ability targeting an opponent.\nActivate Academy Ruins's ability targeting Mindslaver in graveyard.\nPass to opponent's turn.\nPass to your turn and draw Mindslaver.\nPlay Mindslaver, use it, and target it with Academy Ruins.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1167-1384/",
-      "popularity": 7466
+      "popularity": 7538
     },
     {
       "id": "2286-3221",
@@ -2060,7 +1133,7 @@
       "description": "At the beginning of your opponent's draw step, after they draw their card, Teferi's Puzzle Box triggers, causing them to put the cards in their hand on the bottom of their library, then attempt to draw that many cards.\nNotion Thief's replacement effect causes you to draw that many cards instead.\nRepeat on each opponent's draw step.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/2286-3221/",
-      "popularity": 6098
+      "popularity": 6130
     },
     {
       "id": "1290-7848",
@@ -2080,7 +1153,7 @@
       "description": "Cause one or more opponents to lose life.\nThe Master of Lake-town triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1290-7848/",
-      "popularity": 5592
+      "popularity": 5885
     },
     {
       "id": "1211-7271",
@@ -2100,7 +1173,7 @@
       "description": "At the beginning of your draw step, Maralen triggers, causing you to lose three life, then search your library for a card and put it into your hand.\nDuring each opponent's draw step, Maralen triggers, causing them to lose three life, then causing you to search their library for a card and exile it.\nYou may play cards exiled this way due to Opposition Agent.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/1211-7271/",
-      "popularity": 4977
+      "popularity": 5098
     },
     {
       "id": "876-4944",
@@ -2117,7 +1190,7 @@
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
       "bracketTag": "O",
       "url": "https://commanderspellbook.com/combo/876-4944/",
-      "popularity": 4048
+      "popularity": 4087
     }
   ],
   "research": {
@@ -2183,59 +1256,13 @@
         "Consecrated Sphinx",
         "Cyclonic Rift",
         "Demonic Tutor",
+        "Force of Will",
         "Mana Vault",
         "Mystical Tutor",
+        "Narset, Parter of Veils",
         "Necropotence",
         "Rhystic Study",
         "Vampiric Tutor"
-      ],
-      "massLandDenial": [],
-      "extraTurns": [],
-      "combos": [],
-      "power": 56,
-      "position": "low",
-      "checks": [
-        {
-          "label": "Game Changers",
-          "ok": true,
-          "detail": "8 (no limit)"
-        },
-        {
-          "label": "Mass land denial",
-          "ok": true,
-          "detail": "none"
-        },
-        {
-          "label": "Extra turns",
-          "ok": true,
-          "detail": "none"
-        },
-        {
-          "label": "Two-card combos",
-          "ok": true,
-          "detail": "allowed"
-        }
-      ]
-    },
-    "after": {
-      "bracket": 4,
-      "spellbookTag": "R",
-      "gameChangers": [
-        "Consecrated Sphinx",
-        "Cyclonic Rift",
-        "Demonic Tutor",
-        "Mana Vault",
-        "Mystical Tutor",
-        "Necropotence",
-        "Rhystic Study",
-        "Vampiric Tutor",
-        "Notion Thief",
-        "Fierce Guardianship",
-        "Opposition Agent",
-        "Force of Will",
-        "Imperial Seal",
-        "Narset, Parter of Veils",
-        "Bolas's Citadel"
       ],
       "massLandDenial": [],
       "extraTurns": [],
@@ -2281,32 +1308,108 @@
           ],
           "twoCard": true,
           "tag": "S",
-          "earlyPct": 18.2,
+          "earlyPct": 9.2,
           "url": "https://commanderspellbook.com/combo/936-1290/"
-        },
-        {
-          "cards": [
-            "Duskmantle Guildmage",
-            "Mindcrank"
-          ],
-          "produces": [
-            "Each opponent loses the game",
-            "Infinite mill",
-            "Near-infinite lifeloss"
-          ],
-          "twoCard": true,
-          "tag": "S",
-          "earlyPct": 17.5,
-          "url": "https://commanderspellbook.com/combo/936-5069/"
         }
       ],
-      "power": 82,
-      "position": "high",
+      "power": 69,
+      "position": "mid",
       "checks": [
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "15 (no limit)"
+          "detail": "10 (no limit)"
+        },
+        {
+          "label": "Mass land denial",
+          "ok": true,
+          "detail": "none"
+        },
+        {
+          "label": "Extra turns",
+          "ok": true,
+          "detail": "none"
+        },
+        {
+          "label": "Two-card combos",
+          "ok": true,
+          "detail": "allowed"
+        }
+      ]
+    },
+    "after": {
+      "bracket": 4,
+      "spellbookTag": "R",
+      "gameChangers": [
+        "Bolas's Citadel",
+        "Consecrated Sphinx",
+        "Cyclonic Rift",
+        "Demonic Tutor",
+        "Force of Will",
+        "Mana Vault",
+        "Mystical Tutor",
+        "Narset, Parter of Veils",
+        "Necropotence",
+        "Notion Thief",
+        "Opposition Agent",
+        "Rhystic Study",
+        "Vampiric Tutor"
+      ],
+      "massLandDenial": [],
+      "extraTurns": [],
+      "combos": [
+        {
+          "cards": [
+            "Hullbreaker Horror",
+            "Sol Ring"
+          ],
+          "produces": [
+            "Infinite colorless mana",
+            "Infinite storm count"
+          ],
+          "twoCard": false,
+          "tag": "E",
+          "earlyPct": null,
+          "url": "https://commanderspellbook.com/combo/513-5034--46/"
+        },
+        {
+          "cards": [
+            "Hullbreaker Horror",
+            "Mana Vault"
+          ],
+          "produces": [
+            "Infinite colorless mana",
+            "Infinite storm count"
+          ],
+          "twoCard": false,
+          "tag": "P",
+          "earlyPct": null,
+          "url": "https://commanderspellbook.com/combo/513-2364--47/"
+        },
+        {
+          "cards": [
+            "Bloodchief Ascension",
+            "Mindcrank"
+          ],
+          "produces": [
+            "Infinite mill",
+            "Near-infinite lifegain",
+            "Near-infinite lifegain triggers",
+            "Near-infinite lifeloss"
+          ],
+          "twoCard": true,
+          "tag": "S",
+          "earlyPct": 9.1,
+          "url": "https://commanderspellbook.com/combo/936-1290/"
+        }
+      ],
+      "power": 71,
+      "position": "mid",
+      "checks": [
+        {
+          "label": "Game Changers",
+          "ok": true,
+          "detail": "13 (no limit)"
         },
         {
           "label": "Mass land denial",
@@ -2456,6 +1559,18 @@
       "delta": 0
     },
     {
+      "name": "Bloodchief Ascension",
+      "manaCost": "{B}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 1,
+      "image": "https://cards.scryfall.io/normal/front/d/5/d56d1535-d9de-459f-bc31-0923f621e0e9.jpg?1783915683",
+      "scryfallUri": "https://scryfall.com/card/cmm/139/bloodchief-ascension?utm_source=api",
+      "priceUsd": 22.09,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Blue Sun's Zenith",
       "manaCost": "{X}{U}{U}{U}",
       "qty": 1,
@@ -2500,6 +1615,18 @@
       "image": "https://cards.scryfall.io/normal/front/f/3/f36f6545-e4e0-4dc8-acea-e527e43f3e14.jpg?1783938500",
       "scryfallUri": "https://scryfall.com/card/tpr/42/capsize?utm_source=api",
       "priceUsd": 0.85,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Clone",
+      "manaCost": "{3}{U}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 4,
+      "image": "https://cards.scryfall.io/normal/front/5/e/5e648262-3b9b-4c58-8e29-48356e3cb064.jpg?1783939937",
+      "scryfallUri": "https://scryfall.com/card/m14/47/clone?utm_source=api",
+      "priceUsd": 0.68,
       "isNew": false,
       "delta": 0
     },
@@ -2660,6 +1787,30 @@
       "delta": 0
     },
     {
+      "name": "Drown in the Loch",
+      "manaCost": "{U}{B}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/e/b/eb7b9762-740b-4c1c-a411-20dbf023aea5.jpg?1783922399",
+      "scryfallUri": "https://scryfall.com/card/clb/842/drown-in-the-loch?utm_source=api",
+      "priceUsd": 1.5,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Drowned Catacomb",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/7/f/7f6615d6-4307-43fe-a9a1-d2ef956246d0.jpg?1793021277",
+      "scryfallUri": "https://scryfall.com/card/trc/525/drowned-catacomb?utm_source=api",
+      "priceUsd": 0.35,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Everflowing Chalice",
       "manaCost": "{0}",
       "qty": 1,
@@ -2668,6 +1819,18 @@
       "image": "https://cards.scryfall.io/normal/front/f/a/fa293bcc-39aa-4642-8e34-6e4fbb30f962.jpg?1793021160",
       "scryfallUri": "https://scryfall.com/card/trc/490/everflowing-chalice?utm_source=api",
       "priceUsd": 0.24,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Exotic Orchard",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
+      "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
+      "priceUsd": 0.32,
       "isNew": false,
       "delta": 0
     },
@@ -2708,6 +1871,30 @@
       "delta": 0
     },
     {
+      "name": "Force of Will",
+      "manaCost": "{3}{U}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
+      "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
+      "priceUsd": 56.35,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Hullbreaker Horror",
+      "manaCost": "{5}{U}{U}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 7,
+      "image": "https://cards.scryfall.io/normal/front/1/3/137acb70-a1fd-4ea9-a5d9-f4b438eb5e82.jpg?1783908162",
+      "scryfallUri": "https://scryfall.com/card/inr/68/hullbreaker-horror?utm_source=api",
+      "priceUsd": 7.4,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Island",
       "manaCost": "",
       "qty": 11,
@@ -2728,6 +1915,18 @@
       "image": "https://cards.scryfall.io/normal/front/6/5/659ef698-96ea-4fa9-b63c-0da93a2d1e78.jpg?1793197566",
       "scryfallUri": "https://scryfall.com/card/trc/496/lightning-greaves?utm_source=api",
       "priceUsd": 3.05,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Mana Drain",
+      "manaCost": "{U}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1783921913",
+      "scryfallUri": "https://scryfall.com/card/2x2/57/mana-drain?utm_source=api",
+      "priceUsd": 49.05,
       "isNew": false,
       "delta": 0
     },
@@ -2768,18 +1967,6 @@
       "delta": 0
     },
     {
-      "name": "Miren, the Moaning Well",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/5/3/53d414f0-15ae-446b-a8d7-56c1b502740c.jpg?1783944127",
-      "scryfallUri": "https://scryfall.com/card/sok/163/miren-the-moaning-well?utm_source=api",
-      "priceUsd": 23.46,
-      "isNew": false,
-      "delta": 0
-    },
-    {
       "name": "Mystical Tutor",
       "manaCost": "{U}",
       "qty": 1,
@@ -2788,6 +1975,18 @@
       "image": "https://cards.scryfall.io/normal/front/3/6/36fa9a0b-b0c9-43ea-ba11-99d7982f974e.jpg?1783918491",
       "scryfallUri": "https://scryfall.com/card/dmr/60/mystical-tutor?utm_source=api",
       "priceUsd": 17.66,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Narset, Parter of Veils",
+      "manaCost": "{1}{U}{U}",
+      "qty": 1,
+      "group": "Planeswalker",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
+      "scryfallUri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
+      "priceUsd": 1.2,
       "isNew": false,
       "delta": 0
     },
@@ -2804,6 +2003,18 @@
       "delta": 0
     },
     {
+      "name": "Oblivion Stone",
+      "manaCost": "{3}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/f/0/f0cd5548-ce7b-493a-8119-62f000839e4d.jpg?1783923213",
+      "scryfallUri": "https://scryfall.com/card/ncc/373/oblivion-stone?utm_source=api",
+      "priceUsd": 0.38,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Phyrexian Metamorph",
       "manaCost": "{3}{U/P}",
       "qty": 1,
@@ -2812,6 +2023,18 @@
       "image": "https://cards.scryfall.io/normal/front/a/5/a564c2e8-f49f-4ed7-850f-7c8bc92e4926.jpg?1783906041",
       "scryfallUri": "https://scryfall.com/card/eoc/75/phyrexian-metamorph?utm_source=api",
       "priceUsd": 2.45,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Polluted Delta",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1783911240",
+      "scryfallUri": "https://scryfall.com/card/mh3/224/polluted-delta?utm_source=api",
+      "priceUsd": 21.26,
       "isNew": false,
       "delta": 0
     },
@@ -2836,6 +2059,18 @@
       "image": "https://cards.scryfall.io/normal/front/9/5/9588be49-d9b5-4491-a5a0-10bcadc9f8b3.jpg?1783941311",
       "scryfallUri": "https://scryfall.com/card/nph/71/praetors-grasp?utm_source=api",
       "priceUsd": 10.91,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Quicksilver Elemental",
+      "manaCost": "{3}{U}{U}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/2/9/2905f6ac-d054-454b-8e1a-9c32db13a581.jpg?1783944552",
+      "scryfallUri": "https://scryfall.com/card/mrd/47/quicksilver-elemental?utm_source=api",
+      "priceUsd": 20.39,
       "isNew": false,
       "delta": 0
     },
@@ -2960,6 +2195,18 @@
       "delta": 0
     },
     {
+      "name": "Spell Crumple",
+      "manaCost": "{1}{U}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/5/2/522d6195-7660-42c0-848b-cc46e19fc4eb.jpg?1783934762",
+      "scryfallUri": "https://scryfall.com/card/cm2/50/spell-crumple?utm_source=api",
+      "priceUsd": 0.68,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Strip Mine",
       "manaCost": "",
       "qty": 1,
@@ -2992,6 +2239,18 @@
       "image": "https://cards.scryfall.io/normal/front/5/d/5d724faa-a988-4c08-875d-d18f48926a0a.jpg?1783927808",
       "scryfallUri": "https://scryfall.com/card/tsr/143/sudden-death?utm_source=api",
       "priceUsd": 0.11,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Sunken Hollow",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
+      "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
+      "priceUsd": 0.32,
       "isNew": false,
       "delta": 0
     },
@@ -3116,18 +2375,6 @@
       "delta": 0
     },
     {
-      "name": "Urza's Factory",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/d/0/d03f17f1-b0fd-4b84-82ea-085c2f87eeda.jpg?1783927747",
-      "scryfallUri": "https://scryfall.com/card/tsr/288/urzas-factory?utm_source=api",
-      "priceUsd": 0.27,
-      "isNew": false,
-      "delta": 0
-    },
-    {
       "name": "Vampiric Tutor",
       "manaCost": "{B}",
       "qty": 1,
@@ -3176,6 +2423,18 @@
       "delta": 0
     },
     {
+      "name": "Arcane Signet",
+      "manaCost": "{2}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
+      "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
+      "priceUsd": 0.49,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Notion Thief",
       "manaCost": "{2}{U}{B}",
       "qty": 1,
@@ -3184,30 +2443,6 @@
       "image": "https://cards.scryfall.io/normal/front/f/6/f675f509-4343-4568-96dd-265626cb6c2b.jpg?1783929456",
       "scryfallUri": "https://scryfall.com/card/znc/96/notion-thief?utm_source=api",
       "priceUsd": 1.78,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Hullbreaker Horror",
-      "manaCost": "{5}{U}{U}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 7,
-      "image": "https://cards.scryfall.io/normal/front/1/3/137acb70-a1fd-4ea9-a5d9-f4b438eb5e82.jpg?1783908162",
-      "scryfallUri": "https://scryfall.com/card/inr/68/hullbreaker-horror?utm_source=api",
-      "priceUsd": 7.4,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Fierce Guardianship",
-      "manaCost": "{2}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
-      "scryfallUri": "https://scryfall.com/card/cmm/94/fierce-guardianship?utm_source=api",
-      "priceUsd": 64.97,
       "isNew": true,
       "delta": 1
     },
@@ -3224,18 +2459,6 @@
       "delta": 1
     },
     {
-      "name": "Force of Will",
-      "manaCost": "{3}{U}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 5,
-      "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-      "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
-      "priceUsd": 56.35,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Windfall",
       "manaCost": "{2}{U}",
       "qty": 1,
@@ -3248,78 +2471,6 @@
       "delta": 1
     },
     {
-      "name": "Duskmantle Guildmage",
-      "manaCost": "{U}{B}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/9/a/9a1509ff-387e-4ccd-bda0-86e8738a98fb.jpg?1783940109",
-      "scryfallUri": "https://scryfall.com/card/gtc/158/duskmantle-guildmage?utm_source=api",
-      "priceUsd": 0.67,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Mana Drain",
-      "manaCost": "{U}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1783921913",
-      "scryfallUri": "https://scryfall.com/card/2x2/57/mana-drain?utm_source=api",
-      "priceUsd": 49.05,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Drown in the Loch",
-      "manaCost": "{U}{B}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/e/b/eb7b9762-740b-4c1c-a411-20dbf023aea5.jpg?1783922399",
-      "scryfallUri": "https://scryfall.com/card/clb/842/drown-in-the-loch?utm_source=api",
-      "priceUsd": 1.5,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Bloodchief Ascension",
-      "manaCost": "{B}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/d/5/d56d1535-d9de-459f-bc31-0923f621e0e9.jpg?1783915683",
-      "scryfallUri": "https://scryfall.com/card/cmm/139/bloodchief-ascension?utm_source=api",
-      "priceUsd": 22.09,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Imperial Seal",
-      "manaCost": "{B}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/e/7/e71a6bd3-7478-4c3a-8ae0-98352ce28492.jpg?1783921904",
-      "scryfallUri": "https://scryfall.com/card/2x2/79/imperial-seal?utm_source=api",
-      "priceUsd": 153.95,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Narset, Parter of Veils",
-      "manaCost": "{1}{U}{U}",
-      "qty": 1,
-      "group": "Planeswalker",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
-      "scryfallUri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
-      "priceUsd": 1.2,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Bolas's Citadel",
       "manaCost": "{3}{B}{B}{B}",
       "qty": 1,
@@ -3328,54 +2479,6 @@
       "image": "https://cards.scryfall.io/normal/front/d/2/d2124603-d20e-40eb-97f0-a66323397ac2.jpg?1783933451",
       "scryfallUri": "https://scryfall.com/card/war/79/bolass-citadel?utm_source=api",
       "priceUsd": 17.08,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Perplex",
-      "manaCost": "{1}{U}{B}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/0/d/0db57459-29f0-4ef6-b256-56955036c0ef.jpg?1783943616",
-      "scryfallUri": "https://scryfall.com/card/rav/217/perplex?utm_source=api",
-      "priceUsd": 1.68,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Insatiable Avarice",
-      "manaCost": "{B}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/a/1/a108b0e4-1b43-4659-9e91-facb0bd57ebb.jpg?1783911830",
-      "scryfallUri": "https://scryfall.com/card/otj/91/insatiable-avarice?utm_source=api",
-      "priceUsd": 4.98,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Exotic Orchard",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
-      "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
-      "priceUsd": 0.32,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Sunken Hollow",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
-      "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
-      "priceUsd": 0.32,
       "isNew": true,
       "delta": 1
     }
@@ -3419,6 +2522,18 @@
         "delta": 0
       },
       {
+        "name": "Arcane Signet",
+        "manaCost": "{2}",
+        "qty": 1,
+        "group": "Artifact",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
+        "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
+        "priceUsd": 0.49,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Baleful Strix",
         "manaCost": "{U}{B}",
         "qty": 1,
@@ -3427,18 +2542,6 @@
         "image": "https://cards.scryfall.io/normal/front/b/e/be8439e6-f779-49f0-806a-b04995697a6a.jpg?1783911902",
         "scryfallUri": "https://scryfall.com/card/otc/215/baleful-strix?utm_source=api",
         "priceUsd": 7.06,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Barren Moor",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/3/8/380eb7fd-bc79-4cad-9c2b-9b2b10761a72.jpg?1783909580",
-        "scryfallUri": "https://scryfall.com/card/dsc/262/barren-moor?utm_source=api",
-        "priceUsd": 0.34,
         "isNew": false,
         "delta": 0
       },
@@ -3479,14 +2582,14 @@
         "delta": 0
       },
       {
-        "name": "Blatant Thievery",
-        "manaCost": "{4}{U}{U}{U}",
+        "name": "Bloodchief Ascension",
+        "manaCost": "{B}",
         "qty": 1,
-        "group": "Sorcery",
-        "cmc": 7,
-        "image": "https://cards.scryfall.io/normal/front/0/2/0210b3b4-d253-464f-b533-b79bf67d47a4.jpg?1783938095",
-        "scryfallUri": "https://scryfall.com/card/c15/87/blatant-thievery?utm_source=api",
-        "priceUsd": 6.07,
+        "group": "Enchantment",
+        "cmc": 1,
+        "image": "https://cards.scryfall.io/normal/front/d/5/d56d1535-d9de-459f-bc31-0923f621e0e9.jpg?1783915683",
+        "scryfallUri": "https://scryfall.com/card/cmm/139/bloodchief-ascension?utm_source=api",
+        "priceUsd": 22.09,
         "isNew": false,
         "delta": 0
       },
@@ -3499,18 +2602,6 @@
         "image": "https://cards.scryfall.io/normal/front/5/0/500a2aa4-712f-41be-920e-f2f448ff83d0.jpg?1783935183",
         "scryfallUri": "https://scryfall.com/card/a25/44/blue-suns-zenith?utm_source=api",
         "priceUsd": 3.13,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Body Double",
-        "manaCost": "{4}{U}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 5,
-        "image": "https://cards.scryfall.io/normal/front/6/d/6d434b49-c3e8-4b4d-b573-c144ba78e98b.jpg?1783915705",
-        "scryfallUri": "https://scryfall.com/card/cmm/75/body-double?utm_source=api",
-        "priceUsd": 0.26,
         "isNew": false,
         "delta": 0
       },
@@ -3731,14 +2822,26 @@
         "delta": 0
       },
       {
-        "name": "Duplicant",
-        "manaCost": "{6}",
+        "name": "Drown in the Loch",
+        "manaCost": "{U}{B}",
         "qty": 1,
-        "group": "Creature",
-        "cmc": 6,
-        "image": "https://cards.scryfall.io/normal/front/9/e/9ecb184f-c282-42f3-9576-09781a116352.jpg?1783915408",
-        "scryfallUri": "https://scryfall.com/card/cmm/946/duplicant?utm_source=api",
-        "priceUsd": 0.33,
+        "group": "Instant",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/e/b/eb7b9762-740b-4c1c-a411-20dbf023aea5.jpg?1783922399",
+        "scryfallUri": "https://scryfall.com/card/clb/842/drown-in-the-loch?utm_source=api",
+        "priceUsd": 1.5,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Drowned Catacomb",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/7/f/7f6615d6-4307-43fe-a9a1-d2ef956246d0.jpg?1793021277",
+        "scryfallUri": "https://scryfall.com/card/trc/525/drowned-catacomb?utm_source=api",
+        "priceUsd": 0.35,
         "isNew": false,
         "delta": 0
       },
@@ -3751,6 +2854,18 @@
         "image": "https://cards.scryfall.io/normal/front/f/a/fa293bcc-39aa-4642-8e34-6e4fbb30f962.jpg?1793021160",
         "scryfallUri": "https://scryfall.com/card/trc/490/everflowing-chalice?utm_source=api",
         "priceUsd": 0.24,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Exotic Orchard",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293",
+        "scryfallUri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
+        "priceUsd": 0.32,
         "isNew": false,
         "delta": 0
       },
@@ -3791,14 +2906,26 @@
         "delta": 0
       },
       {
-        "name": "Hinder",
-        "manaCost": "{1}{U}{U}",
+        "name": "Force of Will",
+        "manaCost": "{3}{U}{U}",
         "qty": 1,
         "group": "Instant",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/6/e/6ebaedfd-3f65-4867-bb59-df548a6eb113.jpg?1783930198",
-        "scryfallUri": "https://scryfall.com/card/2xm/54/hinder?utm_source=api",
-        "priceUsd": 0.31,
+        "cmc": 5,
+        "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
+        "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
+        "priceUsd": 56.35,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Hullbreaker Horror",
+        "manaCost": "{5}{U}{U}",
+        "qty": 1,
+        "group": "Creature",
+        "cmc": 7,
+        "image": "https://cards.scryfall.io/normal/front/1/3/137acb70-a1fd-4ea9-a5d9-f4b438eb5e82.jpg?1783908162",
+        "scryfallUri": "https://scryfall.com/card/inr/68/hullbreaker-horror?utm_source=api",
+        "priceUsd": 7.4,
         "isNew": false,
         "delta": 0
       },
@@ -3811,18 +2938,6 @@
         "image": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
         "scryfallUri": "https://scryfall.com/card/mdd/294/island?utm_source=api",
         "priceUsd": null,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Ixidron",
-        "manaCost": "{3}{U}{U}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 5,
-        "image": "https://cards.scryfall.io/normal/front/c/3/c30ec372-5cf7-471c-b3fd-411095fc249a.jpg?1783932779",
-        "scryfallUri": "https://scryfall.com/card/c19/87/ixidron?utm_source=api",
-        "priceUsd": 0.8,
         "isNew": false,
         "delta": 0
       },
@@ -3851,14 +2966,14 @@
         "delta": 0
       },
       {
-        "name": "Lonely Sandbar",
-        "manaCost": "",
+        "name": "Mana Drain",
+        "manaCost": "{U}{U}",
         "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/4/2/42f8591e-df30-49ec-962c-a75d32e6d9f5.jpg?1783906010",
-        "scryfallUri": "https://scryfall.com/card/eoc/166/lonely-sandbar?utm_source=api",
-        "priceUsd": 0.27,
+        "group": "Instant",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1783921913",
+        "scryfallUri": "https://scryfall.com/card/2x2/57/mana-drain?utm_source=api",
+        "priceUsd": 49.05,
         "isNew": false,
         "delta": 0
       },
@@ -3871,18 +2986,6 @@
         "image": "https://cards.scryfall.io/normal/front/c/1/c1a31d52-a407-4ded-bfca-cc812f11afa0.jpg?1783921790",
         "scryfallUri": "https://scryfall.com/card/2x2/308/mana-vault?utm_source=api",
         "priceUsd": 109.73,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Mimic Vat",
-        "manaCost": "{3}",
-        "qty": 1,
-        "group": "Artifact",
-        "cmc": 3,
-        "image": "https://cards.scryfall.io/normal/front/d/f/dfa8757b-ef7d-44b8-ae80-45c436e85c1e.jpg?1783923213",
-        "scryfallUri": "https://scryfall.com/card/ncc/372/mimic-vat?utm_source=api",
-        "priceUsd": 0.63,
         "isNew": false,
         "delta": 0
       },
@@ -3911,18 +3014,6 @@
         "delta": 0
       },
       {
-        "name": "Miren, the Moaning Well",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/5/3/53d414f0-15ae-446b-a8d7-56c1b502740c.jpg?1783944127",
-        "scryfallUri": "https://scryfall.com/card/sok/163/miren-the-moaning-well?utm_source=api",
-        "priceUsd": 23.46,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Mystical Tutor",
         "manaCost": "{U}",
         "qty": 1,
@@ -3931,6 +3022,18 @@
         "image": "https://cards.scryfall.io/normal/front/3/6/36fa9a0b-b0c9-43ea-ba11-99d7982f974e.jpg?1783918491",
         "scryfallUri": "https://scryfall.com/card/dmr/60/mystical-tutor?utm_source=api",
         "priceUsd": 17.66,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Narset, Parter of Veils",
+        "manaCost": "{1}{U}{U}",
+        "qty": 1,
+        "group": "Planeswalker",
+        "cmc": 3,
+        "image": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
+        "scryfallUri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
+        "priceUsd": 1.2,
         "isNew": false,
         "delta": 0
       },
@@ -3967,6 +3070,18 @@
         "image": "https://cards.scryfall.io/normal/front/a/5/a564c2e8-f49f-4ed7-850f-7c8bc92e4926.jpg?1783906041",
         "scryfallUri": "https://scryfall.com/card/eoc/75/phyrexian-metamorph?utm_source=api",
         "priceUsd": 2.45,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Polluted Delta",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1783911240",
+        "scryfallUri": "https://scryfall.com/card/mh3/224/polluted-delta?utm_source=api",
+        "priceUsd": 21.26,
         "isNew": false,
         "delta": 0
       },
@@ -4139,18 +3254,6 @@
         "delta": 0
       },
       {
-        "name": "Spinal Embrace",
-        "manaCost": "{3}{U}{U}{B}",
-        "qty": 1,
-        "group": "Instant",
-        "cmc": 6,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cd12b2d6-3940-4d47-8c76-ae73b8a14b15.jpg?1783918427",
-        "scryfallUri": "https://scryfall.com/card/dmr/201/spinal-embrace?utm_source=api",
-        "priceUsd": 0.22,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Steel Hellkite",
         "manaCost": "{6}",
         "qty": 1,
@@ -4207,6 +3310,18 @@
         "image": "https://cards.scryfall.io/normal/front/5/d/5d724faa-a988-4c08-875d-d18f48926a0a.jpg?1783927808",
         "scryfallUri": "https://scryfall.com/card/tsr/143/sudden-death?utm_source=api",
         "priceUsd": 0.11,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Sunken Hollow",
+        "manaCost": "",
+        "qty": 1,
+        "group": "Land",
+        "cmc": 0,
+        "image": "https://cards.scryfall.io/normal/front/a/f/af0eb74d-c203-42ea-a24f-c70429b3e4c3.jpg?1793021388",
+        "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
+        "priceUsd": 0.32,
         "isNew": false,
         "delta": 0
       },
@@ -4331,18 +3446,6 @@
         "delta": 0
       },
       {
-        "name": "Urza's Factory",
-        "manaCost": "",
-        "qty": 1,
-        "group": "Land",
-        "cmc": 0,
-        "image": "https://cards.scryfall.io/normal/front/d/0/d03f17f1-b0fd-4b84-82ea-085c2f87eeda.jpg?1783927747",
-        "scryfallUri": "https://scryfall.com/card/tsr/288/urzas-factory?utm_source=api",
-        "priceUsd": 0.27,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Vampiric Tutor",
         "manaCost": "{B}",
         "qty": 1,
@@ -4391,25 +3494,21 @@
         "delta": 0
       }
     ],
-    "combosPresent": [],
-    "combosOneAway": [
+    "combosPresent": [
       {
         "id": "513-5034--46",
         "cards": [
           "Hullbreaker Horror",
           "Sol Ring"
         ],
-        "missing": [
-          "Hullbreaker Horror"
-        ],
+        "missing": [],
         "produces": [
           "Infinite colorless mana",
           "Infinite storm count"
         ],
         "description": "Activate Sol Ring by tapping it, adding {C} {C}.\nCast the permanent that can be cast using {C} by paying its mana cost.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Sol Ring by paying {1}. \nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast by paying {0}, this combo nets infinite colorless mana.",
         "bracketTag": "E",
-        "url": "https://commanderspellbook.com/combo/513-5034--46/",
-        "popularity": 370663
+        "url": "https://commanderspellbook.com/combo/513-5034--46/"
       },
       {
         "id": "513-2364--47",
@@ -4417,17 +3516,53 @@
           "Hullbreaker Horror",
           "Mana Vault"
         ],
-        "missing": [
-          "Hullbreaker Horror"
-        ],
+        "missing": [],
         "produces": [
           "Infinite colorless mana",
           "Infinite storm count"
         ],
         "description": "Activate Mana Vault by tapping it, adding {C}{C}{C}.\nCast the permanent that can be cast using {C}{C} from your hand by paying its mana cost.\nHullbreaker Horror triggers, returning Mana Vault from the battlefield to your hand.\nCast Mana Vault by paying {1}.\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.\nIf the permanent can be cast using {C} or less, this combo nets infinite colorless mana.",
         "bracketTag": "P",
-        "url": "https://commanderspellbook.com/combo/513-2364--47/",
-        "popularity": 79201
+        "url": "https://commanderspellbook.com/combo/513-2364--47/"
+      },
+      {
+        "id": "936-1290",
+        "cards": [
+          "Bloodchief Ascension",
+          "Mindcrank"
+        ],
+        "missing": [],
+        "produces": [
+          "Infinite mill",
+          "Near-infinite lifegain",
+          "Near-infinite lifegain triggers",
+          "Near-infinite lifeloss"
+        ],
+        "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/936-1290/"
+      }
+    ],
+    "combosOneAway": [
+      {
+        "id": "513-3682",
+        "cards": [
+          "Hullbreaker Horror",
+          "Mox Amber"
+        ],
+        "missing": [
+          "Mox Amber"
+        ],
+        "produces": [
+          "Infinite creature ETB",
+          "Infinite creature LTB",
+          "Infinite colored mana",
+          "Infinite storm count"
+        ],
+        "description": "Activate Mox Amber by tapping it, adding {1}.\nCast the permanent by paying at most one colored mana.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Mox Amber by paying {0}\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/513-3682/",
+        "popularity": 69082
       },
       {
         "id": "4131-4547",
@@ -4444,27 +3579,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-4547/",
-        "popularity": 67842
-      },
-      {
-        "id": "936-1290",
-        "cards": [
-          "Bloodchief Ascension",
-          "Mindcrank"
-        ],
-        "missing": [
-          "Bloodchief Ascension"
-        ],
-        "produces": [
-          "Infinite mill",
-          "Near-infinite lifegain",
-          "Near-infinite lifegain triggers",
-          "Near-infinite lifeloss"
-        ],
-        "description": "Cause one or more opponents to lose life.\nMindcrank triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/936-1290/",
-        "popularity": 64763
+        "popularity": 68622
       },
       {
         "id": "4131-4235",
@@ -4481,7 +3596,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}.\nRings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability.\nResolve the copy of Basalt Monolith's last ability, untapping it.\nActivate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nResolve the Basalt Monolith ability from step 2, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-4235/",
-        "popularity": 54626
+        "popularity": 55098
       },
       {
         "id": "542-5034",
@@ -4499,7 +3614,7 @@
         "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/542-5034/",
-        "popularity": 38230
+        "popularity": 38482
       },
       {
         "id": "4131-5390",
@@ -4516,7 +3631,7 @@
         "description": "Activate Basalt Monolith's first activated ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {2}, untapping it.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-5390/",
-        "popularity": 26768
+        "popularity": 26934
       },
       {
         "id": "936-5069",
@@ -4535,7 +3650,7 @@
         "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/936-5069/",
-        "popularity": 19992
+        "popularity": 20141
       },
       {
         "id": "2702-4992",
@@ -4553,7 +3668,7 @@
         "description": "All creatures your opponents control lose flying.\nStormtide prevents creatures without flying or islandwalk from attacking.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/2702-4992/",
-        "popularity": 14470
+        "popularity": 14548
       },
       {
         "id": "542-2364",
@@ -4571,7 +3686,28 @@
         "description": "Cast Mana Vault by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C}{C} from the battlefield to your hand.\nActivate Mana Vault by tapping it, adding {C}{C}{C}\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Mana Vault from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/542-2364/",
-        "popularity": 13998
+        "popularity": 14030
+      },
+      {
+        "id": "513-1636",
+        "cards": [
+          "Hullbreaker Horror",
+          "Intruder Alarm"
+        ],
+        "missing": [
+          "Intruder Alarm"
+        ],
+        "produces": [
+          "Infinite mana creatures you control can produce",
+          "Infinite storm count",
+          "Infinite untap of creatures",
+          "Infinite creature ETB",
+          "Infinite creature LTB"
+        ],
+        "description": "Activate any number of creatures you control by tapping them, adding an amount of mana.\nCast the creature from your hand by paying its mana cost.\nHullbreaker Horror triggers, returning another creature from the battlefield to your hand.\nResolve the creature spell. When it enters, Intruder Alarm triggers, untapping all creatures.\nRepeat.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/513-1636/",
+        "popularity": 12982
       },
       {
         "id": "4131-5149",
@@ -4588,7 +3724,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/4131-5149/",
-        "popularity": 11155
+        "popularity": 11274
       },
       {
         "id": "4131-4684",
@@ -4605,7 +3741,26 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/4131-4684/",
-        "popularity": 10150
+        "popularity": 10210
+      },
+      {
+        "id": "1177-2286",
+        "cards": [
+          "Narset, Parter of Veils",
+          "Teferi's Puzzle Box"
+        ],
+        "missing": [
+          "Teferi's Puzzle Box"
+        ],
+        "produces": [
+          "Each opponent shuffles their hand into their library during their draw step",
+          "Opponents can't draw cards during their turn",
+          "Lock"
+        ],
+        "description": "During your opponent's draw step, they draw a card, and Teferi's Puzzle Box triggers.\nResolve the Teferi's Puzzle Box trigger, causing the opponent to put the cards in their hand onto the bottom of their library and draw no cards due to Narset.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/1177-2286/",
+        "popularity": 8558
       },
       {
         "id": "5078-5849",
@@ -4624,7 +3779,7 @@
         "description": "Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top from the battlefield on top of your library.\nCast Sensei's Divining Top from the top of your library by paying {0} due to Fortune Teller's Talent.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/5078-5849/",
-        "popularity": 7878
+        "popularity": 7964
       },
       {
         "id": "1167-1384",
@@ -4642,7 +3797,27 @@
         "description": "Use Mindslaver's ability targeting an opponent.\nActivate Academy Ruins's ability targeting Mindslaver in graveyard.\nPass to opponent's turn.\nPass to your turn and draw Mindslaver.\nPlay Mindslaver, use it, and target it with Academy Ruins.",
         "bracketTag": "S",
         "url": "https://commanderspellbook.com/combo/1167-1384/",
-        "popularity": 7466
+        "popularity": 7538
+      },
+      {
+        "id": "1290-7848",
+        "cards": [
+          "Bloodchief Ascension",
+          "The Master of Lake-town"
+        ],
+        "missing": [
+          "The Master of Lake-town"
+        ],
+        "produces": [
+          "Infinite mill",
+          "Near-infinite lifegain",
+          "Near-infinite lifegain triggers",
+          "Near-infinite lifeloss"
+        ],
+        "description": "Cause one or more opponents to lose life.\nThe Master of Lake-town triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/1290-7848/",
+        "popularity": 5885
       },
       {
         "id": "876-4944",
@@ -4659,7 +3834,7 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
         "bracketTag": "O",
         "url": "https://commanderspellbook.com/combo/876-4944/",
-        "popularity": 4048
+        "popularity": 4087
       },
       {
         "id": "328-1744",
@@ -4677,7 +3852,7 @@
         "description": "Cast Rite of Replication with kicker by paying {7}{U}{U}, creating five token copies of Gray Merchant of Asphodel.\nEach Gray Merchant of Asphodel enters the battlefield, triggering their abilities.\nResolve the first trigger, causing each opponent to lose life equal to your devotion to black, and causing you to gain that much life.\nRepeat step 3 for each remaining trigger.",
         "bracketTag": "C",
         "url": "https://commanderspellbook.com/combo/328-1744/",
-        "popularity": 4001
+        "popularity": 4039
       },
       {
         "id": "74-4131",
@@ -4694,7 +3869,7 @@
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}\r\nActivate Basalt Monolith's second ability by paying {3}\r\nLocus of Enlightenment triggers, untapping Basalt Monolith\r\nHolding priority, activate Basalt Monolith by tapping it, adding {C}{C}{C}\r\nResolve Basalt Monolith's ability from step 2, untapping it.\r\nRepeat",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/74-4131/",
-        "popularity": 2641
+        "popularity": 2680
       },
       {
         "id": "141-1744",
@@ -4714,7 +3889,7 @@
         "description": "Cast Rite of Replication by paying its mana cost, targeting a creature you control.\nHolding priority, cast Naru Meha either from your hand or from the command zone by paying {2}{U}{U} plus commander tax, if applicable.\nWhen Naru Meha enters the battlefield, it triggers, copying Rite of Replication, targeting Naru Meha.\nResolve the copy of Rite of Replication, creating a token copy of Naru Meha.\nPut either Naru Meha into your graveyard due to the legend rule.\nRepeat from step 3.",
         "bracketTag": "E",
         "url": "https://commanderspellbook.com/combo/141-1744/",
-        "popularity": 2500
+        "popularity": 2508
       },
       {
         "id": "876-2904",
@@ -4731,29 +3906,245 @@
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting Cephalid Illusionist.\nCephalid Illusionist triggers, causing you to mill three cards.\nResolve the Lightning Greaves ability, attaching it to Cephalid Illusionist.\nRepeat.",
         "bracketTag": "R",
         "url": "https://commanderspellbook.com/combo/876-2904/",
-        "popularity": 2282
-      },
-      {
-        "id": "4413-4812",
-        "cards": [
-          "Kederekt Leviathan",
-          "Animate Dead"
-        ],
-        "missing": [
-          "Kederekt Leviathan"
-        ],
-        "produces": [
-          "Return all nonland permanents to owner's hand each turn",
-          "Lock"
-        ],
-        "description": "Cast Animate Dead by paying {1}{B}.\nAnimate Dead enters the battlefield, returning Kederekt Leviathan from your graveyard to the battlefield attached with Animate Dead.\nKederekt Leviathan triggers, returning all nonland permanents to their owner's hands.\nAnimate Dead triggers, causing you to sacrifice Kederekt Leviathan.\nRepeat each turn.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/4413-4812/",
-        "popularity": 2035
+        "popularity": 2277
       }
     ]
   },
-  "manaSuggestions": [],
+  "manaSuggestions": [
+    {
+      "id": "8e7ed078-4a43-4ed2-86f2-2c6c3ae3d46b",
+      "reason": "[[Dimir Aqueduct]] always enters tapped; [[Otawara, Soaring City]] makes blue untapped.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Dimir Aqueduct",
+          "qty": 1,
+          "reason": "[[Dimir Aqueduct]] always enters tapped; [[Otawara, Soaring City]] makes blue untapped.",
+          "card": {
+            "name": "Dimir Aqueduct",
+            "oracleId": "378a1d57-e2f1-4b84-9692-1564602e9e99",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {U}{B}.",
+            "colors": [],
+            "colorIdentity": [
+              "B",
+              "U"
+            ],
+            "producedMana": [
+              "B",
+              "U"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": true,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.34,
+            "image": "https://cards.scryfall.io/normal/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1783909578",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1783909578",
+            "scryfallUri": "https://scryfall.com/card/dsc/270/dimir-aqueduct?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "Otawara, Soaring City",
+          "qty": 1,
+          "reason": "[[Dimir Aqueduct]] always enters tapped; [[Otawara, Soaring City]] makes blue untapped.",
+          "card": {
+            "name": "Otawara, Soaring City",
+            "oracleId": "e9b6a394-691c-425a-9307-76d8edc7375e",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Legendary Land",
+            "oracleText": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.",
+            "colors": [],
+            "colorIdentity": [
+              "U"
+            ],
+            "producedMana": [
+              "U"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 31.82,
+            "image": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+            "scryfallUri": "https://scryfall.com/card/neo/271/otawara-soaring-city?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c7a61b9c-0035-4ccb-8598-e86aa620119b",
+      "reason": "[[Dimir Guildgate]] always enters tapped; [[City of Brass]] makes black and blue untapped.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Dimir Guildgate",
+          "qty": 1,
+          "reason": "[[Dimir Guildgate]] always enters tapped; [[City of Brass]] makes black and blue untapped.",
+          "card": {
+            "name": "Dimir Guildgate",
+            "oracleId": "52d14717-0cbc-4d7e-b546-54ea91580338",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land — Gate",
+            "oracleText": "This land enters tapped.\n{T}: Add {U} or {B}.",
+            "colors": [],
+            "colorIdentity": [
+              "B",
+              "U"
+            ],
+            "producedMana": [
+              "B",
+              "U"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": true,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.13,
+            "image": "https://cards.scryfall.io/normal/front/f/9/f9b8a159-5e58-4432-8ecd-62f39afa96da.jpg?1783908901",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/f/9/f9b8a159-5e58-4432-8ecd-62f39afa96da.jpg?1783908901",
+            "scryfallUri": "https://scryfall.com/card/fdn/688/dimir-guildgate?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "City of Brass",
+          "qty": 1,
+          "reason": "[[Dimir Guildgate]] always enters tapped; [[City of Brass]] makes black and blue untapped.",
+          "card": {
+            "name": "City of Brass",
+            "oracleId": "f25351e3-539b-4bbc-b92d-6480acf4d722",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color.",
+            "colors": [],
+            "colorIdentity": [],
+            "producedMana": [
+              "B",
+              "G",
+              "R",
+              "U",
+              "W"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 10.5,
+            "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+            "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "1c499125-46db-4485-bdab-bd6e9e53084a",
+      "reason": "[[Salt Marsh]] always enters tapped; [[Cavern of Souls]] makes black and blue untapped.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Salt Marsh",
+          "qty": 1,
+          "reason": "[[Salt Marsh]] always enters tapped; [[Cavern of Souls]] makes black and blue untapped.",
+          "card": {
+            "name": "Salt Marsh",
+            "oracleId": "6a40823f-130c-4416-a987-75e205d3e1dd",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "This land enters tapped.\n{T}: Add {U} or {B}.",
+            "colors": [],
+            "colorIdentity": [
+              "B",
+              "U"
+            ],
+            "producedMana": [
+              "B",
+              "U"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": true,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.24,
+            "image": "https://cards.scryfall.io/normal/front/3/a/3ac23896-d4c9-4543-9edc-1d1bb5c74611.jpg?1783944616",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/3/a/3ac23896-d4c9-4543-9edc-1d1bb5c74611.jpg?1783944616",
+            "scryfallUri": "https://scryfall.com/card/8ed/325/salt-marsh?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "Cavern of Souls",
+          "qty": 1,
+          "reason": "[[Salt Marsh]] always enters tapped; [[Cavern of Souls]] makes black and blue untapped.",
+          "card": {
+            "name": "Cavern of Souls",
+            "oracleId": "89ca686a-7c72-4d8f-9290-e89635624a83",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.",
+            "colors": [],
+            "colorIdentity": [],
+            "producedMana": [
+              "B",
+              "C",
+              "G",
+              "R",
+              "U",
+              "W"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 49.15,
+            "image": "https://cards.scryfall.io/normal/front/3/a/3aad15a2-8a1b-4460-9b06-e85863081878.jpg?1783913719",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/3/a/3aad15a2-8a1b-4460-9b06-e85863081878.jpg?1783913719",
+            "scryfallUri": "https://scryfall.com/card/lci/269/cavern-of-souls?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "synergies": [
     {
       "title": "Swampwalk and a Mana Surge",
@@ -4771,15 +4162,6 @@
         "Sakashima the Impostor"
       ],
       "explanation": "[[Sakashima the Impostor]] can copy [[Wrexial, the Risen Deep]] while keeping a different name, so both survive the legend rule. Send them at different opponents to tap two graveyards, or send both at one opponent with multiple spells worth stealing."
-    },
-    {
-      "title": "Haste With Backup",
-      "cards": [
-        "Wrexial, the Risen Deep",
-        "Lightning Greaves",
-        "Fierce Guardianship"
-      ],
-      "explanation": "[[Lightning Greaves]] lets [[Wrexial, the Risen Deep]] attack the turn it comes down and gives it shroud once equipped. With your commander on the battlefield, [[Fierce Guardianship]] can counter a noncreature answer for free, even while the equip ability is still on the stack."
     },
     {
       "title": "Discard Their Hands, Draw Their Cards",
@@ -4818,103 +4200,204 @@
         "Cabal Coffers"
       ],
       "explanation": "Sacrifice [[Expedition Map]] to find whichever half of [[Urborg, Tomb of Yawgmoth]] and [[Cabal Coffers]] you are missing, then use [[Academy Ruins]] to put the spent artifact back on top of your library. That lets one tutor assemble both lands over successive draws."
+    },
+    {
+      "title": "Double the Mill",
+      "cards": [
+        "Clone",
+        "Dreamborn Muse",
+        "Wrexial, the Risen Deep"
+      ],
+      "explanation": "Have [[Clone]] copy [[Dreamborn Muse]] so each opponent mills twice during their upkeep. That gives [[Wrexial, the Risen Deep]] more instants and sorceries to choose from when it connects."
+    },
+    {
+      "title": "One Spell, Two Bounces",
+      "cards": [
+        "Clone",
+        "Hullbreaker Horror",
+        "Wrexial, the Risen Deep"
+      ],
+      "explanation": "Have [[Clone]] copy [[Hullbreaker Horror]]. Each spell you cast off a hit from [[Wrexial, the Risen Deep]] triggers both creatures, letting you bounce up to two nonland permanents off one stolen spell."
+    },
+    {
+      "title": "Discard, Drain, Deny",
+      "cards": [
+        "Wrexial, the Risen Deep",
+        "Bloodchief Ascension",
+        "Windfall",
+        "Narset, Parter of Veils"
+      ],
+      "explanation": "Hits from [[Wrexial, the Risen Deep]] help charge [[Bloodchief Ascension]], which once active drains opponents for every card they discard to [[Windfall]]. [[Narset, Parter of Veils]] limits their redraw to at most one card, leaving them short on answers while stocking their graveyards with spells to steal."
+    },
+    {
+      "title": "Counter, Steal, Bounce",
+      "cards": [
+        "Mana Drain",
+        "Wrexial, the Risen Deep",
+        "Hullbreaker Horror",
+        "Force of Will"
+      ],
+      "explanation": "Counter an instant or sorcery with [[Mana Drain]] to give [[Wrexial, the Risen Deep]] a spell to steal and help pay for [[Hullbreaker Horror]]. With [[Hullbreaker Horror]] out, stolen spells give you a bounce trigger, and [[Force of Will]] can counter one spell while the trigger bounces another spell or a nonland permanent, even when you're tapped out."
+    },
+    {
+      "title": "Sweep and Keep",
+      "cards": [
+        "Oblivion Stone",
+        "Wrexial, the Risen Deep",
+        "Academy Ruins"
+      ],
+      "explanation": "Put a fate counter on [[Wrexial, the Risen Deep]] so it survives the [[Oblivion Stone]] wipe and can keep attacking. [[Academy Ruins]] puts the spent [[Oblivion Stone]] back on top of your library so you can mark your commander and sweep again."
+    },
+    {
+      "title": "Hit, Mill, Drown",
+      "cards": [
+        "Wrexial, the Risen Deep",
+        "Mindcrank",
+        "Drown in the Loch"
+      ],
+      "explanation": "When [[Wrexial, the Risen Deep]] hits an opponent, [[Mindcrank]] turns that life loss into mill. The extra cards in that player's graveyard raise the mana-value ceiling for both modes of [[Drown in the Loch]] and can supply spells to steal on later hits."
+    },
+    {
+      "title": "Borrow Their Colors",
+      "cards": [
+        "Exotic Orchard",
+        "Praetor's Grasp",
+        "Thada Adel, Acquisitor"
+      ],
+      "explanation": "[[Praetor's Grasp]] and [[Thada Adel, Acquisitor]] let you play cards taken from opponents but don't fix their mana costs. [[Exotic Orchard]] can supply off-color mana from opposing lands, especially useful when a colored artifact taken by [[Thada Adel, Acquisitor]] has to be cast that turn."
+    },
+    {
+      "title": "An Untapped Route to Swampwalk",
+      "cards": [
+        "Drowned Catacomb",
+        "Urborg, Tomb of Yawgmoth",
+        "Wrexial, the Risen Deep"
+      ],
+      "explanation": "[[Urborg, Tomb of Yawgmoth]] is itself a Swamp, so [[Drowned Catacomb]] enters untapped and can immediately supply blue mana for [[Wrexial, the Risen Deep]]. It also makes every opposing land a Swamp, letting your commander attack any opponent who controls a land without being blocked."
+    },
+    {
+      "title": "Counter Now, Steal Later",
+      "cards": [
+        "Drowned Catacomb",
+        "Watery Grave",
+        "Mana Drain",
+        "Wrexial, the Risen Deep"
+      ],
+      "explanation": "Play [[Watery Grave]] tapped on turn one without paying life, then play [[Drowned Catacomb]] untapped on turn two to hold up [[Mana Drain]]. The counterspell's colorless mana helps pay for [[Wrexial, the Risen Deep]], which can later cast the countered card if it's an instant or sorcery in the graveyard of the player it hits."
+    },
+    {
+      "title": "Kill a Creature, Save the Kraken",
+      "cards": [
+        "Polluted Delta",
+        "Snuff Out",
+        "Hullbreaker Horror",
+        "Wrexial, the Risen Deep"
+      ],
+      "explanation": "Fetch a Swamp with [[Polluted Delta]] so you can pay 4 life instead of mana to kill a nonblack creature with [[Snuff Out]]. With [[Hullbreaker Horror]] out, that same cast can bounce a removal spell aimed at [[Wrexial, the Risen Deep]], even when you're tapped out."
+    },
+    {
+      "title": "Shuffle Past a Stall",
+      "cards": [
+        "Polluted Delta",
+        "Sensei's Divining Top",
+        "Bolas's Citadel"
+      ],
+      "explanation": "Use [[Sensei's Divining Top]] to move spells you can cast with [[Bolas's Citadel]] ahead of lands you can't play. If none of the top three cards is useful, crack [[Polluted Delta]] to shuffle them away and look at a fresh three."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "Get [[Wrexial, the Risen Deep]] through unblocked and cast the best spells from opponents’ graveyards. Close with commander damage, stolen threats, or a big [[Exsanguinate]].",
+      "summary": "Steal instants and sorceries from opponents' graveyards with [[Wrexial, the Risen Deep]]. Finish with a huge [[Exsanguinate]] or the [[Bloodchief Ascension]] and [[Mindcrank]] combo.",
       "early": [
-        "Play [[Dimir Signet]] early so your colorless mana can help cast [[Wrexial, the Risen Deep]].",
-        "Use [[Expedition Map]] to find whichever half of your big mana pair is missing.",
-        "Find [[Expedition Map]] or [[Mana Vault]] with [[Trinket Mage]], depending on what you need."
+        "Grab [[Urborg, Tomb of Yawgmoth]] or [[Cabal Coffers]] with [[Expedition Map]], whichever you're missing.",
+        "Fetch [[Watery Grave]] with [[Polluted Delta]] so [[Snuff Out]] can cost life instead of mana.",
+        "Play [[Bloodchief Ascension]] early and track opponents losing at least two life each turn."
       ],
       "mid": [
-        "Pair [[Urborg, Tomb of Yawgmoth]] with [[Cabal Coffers]] for mana and unblockable commander attacks.",
-        "Attack with [[Wrexial, the Risen Deep]] where you can connect and steal the best spell.",
-        "Copy [[Wrexial, the Risen Deep]] with [[Sakashima the Impostor]] to steal spells with both."
+        "[[Urborg, Tomb of Yawgmoth]] powers [[Cabal Coffers]] and makes [[Wrexial, the Risen Deep]] unblockable.",
+        "Aim [[Wrexial, the Risen Deep]] at whoever has the best instant or sorcery to steal.",
+        "Let [[Dreamborn Muse]] fill graveyards for [[Drown in the Loch]] and [[Wrexial, the Risen Deep]]."
       ],
       "late": [
-        "Copy [[Thran Dynamo]] with [[Sculpting Steel]], then untap both with [[Tezzeret the Seeker]].",
-        "Recycle [[Expedition Map]] with [[Academy Ruins]] to find another key land.",
-        "Overload [[Cyclonic Rift]] before attacking with the threats you stole through [[Blatant Thievery]]."
+        "Alternate casting [[Sol Ring]] and [[Mana Vault]], bouncing the tapped rock with [[Hullbreaker Horror]].",
+        "With three counters on [[Bloodchief Ascension]], play [[Mindcrank]] and make an opponent lose life."
       ],
       "winConditions": [
-        "Land five hits with [[Wrexial, the Risen Deep]] to eliminate a player through commander damage.",
-        "Pour mana from [[Cabal Coffers]] into [[Exsanguinate]] to drain the whole table.",
-        "Use [[Bribery]] to steal the creature most likely to win through combat."
+        "Drain the table with [[Exsanguinate]] using [[Cabal Coffers]] or unlimited mana from [[Hullbreaker Horror]].",
+        "Drain opponents or mill them out with [[Bloodchief Ascension]] and [[Mindcrank]]."
       ],
       "keyCards": [
         {
           "name": "Wrexial, the Risen Deep",
-          "why": "Turns unblocked hits into free spells from opposing graveyards."
+          "why": "Turns combat damage into free spells from the defender's graveyard."
         },
         {
           "name": "Urborg, Tomb of Yawgmoth",
-          "why": "Turns opposing lands into swamps so your commander slips through."
+          "why": "Enables swampwalk and boosts [[Cabal Coffers]] by making lands Swamps."
         },
         {
-          "name": "Cabal Coffers",
-          "why": "Produces the big mana your finishers need."
+          "name": "Hullbreaker Horror",
+          "why": "Bounces threats and turns cheap mana rocks into unlimited mana."
         },
         {
-          "name": "Lightning Greaves",
-          "why": "Lets your commander attack immediately and dodge targeted removal."
-        },
-        {
-          "name": "Exsanguinate",
-          "why": "Converts excess mana into life loss for every opponent."
-        }
-      ],
-      "mulligan": "Keep two or three lands with blue access and early acceleration like [[Dimir Signet]] or [[Sol Ring]].",
-      "watchOut": [
-        "Graveyard exile can remove the spell [[Wrexial, the Risen Deep]] targets before you cast it.",
-        "[[Lightning Greaves]] also stops your own [[Rite of Replication]] from targeting the equipped creature.",
-        "Without [[Urborg, Tomb of Yawgmoth]], [[Cabal Coffers]] may produce too little mana to help."
-      ]
-    },
-    "optimized": {
-      "summary": "[[Wrexial, the Risen Deep]] turns discarded and milled spells into free casts. Finish with a [[Mindcrank]] loop or pour mana from [[Cabal Coffers]] into [[Exsanguinate]].",
-      "early": [
-        "Use [[Sol Ring]] to deploy [[Dimir Signet]] and get both commander colors online.",
-        "Use [[Expedition Map]] to find whichever half of [[Urborg, Tomb of Yawgmoth]] and [[Cabal Coffers]] you're missing.",
-        "Land [[Rhystic Study]] early so opposing spells can refill your hand while you ramp."
-      ],
-      "mid": [
-        "Equip [[Lightning Greaves]] to [[Wrexial, the Risen Deep]] for an immediate swing.",
-        "Attack whoever has the best spell in their graveyard that [[Wrexial, the Risen Deep]] can reach.",
-        "Flash in [[Notion Thief]] before [[Windfall]] to refill your hand and stock opposing graveyards."
-      ],
-      "late": [
-        "Use [[Tezzeret the Seeker]] to fetch [[Mindcrank]] or untap [[Thran Dynamo]] before casting [[Exsanguinate]].",
-        "Copy [[Wrexial, the Risen Deep]] with [[Sakashima the Impostor]] to steal two spells per combat."
-      ],
-      "winConditions": [
-        "With [[Mindcrank]] out, activate [[Duskmantle Guildmage]]’s life-loss ability, then make an opponent mill or lose life.",
-        "Pair [[Mindcrank]] with a fully charged [[Bloodchief Ascension]], then make each opponent mill or lose life.",
-        "Fuel a lethal [[Exsanguinate]] with [[Urborg, Tomb of Yawgmoth]] and [[Cabal Coffers]]."
-      ],
-      "keyCards": [
-        {
-          "name": "Wrexial, the Risen Deep",
-          "why": "Turns combat damage into free spells from the defending player's graveyard."
-        },
-        {
-          "name": "Urborg, Tomb of Yawgmoth",
-          "why": "Enables swampwalk and makes every land count for [[Cabal Coffers]]."
+          "name": "Bloodchief Ascension",
+          "why": "Once charged, it drains opponents whenever cards hit their graveyards."
         },
         {
           "name": "Mindcrank",
-          "why": "Turns life loss into milling for both graveyard loops."
-        },
-        {
-          "name": "Windfall",
-          "why": "Stocks opposing graveyards and refills your hand with [[Notion Thief]]."
+          "why": "Turns opponents' life loss into mill, feeding [[Bloodchief Ascension]]."
         }
       ],
-      "mulligan": "Keep lands covering both colors, early ramp like [[Dimir Signet]], and draw or cheap interaction.",
+      "mulligan": "Keep lands for both colors, a rock like [[Arcane Signet]], and interaction like [[Mana Drain]].",
       "watchOut": [
-        "Graveyard exile can remove the spell you target with [[Wrexial, the Risen Deep]].",
-        "[[Lightning Greaves]] prevents your own [[Sakashima the Impostor]] from targeting nothing because copying doesn't target."
+        "Graveyard hate starves [[Wrexial, the Risen Deep]] and weakens [[Drown in the Loch]].",
+        "Save two black mana for [[Exsanguinate]] because [[Sol Ring]] and [[Mana Vault]] make colorless mana.",
+        "Use [[Sakashima the Impostor]], not [[Clone]], to keep both copies of [[Wrexial, the Risen Deep]]."
+      ]
+    },
+    "optimized": {
+      "summary": "Slip [[Wrexial, the Risen Deep]] past blockers to cast instants and sorceries from opposing graveyards. Win with [[Bloodchief Ascension]] and [[Mindcrank]] or pour infinite mana into [[Exsanguinate]].",
+      "early": [
+        "Use [[Sol Ring]] for speed and [[Dimir Signet]] to cover your commander's colors.",
+        "Fetch [[Urborg, Tomb of Yawgmoth]] or [[Cabal Coffers]] with [[Expedition Map]].",
+        "Use [[Mana Drain]] on an instant or sorcery to fund your commander and stock graveyards."
+      ],
+      "mid": [
+        "With [[Urborg, Tomb of Yawgmoth]], send [[Wrexial, the Risen Deep]] at the juiciest graveyard.",
+        "Cast [[Windfall]] with [[Notion Thief]] out to steal draws and stock graveyards.",
+        "Let [[Dreamborn Muse]] fill graveyards for your commander and strengthen [[Drown in the Loch]]."
+      ],
+      "late": [
+        "With [[Hullbreaker Horror]], tap and recast [[Sol Ring]] and [[Mana Vault]], each bouncing the other.",
+        "Once [[Bloodchief Ascension]] has three counters, hit an opponent to start the [[Mindcrank]] loop."
+      ],
+      "winConditions": [
+        "Drain the table with [[Exsanguinate]], saving two black mana when using the artifact loop.",
+        "The [[Bloodchief Ascension]] and [[Mindcrank]] loop drains opponents or leaves them unable to draw.",
+        "Five hits from [[Wrexial, the Risen Deep]] can eliminate a player through commander damage."
+      ],
+      "keyCards": [
+        {
+          "name": "Urborg, Tomb of Yawgmoth",
+          "why": "Makes every land a Swamp for swampwalk and [[Cabal Coffers]]."
+        },
+        {
+          "name": "Hullbreaker Horror",
+          "why": "Bounces your rocks for loops or opponents' spells for protection."
+        },
+        {
+          "name": "Bloodchief Ascension",
+          "why": "Once charged, it drains opponents when cards enter their graveyards."
+        },
+        {
+          "name": "Sakashima the Impostor",
+          "why": "Copies [[Wrexial, the Risen Deep]] while keeping a different name."
+        }
+      ],
+      "mulligan": "Keep two or three lands, access to both colors, and acceleration like [[Dimir Signet]].",
+      "watchOut": [
+        "Opponents can exile [[Wrexial, the Risen Deep]]’s target before you get to cast it.",
+        "Copying [[Wrexial, the Risen Deep]] with [[Clone]] makes you choose one to keep."
       ]
     }
   },
@@ -5344,11 +4827,6 @@
       "scryfallUri": "https://scryfall.com/card/inr/68/hullbreaker-horror?utm_source=api",
       "priceUsd": 7.4
     },
-    "Fierce Guardianship": {
-      "image": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
-      "scryfallUri": "https://scryfall.com/card/cmm/94/fierce-guardianship?utm_source=api",
-      "priceUsd": 64.97
-    },
     "Opposition Agent": {
       "image": "https://cards.scryfall.io/normal/front/0/8/086f97e9-8b62-44f3-b467-149c2ac5ca78.jpg?1783928831",
       "scryfallUri": "https://scryfall.com/card/cmr/141/opposition-agent?utm_source=api",
@@ -5434,16 +4912,6 @@
       "scryfallUri": "https://scryfall.com/card/clb/850/nemesis-of-reason?utm_source=api",
       "priceUsd": 2.84
     },
-    "Mind Funeral": {
-      "image": "https://cards.scryfall.io/normal/front/5/c/5cbd667f-c330-474e-842b-49dfd3906375.jpg?1783939967",
-      "scryfallUri": "https://scryfall.com/card/mma/181/mind-funeral?utm_source=api",
-      "priceUsd": 1.21
-    },
-    "Psychic Strike": {
-      "image": "https://cards.scryfall.io/normal/front/0/d/0d87927c-80a6-4146-92a5-58c510ce7958.jpg?1783940102",
-      "scryfallUri": "https://scryfall.com/card/gtc/189/psychic-strike?utm_source=api",
-      "priceUsd": 0.33
-    },
     "Jace's Archivist": {
       "image": "https://cards.scryfall.io/normal/front/3/c/3c21df8e-a24f-4ce1-aa8a-1467f9f9423a.jpg?1783938093",
       "scryfallUri": "https://scryfall.com/card/c15/95/jaces-archivist?utm_source=api",
@@ -5454,16 +4922,6 @@
       "scryfallUri": "https://scryfall.com/card/c16/229/whispering-madness?utm_source=api",
       "priceUsd": 3.1
     },
-    "Memory Erosion": {
-      "image": "https://cards.scryfall.io/normal/front/f/2/f2fedec9-d938-419b-91e1-b4d9ad970464.jpg?1783934764",
-      "scryfallUri": "https://scryfall.com/card/cm2/45/memory-erosion?utm_source=api",
-      "priceUsd": 8.77
-    },
-    "Thassa's Oracle": {
-      "image": "https://cards.scryfall.io/normal/front/7/2/726e8b29-13e9-4138-b6a9-d2a0d8188d1c.jpg?1783931575",
-      "scryfallUri": "https://scryfall.com/card/thb/73/thassas-oracle?utm_source=api",
-      "priceUsd": 19.72
-    },
     "Maddening Cacophony": {
       "image": "https://cards.scryfall.io/normal/front/1/0/10a79733-702c-4611-b073-71db7f1158b2.jpg?1783929393",
       "scryfallUri": "https://scryfall.com/card/znr/67/maddening-cacophony?utm_source=api",
@@ -5473,11 +4931,6 @@
       "image": "https://cards.scryfall.io/normal/front/e/2/e24fbdbb-f2ae-4823-9d2a-4c505332aa5b.jpg?1783930103",
       "scryfallUri": "https://scryfall.com/card/2xm/272/mesmeric-orb?utm_source=api",
       "priceUsd": 17.83
-    },
-    "Kederekt Leviathan": {
-      "image": "https://cards.scryfall.io/normal/front/7/3/73cdb22d-90e6-49c4-9ad7-3249d9196ca9.jpg?1783921915",
-      "scryfallUri": "https://scryfall.com/card/2x2/55/kederekt-leviathan?utm_source=api",
-      "priceUsd": 0.61
     },
     "Tasha, the Witch Queen": {
       "image": "https://cards.scryfall.io/normal/front/b/1/b1c5f679-82d0-4434-9f13-d39ad57282b8.jpg?1783922685",
@@ -5628,6 +5081,351 @@
       "image": "https://cards.scryfall.io/normal/front/e/0/e0747d8a-c878-496f-bdb0-0dddae536e7c.jpg?1793021401",
       "scryfallUri": "https://scryfall.com/card/trc/575/underground-river?utm_source=api",
       "priceUsd": 0.35
+    },
+    "City of Brass": {
+      "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+      "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
+      "priceUsd": 10.5
+    },
+    "Drowned Catacomb": {
+      "image": "https://cards.scryfall.io/normal/front/7/f/7f6615d6-4307-43fe-a9a1-d2ef956246d0.jpg?1793021277",
+      "scryfallUri": "https://scryfall.com/card/trc/525/drowned-catacomb?utm_source=api",
+      "priceUsd": 0.35
+    },
+    "Polluted Delta": {
+      "image": "https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1783911240",
+      "scryfallUri": "https://scryfall.com/card/mh3/224/polluted-delta?utm_source=api",
+      "priceUsd": 21.26
+    },
+    "Otawara, Soaring City": {
+      "image": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+      "scryfallUri": "https://scryfall.com/card/neo/271/otawara-soaring-city?utm_source=api",
+      "priceUsd": 31.82
+    },
+    "Cavern of Souls": {
+      "image": "https://cards.scryfall.io/normal/front/3/a/3aad15a2-8a1b-4460-9b06-e85863081878.jpg?1783913719",
+      "scryfallUri": "https://scryfall.com/card/lci/269/cavern-of-souls?utm_source=api",
+      "priceUsd": 49.15
     }
-  }
+  },
+  "edits": [
+    {
+      "at": "2026-12-01T09:16:39.335Z",
+      "request": "Declined: Clone → Duskmantle Guildmage",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Duskmantle Guildmage",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Clone",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:17:13.563Z",
+      "request": "Declined: Spell Crumple → Perplex",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Perplex",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Spell Crumple",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:17:18.592Z",
+      "request": "Declined: Quicksilver Elemental → Insatiable Avarice",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Insatiable Avarice",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Quicksilver Elemental",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:21:33.601Z",
+      "request": "Swap: Blatant Thievery → Hullbreaker Horror",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Blatant Thievery",
+          "qty": 1,
+          "reason": "Unlike [[Blatant Thievery]], [[Hullbreaker Horror]] lets you hold up interaction and deploy your threat at the last opponent’s end step. It can then loop [[Sol Ring]] and [[Mana Vault]] to generate unlimited colorless mana for [[Exsanguinate]] if you have two black mana available."
+        },
+        {
+          "action": "add",
+          "name": "Hullbreaker Horror",
+          "qty": 1,
+          "reason": "Unlike [[Blatant Thievery]], [[Hullbreaker Horror]] lets you hold up interaction and deploy your threat at the last opponent’s end step. It can then loop [[Sol Ring]] and [[Mana Vault]] to generate unlimited colorless mana for [[Exsanguinate]] if you have two black mana available."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:22:13.609Z",
+      "request": "Swap: Body Double → Force of Will",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Body Double",
+          "qty": 1,
+          "reason": "[[Force of Will]] can stop an opposing win attempt or protect [[Wrexial, the Risen Deep]] on the stack even when you’re tapped out. [[Body Double]] needs five mana and a worthwhile creature already in a graveyard."
+        },
+        {
+          "action": "add",
+          "name": "Force of Will",
+          "qty": 1,
+          "reason": "[[Force of Will]] can stop an opposing win attempt or protect [[Wrexial, the Risen Deep]] on the stack even when you’re tapped out. [[Body Double]] needs five mana and a worthwhile creature already in a graveyard."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:24:10.021Z",
+      "request": "Swap: Duplicant → Narset, Parter of Veils",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Duplicant",
+          "qty": 1,
+          "reason": "[[Narset, Parter of Veils]] digs for interaction, tutors, or [[Mindcrank]] while restricting opposing draw engines. Paired with [[Windfall]], she leaves opponents with at most one replacement card, a stronger swing than spending six mana to exile one creature with [[Duplicant]]."
+        },
+        {
+          "action": "add",
+          "name": "Narset, Parter of Veils",
+          "qty": 1,
+          "reason": "[[Narset, Parter of Veils]] digs for interaction, tutors, or [[Mindcrank]] while restricting opposing draw engines. Paired with [[Windfall]], she leaves opponents with at most one replacement card, a stronger swing than spending six mana to exile one creature with [[Duplicant]]."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:24:12.507Z",
+      "request": "Declined: Oblivion Stone → Imperial Seal",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Imperial Seal",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Oblivion Stone",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:26:01.900Z",
+      "request": "Swap: Mimic Vat → Bloodchief Ascension",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Mimic Vat",
+          "qty": 1,
+          "reason": "Once [[Bloodchief Ascension]] has three quest counters, it gives [[Mindcrank]] a redundant kill: a card going to an opponent’s graveyard causes life loss, which mills more cards. It costs one mana to deploy, while [[Mimic Vat]] needs a creature to die and repeated mana payments to generate value."
+        },
+        {
+          "action": "add",
+          "name": "Bloodchief Ascension",
+          "qty": 1,
+          "reason": "Once [[Bloodchief Ascension]] has three quest counters, it gives [[Mindcrank]] a redundant kill: a card going to an opponent’s graveyard causes life loss, which mills more cards. It costs one mana to deploy, while [[Mimic Vat]] needs a creature to die and repeated mana payments to generate value."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:26:56.180Z",
+      "request": "Swap: Hinder → Mana Drain",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Hinder",
+          "qty": 1,
+          "reason": "[[Mana Drain]] counters a spell for one less mana than [[Hinder]] and can fund the generic portion of [[Wrexial, the Risen Deep]] on your next main phase. Against an opposing instant or sorcery, it also leaves the card in the graveyard for Wrexial rather than putting it back in the library."
+        },
+        {
+          "action": "add",
+          "name": "Mana Drain",
+          "qty": 1,
+          "reason": "[[Mana Drain]] counters a spell for one less mana than [[Hinder]] and can fund the generic portion of [[Wrexial, the Risen Deep]] on your next main phase. Against an opposing instant or sorcery, it also leaves the card in the graveyard for Wrexial rather than putting it back in the library."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:26:59.653Z",
+      "request": "Swap: Ixidron → Drown in the Loch",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Ixidron",
+          "qty": 1,
+          "reason": "[[Drown in the Loch]] turns stocked graveyards into two-mana countermagic or creature removal. Unlike [[Ixidron]], it lets you answer a threat without turning your own commander face down."
+        },
+        {
+          "action": "add",
+          "name": "Drown in the Loch",
+          "qty": 1,
+          "reason": "[[Drown in the Loch]] turns stocked graveyards into two-mana countermagic or creature removal. Unlike [[Ixidron]], it lets you answer a threat without turning your own commander face down."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:31:42.974Z",
+      "request": "Swap: Barren Moor → Exotic Orchard",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Barren Moor",
+          "qty": 1,
+          "reason": "[[Barren Moor]] always enters tapped; [[Exotic Orchard]] makes black and blue untapped, helping blue and black, which are short."
+        },
+        {
+          "action": "add",
+          "name": "Exotic Orchard",
+          "qty": 1,
+          "reason": "[[Barren Moor]] always enters tapped; [[Exotic Orchard]] makes black and blue untapped, helping blue and black, which are short."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:31:45.239Z",
+      "request": "Swap: Lonely Sandbar → Sunken Hollow",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Lonely Sandbar",
+          "qty": 1,
+          "reason": "[[Lonely Sandbar]] always enters tapped; [[Sunken Hollow]] makes black and blue untapped, helping black, which is short."
+        },
+        {
+          "action": "add",
+          "name": "Sunken Hollow",
+          "qty": 1,
+          "reason": "[[Lonely Sandbar]] always enters tapped; [[Sunken Hollow]] makes black and blue untapped, helping black, which is short."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:32:38.102Z",
+      "request": "replace salt marsh with drowned catacomb",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Salt Marsh",
+          "qty": 1,
+          "reason": "Always enters tapped."
+        },
+        {
+          "action": "add",
+          "name": "Drowned Catacomb",
+          "qty": 1,
+          "reason": "Produces the same colors and can enter untapped."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:40:14.200Z",
+      "request": "Swap: Salt Marsh → Drowned Catacomb",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Salt Marsh",
+          "qty": 1,
+          "reason": "Produces the same colors and can enter untapped."
+        },
+        {
+          "action": "add",
+          "name": "Drowned Catacomb",
+          "qty": 1,
+          "reason": "Produces the same colors and can enter untapped."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:46:10.815Z",
+      "request": "do it",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Urza's Factory",
+          "qty": 1,
+          "reason": "It normally produces only colorless mana, and making a 2/2 costs seven mana plus tapping the land."
+        },
+        {
+          "action": "add",
+          "name": "Polluted Delta",
+          "qty": 1,
+          "reason": "Fetches [[Watery Grave]] when you need both colors or a basic when you only need one."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:50:09.196Z",
+      "request": "do it then",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Miren, the Moaning Well",
+          "qty": 1,
+          "reason": "Free up a colorless land slot for better color fixing."
+        },
+        {
+          "action": "add",
+          "name": "Salt Marsh",
+          "qty": 1,
+          "reason": "Provides either color on a budget, though it enters tapped."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T09:53:53.482Z",
+      "request": "ok, do it",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Spinal Embrace",
+          "qty": 1,
+          "reason": "Holding up six mana for a spell you can only cast during combat is costly."
+        },
+        {
+          "action": "add",
+          "name": "Arcane Signet",
+          "qty": 1,
+          "reason": "A two-mana rock that accelerates your plays and fixes either color."
+        }
+      ]
+    }
+  ]
 }
