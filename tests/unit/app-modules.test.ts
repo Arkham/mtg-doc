@@ -16,6 +16,7 @@ import { config } from "../../src/server/config.ts";
 import { prepareImage, recognizeText } from "../../src/server/ocr.ts";
 import {
   createDeckFolder,
+  byPower,
   listDecks,
   readDeckFile,
   readMeta,
@@ -203,6 +204,23 @@ describe("storage", () => {
       "the card search sees the deck as submitted, commander included",
     );
     assert.ok(!listed.some((d) => d.slug === b), "folders without deck.json are ignored");
+  });
+
+  test("lists decks strongest first, with decks not analyzed yet ahead of them", () => {
+    const deck = (slug: string, createdAt: string, power?: number) =>
+      ({ slug, createdAt, power }) as DeckSummary;
+    const sorted = [
+      deck("weak", "2024-03", 30),
+      deck("new", "2024-01"),
+      deck("strong", "2024-01", 70),
+      deck("tie-old", "2024-01", 50),
+      deck("newer", "2024-02"),
+      deck("tie-new", "2024-02", 50),
+    ].sort(byPower);
+    assert.deepEqual(
+      sorted.map((d) => d.slug),
+      ["newer", "new", "strong", "tie-new", "tie-old", "weak"],
+    );
   });
 
   test("rejects path traversal in slugs", async () => {

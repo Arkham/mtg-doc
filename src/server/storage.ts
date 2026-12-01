@@ -240,6 +240,12 @@ export async function readDeckFile(
   return fs.readFile(path.join(deckDir(slug), file), "utf8");
 }
 
+/** Strongest first; decks without a power score yet (still being analyzed) lead, newest first. */
+export function byPower(a: DeckSummary, b: DeckSummary): number {
+  if ((a.power === undefined) !== (b.power === undefined)) return a.power === undefined ? -1 : 1;
+  return (b.power ?? 0) - (a.power ?? 0) || b.createdAt.localeCompare(a.createdAt);
+}
+
 export async function listDecks(): Promise<DeckSummary[]> {
   await fs.mkdir(config.decksDir, { recursive: true });
   const out: DeckSummary[] = [];
@@ -284,7 +290,7 @@ export async function listDecks(): Promise<DeckSummary[]> {
       // Folders without deck.json aren't managed by the app.
     }
   }
-  return out.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  return out.sort(byPower);
 }
 
 /** Consistency problems in a deck folder's saved report and list (see `checkReport`). */
