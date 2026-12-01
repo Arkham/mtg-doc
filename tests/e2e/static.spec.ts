@@ -102,6 +102,34 @@ test.describe("static site", () => {
     await expect.poll(() => page.evaluate(() => scrollY)).toBe(600);
   });
 
+  test("back from a deck, the deck list is where it was left even when the page is busy for a while", async ({
+    page,
+  }) => {
+    // A loaded CI runner can draw nothing for seconds as a big deck page goes: the page waits for
+    // the list to be drawn however long that takes, rather than giving up on the clock.
+    await page.setViewportSize({ width: 390, height: 480 });
+    await page.goto(STATIC_URL);
+    const last = page.locator(".deck-card").last();
+    await last.scrollIntoViewIfNeeded();
+    const y = await page.evaluate(() => scrollY);
+    await last.click();
+    await expect(page.locator(".hero")).toBeVisible();
+    await page.evaluate(() => {
+      window.scrollTo({ top: 300, behavior: "instant" });
+      addEventListener(
+        "popstate",
+        () => {
+          const until = performance.now() + 3500;
+          while (performance.now() < until);
+        },
+        { once: true },
+      );
+    });
+    await page.goBack();
+    await expect(last).toBeVisible();
+    await expect.poll(() => page.evaluate(() => scrollY)).toBe(y);
+  });
+
   test("the home page starts with the deck list: no fetch for it, nor for the search", async ({
     page,
   }) => {

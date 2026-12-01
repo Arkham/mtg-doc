@@ -46,19 +46,25 @@ export function restoreAnchor(anchor: ScrollAnchor) {
 /**
  * Runs `act` as soon as `ready` holds: now, or right after the change to the page that makes it
  * so, before the browser paints it (a MutationObserver's callback runs once Elm has patched the
- * page, whichever frame that is). Gives up after `timeoutMs`.
+ * page, whichever frame that is). Gives up after `frames` frames (3 seconds at 60Hz): counted in
+ * frames, not time, so a page too busy to draw for a while doesn't give up before it has.
  */
-export function whenDrawn(ready: () => boolean, act: () => void, timeoutMs = 3000) {
+export function whenDrawn(ready: () => boolean, act: () => void, frames = 180) {
   if (ready()) return act();
   const observer = new MutationObserver(() => {
     if (!ready()) return;
     stop();
     act();
   });
-  const timer = setTimeout(() => stop(), timeoutMs);
+  let left = frames;
+  const count = () => {
+    if (--left > 0) raf = requestAnimationFrame(count);
+    else stop();
+  };
+  let raf = requestAnimationFrame(count);
   const stop = () => {
     observer.disconnect();
-    clearTimeout(timer);
+    cancelAnimationFrame(raf);
   };
   observer.observe(document.getElementById("root") ?? document.body, {
     subtree: true,

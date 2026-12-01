@@ -186,7 +186,7 @@ if (saved && (entry?.type === "reload" || entry?.type === "back_forward")) {
         ? anchor.ids.some((id) => document.getElementById(id))
         : document.documentElement.scrollHeight >= y + innerHeight,
     () => (anchor ? restoreAnchor(anchor) : window.scrollTo({ top: y, behavior: "instant" })),
-    10_000,
+    600,
   );
 }
 
