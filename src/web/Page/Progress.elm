@@ -50,6 +50,27 @@ outroMs =
     2600
 
 
+{-| The most one frame moves the finale on: a slow device plays all of it, slower, rather than
+skipping its climb to the golden path (two frames at least before the spark sets off, `RACE_FROM_MS`
+in src/web/run-map.ts).
+-}
+finaleStepMs : Float
+finaleStepMs =
+    250
+
+
+{-| A clock moved on from `from` to `to`, going at most `finaleStepMs` into or through the finale
+that starts at `end`.
+-}
+throughFinale : Float -> Float -> Float -> Float
+throughFinale end from to =
+    if to > end then
+        min to (max from end + finaleStepMs)
+
+    else
+        to
+
+
 {-| How far the clock moves on past the latest trace (the server sends one every second).
 -}
 driftMs : Float
@@ -278,15 +299,18 @@ update msg model =
                 advance pb =
                     if pb.playing then
                         let
+                            end =
+                                runLength model - outroMs
+
                             -- The finale at its own pace, whatever the replay's.
                             speed =
-                                if pb.at >= runLength model - outroMs then
+                                if pb.at >= end then
                                     1
 
                                 else
                                     speedFactor pb.speed
                         in
-                        seekTo model { pb | at = pb.at + dt * speed }
+                        seekTo model { pb | at = throughFinale end pb.at (pb.at + dt * speed) }
 
                     else
                         pb
@@ -554,7 +578,15 @@ liveClock following before now =
                 target
 
             else if gap > 0 then
-                following.liveAt + min gap (max 0 (now - before) * 1.25)
+                let
+                    next =
+                        following.liveAt + min gap (max 0 (now - before) * 1.25)
+                in
+                if outcomeOf following == Running then
+                    next
+
+                else
+                    throughFinale trace.elapsed following.liveAt next
 
             else
                 following.liveAt
