@@ -29,7 +29,8 @@
     "mark:cards": "tsx scripts/mark-card-refs.ts",
     "symbols": "tsx scripts/fetch-symbols.ts && tsx scripts/gen-elm.ts",
     "preview:static": "vite preview --outDir site --port 4173 --host",
-    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm gen:elm --check && pnpm test && pnpm test:elm"
+    "check": "pnpm format:check && pnpm lint && pnpm knip && pnpm typecheck && pnpm gen:elm --check && pnpm test && pnpm test:elm",
+    "knip": "knip"
   },
   "dependencies": {
     "express": "^5.3.0",
@@ -47,6 +48,7 @@
     "elm-tooling": "^1.21.0",
     "elm-watch": "^1.2.9",
     "esbuild": "0.28.2",
+    "knip": "^6.49.0",
     "oxc-parser": "^0.159.0",
     "oxlint": "^1.91.0",
     "prettier": "^3.9.10",

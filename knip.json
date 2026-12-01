@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["scripts/*.ts", "src/shared/types.ts", "src/web/symbols.ts"],
+  "ignoreBinaries": ["elm-format", "elm-test-rs"],
+  "ignoreDependencies": ["elm-tooling"]
+}

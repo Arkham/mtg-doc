@@ -5,7 +5,7 @@ import { getJob, startOptimize } from "../../src/server/pipeline.ts";
 import { createDeckFolder, readReport, writeDeck } from "../../src/server/storage.ts";
 import type { Job, OptimizeOptions, Report } from "../../src/shared/types.ts";
 
-export const DEFAULT_OPTIONS: OptimizeOptions = {
+const DEFAULT_OPTIONS: OptimizeOptions = {
   maxSwaps: 12,
   budgetPerCard: null,
   budgetTotal: null,

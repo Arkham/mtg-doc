@@ -8,7 +8,7 @@ as a static site.
 
 ```bash
 pnpm dev              # API + Vite, Elm hot-reloaded by elm-watch, on http://localhost:5173 (HOST=0.0.0.0 for your phone)
-pnpm check            # format:check + lint + typecheck + generated Elm up to date + all unit tests. Run before every push.
+pnpm check            # format:check + lint + knip + typecheck + generated Elm up to date + all unit tests. Run before every push.
 pnpm test             # unit + integration tests (offline, ~seconds)
 pnpm test:elm         # Elm unit tests (tests/, elm-test-rs)
 pnpm test:e2e         # Playwright: local app flow + static site on desktop, iPhone and iPad (WebKit)
@@ -17,6 +17,7 @@ pnpm test:live        # the real Scryfall, Spellbook and EDHREC through the app'
 pnpm fakes:cards "Name" ...  # add real cards to the fake Scryfall's database (needs network)
 pnpm format           # prettier --write + elm-format
 pnpm lint             # oxlint + elm-review
+pnpm knip             # unused files, exports and dependencies (--production also flags exports only tests use)
 pnpm typecheck        # tsc --noEmit (TypeScript 7); Elm is checked by its compiler in every build and test
 pnpm gen:elm          # regenerate src/web/Types.elm (decoders) and src/web/Symbols.elm from the TypeScript (--check in CI)
 pnpm build:static     # read-only site into site/ (see README for --only/--out)

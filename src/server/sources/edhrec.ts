@@ -1,6 +1,6 @@
 import { config } from "../config.ts";
 
-export interface EdhrecCard {
+interface EdhrecCard {
   name: string;
   synergy: number;
   inclusion: number;

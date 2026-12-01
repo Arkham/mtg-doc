@@ -9,7 +9,7 @@ import type { PlayGuide, Report } from "../../src/shared/types.ts";
 /** Dates on screen ("Updated …") come from the report. */
 export const PINNED_AT = "2026-01-15T12:00:00.000Z";
 
-export const guide = (summary: string): PlayGuide => ({
+const guide = (summary: string): PlayGuide => ({
   summary,
   early: ["Play [[Llanowar Elves]] on turn one.", "Cast Lathril on turn three."],
   mid: ["Attack with Lathril to make Elf Warriors."],

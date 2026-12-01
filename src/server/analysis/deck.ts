@@ -2,7 +2,7 @@ import type { Card, Color, DeckEntry, DecklistCard, Role, RoleCount } from "../.
 import { COLORS } from "../../shared/types.ts";
 import { ROLE_TARGETS } from "./roles.ts";
 
-export interface DeckSlot {
+interface DeckSlot {
   card: Card;
   qty: number;
 }
