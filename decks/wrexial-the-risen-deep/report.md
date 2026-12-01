@@ -1,9 +1,9 @@
 # Wrexial, the Risen Deep: Commander deck report
 
-> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 4 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
+> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 3 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
 
 - Commander: Wrexial, the Risen Deep
-- Deck as submitted: 100 cards, about $956
+- Deck as submitted: 100 cards, about $944
 - Bracket as submitted: 4 (Optimized)
 - Themes: Dimir control, Graveyard theft, Wheel disruption, Compact combos
 - Generated: 2026-11-21T22:25:31.960Z with gpt-6.2-sol
@@ -28,12 +28,12 @@
 - 1 Phyrexian Metamorph {3}{U/P}
 - 1 Dreamborn Muse {2}{U}{U}
 - 1 Sakashima the Impostor {2}{U}{U}
+- 1 Notion Thief {2}{U}{B}
 - 1 Quicksilver Elemental {3}{U}{U}
 - 1 Steel Hellkite {6}
 - 1 Consecrated Sphinx {4}{U}{U}
 - 1 Hullbreaker Horror {5}{U}{U}
 - 1 Stormtide Leviathan {5}{U}{U}{U}
-- 1 Jin-Gitaxias, Core Augur {8}{U}{U}
 
 #### Planeswalker (2)
 
@@ -123,54 +123,54 @@
 
 ### How to play
 
-Steal instants and sorceries from opponents' graveyards with Wrexial, the Risen Deep. Finish with a huge Exsanguinate or the Bloodchief Ascension and Mindcrank combo.
+Use Wrexial, the Risen Deep to cast your opponents’ spells from their graveyards for free. Finish with a huge Exsanguinate or the loop between Bloodchief Ascension and Mindcrank.
 
 **Early game**
 
-- Grab Urborg, Tomb of Yawgmoth or Cabal Coffers with Expedition Map, whichever you're missing.
-- Fetch Watery Grave with Polluted Delta so Snuff Out can cost life instead of mana.
-- Play Bloodchief Ascension early and track opponents losing at least two life each turn.
+- Lead with Arcane Signet to cover colored costs that Sol Ring can’t pay.
+- Find Cabal Coffers with Expedition Map once you have Urborg, Tomb of Yawgmoth.
+- Use Mana Drain to counter a spell and help pay for Wrexial, the Risen Deep.
 
 **Mid game**
 
-- Urborg, Tomb of Yawgmoth powers Cabal Coffers and makes Wrexial, the Risen Deep unblockable.
-- Aim Wrexial, the Risen Deep at whoever has the best instant or sorcery to steal.
-- Let Dreamborn Muse fill graveyards for Drown in the Loch and Wrexial, the Risen Deep.
+- With Urborg, Tomb of Yawgmoth out, aim Wrexial, the Risen Deep at the best graveyard.
+- Give Wrexial, the Risen Deep haste with Lightning Greaves to steal a spell right away.
+- Let Dreamborn Muse fill graveyards and give Drown in the Loch more targets.
 
 **Late game**
 
-- Alternate casting Sol Ring and Mana Vault, bouncing the tapped rock with Hullbreaker Horror.
-- With three counters on Bloodchief Ascension, play Mindcrank and make an opponent lose life.
+- With Hullbreaker Horror, alternate casting Sol Ring and Mana Vault, tapping each before bouncing it.
+- Once Bloodchief Ascension has three counters, chip in damage to start the Mindcrank loop.
+- Save two black mana for Exsanguinate when Hullbreaker Horror makes unlimited colorless mana.
 
 **How it wins**
 
-- Drain the table with Exsanguinate using Cabal Coffers or unlimited mana from Hullbreaker Horror.
-- Drain opponents or mill them out with Bloodchief Ascension and Mindcrank.
+- Drain the table with Exsanguinate powered by Cabal Coffers or Hullbreaker Horror loops.
+- Use Bloodchief Ascension and Mindcrank to drain opponents or empty their libraries.
 
 **Key cards**
 
-- Wrexial, the Risen Deep: Turns combat damage into free spells from the defender's graveyard.
-- Urborg, Tomb of Yawgmoth: Enables swampwalk and boosts Cabal Coffers by making lands Swamps.
-- Hullbreaker Horror: Bounces threats and turns cheap mana rocks into unlimited mana.
-- Bloodchief Ascension: Once charged, it drains opponents whenever cards hit their graveyards.
-- Mindcrank: Turns opponents' life loss into mill, feeding Bloodchief Ascension.
+- Wrexial, the Risen Deep: Turns combat damage into free spells from the defending player’s graveyard.
+- Urborg, Tomb of Yawgmoth: Makes every land a Swamp for swampwalk and extra mana.
+- Sakashima the Impostor: Copies your commander without losing either to the legend rule.
+- Hullbreaker Horror: Turns cheap mana rocks into a repeatable source of mana.
+- Bloodchief Ascension: At three counters, turns cards entering opposing graveyards into life loss.
 
-**Mulligan:** Keep lands for both colors, a rock like Arcane Signet, and interaction like Mana Drain.
+**Mulligan:** Keep two or three lands with access to both colors, acceleration like Arcane Signet, and interaction like Mana Drain.
 
 **Watch out for**
 
-- Graveyard hate starves Wrexial, the Risen Deep and weakens Drown in the Loch.
-- Save two black mana for Exsanguinate because Sol Ring and Mana Vault make colorless mana.
-- Use Sakashima the Impostor, not Clone, to keep both copies of Wrexial, the Risen Deep.
+- Graveyard exile can blank Wrexial, the Risen Deep and shrink Drown in the Loch.
+- Copying Wrexial, the Risen Deep with Clone makes you lose one to the legend rule.
 
 ### Stats
 
 | | Value |
 |---|---|
 | Cards | 100 |
-| Price | $956 |
+| Price | $944 |
 | Lands | 37 (recommended 38) |
-| Average mana value of spells | 3.13 |
+| Average mana value of spells | 3.03 |
 | Ramp pieces | 10 |
 | Lands that enter tapped | 5 |
 | Sources of U | 26 (24 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 25) |
@@ -180,14 +180,14 @@ Steal instants and sorceries from opponents' graveyards with Wrexial, the Risen 
 | Land drop on turn 3 | 90% |
 | Land drop on turn 4 | 73.8% |
 | Land drop on turn 5 | 55.3% |
-| Commander cast on curve | 62% |
+| Commander cast on curve | 62.3% |
 | All colors by turn 3 | 94% |
 | Mana available on turn 4 | 4.67 |
 | Mana screw (under 3 lands on turn 4) | 5.9% |
 | Flood (10+ lands seen by turn 7) | 0.5% |
 | Role: land | 37 |
 | Role: ramp | 10 (target 10) |
-| Role: draw | 8 (target 10) |
+| Role: draw | 9 (target 10) |
 | Role: removal | 5 (target 8) |
 | Role: wipe | 3 (target 2) |
 | Role: counter | 5 (target 0) |
@@ -195,7 +195,7 @@ Steal instants and sorceries from opponents' graveyards with Wrexial, the Risen 
 | Role: protection | 3 (target 3) |
 | Role: recursion | 0 (target 2) |
 | Role: wincon | 0 |
-| Role: other | 26 |
+| Role: other | 25 |
 
 - ⚠️ 5 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ 4 colorless-only lands strain a 2-color mana base.
@@ -208,15 +208,15 @@ Goldfish numbers come from 10,000 solo games with a free mulligan and greedy lan
 
 ### Bracket 4: Optimized
 
-Power 69 of 100. Bracket 4 games are expected to last at least 4 turns.
+Power 70 of 100. Bracket 4 games are expected to last at least 4 turns.
 
 Checked against the rules of bracket 4:
 
-- ✅ **Game Changers:** 10 (no limit)
+- ✅ **Game Changers:** 11 (no limit)
 - ✅ **Mass land denial:** none
 - ✅ **Extra turns:** none
 - ✅ **Two-card combos:** allowed
-- Game Changers: Consecrated Sphinx, Cyclonic Rift, Demonic Tutor, Force of Will, Mana Vault, Mystical Tutor, Narset, Parter of Veils, Necropotence, Rhystic Study, Vampiric Tutor
+- Game Changers: Consecrated Sphinx, Cyclonic Rift, Demonic Tutor, Force of Will, Mana Vault, Mystical Tutor, Narset, Parter of Veils, Necropotence, Notion Thief, Rhystic Study, Vampiric Tutor
 - Two-card combo: Bloodchief Ascension + Mindcrank (9.2% of games assembled before turn 4)
 
 ### Combos in the deck
@@ -254,6 +254,7 @@ Checked against the rules of bracket 4:
 - **An Untapped Route to Swampwalk** (Drowned Catacomb + Urborg, Tomb of Yawgmoth + Wrexial, the Risen Deep): Urborg, Tomb of Yawgmoth is itself a Swamp, so Drowned Catacomb enters untapped and can immediately supply blue mana for Wrexial, the Risen Deep. It also makes every opposing land a Swamp, letting your commander attack any opponent who controls a land without being blocked.
 - **Counter Now, Steal Later** (Drowned Catacomb + Watery Grave + Mana Drain + Wrexial, the Risen Deep): Play Watery Grave tapped on turn one without paying life, then play Drowned Catacomb untapped on turn two to hold up Mana Drain. The counterspell's colorless mana helps pay for Wrexial, the Risen Deep, which can later cast the countered card if it's an instant or sorcery in the graveyard of the player it hits.
 - **Kill a Creature, Save the Kraken** (Polluted Delta + Snuff Out + Hullbreaker Horror + Wrexial, the Risen Deep): Fetch a Swamp with Polluted Delta so you can pay 4 life instead of mana to kill a nonblack creature with Snuff Out. With Hullbreaker Horror out, that same cast can bounce a removal spell aimed at Wrexial, the Risen Deep, even when you're tapped out.
+- **Mill a Wheel, Steal the Draws** (Wrexial, the Risen Deep + Mindcrank + Notion Thief): Mindcrank mills opponents when they take combat damage from Wrexial, the Risen Deep, stocking their graveyards for later hits. If you mill a wheel or another spell that makes everyone draw, a later hit lets you cast it with Wrexial, the Risen Deep and take the opponents' draws with Notion Thief.
 
 ## Part 2: The doc's suggestions (not in the deck yet)
 
@@ -265,57 +266,54 @@ Play Dimir control: use cheap interaction and tutors to set up Mindcrank with Bl
 
 ### How to play the suggested deck
 
-Slip Wrexial, the Risen Deep past blockers to cast instants and sorceries from opposing graveyards. Win with Bloodchief Ascension and Mindcrank or pour infinite mana into Exsanguinate.
+Mill opponents and steal their spells with Wrexial, the Risen Deep. Win with Bloodchief Ascension and Mindcrank, or use a big mana turn to finish with Exsanguinate.
 
 **Early game**
 
-- Use Sol Ring for speed and Dimir Signet to cover your commander's colors.
-- Fetch Urborg, Tomb of Yawgmoth or Cabal Coffers with Expedition Map.
-- Use Mana Drain on an instant or sorcery to fund your commander and stock graveyards.
+- Fetch Watery Grave with Polluted Delta to get both colors from one land.
+- Find Urborg, Tomb of Yawgmoth or Cabal Coffers with Expedition Map.
+- Counter an instant or sorcery with Mana Drain to fund Wrexial, the Risen Deep.
 
 **Mid game**
 
-- With Urborg, Tomb of Yawgmoth, send Wrexial, the Risen Deep at the juiciest graveyard.
-- Cast Windfall with Notion Thief out to steal draws and stock graveyards.
-- Let Dreamborn Muse fill graveyards for your commander and strengthen Drown in the Loch.
+- Use Urborg, Tomb of Yawgmoth to send Wrexial, the Risen Deep past blockers.
+- Dreamborn Muse stocks graveyards for Wrexial, the Risen Deep and strengthens Drown in the Loch.
+- Flash in Notion Thief before Windfall to take your opponents' draws.
 
 **Late game**
 
-- With Hullbreaker Horror, tap and recast Sol Ring and Mana Vault, each bouncing the other.
-- Once Bloodchief Ascension has three counters, hit an opponent to start the Mindcrank loop.
+- With Hullbreaker Horror, alternate casting Mana Vault and Sol Ring, tapping each before returning it.
+- Use Cabal Coffers with Urborg, Tomb of Yawgmoth to fuel Exsanguinate without the loop.
 
 **How it wins**
 
-- Drain the table with Exsanguinate, saving two black mana when using the artifact loop.
-- The Bloodchief Ascension and Mindcrank loop drains opponents or leaves them unable to draw.
-- Five hits from Wrexial, the Risen Deep can eliminate a player through commander damage.
+- With charged Bloodchief Ascension and Mindcrank, make opponents lose life to start the drain loop.
+- Add two black mana to Hullbreaker Horror's colorless loop and cast a lethal Exsanguinate.
 
 **Key cards**
 
-- Urborg, Tomb of Yawgmoth: Makes every land a Swamp for swampwalk and Cabal Coffers.
-- Hullbreaker Horror: Bounces your rocks for loops or opponents' spells for protection.
-- Bloodchief Ascension: Once charged, it drains opponents when cards enter their graveyards.
-- Sakashima the Impostor: Copies Wrexial, the Risen Deep while keeping a different name.
+- Urborg, Tomb of Yawgmoth: Opens attacks and turns every land you control into Cabal Coffers fuel.
+- Mindcrank: Turns damage into more spells for Wrexial, the Risen Deep.
+- Tezzeret the Seeker: Fetches missing combo artifacts or untaps Mana Vault for mana.
+- Sakashima the Impostor: Copies Wrexial, the Risen Deep without triggering the legend rule.
 
-**Mulligan:** Keep two or three lands, access to both colors, and acceleration like Dimir Signet.
+**Mulligan:** Keep two or three lands that cover both colors, early mana like Arcane Signet, and interaction like Mana Drain.
 
 **Watch out for**
 
-- Opponents can exile Wrexial, the Risen Deep’s target before you get to cast it.
-- Copying Wrexial, the Risen Deep with Clone makes you choose one to keep.
+- Graveyard removal can erase your chosen spell before Wrexial, the Risen Deep can cast it.
+- A Clone copying Wrexial, the Risen Deep makes you lose one to the legend rule.
 
-### Suggested swaps (4)
+### Suggested swaps (3)
 
 | # | Cut | Add | Category | Why |
 |---|---|---|---|---|
-| 1 | Jin-Gitaxias, Core Augur | Notion Thief | draw | Notion Thief turns opposing draw engines into cards for you and makes Windfall a lopsided refill while still putting discarded spells into opposing graveyards. At four mana with flash, it is much easier to deploy while holding up interaction than Jin-Gitaxias, Core Augur. |
-| 2 | Steel Hellkite | Opposition Agent | interaction | Opposition Agent disrupts fetch lands and tutors at instant speed for half the mana. Steel Hellkite needs to connect and then demands another mana investment before it can remove anything. |
-| 3 | Bribery | Windfall | draw | Windfall refills your hand and can put castable spells into multiple opponents’ graveyards for Wrexial, the Risen Deep. It costs two less than Bribery and doesn’t depend on one opponent having an exceptional creature in their library. |
-| 4 | Stormtide Leviathan | Bolas's Citadel | draw | Bolas's Citadel converts life into spells and pairs with Sensei's Divining Top to draw cards repeatedly for one life each. It gives the deck a proactive engine at six mana instead of spending eight on Stormtide Leviathan to enable landwalk and constrain combat. |
+| 1 | Steel Hellkite | Opposition Agent | interaction | Opposition Agent disrupts fetch lands and tutors at instant speed for half the mana. Steel Hellkite needs to connect and then demands another mana investment before it can remove anything. |
+| 2 | Bribery | Windfall | draw | Windfall refills your hand and can put castable spells into multiple opponents’ graveyards for Wrexial, the Risen Deep. It costs two less than Bribery and doesn’t depend on one opponent having an exceptional creature in their library. |
+| 3 | Stormtide Leviathan | Bolas's Citadel | draw | Bolas's Citadel converts life into spells and pairs with Sensei's Divining Top to draw cards repeatedly for one life each. It gives the deck a proactive engine at six mana instead of spending eight on Stormtide Leviathan to enable landwalk and constrain combat. |
 
 Other cards that could take the same slot:
 
-- Instead of Notion Thief: Traumatize, Propaganda
 - Instead of Opposition Agent: Propaganda, Jace's Archivist
 - Instead of Windfall: Jace's Archivist, Whispering Madness, Nemesis of Reason
 
@@ -330,11 +328,11 @@ Other cards that could take the same slot:
 | | Deck as submitted | With the swaps |
 |---|---|---|
 | Bracket | 4 | 4 |
-| Power (0-100) | 69 | 71 |
+| Power (0-100) | 70 | 71 |
 | Cards | 100 | 100 |
-| Price | $956 | $976 |
+| Price | $944 | $976 |
 | Lands | 37 (recommended 38) | 37 (recommended 37) |
-| Average mana value of spells | 3.13 | 2.92 |
+| Average mana value of spells | 3.03 | 2.92 |
 | Ramp pieces | 10 | 10 |
 | Lands that enter tapped | 5 | 5 |
 | Sources of U | 26 (24 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 25) | 26 (24 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 23) |
@@ -344,14 +342,14 @@ Other cards that could take the same slot:
 | Land drop on turn 3 | 90% | 90.3% |
 | Land drop on turn 4 | 73.8% | 74.8% |
 | Land drop on turn 5 | 55.3% | 56.6% |
-| Commander cast on curve | 62% | 62.3% |
+| Commander cast on curve | 62.3% | 62.3% |
 | All colors by turn 3 | 94% | 94.1% |
 | Mana available on turn 4 | 4.67 | 4.67 |
 | Mana screw (under 3 lands on turn 4) | 5.9% | 5.5% |
 | Flood (10+ lands seen by turn 7) | 0.5% | 0.6% |
 | Role: land | 37 | 37 |
 | Role: ramp | 10 (target 10) | 10 (target 10) |
-| Role: draw | 8 (target 10) | 10 (target 10) |
+| Role: draw | 9 (target 10) | 10 (target 10) |
 | Role: removal | 5 (target 8) | 5 (target 8) |
 | Role: wipe | 3 (target 2) | 3 (target 2) |
 | Role: counter | 5 (target 0) | 5 (target 0) |
@@ -359,7 +357,7 @@ Other cards that could take the same slot:
 | Role: protection | 3 (target 3) | 3 (target 3) |
 | Role: recursion | 0 (target 2) | 0 (target 2) |
 | Role: wincon | 0 | 1 |
-| Role: other | 26 | 23 |
+| Role: other | 25 | 23 |
 
 - ⚠️ After the swaps: 5 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ After the swaps: 4 colorless-only lands strain a 2-color mana base.
@@ -382,14 +380,14 @@ Checked against the rules of bracket 4:
 - Add **Aetherflux Reservoir** to complete [Sensei's Divining Top + Aetherflux Reservoir + Bolas's Citadel](https://commanderspellbook.com/combo/2173-4740-5078/): Infinite card draw, Infinite draw triggers, Near-infinite damage, Near-infinite lifegain, Near-infinite lifegain triggers, Near-infinite storm count
 - Add **Sheoldred, the Apocalypse** to complete [Sensei's Divining Top + Bolas's Citadel + Sheoldred, the Apocalypse](https://commanderspellbook.com/combo/2173-2498-5078/): Infinite card draw, Infinite draw triggers, Near-infinite lifegain, Near-infinite lifegain triggers, Near-infinite storm count
 - Add **Maralen of the Mornsong** to complete [Maralen of the Mornsong + Opposition Agent](https://commanderspellbook.com/combo/1211-4603/): Lock, Players can't draw cards, Exile a card of your choice from an opponent's library on each opponent's turn and you may cast that card
-- Add **Teferi's Puzzle Box** to complete [Notion Thief + Teferi's Puzzle Box](https://commanderspellbook.com/combo/2286-3221/): Opponents put all cards in hand on the bottom of their library on each of their draw steps, Lock
 - Add **Mornsong Aria** to complete [Mornsong Aria + Opposition Agent](https://commanderspellbook.com/combo/1211-7271/): Exile a card of your choice from an opponent's library on each opponent's turn and you may cast that card, Lock, Players can't draw cards, Players can't gain life
 
 ### Synergies the swaps add
 
 - **Discard Their Hands, Draw Their Cards** (Wrexial, the Risen Deep + Windfall + Notion Thief): Cast Windfall before combat to stock opposing graveyards with spells for Wrexial, the Risen Deep. Notion Thief redirects the opponents' replacement hands to you, leaving them empty-handed instead of letting them reload.
-- **Discard, Drain, Deny** (Wrexial, the Risen Deep + Bloodchief Ascension + Windfall + Narset, Parter of Veils): Hits from Wrexial, the Risen Deep help charge Bloodchief Ascension, which once active drains opponents for every card they discard to Windfall. Narset, Parter of Veils limits their redraw to at most one card, leaving them short on answers while stocking their graveyards with spells to steal.
+- **Discard, Drain, Deny** (Wrexial, the Risen Deep + Bloodchief Ascension + Windfall + Narset, Parter of Veils): In the suggested deck, hits from Wrexial, the Risen Deep help charge Bloodchief Ascension, which once active drains opponents for every card they discard to Windfall. Narset, Parter of Veils limits their redraw to at most one card, leaving them short on answers while stocking their graveyards with spells to steal.
 - **Shuffle Past a Stall** (Polluted Delta + Sensei's Divining Top + Bolas's Citadel): Use Sensei's Divining Top to move spells you can cast with Bolas's Citadel ahead of lands you can't play. If none of the top three cards is useful, crack Polluted Delta to shuffle them away and look at a fresh three.
+- **Bounce It, Bin It** (Cyclonic Rift + Windfall + Notion Thief): Overload Cyclonic Rift, then cast Windfall before opponents can redeploy the cards bounced to their hands. Notion Thief gives you their replacement draws, turning a temporary board reset into a board reset and a hand wipe.
 
 ### Suggested decklist (100 cards)
 
@@ -409,7 +407,7 @@ Checked against the rules of bracket 4:
 - 1 Phyrexian Metamorph {3}{U/P}
 - 1 Dreamborn Muse {2}{U}{U}
 - 1 Sakashima the Impostor {2}{U}{U}
-- 1 Notion Thief {2}{U}{B} _(new)_
+- 1 Notion Thief {2}{U}{B}
 - 1 Quicksilver Elemental {3}{U}{U}
 - 1 Consecrated Sphinx {4}{U}{U}
 - 1 Hullbreaker Horror {5}{U}{U}
@@ -522,6 +520,7 @@ Cards marked _(new)_ are the ones the swaps add.
 - 2026-12-01 (made in the deck as submitted) “do it”: −Urza's Factory, +Polluted Delta
 - 2026-12-01 (made in the deck as submitted) “do it then”: −Miren, the Moaning Well, +Salt Marsh
 - 2026-12-01 (made in the deck as submitted) “ok, do it”: −Spinal Embrace, +Arcane Signet
+- 2026-12-01 (made in the deck as submitted) “Swap: Jin-Gitaxias, Core Augur → Notion Thief”: −Jin-Gitaxias, Core Augur, +Notion Thief
 
 ## Background
 

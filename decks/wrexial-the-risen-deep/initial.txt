@@ -39,7 +39,6 @@ Deck
 1 Force of Will
 1 Hullbreaker Horror
 11 Island
-1 Jin-Gitaxias, Core Augur
 1 Lightning Greaves
 1 Mana Drain
 1 Mana Vault
@@ -48,6 +47,7 @@ Deck
 1 Mystical Tutor
 1 Narset, Parter of Veils
 1 Necropotence
+1 Notion Thief
 1 Oblivion Stone
 1 Phyrexian Metamorph
 1 Polluted Delta

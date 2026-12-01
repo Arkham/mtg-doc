@@ -48,86 +48,6 @@
   ],
   "swaps": [
     {
-      "out": "Jin-Gitaxias, Core Augur",
-      "in": "Notion Thief",
-      "category": "draw",
-      "reason": "[[Notion Thief]] turns opposing draw engines into cards for you and makes [[Windfall]] a lopsided refill while still putting discarded spells into opposing graveyards. At four mana with flash, it is much easier to deploy while holding up interaction than [[Jin-Gitaxias, Core Augur]].",
-      "outCard": {
-        "name": "Jin-Gitaxias, Core Augur",
-        "oracleId": "eb23aed0-c450-4e57-96f2-2866dceca004",
-        "manaCost": "{8}{U}{U}",
-        "cmc": 10,
-        "typeLine": "Legendary Creature — Phyrexian Praetor",
-        "oracleText": "Flash\nAt the beginning of your end step, draw seven cards.\nEach opponent's maximum hand size is reduced by seven.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": true,
-        "priceUsd": 13.59,
-        "power": "5",
-        "toughness": "4",
-        "image": "https://cards.scryfall.io/normal/front/1/4/14a360b6-c7b4-4b25-8288-b3bb8d527bda.jpg?1783935545",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/1/4/14a360b6-c7b4-4b25-8288-b3bb8d527bda.jpg?1783935545",
-        "scryfallUri": "https://scryfall.com/card/ima/62/jin-gitaxias-core-augur?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Notion Thief",
-        "oracleId": "f8dab16e-1d50-443e-9431-8b6f1cf61c9c",
-        "manaCost": "{2}{U}{B}",
-        "cmc": 4,
-        "typeLine": "Creature — Human Rogue",
-        "oracleText": "Flash\nIf an opponent would draw a card except the first one they draw in each of their draw steps, instead that player skips that draw and you draw a card.",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "canBeCommander": false,
-        "priceUsd": 1.78,
-        "power": "3",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/f/6/f675f509-4343-4568-96dd-265626cb6c2b.jpg?1783929456",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/6/f675f509-4343-4568-96dd-265626cb6c2b.jpg?1783929456",
-        "scryfallUri": "https://scryfall.com/card/znc/96/notion-thief?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Traumatize",
-          "image": "https://cards.scryfall.io/normal/front/9/b/9b8784dd-83f9-41f8-aedc-f0f81073ffcb.jpg?1783939929",
-          "scryfallUri": "https://scryfall.com/card/m14/77/traumatize?utm_source=api"
-        },
-        {
-          "name": "Propaganda",
-          "image": "https://cards.scryfall.io/normal/front/a/c/ac943e31-26bc-4b54-b73f-460e6e402d86.jpg?1783903239",
-          "scryfallUri": "https://scryfall.com/card/msc/151/propaganda?utm_source=api"
-        }
-      ]
-    },
-    {
       "out": "Steel Hellkite",
       "in": "Opposition Agent",
       "category": "interaction",
@@ -351,22 +271,22 @@
       "landCount": 37,
       "mdfcLands": 0,
       "recommendedLands": 38,
-      "avgCmc": 3.13,
+      "avgCmc": 3.03,
       "curve": {
         "0": 1,
         "1": 8,
         "2": 16,
         "3": 17,
-        "4": 9,
+        "4": 10,
         "5": 6,
         "6": 2,
-        "7+": 3
+        "7+": 2
       },
       "colors": [
         {
           "color": "U",
-          "pips": 59.5,
-          "pipShare": 0.68,
+          "pips": 58.5,
+          "pipShare": 0.669,
           "landSources": 24,
           "rampSources": [
             {
@@ -396,8 +316,8 @@
         },
         {
           "color": "B",
-          "pips": 28,
-          "pipShare": 0.32,
+          "pips": 29,
+          "pipShare": 0.331,
           "landSources": 21,
           "rampSources": [
             {
@@ -462,16 +382,16 @@
         "7": 24.3,
         "8": 14.7
       },
-      "commanderOnCurve": 62,
+      "commanderOnCurve": 62.3,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 0.8,
+        "3": 0.9,
         "4": 12,
         "5": 37.5,
-        "6": 62,
-        "7": 75,
-        "8": 82.8
+        "6": 62.3,
+        "7": 75.2,
+        "8": 83
       },
       "allColorsByTurn3": 94,
       "avgManaTurn4": 4.67,
@@ -485,13 +405,13 @@
           ],
           "byTurn": {
             "1": 0,
-            "2": 5,
+            "2": 5.1,
             "3": 9.2,
-            "4": 12.6,
-            "5": 16.1,
-            "6": 19.5,
-            "7": 22.6,
-            "8": 25.7
+            "4": 12.2,
+            "5": 15.7,
+            "6": 19.2,
+            "7": 22.3,
+            "8": 25.4
           }
         }
       ]
@@ -509,7 +429,7 @@
       },
       {
         "role": "draw",
-        "count": 8,
+        "count": 9,
         "target": 10
       },
       {
@@ -549,12 +469,12 @@
       },
       {
         "role": "other",
-        "count": 26,
+        "count": 25,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 955.55
+    "totalPriceUsd": 943.74
   },
   "after": {
     "mana": {
@@ -833,8 +753,7 @@
       ],
       "description": "Activate Mox Amber by tapping it, adding {1}.\nCast the permanent by paying at most one colored mana.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Mox Amber by paying {0}\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/513-3682/",
-      "popularity": 69082
+      "url": "https://commanderspellbook.com/combo/513-3682/"
     },
     {
       "id": "4131-4547",
@@ -850,8 +769,7 @@
       ],
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
       "bracketTag": "R",
-      "url": "https://commanderspellbook.com/combo/4131-4547/",
-      "popularity": 68622
+      "url": "https://commanderspellbook.com/combo/4131-4547/"
     },
     {
       "id": "4131-4235",
@@ -867,8 +785,7 @@
       ],
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}.\nRings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability.\nResolve the copy of Basalt Monolith's last ability, untapping it.\nActivate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nResolve the Basalt Monolith ability from step 2, untapping it.\nRepeat.",
       "bracketTag": "R",
-      "url": "https://commanderspellbook.com/combo/4131-4235/",
-      "popularity": 55098
+      "url": "https://commanderspellbook.com/combo/4131-4235/"
     },
     {
       "id": "2173-4740-5078",
@@ -890,8 +807,7 @@
       ],
       "description": "Activate Sensei's Divining Top by tapping it, drawing a card and then putting Sensei's Divining Top on top of your library.\nCast Sensei's Divining Top from the top of your library by paying 1 life.\nAetherflux Reservoir triggers, gaining you 1 life for each spell you have cast this turn.\nRepeat until your life total is 52 or greater.\nActivate Aetherflux Reservoir by paying 50 life, dealing 50 damage to any target.\nRepeat.",
       "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/2173-4740-5078/",
-      "popularity": 53085
+      "url": "https://commanderspellbook.com/combo/2173-4740-5078/"
     },
     {
       "id": "542-5034",
@@ -908,8 +824,7 @@
       ],
       "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/542-5034/",
-      "popularity": 38482
+      "url": "https://commanderspellbook.com/combo/542-5034/"
     },
     {
       "id": "4131-5390",
@@ -925,8 +840,7 @@
       ],
       "description": "Activate Basalt Monolith's first activated ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {2}, untapping it.\nRepeat.",
       "bracketTag": "R",
-      "url": "https://commanderspellbook.com/combo/4131-5390/",
-      "popularity": 26934
+      "url": "https://commanderspellbook.com/combo/4131-5390/"
     },
     {
       "id": "2173-2498-5078",
@@ -947,8 +861,7 @@
       ],
       "description": "Activate Sense's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top on top of your library from the battlefield.\nSheoldred triggers, causing you to gain 2 life\nCast Sensei's Divining Top from the top of your library by paying 1 life.\nRepeat.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/2173-2498-5078/",
-      "popularity": 26897
+      "url": "https://commanderspellbook.com/combo/2173-2498-5078/"
     },
     {
       "id": "936-5069",
@@ -966,8 +879,7 @@
       ],
       "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/936-5069/",
-      "popularity": 20141
+      "url": "https://commanderspellbook.com/combo/936-5069/"
     },
     {
       "id": "542-2364",
@@ -984,8 +896,7 @@
       ],
       "description": "Cast Mana Vault by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C}{C} from the battlefield to your hand.\nActivate Mana Vault by tapping it, adding {C}{C}{C}\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Mana Vault from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/542-2364/",
-      "popularity": 14030
+      "url": "https://commanderspellbook.com/combo/542-2364/"
     },
     {
       "id": "513-1636",
@@ -1005,8 +916,7 @@
       ],
       "description": "Activate any number of creatures you control by tapping them, adding an amount of mana.\nCast the creature from your hand by paying its mana cost.\nHullbreaker Horror triggers, returning another creature from the battlefield to your hand.\nResolve the creature spell. When it enters, Intruder Alarm triggers, untapping all creatures.\nRepeat.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/513-1636/",
-      "popularity": 12982
+      "url": "https://commanderspellbook.com/combo/513-1636/"
     },
     {
       "id": "4131-5149",
@@ -1022,8 +932,7 @@
       ],
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/4131-5149/",
-      "popularity": 11274
+      "url": "https://commanderspellbook.com/combo/4131-5149/"
     },
     {
       "id": "4131-4684",
@@ -1039,8 +948,7 @@
       ],
       "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
       "bracketTag": "R",
-      "url": "https://commanderspellbook.com/combo/4131-4684/",
-      "popularity": 10210
+      "url": "https://commanderspellbook.com/combo/4131-4684/"
     },
     {
       "id": "1177-2286",
@@ -1058,8 +966,7 @@
       ],
       "description": "During your opponent's draw step, they draw a card, and Teferi's Puzzle Box triggers.\nResolve the Teferi's Puzzle Box trigger, causing the opponent to put the cards in their hand onto the bottom of their library and draw no cards due to Narset.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/1177-2286/",
-      "popularity": 8558
+      "url": "https://commanderspellbook.com/combo/1177-2286/"
     },
     {
       "id": "1211-4603",
@@ -1077,8 +984,7 @@
       ],
       "description": "At the beginning of your draw step, Maralen triggers, causing you to lose three life, then search your library for a card and put it into your hand.\nDuring each opponent's draw step, Maralen triggers, causing them to lose three life, then causing you to search their library for a card and exile it.\nYou may play cards exiled this way due to Opposition Agent.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/1211-4603/",
-      "popularity": 8234
+      "url": "https://commanderspellbook.com/combo/1211-4603/"
     },
     {
       "id": "5078-5849",
@@ -1096,8 +1002,7 @@
       ],
       "description": "Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top from the battlefield on top of your library.\nCast Sensei's Divining Top from the top of your library by paying {0} due to Fortune Teller's Talent.\nRepeat.",
       "bracketTag": "R",
-      "url": "https://commanderspellbook.com/combo/5078-5849/",
-      "popularity": 7964
+      "url": "https://commanderspellbook.com/combo/5078-5849/"
     },
     {
       "id": "1167-1384",
@@ -1114,8 +1019,7 @@
       ],
       "description": "Use Mindslaver's ability targeting an opponent.\nActivate Academy Ruins's ability targeting Mindslaver in graveyard.\nPass to opponent's turn.\nPass to your turn and draw Mindslaver.\nPlay Mindslaver, use it, and target it with Academy Ruins.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/1167-1384/",
-      "popularity": 7538
+      "url": "https://commanderspellbook.com/combo/1167-1384/"
     },
     {
       "id": "2286-3221",
@@ -1132,8 +1036,7 @@
       ],
       "description": "At the beginning of your opponent's draw step, after they draw their card, Teferi's Puzzle Box triggers, causing them to put the cards in their hand on the bottom of their library, then attempt to draw that many cards.\nNotion Thief's replacement effect causes you to draw that many cards instead.\nRepeat on each opponent's draw step.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/2286-3221/",
-      "popularity": 6130
+      "url": "https://commanderspellbook.com/combo/2286-3221/"
     },
     {
       "id": "1290-7848",
@@ -1152,8 +1055,7 @@
       ],
       "description": "Cause one or more opponents to lose life.\nThe Master of Lake-town triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/1290-7848/",
-      "popularity": 5885
+      "url": "https://commanderspellbook.com/combo/1290-7848/"
     },
     {
       "id": "1211-7271",
@@ -1172,8 +1074,7 @@
       ],
       "description": "At the beginning of your draw step, Maralen triggers, causing you to lose three life, then search your library for a card and put it into your hand.\nDuring each opponent's draw step, Maralen triggers, causing them to lose three life, then causing you to search their library for a card and exile it.\nYou may play cards exiled this way due to Opposition Agent.",
       "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/1211-7271/",
-      "popularity": 5098
+      "url": "https://commanderspellbook.com/combo/1211-7271/"
     },
     {
       "id": "876-4944",
@@ -1189,8 +1090,7 @@
       ],
       "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
       "bracketTag": "O",
-      "url": "https://commanderspellbook.com/combo/876-4944/",
-      "popularity": 4087
+      "url": "https://commanderspellbook.com/combo/876-4944/"
     }
   ],
   "research": {
@@ -1261,6 +1161,7 @@
         "Mystical Tutor",
         "Narset, Parter of Veils",
         "Necropotence",
+        "Notion Thief",
         "Rhystic Study",
         "Vampiric Tutor"
       ],
@@ -1312,13 +1213,13 @@
           "url": "https://commanderspellbook.com/combo/936-1290/"
         }
       ],
-      "power": 69,
+      "power": 70,
       "position": "mid",
       "checks": [
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "10 (no limit)"
+          "detail": "11 (no limit)"
         },
         {
           "label": "Mass land denial",
@@ -1507,6 +1408,18 @@
       "image": "https://cards.scryfall.io/normal/front/c/c/cc0c2bab-4392-4e7b-9d14-2901f4ffbae8.jpg?1783903787",
       "scryfallUri": "https://scryfall.com/card/soc/207/animate-dead?utm_source=api",
       "priceUsd": 7.73,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Arcane Signet",
+      "manaCost": "{2}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
+      "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
+      "priceUsd": 0.49,
       "isNew": false,
       "delta": 0
     },
@@ -2423,18 +2336,6 @@
       "delta": 0
     },
     {
-      "name": "Arcane Signet",
-      "manaCost": "{2}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117",
-      "scryfallUri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
-      "priceUsd": 0.49,
-      "isNew": false,
-      "delta": 0
-    },
-    {
       "name": "Notion Thief",
       "manaCost": "{2}{U}{B}",
       "qty": 1,
@@ -2443,8 +2344,8 @@
       "image": "https://cards.scryfall.io/normal/front/f/6/f675f509-4343-4568-96dd-265626cb6c2b.jpg?1783929456",
       "scryfallUri": "https://scryfall.com/card/znc/96/notion-thief?utm_source=api",
       "priceUsd": 1.78,
-      "isNew": true,
-      "delta": 1
+      "isNew": false,
+      "delta": 0
     },
     {
       "name": "Opposition Agent",
@@ -2942,18 +2843,6 @@
         "delta": 0
       },
       {
-        "name": "Jin-Gitaxias, Core Augur",
-        "manaCost": "{8}{U}{U}",
-        "qty": 1,
-        "group": "Creature",
-        "cmc": 10,
-        "image": "https://cards.scryfall.io/normal/front/1/4/14a360b6-c7b4-4b25-8288-b3bb8d527bda.jpg?1783935545",
-        "scryfallUri": "https://scryfall.com/card/ima/62/jin-gitaxias-core-augur?utm_source=api",
-        "priceUsd": 13.59,
-        "isNew": false,
-        "delta": 0
-      },
-      {
         "name": "Lightning Greaves",
         "manaCost": "{2}",
         "qty": 1,
@@ -3046,6 +2935,18 @@
         "image": "https://cards.scryfall.io/normal/front/c/8/c89c6895-b0f8-444a-9c89-c6b4fd027b3e.jpg?1783935537",
         "scryfallUri": "https://scryfall.com/card/ima/98/necropotence?utm_source=api",
         "priceUsd": 35.8,
+        "isNew": false,
+        "delta": 0
+      },
+      {
+        "name": "Notion Thief",
+        "manaCost": "{2}{U}{B}",
+        "qty": 1,
+        "group": "Creature",
+        "cmc": 4,
+        "image": "https://cards.scryfall.io/normal/front/f/6/f675f509-4343-4568-96dd-265626cb6c2b.jpg?1783929456",
+        "scryfallUri": "https://scryfall.com/card/znc/96/notion-thief?utm_source=api",
+        "priceUsd": 1.78,
         "isNew": false,
         "delta": 0
       },
@@ -3561,8 +3462,7 @@
         ],
         "description": "Activate Mox Amber by tapping it, adding {1}.\nCast the permanent by paying at most one colored mana.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Mox Amber by paying {0}\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/513-3682/",
-        "popularity": 69082
+        "url": "https://commanderspellbook.com/combo/513-3682/"
       },
       {
         "id": "4131-4547",
@@ -3578,8 +3478,7 @@
         ],
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat.",
         "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/4131-4547/",
-        "popularity": 68622
+        "url": "https://commanderspellbook.com/combo/4131-4547/"
       },
       {
         "id": "4131-4235",
@@ -3595,8 +3494,7 @@
         ],
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {3}.\nRings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability.\nResolve the copy of Basalt Monolith's last ability, untapping it.\nActivate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nResolve the Basalt Monolith ability from step 2, untapping it.\nRepeat.",
         "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/4131-4235/",
-        "popularity": 55098
+        "url": "https://commanderspellbook.com/combo/4131-4235/"
       },
       {
         "id": "542-5034",
@@ -3613,8 +3511,7 @@
         ],
         "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/542-5034/",
-        "popularity": 38482
+        "url": "https://commanderspellbook.com/combo/542-5034/"
       },
       {
         "id": "4131-5390",
@@ -3630,8 +3527,7 @@
         ],
         "description": "Activate Basalt Monolith's first activated ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {2}, untapping it.\nRepeat.",
         "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/4131-5390/",
-        "popularity": 26934
+        "url": "https://commanderspellbook.com/combo/4131-5390/"
       },
       {
         "id": "936-5069",
@@ -3649,8 +3545,7 @@
         ],
         "description": "Activate Duskmantle Guildmage's first ability by paying {1}{U}{B}, causing your opponent to lose life whenever a card is put into their graveyard this turn.\nActivate Duskmantle Guildmage's second ability by paying {2}{U}{B}, causing an opponent to mill two cards.\nDuskmantle Guildmage triggers twice.\nResolve the first trigger, causing the opponent to lose 1 life.\nMindcrank triggers, causing the opponent to mill a card.\nDuskmantle Guildmage triggers, causing the opponent to lose 1 life.\nRepeat from step 5 until the opponent has a life total of zero, causing them to lose the game.\nRepeat from step 2 for each other opponent.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/936-5069/",
-        "popularity": 20141
+        "url": "https://commanderspellbook.com/combo/936-5069/"
       },
       {
         "id": "2702-4992",
@@ -3667,8 +3562,7 @@
         ],
         "description": "All creatures your opponents control lose flying.\nStormtide prevents creatures without flying or islandwalk from attacking.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/2702-4992/",
-        "popularity": 14548
+        "url": "https://commanderspellbook.com/combo/2702-4992/"
       },
       {
         "id": "542-2364",
@@ -3685,8 +3579,7 @@
         ],
         "description": "Cast Mana Vault by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C}{C} from the battlefield to your hand.\nActivate Mana Vault by tapping it, adding {C}{C}{C}\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Mana Vault from the battlefield to your hand.\nRepeat.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/542-2364/",
-        "popularity": 14030
+        "url": "https://commanderspellbook.com/combo/542-2364/"
       },
       {
         "id": "513-1636",
@@ -3706,8 +3599,7 @@
         ],
         "description": "Activate any number of creatures you control by tapping them, adding an amount of mana.\nCast the creature from your hand by paying its mana cost.\nHullbreaker Horror triggers, returning another creature from the battlefield to your hand.\nResolve the creature spell. When it enters, Intruder Alarm triggers, untapping all creatures.\nRepeat.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/513-1636/",
-        "popularity": 12982
+        "url": "https://commanderspellbook.com/combo/513-1636/"
       },
       {
         "id": "4131-5149",
@@ -3723,8 +3615,7 @@
         ],
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/4131-5149/",
-        "popularity": 11274
+        "url": "https://commanderspellbook.com/combo/4131-5149/"
       },
       {
         "id": "4131-4684",
@@ -3740,8 +3631,7 @@
         ],
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {3}.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nMesmeric Orb triggers, causing you to mill a card.\nRepeat.",
         "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/4131-4684/",
-        "popularity": 10210
+        "url": "https://commanderspellbook.com/combo/4131-4684/"
       },
       {
         "id": "1177-2286",
@@ -3759,8 +3649,7 @@
         ],
         "description": "During your opponent's draw step, they draw a card, and Teferi's Puzzle Box triggers.\nResolve the Teferi's Puzzle Box trigger, causing the opponent to put the cards in their hand onto the bottom of their library and draw no cards due to Narset.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/1177-2286/",
-        "popularity": 8558
+        "url": "https://commanderspellbook.com/combo/1177-2286/"
       },
       {
         "id": "5078-5849",
@@ -3778,8 +3667,7 @@
         ],
         "description": "Activate Sensei's Divining Top's second ability by tapping it, causing you to draw a card and put Sensei's Divining Top from the battlefield on top of your library.\nCast Sensei's Divining Top from the top of your library by paying {0} due to Fortune Teller's Talent.\nRepeat.",
         "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/5078-5849/",
-        "popularity": 7964
+        "url": "https://commanderspellbook.com/combo/5078-5849/"
       },
       {
         "id": "1167-1384",
@@ -3796,8 +3684,24 @@
         ],
         "description": "Use Mindslaver's ability targeting an opponent.\nActivate Academy Ruins's ability targeting Mindslaver in graveyard.\nPass to opponent's turn.\nPass to your turn and draw Mindslaver.\nPlay Mindslaver, use it, and target it with Academy Ruins.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/1167-1384/",
-        "popularity": 7538
+        "url": "https://commanderspellbook.com/combo/1167-1384/"
+      },
+      {
+        "id": "2286-3221",
+        "cards": [
+          "Notion Thief",
+          "Teferi's Puzzle Box"
+        ],
+        "missing": [
+          "Teferi's Puzzle Box"
+        ],
+        "produces": [
+          "Opponents put all cards in hand on the bottom of their library on each of their draw steps",
+          "Lock"
+        ],
+        "description": "At the beginning of your opponent's draw step, after they draw their card, Teferi's Puzzle Box triggers, causing them to put the cards in their hand on the bottom of their library, then attempt to draw that many cards.\nNotion Thief's replacement effect causes you to draw that many cards instead.\nRepeat on each opponent's draw step.",
+        "bracketTag": "S",
+        "url": "https://commanderspellbook.com/combo/2286-3221/"
       },
       {
         "id": "1290-7848",
@@ -3816,8 +3720,7 @@
         ],
         "description": "Cause one or more opponents to lose life.\nThe Master of Lake-town triggers once for each life loss event, causing that player to mill cards equal to the amount of life lost.\nBloodchief Ascension triggers once for each card milled, causing that player to lose 2 life and you to gain 2 life for each trigger.\nRepeat from step 2.",
         "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/1290-7848/",
-        "popularity": 5885
+        "url": "https://commanderspellbook.com/combo/1290-7848/"
       },
       {
         "id": "876-4944",
@@ -3833,8 +3736,7 @@
         ],
         "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
         "bracketTag": "O",
-        "url": "https://commanderspellbook.com/combo/876-4944/",
-        "popularity": 4087
+        "url": "https://commanderspellbook.com/combo/876-4944/"
       },
       {
         "id": "328-1744",
@@ -3851,8 +3753,7 @@
         ],
         "description": "Cast Rite of Replication with kicker by paying {7}{U}{U}, creating five token copies of Gray Merchant of Asphodel.\nEach Gray Merchant of Asphodel enters the battlefield, triggering their abilities.\nResolve the first trigger, causing each opponent to lose life equal to your devotion to black, and causing you to gain that much life.\nRepeat step 3 for each remaining trigger.",
         "bracketTag": "C",
-        "url": "https://commanderspellbook.com/combo/328-1744/",
-        "popularity": 4039
+        "url": "https://commanderspellbook.com/combo/328-1744/"
       },
       {
         "id": "74-4131",
@@ -3868,8 +3769,7 @@
         ],
         "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}\r\nActivate Basalt Monolith's second ability by paying {3}\r\nLocus of Enlightenment triggers, untapping Basalt Monolith\r\nHolding priority, activate Basalt Monolith by tapping it, adding {C}{C}{C}\r\nResolve Basalt Monolith's ability from step 2, untapping it.\r\nRepeat",
         "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/74-4131/",
-        "popularity": 2680
+        "url": "https://commanderspellbook.com/combo/74-4131/"
       },
       {
         "id": "141-1744",
@@ -3888,31 +3788,13 @@
         ],
         "description": "Cast Rite of Replication by paying its mana cost, targeting a creature you control.\nHolding priority, cast Naru Meha either from your hand or from the command zone by paying {2}{U}{U} plus commander tax, if applicable.\nWhen Naru Meha enters the battlefield, it triggers, copying Rite of Replication, targeting Naru Meha.\nResolve the copy of Rite of Replication, creating a token copy of Naru Meha.\nPut either Naru Meha into your graveyard due to the legend rule.\nRepeat from step 3.",
         "bracketTag": "E",
-        "url": "https://commanderspellbook.com/combo/141-1744/",
-        "popularity": 2508
-      },
-      {
-        "id": "876-2904",
-        "cards": [
-          "Cephalid Illusionist",
-          "Lightning Greaves"
-        ],
-        "missing": [
-          "Cephalid Illusionist"
-        ],
-        "produces": [
-          "Infinite self-mill"
-        ],
-        "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting Cephalid Illusionist.\nCephalid Illusionist triggers, causing you to mill three cards.\nResolve the Lightning Greaves ability, attaching it to Cephalid Illusionist.\nRepeat.",
-        "bracketTag": "R",
-        "url": "https://commanderspellbook.com/combo/876-2904/",
-        "popularity": 2277
+        "url": "https://commanderspellbook.com/combo/141-1744/"
       }
     ]
   },
   "manaSuggestions": [
     {
-      "id": "8e7ed078-4a43-4ed2-86f2-2c6c3ae3d46b",
+      "id": "302433d9-72f3-4c0e-a6c5-c006ac887222",
       "reason": "[[Dimir Aqueduct]] always enters tapped; [[Otawara, Soaring City]] makes blue untapped.",
       "changes": [
         {
@@ -3988,7 +3870,7 @@
       ]
     },
     {
-      "id": "c7a61b9c-0035-4ccb-8598-e86aa620119b",
+      "id": "34edd9df-852b-49a0-8f99-ccce3669a6dc",
       "reason": "[[Dimir Guildgate]] always enters tapped; [[City of Brass]] makes black and blue untapped.",
       "changes": [
         {
@@ -4066,7 +3948,7 @@
       ]
     },
     {
-      "id": "1c499125-46db-4485-bdab-bd6e9e53084a",
+      "id": "a27c56f7-865b-4dff-bcf9-0749f040155c",
       "reason": "[[Salt Marsh]] always enters tapped; [[Cavern of Souls]] makes black and blue untapped.",
       "changes": [
         {
@@ -4227,7 +4109,7 @@
         "Windfall",
         "Narset, Parter of Veils"
       ],
-      "explanation": "Hits from [[Wrexial, the Risen Deep]] help charge [[Bloodchief Ascension]], which once active drains opponents for every card they discard to [[Windfall]]. [[Narset, Parter of Veils]] limits their redraw to at most one card, leaving them short on answers while stocking their graveyards with spells to steal."
+      "explanation": "In the suggested deck, hits from [[Wrexial, the Risen Deep]] help charge [[Bloodchief Ascension]], which once active drains opponents for every card they discard to [[Windfall]]. [[Narset, Parter of Veils]] limits their redraw to at most one card, leaving them short on answers while stocking their graveyards with spells to steal."
     },
     {
       "title": "Counter, Steal, Bounce",
@@ -4303,101 +4185,118 @@
         "Bolas's Citadel"
       ],
       "explanation": "Use [[Sensei's Divining Top]] to move spells you can cast with [[Bolas's Citadel]] ahead of lands you can't play. If none of the top three cards is useful, crack [[Polluted Delta]] to shuffle them away and look at a fresh three."
+    },
+    {
+      "title": "Bounce It, Bin It",
+      "cards": [
+        "Cyclonic Rift",
+        "Windfall",
+        "Notion Thief"
+      ],
+      "explanation": "Overload [[Cyclonic Rift]], then cast [[Windfall]] before opponents can redeploy the cards bounced to their hands. [[Notion Thief]] gives you their replacement draws, turning a temporary board reset into a board reset and a hand wipe."
+    },
+    {
+      "title": "Mill a Wheel, Steal the Draws",
+      "cards": [
+        "Wrexial, the Risen Deep",
+        "Mindcrank",
+        "Notion Thief"
+      ],
+      "explanation": "[[Mindcrank]] mills opponents when they take combat damage from [[Wrexial, the Risen Deep]], stocking their graveyards for later hits. If you mill a wheel or another spell that makes everyone draw, a later hit lets you cast it with [[Wrexial, the Risen Deep]] and take the opponents' draws with [[Notion Thief]]."
     }
   ],
   "howToPlay": {
     "original": {
-      "summary": "Steal instants and sorceries from opponents' graveyards with [[Wrexial, the Risen Deep]]. Finish with a huge [[Exsanguinate]] or the [[Bloodchief Ascension]] and [[Mindcrank]] combo.",
+      "summary": "Use [[Wrexial, the Risen Deep]] to cast your opponents’ spells from their graveyards for free. Finish with a huge [[Exsanguinate]] or the loop between [[Bloodchief Ascension]] and [[Mindcrank]].",
       "early": [
-        "Grab [[Urborg, Tomb of Yawgmoth]] or [[Cabal Coffers]] with [[Expedition Map]], whichever you're missing.",
-        "Fetch [[Watery Grave]] with [[Polluted Delta]] so [[Snuff Out]] can cost life instead of mana.",
-        "Play [[Bloodchief Ascension]] early and track opponents losing at least two life each turn."
+        "Lead with [[Arcane Signet]] to cover colored costs that [[Sol Ring]] can’t pay.",
+        "Find [[Cabal Coffers]] with [[Expedition Map]] once you have [[Urborg, Tomb of Yawgmoth]].",
+        "Use [[Mana Drain]] to counter a spell and help pay for [[Wrexial, the Risen Deep]]."
       ],
       "mid": [
-        "[[Urborg, Tomb of Yawgmoth]] powers [[Cabal Coffers]] and makes [[Wrexial, the Risen Deep]] unblockable.",
-        "Aim [[Wrexial, the Risen Deep]] at whoever has the best instant or sorcery to steal.",
-        "Let [[Dreamborn Muse]] fill graveyards for [[Drown in the Loch]] and [[Wrexial, the Risen Deep]]."
+        "With [[Urborg, Tomb of Yawgmoth]] out, aim [[Wrexial, the Risen Deep]] at the best graveyard.",
+        "Give [[Wrexial, the Risen Deep]] haste with [[Lightning Greaves]] to steal a spell right away.",
+        "Let [[Dreamborn Muse]] fill graveyards and give [[Drown in the Loch]] more targets."
       ],
       "late": [
-        "Alternate casting [[Sol Ring]] and [[Mana Vault]], bouncing the tapped rock with [[Hullbreaker Horror]].",
-        "With three counters on [[Bloodchief Ascension]], play [[Mindcrank]] and make an opponent lose life."
+        "With [[Hullbreaker Horror]], alternate casting [[Sol Ring]] and [[Mana Vault]], tapping each before bouncing it.",
+        "Once [[Bloodchief Ascension]] has three counters, chip in damage to start the [[Mindcrank]] loop.",
+        "Save two black mana for [[Exsanguinate]] when [[Hullbreaker Horror]] makes unlimited colorless mana."
       ],
       "winConditions": [
-        "Drain the table with [[Exsanguinate]] using [[Cabal Coffers]] or unlimited mana from [[Hullbreaker Horror]].",
-        "Drain opponents or mill them out with [[Bloodchief Ascension]] and [[Mindcrank]]."
+        "Drain the table with [[Exsanguinate]] powered by [[Cabal Coffers]] or [[Hullbreaker Horror]] loops.",
+        "Use [[Bloodchief Ascension]] and [[Mindcrank]] to drain opponents or empty their libraries."
       ],
       "keyCards": [
         {
           "name": "Wrexial, the Risen Deep",
-          "why": "Turns combat damage into free spells from the defender's graveyard."
+          "why": "Turns combat damage into free spells from the defending player’s graveyard."
         },
         {
           "name": "Urborg, Tomb of Yawgmoth",
-          "why": "Enables swampwalk and boosts [[Cabal Coffers]] by making lands Swamps."
+          "why": "Makes every land a Swamp for swampwalk and extra mana."
+        },
+        {
+          "name": "Sakashima the Impostor",
+          "why": "Copies your commander without losing either to the legend rule."
         },
         {
           "name": "Hullbreaker Horror",
-          "why": "Bounces threats and turns cheap mana rocks into unlimited mana."
+          "why": "Turns cheap mana rocks into a repeatable source of mana."
         },
         {
           "name": "Bloodchief Ascension",
-          "why": "Once charged, it drains opponents whenever cards hit their graveyards."
-        },
-        {
-          "name": "Mindcrank",
-          "why": "Turns opponents' life loss into mill, feeding [[Bloodchief Ascension]]."
+          "why": "At three counters, turns cards entering opposing graveyards into life loss."
         }
       ],
-      "mulligan": "Keep lands for both colors, a rock like [[Arcane Signet]], and interaction like [[Mana Drain]].",
+      "mulligan": "Keep two or three lands with access to both colors, acceleration like [[Arcane Signet]], and interaction like [[Mana Drain]].",
       "watchOut": [
-        "Graveyard hate starves [[Wrexial, the Risen Deep]] and weakens [[Drown in the Loch]].",
-        "Save two black mana for [[Exsanguinate]] because [[Sol Ring]] and [[Mana Vault]] make colorless mana.",
-        "Use [[Sakashima the Impostor]], not [[Clone]], to keep both copies of [[Wrexial, the Risen Deep]]."
+        "Graveyard exile can blank [[Wrexial, the Risen Deep]] and shrink [[Drown in the Loch]].",
+        "Copying [[Wrexial, the Risen Deep]] with [[Clone]] makes you lose one to the legend rule."
       ]
     },
     "optimized": {
-      "summary": "Slip [[Wrexial, the Risen Deep]] past blockers to cast instants and sorceries from opposing graveyards. Win with [[Bloodchief Ascension]] and [[Mindcrank]] or pour infinite mana into [[Exsanguinate]].",
+      "summary": "Mill opponents and steal their spells with [[Wrexial, the Risen Deep]]. Win with [[Bloodchief Ascension]] and [[Mindcrank]], or use a big mana turn to finish with [[Exsanguinate]].",
       "early": [
-        "Use [[Sol Ring]] for speed and [[Dimir Signet]] to cover your commander's colors.",
-        "Fetch [[Urborg, Tomb of Yawgmoth]] or [[Cabal Coffers]] with [[Expedition Map]].",
-        "Use [[Mana Drain]] on an instant or sorcery to fund your commander and stock graveyards."
+        "Fetch [[Watery Grave]] with [[Polluted Delta]] to get both colors from one land.",
+        "Find [[Urborg, Tomb of Yawgmoth]] or [[Cabal Coffers]] with [[Expedition Map]].",
+        "Counter an instant or sorcery with [[Mana Drain]] to fund [[Wrexial, the Risen Deep]]."
       ],
       "mid": [
-        "With [[Urborg, Tomb of Yawgmoth]], send [[Wrexial, the Risen Deep]] at the juiciest graveyard.",
-        "Cast [[Windfall]] with [[Notion Thief]] out to steal draws and stock graveyards.",
-        "Let [[Dreamborn Muse]] fill graveyards for your commander and strengthen [[Drown in the Loch]]."
+        "Use [[Urborg, Tomb of Yawgmoth]] to send [[Wrexial, the Risen Deep]] past blockers.",
+        "[[Dreamborn Muse]] stocks graveyards for [[Wrexial, the Risen Deep]] and strengthens [[Drown in the Loch]].",
+        "Flash in [[Notion Thief]] before [[Windfall]] to take your opponents' draws."
       ],
       "late": [
-        "With [[Hullbreaker Horror]], tap and recast [[Sol Ring]] and [[Mana Vault]], each bouncing the other.",
-        "Once [[Bloodchief Ascension]] has three counters, hit an opponent to start the [[Mindcrank]] loop."
+        "With [[Hullbreaker Horror]], alternate casting [[Mana Vault]] and [[Sol Ring]], tapping each before returning it.",
+        "Use [[Cabal Coffers]] with [[Urborg, Tomb of Yawgmoth]] to fuel [[Exsanguinate]] without the loop."
       ],
       "winConditions": [
-        "Drain the table with [[Exsanguinate]], saving two black mana when using the artifact loop.",
-        "The [[Bloodchief Ascension]] and [[Mindcrank]] loop drains opponents or leaves them unable to draw.",
-        "Five hits from [[Wrexial, the Risen Deep]] can eliminate a player through commander damage."
+        "With charged [[Bloodchief Ascension]] and [[Mindcrank]], make opponents lose life to start the drain loop.",
+        "Add two black mana to [[Hullbreaker Horror]]'s colorless loop and cast a lethal [[Exsanguinate]]."
       ],
       "keyCards": [
         {
           "name": "Urborg, Tomb of Yawgmoth",
-          "why": "Makes every land a Swamp for swampwalk and [[Cabal Coffers]]."
+          "why": "Opens attacks and turns every land you control into [[Cabal Coffers]] fuel."
         },
         {
-          "name": "Hullbreaker Horror",
-          "why": "Bounces your rocks for loops or opponents' spells for protection."
+          "name": "Mindcrank",
+          "why": "Turns damage into more spells for [[Wrexial, the Risen Deep]]."
         },
         {
-          "name": "Bloodchief Ascension",
-          "why": "Once charged, it drains opponents when cards enter their graveyards."
+          "name": "Tezzeret the Seeker",
+          "why": "Fetches missing combo artifacts or untaps [[Mana Vault]] for mana."
         },
         {
           "name": "Sakashima the Impostor",
-          "why": "Copies [[Wrexial, the Risen Deep]] while keeping a different name."
+          "why": "Copies [[Wrexial, the Risen Deep]] without triggering the legend rule."
         }
       ],
-      "mulligan": "Keep two or three lands, access to both colors, and acceleration like [[Dimir Signet]].",
+      "mulligan": "Keep two or three lands that cover both colors, early mana like [[Arcane Signet]], and interaction like [[Mana Drain]].",
       "watchOut": [
-        "Opponents can exile [[Wrexial, the Risen Deep]]’s target before you get to cast it.",
-        "Copying [[Wrexial, the Risen Deep]] with [[Clone]] makes you choose one to keep."
+        "Graveyard removal can erase your chosen spell before [[Wrexial, the Risen Deep]] can cast it.",
+        "A [[Clone]] copying [[Wrexial, the Risen Deep]] makes you lose one to the legend rule."
       ]
     }
   },
@@ -4897,11 +4796,6 @@
       "scryfallUri": "https://scryfall.com/card/trc/564/sunken-hollow?utm_source=api",
       "priceUsd": 0.32
     },
-    "Traumatize": {
-      "image": "https://cards.scryfall.io/normal/front/9/b/9b8784dd-83f9-41f8-aedc-f0f81073ffcb.jpg?1783939929",
-      "scryfallUri": "https://scryfall.com/card/m14/77/traumatize?utm_source=api",
-      "priceUsd": 3.28
-    },
     "Propaganda": {
       "image": "https://cards.scryfall.io/normal/front/a/c/ac943e31-26bc-4b54-b73f-460e6e402d86.jpg?1783903239",
       "scryfallUri": "https://scryfall.com/card/msc/151/propaganda?utm_source=api",
@@ -5046,11 +4940,6 @@
       "image": "https://cards.scryfall.io/normal/front/c/f/cf44910a-4e24-4e36-a58e-ae7f463db368.jpg?1783927563",
       "scryfallUri": "https://scryfall.com/card/c21/124/naru-meha-master-wizard?utm_source=api",
       "priceUsd": 1
-    },
-    "Cephalid Illusionist": {
-      "image": "https://cards.scryfall.io/normal/front/d/c/dceb8cf5-b31a-400e-aea5-ad0c3552d697.jpg?1783945165",
-      "scryfallUri": "https://scryfall.com/card/tor/28/cephalid-illusionist?utm_source=api",
-      "priceUsd": 1.12
     },
     "Bruvac the Grandiloquent": {
       "image": "https://cards.scryfall.io/normal/front/2/c/2ce2d73f-3f64-44db-a2bc-a8f4a37dc487.jpg?1783913340",
@@ -5424,6 +5313,25 @@
           "name": "Arcane Signet",
           "qty": 1,
           "reason": "A two-mana rock that accelerates your plays and fixes either color."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T20:57:22.597Z",
+      "request": "Swap: Jin-Gitaxias, Core Augur → Notion Thief",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Jin-Gitaxias, Core Augur",
+          "qty": 1,
+          "reason": "[[Notion Thief]] turns opposing draw engines into cards for you and makes [[Windfall]] a lopsided refill while still putting discarded spells into opposing graveyards. At four mana with flash, it is much easier to deploy while holding up interaction than [[Jin-Gitaxias, Core Augur]]."
+        },
+        {
+          "action": "add",
+          "name": "Notion Thief",
+          "qty": 1,
+          "reason": "[[Notion Thief]] turns opposing draw engines into cards for you and makes [[Windfall]] a lopsided refill while still putting discarded spells into opposing graveyards. At four mana with flash, it is much easier to deploy while holding up interaction than [[Jin-Gitaxias, Core Augur]]."
         }
       ]
     }
