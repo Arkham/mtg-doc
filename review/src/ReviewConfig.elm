@@ -61,7 +61,13 @@ rules =
     , NoUnused.CustomTypeConstructors.rule []
     , NoUnused.CustomTypeConstructorArgs.rule
     , NoUnused.Dependencies.rule
-    , NoUnused.Exports.rule
+    , -- Exports only tests use are dead code too.
+      NoUnused.Exports.defaults
+        |> NoUnused.Exports.reportUnusedProductionExports
+            { isProductionFile = \{ filePath, isInSourceDirectories } -> isInSourceDirectories && not (String.startsWith "tests/" filePath)
+            , exceptionsAre = []
+            }
+        |> NoUnused.Exports.toRule
     , NoUnused.Parameters.rule
     , NoUnused.Patterns.rule
     , NoUnused.Variables.rule

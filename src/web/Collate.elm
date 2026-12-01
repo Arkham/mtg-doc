@@ -1,4 +1,4 @@
-module Collate exposing (key, sortBy)
+module Collate exposing (key)
 
 {-| String order like JavaScript's `localeCompare` (Unicode's default collation), for sorting card
 names: letters ignore case and accents first, punctuation and spaces sort before digits, and
@@ -6,13 +6,6 @@ digits before letters. Case and accents only break ties.
 -}
 
 import Dict exposing (Dict)
-
-
-{-| Sorts by a name, computing each name's collation key once.
--}
-sortBy : (a -> String) -> List a -> List a
-sortBy name =
-    List.map (\x -> ( key (name x), x )) >> List.sortBy Tuple.first >> List.map Tuple.second
 
 
 {-| A string that sorts, as plain text, the way the names it was made from collate. Sorting by it

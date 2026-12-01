@@ -64,7 +64,7 @@ run value =
 
         Ok "sort" ->
             field "names" (D.list D.string)
-                |> Result.map (Collate.sortBy identity >> E.list E.string)
+                |> Result.map (List.sortBy Collate.key >> E.list E.string)
                 |> Result.withDefault E.null
 
         Ok "isBasicLand" ->

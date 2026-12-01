@@ -84,7 +84,7 @@ suite =
         , test "names sort like localeCompare: case and accents only break ties, punctuation first" <|
             \_ ->
                 [ "Lim-Dûl's Vault", "limb", "Limit", "Lim-Dul's Vault", "Æther Vial", "Aetherflux", "Ajani", "aether", "Assassin's Trophy", "Assassins" ]
-                    |> Collate.sortBy identity
+                    |> List.sortBy Collate.key
                     |> Expect.equal [ "aether", "Æther Vial", "Aetherflux", "Ajani", "Assassin's Trophy", "Assassins", "Lim-Dul's Vault", "Lim-Dûl's Vault", "limb", "Limit" ]
         , test "symbols are served from the site, including ones whose file name differs" <|
             \_ ->
