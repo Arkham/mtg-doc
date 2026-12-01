@@ -1732,7 +1732,6 @@ type alias DeckSummary =
     , colorIdentity : Maybe (List Color)
     , bracket : Maybe Bracket
     , landCount : Maybe Int
-    , priceUsd : Maybe Float
     , swapCount : Maybe Int
     , targetBracket : Maybe Bracket
     , cards : List String
@@ -1752,7 +1751,6 @@ deckSummaryDecoder =
         |> P.required "colorIdentity" (D.nullable (D.list colorDecoder))
         |> P.optional "bracket" (D.map Just bracketDecoder) Nothing
         |> P.optional "landCount" (D.map Just D.int) Nothing
-        |> P.optional "priceUsd" (D.map Just D.float) Nothing
         |> P.optional "swapCount" (D.map Just D.int) Nothing
         |> P.optional "targetBracket" (D.map Just bracketDecoder) Nothing
         |> P.required "cards" (D.list D.string)
@@ -1772,7 +1770,6 @@ encodeDeckSummary value =
             , Just ( "colorIdentity", Maybe.withDefault E.null (Maybe.map (E.list encodeColor) value.colorIdentity) )
             , Maybe.map (\v -> ( "bracket", encodeBracket v )) value.bracket
             , Maybe.map (\v -> ( "landCount", E.int v )) value.landCount
-            , Maybe.map (\v -> ( "priceUsd", E.float v )) value.priceUsd
             , Maybe.map (\v -> ( "swapCount", E.int v )) value.swapCount
             , Maybe.map (\v -> ( "targetBracket", encodeBracket v )) value.targetBracket
             , Just ( "cards", E.list E.string value.cards )

@@ -23,7 +23,6 @@ const deckLine = (d: DeckSummary) =>
   [
     d.bracket !== undefined && `bracket ${d.bracket}`,
     d.landCount !== undefined && `${d.landCount} lands`,
-    d.priceUsd !== undefined && `$${Math.round(d.priceUsd)}`,
     d.swapCount
       ? `${d.swapCount} suggested swaps${d.targetBracket ? ` for bracket ${d.targetBracket}` : ""}`
       : "",

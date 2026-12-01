@@ -423,7 +423,6 @@ deckCard env d =
                     (if d.hasReport then
                         [ Maybe.map (\b -> "Bracket " ++ String.fromInt (bracketToInt b)) d.bracket
                         , Maybe.map (\n -> String.fromInt n ++ " lands") d.landCount
-                        , Maybe.map (\p -> "$" ++ String.fromInt (round p)) d.priceUsd
                         ]
                             |> List.filterMap identity
                             |> String.join " · "

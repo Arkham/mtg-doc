@@ -48,7 +48,7 @@
                       "Lathril, Blade of the Elves"
               <div class="deck-card-body">
                 <span class="muted small">
-                  "Bracket 4 · 35 lands · $2279"
+                  "Bracket 4 · 35 lands"
                 <span class="deck-suggest">
                   <img alt="" height="18" src="./icon-64.png" width="18">
                   "14 suggested swaps for bracket 3"
@@ -70,4 +70,4 @@
                       "Lathril, Blade of the Elves"
               <div class="deck-card-body">
                 <span class="muted small">
-                  "Bracket 2 · 34 lands · $382"
+                  "Bracket 2 · 34 lands"

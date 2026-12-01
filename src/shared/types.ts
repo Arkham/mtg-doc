@@ -125,7 +125,6 @@ export interface DeckSummary {
   /** Stats of the deck as submitted; the swaps are only suggestions. */
   bracket?: Bracket;
   landCount?: Int;
-  priceUsd?: number;
   swapCount?: Int;
   /** Bracket the suggested swaps aim for. */
   targetBracket?: Bracket;

@@ -261,7 +261,6 @@ export async function listDecks(): Promise<DeckSummary[]> {
           : null,
         bracket: report?.bracket?.before.bracket,
         landCount: report?.before.mana.landCount,
-        priceUsd: report?.before.totalPriceUsd,
         swapCount: report?.swaps.length,
         targetBracket: report?.bracket?.target,
         cards: list
