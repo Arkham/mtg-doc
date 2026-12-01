@@ -74,6 +74,9 @@ jobs:
         with:
           path: ~/.elm
           key: elm-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
+      # The fallback font the ubuntu runner draws the ♛ with, which the image lacks; the test that
+      # lines it up with its label measures its pixels.
+      - run: apt-get update && apt-get install -y --no-install-recommends fonts-dejavu-core
       - run: pnpm install --frozen-lockfile
       - run: pnpm test:e2e --project ${{ matrix.project }}
       - uses: actions/upload-artifact@v4
