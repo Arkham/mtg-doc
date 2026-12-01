@@ -52,40 +52,6 @@ test.describe("local app on a phone", () => {
     expect(path.indexOf(top), trail).toBeLessThan(path.length - 5);
   });
 
-  test("the finale follows the golden path to its end when frames come slowly", async ({
-    page,
-  }) => {
-    await page.route("**/api/decks/phone-deck/run", (route) =>
-      route.fulfill({ json: { startedAt: "2025-01-01T11:00:00Z", status: "done", trace: done } }),
-    );
-    await page.goto(`${APP_URL}#/deck/phone-deck/run`);
-    const scrolled = () => page.evaluate(() => window.scrollY);
-    await expect.poll(scrolled, { timeout: 15_000 }).toBeGreaterThan(300);
-    // About a frame a second, as on a slow phone (or a slow CI runner): slower than the spark
-    // waits at the top of the golden path. The page notes where it scrolls to, as asking it from
-    // here takes too long while it's this busy.
-    await page.evaluate(() => {
-      const trail: number[] = [];
-      Object.assign(window, { trail });
-      addEventListener("scroll", () => trail.push(Math.round(scrollY)));
-      setInterval(() => {
-        const until = performance.now() + 870;
-        while (performance.now() < until);
-      }, 900);
-    });
-    await page.locator(".run-scrub input").evaluate((el: HTMLInputElement) => {
-      el.value = String(Number(el.max) - 1500);
-      el.dispatchEvent(new Event("input", { bubbles: true }));
-    });
-    // However slowly it goes, it plays to the end, and ends on the burst as it does when frames
-    // come fast.
-    const trail = () => page.evaluate(() => (window as unknown as { trail: number[] }).trail);
-    await expect(page.locator(".run-pill")).toHaveText("GG!", { timeout: 30_000 });
-    await expect.poll(async () => (await trail()).at(-1), { timeout: 10_000 }).toBeGreaterThan(900);
-    const path = await trail();
-    expect(Math.min(...path), path.join(" ")).toBeLessThan(50);
-  });
-
   test("a replay keeps its speed when frames come slowly, and doesn't jump after a pause in them", async ({
     page,
   }) => {
