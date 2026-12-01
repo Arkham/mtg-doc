@@ -251,49 +251,52 @@ export function byPower(a: DeckSummary, b: DeckSummary): number {
 
 export async function listDecks(): Promise<DeckSummary[]> {
   await fs.mkdir(config.decksDir, { recursive: true });
-  const out: DeckSummary[] = [];
-  for (const d of await fs.readdir(config.decksDir, { withFileTypes: true })) {
-    if (!d.isDirectory()) continue;
-    try {
-      const meta = await readMeta(d.name);
-      const report = await readReport(d.name).catch(() => null);
-      const list = await readInitial(d.name).then(parseDecklist, () => null);
-      out.push({
-        slug: meta.slug,
-        commanders: meta.commanders,
-        format: meta.format,
-        createdAt: meta.createdAt,
-        hasReport: report !== null,
-        image: meta.image,
-        colorIdentity: report
-          ? COLORS.filter((c) => report.commanderCards.some((k) => k.colorIdentity.includes(c)))
-          : null,
-        bracket: report?.bracket?.before.bracket,
-        power: report?.bracket?.before.power,
-        gameChangerCount: report?.bracket?.before.gameChangers.length,
-        landCount: report?.before.mana.landCount,
-        rampCount: report?.before.mana.rampCount,
-        avgManaValue: report?.before.mana.avgCmc,
-        curve: report?.before.mana.curve,
-        swapCount: report?.swaps.length,
-        targetBracket: report?.bracket?.target,
-        cards: list
-          ? [...new Set([...list.commanders, ...list.entries.map((e) => e.name)])].sort()
-          : [],
-        commanderPreviews: report
-          ? Object.fromEntries(
-              report.commanderCards.map((c) => [
-                c.name,
-                { image: c.image, scryfallUri: c.scryfallUri },
-              ]),
-            )
-          : undefined,
-      });
-    } catch {
-      // Folders without deck.json aren't managed by the app.
-    }
-  }
-  return out.sort(byPower);
+  const dirs = (await fs.readdir(config.decksDir, { withFileTypes: true })).filter((d) =>
+    d.isDirectory(),
+  );
+  // Folders without deck.json aren't managed by the app.
+  const summaries = await Promise.all(dirs.map((d) => summarize(d.name).catch(() => null)));
+  return summaries.filter((s): s is DeckSummary => s !== null).sort(byPower);
+}
+
+/** A deck folder's summary for the home page. */
+async function summarize(slug: string): Promise<DeckSummary> {
+  const meta = await readMeta(slug);
+  const [report, list] = await Promise.all([
+    readReport(slug).catch(() => null),
+    readInitial(slug).then(parseDecklist, () => null),
+  ]);
+  return {
+    slug: meta.slug,
+    commanders: meta.commanders,
+    format: meta.format,
+    createdAt: meta.createdAt,
+    hasReport: report !== null,
+    image: meta.image,
+    colorIdentity: report
+      ? COLORS.filter((c) => report.commanderCards.some((k) => k.colorIdentity.includes(c)))
+      : null,
+    bracket: report?.bracket?.before.bracket,
+    power: report?.bracket?.before.power,
+    gameChangerCount: report?.bracket?.before.gameChangers.length,
+    landCount: report?.before.mana.landCount,
+    rampCount: report?.before.mana.rampCount,
+    avgManaValue: report?.before.mana.avgCmc,
+    curve: report?.before.mana.curve,
+    swapCount: report?.swaps.length,
+    targetBracket: report?.bracket?.target,
+    cards: list
+      ? [...new Set([...list.commanders, ...list.entries.map((e) => e.name)])].sort()
+      : [],
+    commanderPreviews: report
+      ? Object.fromEntries(
+          report.commanderCards.map((c) => [
+            c.name,
+            { image: c.image, scryfallUri: c.scryfallUri },
+          ]),
+        )
+      : undefined,
+  };
 }
 
 /** Consistency problems in a deck folder's saved report and list (see `checkReport`). */

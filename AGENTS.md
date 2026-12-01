@@ -228,7 +228,7 @@ decks/             user decks, one folder per commander (initial.txt, optimized.
 
 - Everything we publish must be accessible to AI agents and other readers that don't run
   JavaScript, starting from whatever link a user copies out of the address bar. On the static site
-  every route is a real path (`decks/<slug>/`, `.../optimized/`, `.../rule0/`, see `src/web/routes.ts`),
+  every route is a real path (`decks/<slug>/`, `.../optimized/`, `.../run/`, see `src/web/routes.ts`),
   and the build writes each one as the app shell with the deck's full report as plain HTML inside
   `#root`, under a `<base>` that points at the site root. Hash links (`#/deck/<slug>`) never reach
   the server, so the app only reads them to move old links onto real paths. There's also an

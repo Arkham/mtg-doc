@@ -26,8 +26,8 @@ export function routeHref(route: Route, isStatic: boolean): string {
 }
 
 function fromParts([page, a, b]: string[], isStatic: boolean): Route {
-  // Links to the old pre-game summary page (…/rule0) land on the deck.
   if (page === (isStatic ? "decks" : "deck") && a && b === "run") return { page: "run", slug: a };
+  // Any other view, like the pre-game summary page links once had (…/rule0), lands on the deck.
   if (page === (isStatic ? "decks" : "deck") && a)
     return { page: "deck", slug: a, view: b === "optimized" ? "optimized" : "current" };
   if (page === "job" && a && b && !isStatic) return { page: "job", slug: a, jobId: b };

@@ -196,8 +196,8 @@ init flags =
     )
 
 
-{-| The page for a route. A deck's page stays as it is between decks and views, like the old UI's
-did; other pages start afresh.
+{-| The page for a route. A deck's page stays as it is between decks and views; other pages
+start afresh.
 -}
 enter : Route -> Model -> ( Model, Cmd Msg )
 enter route model =
