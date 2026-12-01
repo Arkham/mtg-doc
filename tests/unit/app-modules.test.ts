@@ -255,6 +255,10 @@ describe("agent pages", () => {
       hasReport: true,
       image: null,
       bracket: 3,
+      gameChangerCount: 1,
+      landCount: 36,
+      rampCount: 10,
+      avgManaValue: 3.21,
       swapCount: 2,
       targetBracket: 2,
       cards: [],
@@ -276,6 +280,9 @@ describe("agent pages", () => {
     // The app shell boots from the page, with relative URLs pinned to the site root.
     assert.match(page, /<head>\s*<base href="..\/..\/" \/>/);
     assert.equal(page.match(/<script/g)!.length, 1);
-    assert.match(llmsTxt([summary]), /bracket 3, 2 suggested swaps for bracket 2/);
+    assert.match(
+      llmsTxt([summary]),
+      /bracket 3, 1 Game Changer, 36 lands, 10 ramp, average mana value 3.21, 2 suggested swaps for bracket 2/,
+    );
   });
 });

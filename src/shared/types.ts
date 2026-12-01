@@ -124,7 +124,14 @@ export interface DeckSummary {
   colorIdentity: Color[] | null;
   /** Stats of the deck as submitted; the swaps are only suggestions. */
   bracket?: Bracket;
+  /** 0-100 heuristic power estimate. */
+  power?: number;
+  gameChangerCount?: Int;
   landCount?: Int;
+  rampCount?: Int;
+  avgManaValue?: number;
+  /** Spells by mana value, `7+` for seven and up. */
+  curve?: Record<string, Int>;
   swapCount?: Int;
   /** Bracket the suggested swaps aim for. */
   targetBracket?: Bracket;

@@ -22,7 +22,11 @@ const SITE_INTRO =
 const deckLine = (d: DeckSummary) =>
   [
     d.bracket !== undefined && `bracket ${d.bracket}`,
+    d.gameChangerCount !== undefined &&
+      `${d.gameChangerCount} Game Changer${d.gameChangerCount === 1 ? "" : "s"}`,
     d.landCount !== undefined && `${d.landCount} lands`,
+    d.rampCount !== undefined && `${d.rampCount} ramp`,
+    d.avgManaValue !== undefined && `average mana value ${d.avgManaValue}`,
     d.swapCount
       ? `${d.swapCount} suggested swaps${d.targetBracket ? ` for bracket ${d.targetBracket}` : ""}`
       : "",

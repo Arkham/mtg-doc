@@ -1156,6 +1156,120 @@ textarea.decklist {
   flex-direction: column;
   gap: var(--sp-3);
 }
+.deck-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background:
+    radial-gradient(
+      120% 140% at 0% 0%,
+      color-mix(in srgb, var(--aura-1) 9%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      120% 140% at 100% 100%,
+      color-mix(in srgb, var(--aura-3) 9%, transparent),
+      transparent 60%
+    ),
+    var(--raised);
+}
+.deck-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px 11px;
+  min-width: 0;
+}
+.deck-stat + .deck-stat {
+  border-left: 1px solid var(--line);
+}
+.deck-stat-label {
+  font-size: var(--fs-2xs);
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.deck-stat-value {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+}
+.deck-stat-value strong {
+  font-size: var(--fs-lg);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.deck-stat-value span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--fs-xs);
+  color: var(--text-2);
+}
+.deck-stat-foot {
+  font-size: var(--fs-xs);
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+.deck-power,
+.mini-curve {
+  display: flex;
+  gap: 3px;
+  height: 18px;
+  align-items: flex-end;
+}
+.deck-power {
+  --c: #8a91a8;
+  gap: 8px;
+  align-items: center;
+}
+.deck-power-track {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.deck-power-track > div {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--c) 35%, transparent), var(--c));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--c) 45%, transparent);
+}
+.deck-power > span {
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  color: var(--c);
+  font-variant-numeric: tabular-nums;
+}
+.deck-power.b1 {
+  --c: #9fd3e8;
+}
+.deck-power.b2 {
+  --c: #7fd49b;
+}
+.deck-power.b3 {
+  --c: #ebc876;
+}
+.deck-power.b4 {
+  --c: #f29a5a;
+}
+.deck-power.b5 {
+  --c: #f06272;
+}
+.mini-curve i {
+  flex: 1;
+  border-radius: 2px 2px 1px 1px;
+  background: linear-gradient(
+    0deg,
+    color-mix(in srgb, var(--aura-1) 55%, transparent),
+    color-mix(in srgb, var(--aura-3) 90%, white 10%)
+  );
+}
 .deck-suggest {
   display: inline-flex;
   align-items: center;

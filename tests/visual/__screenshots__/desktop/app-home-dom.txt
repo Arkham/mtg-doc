@@ -68,8 +68,41 @@ Deck
                     <a href="https://scryfall.com/card/fdn/242/lathril-blade-of-the-elves?utm_source=api" rel="noreferrer" target="_blank">
                       "Lathril, Blade of the Elves"
               <div class="deck-card-body">
-                <span class="muted small">
-                  "Bracket 4 · 35 lands"
+                <div class="deck-stats">
+                  <div class="deck-stat">
+                    <span class="deck-stat-label">
+                      "Bracket"
+                    <div class="deck-stat-value">
+                      <strong>
+                        "4"
+                      <span>
+                        "Optimized"
+                    <div class="deck-power b4" title="Power score, out of 100">
+                      <div class="deck-power-track">
+                        <div style="width: 67%">
+                      <span>
+                        "67"
+                    <span class="deck-stat-foot">
+                      "6 Game Changers"
+                  <div class="deck-stat">
+                    <span class="deck-stat-label">
+                      "Curve"
+                    <div class="deck-stat-value">
+                      <strong>
+                        "3.06"
+                      <span>
+                        "Average MV"
+                    <div aria-hidden="true" class="mini-curve">
+                      <i style="height: 6%">
+                      <i style="height: 50%">
+                      <i style="height: 72.2222%">
+                      <i style="height: 100%">
+                      <i style="height: 94.4444%">
+                      <i style="height: 27.7778%">
+                      <i style="height: 6%">
+                      <i style="height: 6%">
+                    <span class="deck-stat-foot">
+                      "35 lands · 15 ramp"
                 <span class="deck-suggest">
                   <img alt="" height="18" src="./icon-64.png" width="18">
                   "14 suggested swaps for bracket 3"
@@ -90,8 +123,41 @@ Deck
                     <a href="https://scryfall.com/card/fdn/242/lathril-blade-of-the-elves?utm_source=api" rel="noreferrer" target="_blank">
                       "Lathril, Blade of the Elves"
               <div class="deck-card-body">
-                <span class="muted small">
-                  "Bracket 2 · 34 lands"
+                <div class="deck-stats">
+                  <div class="deck-stat">
+                    <span class="deck-stat-label">
+                      "Bracket"
+                    <div class="deck-stat-value">
+                      <strong>
+                        "2"
+                      <span>
+                        "Core"
+                    <div class="deck-power b2" title="Power score, out of 100">
+                      <div class="deck-power-track">
+                        <div style="width: 34%">
+                      <span>
+                        "34"
+                    <span class="deck-stat-foot">
+                      "No Game Changers"
+                  <div class="deck-stat">
+                    <span class="deck-stat-label">
+                      "Curve"
+                    <div class="deck-stat-value">
+                      <strong>
+                        "3.32"
+                      <span>
+                        "Average MV"
+                    <div aria-hidden="true" class="mini-curve">
+                      <i style="height: 6%">
+                      <i style="height: 35%">
+                      <i style="height: 50%">
+                      <i style="height: 100%">
+                      <i style="height: 90%">
+                      <i style="height: 30%">
+                      <i style="height: 10%">
+                      <i style="height: 10%">
+                    <span class="deck-stat-foot">
+                      "34 lands · 16 ramp"
                 <span class="deck-suggest">
                   <img alt="" height="18" src="./icon-64.png" width="18">
                   "9 suggested swaps for bracket 2"

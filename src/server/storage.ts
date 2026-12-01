@@ -260,7 +260,12 @@ export async function listDecks(): Promise<DeckSummary[]> {
           ? COLORS.filter((c) => report.commanderCards.some((k) => k.colorIdentity.includes(c)))
           : null,
         bracket: report?.bracket?.before.bracket,
+        power: report?.bracket?.before.power,
+        gameChangerCount: report?.bracket?.before.gameChangers.length,
         landCount: report?.before.mana.landCount,
+        rampCount: report?.before.mana.rampCount,
+        avgManaValue: report?.before.mana.avgCmc,
+        curve: report?.before.mana.curve,
         swapCount: report?.swaps.length,
         targetBracket: report?.bracket?.target,
         cards: list

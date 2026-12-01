@@ -418,19 +418,19 @@ deckCard env d =
                 )
             ]
         , div [ class "deck-card-body" ]
-            [ span [ class "muted small" ]
-                [ text
-                    (if d.hasReport then
-                        [ Maybe.map (\b -> "Bracket " ++ String.fromInt (bracketToInt b)) d.bracket
-                        , Maybe.map (\n -> String.fromInt n ++ " lands") d.landCount
-                        ]
-                            |> List.filterMap identity
-                            |> String.join " · "
+            [ if d.hasReport then
+                div [ class "deck-stats" ]
+                    [ case d.bracket of
+                        Just b ->
+                            powerStat b d.power d.gameChangerCount
 
-                     else
-                        "Not analyzed yet"
-                    )
-                ]
+                        Nothing ->
+                            text ""
+                    , manaStat d
+                    ]
+
+              else
+                span [ class "muted small" ] [ text "Not analyzed yet" ]
             , case d.swapCount of
                 Just n ->
                     if n /= 0 then
@@ -460,6 +460,80 @@ deckCard env d =
 
                 Nothing ->
                     text ""
+            ]
+        ]
+
+
+powerStat : Bracket -> Maybe Float -> Maybe Int -> Html msg
+powerStat bracket power gameChangers =
+    div [ class "deck-stat" ]
+        [ span [ class "deck-stat-label" ] [ text "Bracket" ]
+        , div [ class "deck-stat-value" ]
+            [ strong [] [ text (String.fromInt (bracketToInt bracket)) ]
+            , span [] [ text (Bracket.names bracket) ]
+            ]
+        , case power of
+            Just score ->
+                div [ class ("deck-power b" ++ String.fromInt (bracketToInt bracket)), attribute "title" "Power score, out of 100" ]
+                    [ div [ class "deck-power-track" ]
+                        [ div [ style "width" (String.fromFloat (clamp 4 100 score) ++ "%") ] [] ]
+                    , span [] [ text (String.fromInt (round score)) ]
+                    ]
+
+            Nothing ->
+                text ""
+        , case gameChangers of
+            Just n ->
+                span [ class "deck-stat-foot" ]
+                    [ text
+                        (case n of
+                            0 ->
+                                "No Game Changers"
+
+                            1 ->
+                                "1 Game Changer"
+
+                            _ ->
+                                String.fromInt n ++ " Game Changers"
+                        )
+                    ]
+
+            Nothing ->
+                text ""
+        ]
+
+
+manaStat : DeckSummary -> Html msg
+manaStat d =
+    let
+        buckets =
+            List.map String.fromInt (List.range 0 6) ++ [ "7+" ]
+
+        counts =
+            List.map (\k -> d.curve |> Maybe.andThen (Dict.get k) |> Maybe.withDefault 0) buckets
+
+        peak =
+            List.maximum counts |> Maybe.withDefault 0 |> max 1
+    in
+    div [ class "deck-stat" ]
+        [ span [ class "deck-stat-label" ] [ text "Curve" ]
+        , div [ class "deck-stat-value" ]
+            [ strong [] [ text (d.avgManaValue |> Maybe.map String.fromFloat |> Maybe.withDefault "–") ]
+            , span [] [ text "Average MV" ]
+            ]
+        , div [ class "mini-curve", attribute "aria-hidden" "true" ]
+            (List.map
+                (\n -> Html.i [ style "height" (String.fromFloat (max 6 (toFloat n / toFloat peak * 100)) ++ "%") ] [])
+                counts
+            )
+        , span [ class "deck-stat-foot" ]
+            [ text
+                ([ Maybe.map (\n -> String.fromInt n ++ " lands") d.landCount
+                 , Maybe.map (\n -> String.fromInt n ++ " ramp") d.rampCount
+                 ]
+                    |> List.filterMap identity
+                    |> String.join " · "
+                )
             ]
         ]
 

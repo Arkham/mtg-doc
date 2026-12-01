@@ -1715,6 +1715,10 @@ encodeDeckStatus value =
 
 bracket: Stats of the deck as submitted; the swaps are only suggestions.
 
+power: 0-100 heuristic power estimate.
+
+curve: Spells by mana value, `7+` for seven and up.
+
 targetBracket: Bracket the suggested swaps aim for.
 
 cards: Every card in the deck as submitted, commanders included, for the card search.
@@ -1731,7 +1735,12 @@ type alias DeckSummary =
     , image : Maybe String
     , colorIdentity : Maybe (List Color)
     , bracket : Maybe Bracket
+    , power : Maybe Float
+    , gameChangerCount : Maybe Int
     , landCount : Maybe Int
+    , rampCount : Maybe Int
+    , avgManaValue : Maybe Float
+    , curve : Maybe (Dict String Int)
     , swapCount : Maybe Int
     , targetBracket : Maybe Bracket
     , cards : List String
@@ -1750,7 +1759,12 @@ deckSummaryDecoder =
         |> P.required "image" (D.nullable D.string)
         |> P.required "colorIdentity" (D.nullable (D.list colorDecoder))
         |> P.optional "bracket" (D.map Just bracketDecoder) Nothing
+        |> P.optional "power" (D.map Just D.float) Nothing
+        |> P.optional "gameChangerCount" (D.map Just D.int) Nothing
         |> P.optional "landCount" (D.map Just D.int) Nothing
+        |> P.optional "rampCount" (D.map Just D.int) Nothing
+        |> P.optional "avgManaValue" (D.map Just D.float) Nothing
+        |> P.optional "curve" (D.map Just (D.dict D.int)) Nothing
         |> P.optional "swapCount" (D.map Just D.int) Nothing
         |> P.optional "targetBracket" (D.map Just bracketDecoder) Nothing
         |> P.required "cards" (D.list D.string)
@@ -1769,7 +1783,12 @@ encodeDeckSummary value =
             , Just ( "image", Maybe.withDefault E.null (Maybe.map E.string value.image) )
             , Just ( "colorIdentity", Maybe.withDefault E.null (Maybe.map (E.list encodeColor) value.colorIdentity) )
             , Maybe.map (\v -> ( "bracket", encodeBracket v )) value.bracket
+            , Maybe.map (\v -> ( "power", E.float v )) value.power
+            , Maybe.map (\v -> ( "gameChangerCount", E.int v )) value.gameChangerCount
             , Maybe.map (\v -> ( "landCount", E.int v )) value.landCount
+            , Maybe.map (\v -> ( "rampCount", E.int v )) value.rampCount
+            , Maybe.map (\v -> ( "avgManaValue", E.float v )) value.avgManaValue
+            , Maybe.map (\v -> ( "curve", E.dict identity E.int v )) value.curve
             , Maybe.map (\v -> ( "swapCount", E.int v )) value.swapCount
             , Maybe.map (\v -> ( "targetBracket", encodeBracket v )) value.targetBracket
             , Just ( "cards", E.list E.string value.cards )
