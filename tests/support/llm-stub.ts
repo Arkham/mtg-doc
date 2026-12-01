@@ -225,6 +225,8 @@ function answer(body: Record<string, unknown>, text: string, hasImage: boolean):
         }),
       );
     }
+    if (/don't want the land swap/i.test(last))
+      return message(JSON.stringify({ reply: "Dropping it.", changes: [], declineLandSwaps: [1] }));
     if (/run it again/i.test(last))
       return message(
         JSON.stringify({ reply: "Same settings, fresh run?", changes: [], rerun: {} }),

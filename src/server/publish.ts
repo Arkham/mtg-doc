@@ -18,6 +18,7 @@ export function withoutSuggestions(r: Report): Report {
     swaps: [],
     edits: [],
     manaSuggestions: [],
+    declinedLands: [],
     warnings: [],
     decklist: o.decklist,
     combosPresent: o.combosPresent,

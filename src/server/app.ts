@@ -8,6 +8,7 @@ import { config, llmEnabled } from "./config.ts";
 import {
   applyChatChanges,
   applyManaSuggestion,
+  declineManaSuggestion,
   applySwap,
   declineSwap,
   chatAboutDeck,
@@ -346,6 +347,15 @@ export function createApp() {
     wrap(async (req, res) =>
       res.status(202).json({
         editId: await applyManaSuggestion(String(req.params.slug), String(req.params.id)),
+      }),
+    ),
+  );
+
+  app.post(
+    "/api/decks/:slug/mana-suggestions/:id/decline",
+    wrap(async (req, res) =>
+      res.status(202).json({
+        editId: await declineManaSuggestion(String(req.params.slug), String(req.params.id)),
       }),
     ),
   );

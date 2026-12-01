@@ -203,6 +203,43 @@ describe("deck chat without an LLM", () => {
     assert.equal(again.status, 404);
   });
 
+  test("a declined land swap is dropped and its land never suggested again", async () => {
+    const { suggestManaFixes } = await import("../../src/server/mana-advice.ts");
+    const { loadDeck } = await import("../../src/server/pipeline.ts");
+    const { deck } = await loadDeck(slug, "optimized.txt");
+    const identity = [...new Set(deck.commanders.flatMap((c) => c.colorIdentity))];
+    const plan = (declined?: string[]) =>
+      suggestManaFixes({
+        deck,
+        identity,
+        avgLands: null,
+        budgetPerCard: null,
+        violation: () => null,
+        locked: new Set(),
+        declined,
+      });
+    const [first] = await plan();
+    assert.ok(first, "the fixture deck has a land swap to suggest");
+    const land = first.changes.find((c) => c.action === "add")!.name;
+    assert.ok(!(await plan([land])).some((m) => m.changes.some((c) => c.name === land)));
+
+    const file = path.join(config.decksDir, slug, "report.json");
+    const report = JSON.parse(await fs.readFile(file, "utf8")) as Report;
+    await fs.writeFile(file, JSON.stringify({ ...report, manaSuggestions: [first] }));
+    const { report: after } = await applied(
+      await fetch(`${base}/api/decks/${slug}/mana-suggestions/${first.id}/decline`, {
+        method: "POST",
+      }),
+    );
+    assert.deepEqual(after.manaSuggestions, []);
+    assert.ok(after.declinedLands!.includes(land));
+    assert.deepEqual(after.decklist, report.decklist, "neither list changes");
+    const again = await fetch(`${base}/api/decks/${slug}/mana-suggestions/${first.id}/decline`, {
+      method: "POST",
+    });
+    assert.equal(again.status, 404);
+  });
+
   test("invalid changes are rejected with a reason", async () => {
     const reply = await say(
       "add Counterspell; remove Definitely Not A Card; add Lathril, Blade of the Elves",

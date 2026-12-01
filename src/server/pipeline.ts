@@ -234,6 +234,7 @@ async function pinnedStart(slug: string, submitted: Deck) {
     ...pinEdits(submitted, previous.swaps, cards, chatEdits),
     chatEdits,
     edits: previous.edits ?? [],
+    declinedLands: previous.declinedLands ?? [],
   };
 }
 
@@ -295,7 +296,7 @@ async function run(job: Job, opts: RunOptions) {
           ? {
               ...settings,
               locked: [...new Set([...settings.locked, ...pinned.added])],
-              excluded: pinned.removed,
+              excluded: [...pinned.removed, ...pinned.declinedLands],
             }
           : { ...settings };
         const identity = identityOf(deck.commanders);
@@ -682,6 +683,7 @@ async function run(job: Job, opts: RunOptions) {
             manaSuggestions,
             synergies: done[Task.Synergies],
             ...(pinned?.edits.length ? { edits: pinned.edits } : {}),
+            ...(pinned?.declinedLands.length ? { declinedLands: pinned.declinedLands } : {}),
             // Built when the report is saved, from everything it ends up naming.
             cardIndex: {},
           };
@@ -847,7 +849,10 @@ async function fixAndVerify(
     : { deck: landFix.deck, swaps: [] };
   // Replace tapped/colorless lands and fix color shortfalls with better lands, then keep a few
   // more improvements as suggestions the user can apply.
-  const lands = isCommander ? [...ctx.candidates.map((c) => c.card), ...landPool] : [];
+  const excluded = new Set(options.excluded);
+  const lands = isCommander
+    ? [...ctx.candidates.map((c) => c.card), ...landPool].filter((c) => !excluded.has(c.name))
+    : [];
   const value = new Map([...ctx.scored, ...ctx.candidates].map((c) => [c.card.name, c.score]));
   const manaFixed = isCommander
     ? planManaFixes({

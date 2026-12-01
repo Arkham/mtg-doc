@@ -12,6 +12,7 @@ module Api exposing
     , deck
     , deckUrl
     , decksUnlessKnown
+    , declineManaSuggestion
     , declineSwap
     , edit
     , fileText
@@ -264,6 +265,13 @@ editId =
 applyManaSuggestion : Slug -> String -> (Result_ String -> msg) -> Cmd msg
 applyManaSuggestion slug id =
     postEmpty (deckPath slug ++ "/mana-suggestions/" ++ id ++ "/apply") editId
+
+
+{-| Declines one of the suggested land swaps: it's dropped, and its land never suggested again.
+-}
+declineManaSuggestion : Slug -> String -> (Result_ String -> msg) -> Cmd msg
+declineManaSuggestion slug id =
+    postEmpty (deckPath slug ++ "/mana-suggestions/" ++ id ++ "/decline") editId
 
 
 {-| Makes one of the doc's swaps in the deck as submitted.

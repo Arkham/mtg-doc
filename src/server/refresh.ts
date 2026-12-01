@@ -176,6 +176,7 @@ async function refreshed(
           budgetTotal: meta.options.budgetTotal ?? null,
         }),
         locked: new Set([...meta.options.locked, ...commanders]),
+        declined: report.declinedLands,
       }).catch(() => applicableManaSuggestions(report.manaSuggestions, next) ?? [])
     : [];
   const present = keepPresentSynergies(report.synergies, next);

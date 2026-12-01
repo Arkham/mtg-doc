@@ -2625,6 +2625,8 @@ synergies: Strong non-combo interactions in the deck (needs an LLM).
 
 manaSuggestions: Land swaps that would still improve the mana base; recomputed after every edit.
 
+declinedLands: Lands from suggested land swaps the user declined, never suggested again.
+
 cardIndex: Preview data for every card the report mentions, so any card name can show its image.
 
 decklist: The suggested list, with what the page shows for each card.
@@ -2655,6 +2657,7 @@ type alias Report =
     , howToPlay : Maybe ReportHowToPlay
     , synergies : List Synergy
     , manaSuggestions : List ManaSuggestion
+    , declinedLands : List String
     , cardIndex : Dict String CardPreview
     , decklist : List DecklistCard
     , suggestionsHidden : Bool
@@ -2686,6 +2689,7 @@ reportDecoder =
         |> P.optional "howToPlay" (D.map Just reportHowToPlayDecoder) Nothing
         |> P.optional "synergies" (D.list synergyDecoder) []
         |> P.optional "manaSuggestions" (D.list manaSuggestionDecoder) []
+        |> P.optional "declinedLands" (D.list D.string) []
         |> P.required "cardIndex" (D.dict cardPreviewDecoder)
         |> P.required "decklist" (D.list decklistCardDecoder)
         |> P.optional "suggestionsHidden" D.bool False
@@ -2717,6 +2721,7 @@ encodeReport value =
             , Maybe.map (\v -> ( "howToPlay", encodeReportHowToPlay v )) value.howToPlay
             , Just ( "synergies", E.list encodeSynergy value.synergies )
             , Just ( "manaSuggestions", E.list encodeManaSuggestion value.manaSuggestions )
+            , Just ( "declinedLands", E.list E.string value.declinedLands )
             , Just ( "cardIndex", E.dict identity encodeCardPreview value.cardIndex )
             , Just ( "decklist", E.list encodeDecklistCard value.decklist )
             , Just ( "suggestionsHidden", E.bool value.suggestionsHidden )

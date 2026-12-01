@@ -329,6 +329,17 @@ describe("pipeline with an LLM (stubbed Responses API)", () => {
     assert.match(context, /Suggested land swaps[^]*remove Forest, add Llanowar Wastes/);
     assert.match(context, /web research (on|off)/);
 
+    // Decline a suggested land swap (the Mana panel's Decline button).
+    fs.writeFileSync(file, JSON.stringify(withSuggestion));
+    const declinedLand = await chatAboutDeck(slug, "I don't want the land swap");
+    assert.match(stub.requests.at(-1)!.text, /1\. remove Forest, add Llanowar Wastes/);
+    assert.equal(declinedLand.reportUpdated, true);
+    assert.match(declinedLand.content, /won't suggest that land again/);
+    const afterDecline = (await readReport(slug))!;
+    assert.deepEqual(afterDecline.manaSuggestions, []);
+    assert.deepEqual(afterDecline.declinedLands, ["Llanowar Wastes"]);
+    assert.deepEqual(afterDecline.decklist, after.decklist, "neither list changes");
+
     // Apply one of the doc's swaps (the Apply button on a swap), asked from the suggested deck:
     // it edits the deck as submitted, not the list on screen.
     const { applyChatChanges } = await import("../../src/server/chat.ts");

@@ -110,7 +110,9 @@ decks/             user decks, one folder per commander (initial.txt, optimized.
   dropped, so they're neither made twice nor counted as broken. Its swaps also have a Decline
   button (`declineSwap`) that undoes the swap in the suggested deck, all or nothing: the card it
   cut must still fit the suggested deck's rules, and a re-run that keeps edits won't add the
-  declined card again.
+  declined card again. Suggested land swaps have one too (`declineManaSuggestion`): it drops the
+  suggestion and records its land in `declinedLands`, which later suggestions (refreshes, and
+  re-runs that keep edits) never bring back.
 - Destructive or slow chat actions (re-running the optimizer, anything that replaces the list) are
   proposed first and start only once the user confirms, by button or by a reply the Decisions API
   judges as a yes. Cheap, non-destructive ones (like finding synergies again) can run directly.

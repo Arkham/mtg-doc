@@ -41,11 +41,13 @@ export async function suggestManaFixes(opts: {
   extraCandidates?: Card[];
   value?: Map<string, number>;
   max?: number;
+  declined?: string[];
 }): Promise<ManaSuggestion[]> {
+  const declined = new Set(opts.declined);
   const candidates = [
     ...(opts.extraCandidates ?? []),
     ...(await landCandidates(opts.identity, opts.budgetPerCard)),
-  ];
+  ].filter((c) => !declined.has(c.name));
   const { fixes } = planManaFixes({ ...opts, candidates, max: opts.max ?? 3 });
   return fixes.map(toSuggestion);
 }

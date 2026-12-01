@@ -422,6 +422,8 @@ export interface Report {
   synergies?: Synergy[];
   /** Land swaps that would still improve the mana base; recomputed after every edit. */
   manaSuggestions?: ManaSuggestion[];
+  /** Lands from suggested land swaps the user declined, never suggested again. */
+  declinedLands?: string[];
   /** Preview data for every card the report mentions, so any card name can show its image. */
   cardIndex: Record<string, CardPreview>;
   /** The suggested list, with what the page shows for each card. */

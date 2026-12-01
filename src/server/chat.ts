@@ -98,6 +98,7 @@ const ReplySchema = z.object({
     .catch(null)
     .default(null),
   synergies: z.enum(["again", "more"]).nullable().catch(null).default(null),
+  declineLandSwaps: z.array(z.number().int().positive()).catch([]).default([]),
   publishSuggestions: z.boolean().nullable().catch(null).default(null),
   target: z.enum(["original", "optimized"]).nullable().catch(null).default(null),
 });
@@ -149,7 +150,7 @@ function deckSummary(
       ? `Synergies already listed: ${report.synergies.map((x) => x.title).join("; ")}`
       : "",
     target === "optimized" && report?.manaSuggestions?.length
-      ? `Suggested land swaps (the user can ask you to apply them):\n${report.manaSuggestions.map((m) => `- ${m.changes.map((c) => `${c.action} ${c.name}`).join(", ")}: ${m.reason}`).join("\n")}`
+      ? `Suggested land swaps (the user can ask you to apply or decline them):\n${report.manaSuggestions.map((m, i) => `${i + 1}. ${m.changes.map((c) => `${c.action} ${c.name}`).join(", ")}: ${m.reason}`).join("\n")}`
       : "",
     `Current list:\n${lines.join("\n")}`,
   ]
@@ -169,13 +170,14 @@ Rules:
 - Respect the commander's color identity, singleton (basics excepted), the target bracket and the budget. Every change is validated; invalid ones are rejected.
 - Only remove cards that are in the current list.
 - If the user declines one of the doc's swaps (doesn't want it), undo it in the suggested deck: remove its add and add its cut back, with "target" set to "optimized".
+- If the user declines suggested land swaps (doesn't want them), set "declineLandSwaps" to their numbers in the list of suggested land swaps, and propose no changes for them: the doc drops them and never suggests those lands again, without changing either list. It applies right away. Otherwise set it to [].
 - Keep "reply" short (2-5 sentences); mention the key trade-offs.
 - In "reply" and each change's "reason": ${CARD_REFS_RULE} A change's "name" is the plain card name.
 - If the user wants different optimizer settings (another target bracket, a total or per-card budget, more or fewer swaps, a different tone), propose re-running the optimizer instead of card changes: set "rerun" to only the settings that change and leave "changes" empty. In "reply", say what will change and ask them to confirm; the re-run replaces the current suggestions and chat edits. To re-run with the same settings, set "rerun" to {}. Otherwise set "rerun" to null.
 - If the user asks to hide the doc's suggestions on the published site for this deck (publish only their deck as submitted), set "publishSuggestions" to false; to show them again, true. It applies right away and doesn't change the list; otherwise set it to null.
 - If the user asks for synergies, set "synergies" to "more" to add new ones to those already found, or "again" to replace them with a fresh search. Either runs right away and doesn't change the list; otherwise set it to null.
 - "changes" edit the list the user is looking at, unless they ask to change the other one (see below); then set "target" to that list. Otherwise set "target" to null.
-Reply with JSON only: {"reply": string, "changes": [{"action": "add"|"remove", "name": string, "qty": number, "reason": string}], "target": null | "original" | "optimized", "rerun": null | {"bracket"?: 1-5, "budgetTotal"?: number | null, "budgetPerCard"?: number | null, "maxSwaps"?: number, "tone"?: "max"|"balanced"|"casual", "webResearch"?: boolean}, "synergies": null | "again" | "more", "publishSuggestions": null | boolean}`;
+Reply with JSON only: {"reply": string, "changes": [{"action": "add"|"remove", "name": string, "qty": number, "reason": string}], "target": null | "original" | "optimized", "rerun": null | {"bracket"?: 1-5, "budgetTotal"?: number | null, "budgetPerCard"?: number | null, "maxSwaps"?: number, "tone"?: "max"|"balanced"|"casual", "webResearch"?: boolean}, "synergies": null | "again" | "more", "publishSuggestions": null | boolean, "declineLandSwaps": number[]}`;
 
 async function proposeWithLlm(
   deck: Deck,
@@ -421,6 +423,18 @@ export async function chatAboutDeck(
         : llm.synergies === "more" && found <= 0
           ? `${reply}\n\n(I didn't find any new ones this time.)`
           : `${reply}\n\n(${found} ${llm.synergies === "more" ? "new " : ""}${found === 1 ? "synergy" : "synergies"} in the Synergies section.)`;
+    }
+    const declined = llm.declineLandSwaps.flatMap((n) => {
+      const m = report?.manaSuggestions?.[n - 1];
+      return m ? [m.id] : [];
+    });
+    if (declined.length && !rerun && report) {
+      // Cheap and leaves both lists as they are, so it applies right away like finding synergies.
+      const updated = await queueDecline(slug, declined).done.catch(() => null);
+      reportUpdated ||= updated !== null;
+      reply = updated
+        ? `${reply}\n\n(Declined ${declined.length} land swap${declined.length === 1 ? "" : "s"}; the doc won't suggest ${declined.length === 1 ? "that land" : "those lands"} again.)`
+        : `${reply}\n\n(I couldn't decline ${declined.length === 1 ? "that land swap" : "those land swaps"} just now.)`;
     }
   } else if (parsed) {
     // Simple commands work without the model, including when the provider refuses a request.
@@ -786,6 +800,40 @@ export async function applyManaSuggestion(slug: string, id: string): Promise<str
       fromSuggested: true,
     }),
   ).status.id;
+}
+
+/**
+ * Queues declining suggested land swaps: they're dropped, and their lands never suggested again.
+ * Neither list changes. Returns the edit's id to poll.
+ */
+export async function declineManaSuggestion(slug: string, id: string): Promise<string> {
+  const report = await readReport(slug);
+  if (!report?.manaSuggestions?.some((m) => m.id === id))
+    throw new HttpError(404, "That suggestion is no longer available.");
+  return queueDecline(slug, [id]).status.id;
+}
+
+function queueDecline(slug: string, ids: string[]) {
+  return enqueueEdit(slug, "Decline a land swap", async () => {
+    const report = await readReport(slug);
+    if (!report) throw new HttpError(409, "Optimize the deck first.");
+    const declined = (report.manaSuggestions ?? []).filter((m) => ids.includes(m.id));
+    const lands = declined.flatMap((m) =>
+      m.changes.filter((c) => c.action === "add").map((c) => c.name),
+    );
+    const updated: Report = {
+      ...report,
+      manaSuggestions: report.manaSuggestions?.filter((m) => !ids.includes(m.id)),
+      declinedLands: [...new Set([...(report.declinedLands ?? []), ...lands])],
+    };
+    updated.cardIndex = await buildCardIndex(updated);
+    const { deck } = await loadDeck(slug, "optimized.txt");
+    await writeResults(slug, updated, {
+      commanders: deck.commanders.map((c) => c.name),
+      entries: toEntries(deck),
+    });
+    return updated;
+  });
 }
 
 /**

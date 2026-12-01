@@ -84,7 +84,7 @@ type Applier
 
 
 {-| What the user says to one of the doc's swaps: make it in their deck as submitted, or keep the
-card it cuts in the suggested deck.
+card it cuts in the suggested deck (for a suggested land swap, drop it).
 -}
 type Verdict
     = Apply
@@ -96,7 +96,7 @@ the spells or the mana base), or one of its suggested land swaps.
 -}
 type Edit
     = SwapEdit Applier Verdict Swap
-    | LandEdit String
+    | LandEdit Verdict String
 
 
 {-| Which list a swap's card is on: cut from the deck, or added to it.
@@ -127,7 +127,7 @@ type alias Page =
     , synergies : Request String
     , swaps : Request ( Verdict, Swap )
     , manaSwaps : Request ( Verdict, Swap )
-    , landSwaps : Request String
+    , landSwaps : Request ( Verdict, String )
     , target : Maybe Bracket
 
     -- A re-run on its way to starting, from the target bracket or the settings, or why it couldn't.
@@ -295,8 +295,11 @@ send slug edit =
         SwapEdit _ Decline swap ->
             Api.declineSwap slug swap (GotQueued edit)
 
-        LandEdit id ->
+        LandEdit Apply id ->
             Api.applyManaSuggestion slug id (GotQueued edit)
+
+        LandEdit Decline id ->
+            Api.declineManaSuggestion slug id (GotQueued edit)
 
 
 editBusy : Edit -> Page -> Page
@@ -308,8 +311,8 @@ editBusy edit page =
         SwapEdit ManaApplier verdict swap ->
             { page | manaSwaps = Busy ( verdict, swap ) }
 
-        LandEdit id ->
-            { page | landSwaps = Busy id }
+        LandEdit verdict id ->
+            { page | landSwaps = Busy ( verdict, id ) }
 
 
 {-| An edit is in, or failed (and why).
@@ -332,7 +335,7 @@ editEnded edit failed page =
         SwapEdit ManaApplier _ _ ->
             { page | manaSwaps = ended }
 
-        LandEdit _ ->
+        LandEdit _ _ ->
             { page | landSwaps = ended }
 
 
@@ -872,39 +875,60 @@ isManaSwap s =
 -}
 swapButtons : Env -> Applier -> Request ( Verdict, Swap ) -> Swap -> Html Msg
 swapButtons env which state swap =
+    verdictButtons env
+        { pair = swap.out ++ " → " ++ swap.in_
+        , busy = isBusy state
+        , busyWith = \verdict -> busyWith (\( v, b ) -> v == verdict && b.out == swap.out && b.in_ == swap.in_) state
+        , edit = \verdict -> SwapEdit which verdict swap
+        , declineLabel = "keep " ++ swap.out
+        , declineTitle = "Keep " ++ swap.out ++ " in the suggested deck"
+        }
+
+
+{-| Apply and Decline for a change the doc suggests.
+-}
+verdictButtons :
+    Env
+    ->
+        { pair : String
+        , busy : Bool
+        , busyWith : Verdict -> Bool
+        , edit : Verdict -> Edit
+        , declineLabel : String
+        , declineTitle : String
+        }
+    -> Html Msg
+verdictButtons env o =
     if env.site == Published then
         text ""
 
     else
         let
-            pair =
-                swap.out ++ " → " ++ swap.in_
-
-            verdictButton verdict o =
+            verdictButton verdict b =
                 button
-                    [ class ("small-btn" ++ o.class)
-                    , disabled (isBusy state)
-                    , onClick (ClickedEdit (SwapEdit which verdict swap))
-                    , attribute "aria-label" o.label
-                    , title o.title
+                    [ class ("small-btn" ++ b.class)
+                    , disabled o.busy
+                    , onClick (ClickedEdit (o.edit verdict))
+                    , attribute "aria-label" b.label
+                    , title b.title
                     ]
-                    [ if busyWith (\( v, b ) -> v == verdict && b.out == swap.out && b.in_ == swap.in_) state then
+                    [ if o.busyWith verdict then
                         spinner
 
                       else
-                        text o.text
+                        text b.text
                     ]
         in
         span [ class "swap-buttons" ]
             [ verdictButton Decline
                 { class = " ghost"
-                , label = "Decline " ++ pair ++ ", keep " ++ swap.out
-                , title = "Keep " ++ swap.out ++ " in the suggested deck"
+                , label = "Decline " ++ o.pair ++ ", " ++ o.declineLabel
+                , title = o.declineTitle
                 , text = "Decline"
                 }
             , verdictButton Apply
                 { class = ""
-                , label = "Apply " ++ pair ++ " to your deck"
+                , label = "Apply " ++ o.pair ++ " to your deck"
                 , title = "Make this swap in your deck as submitted"
                 , text = "Apply"
                 }
@@ -1372,20 +1396,14 @@ manaAdvice env ctx model shown =
                                     { removes = named ChangeActionRemove
                                     , adds = named ChangeActionAdd
                                     , buttons =
-                                        when (env.site == Local)
-                                            (button
-                                                [ class "small-btn"
-                                                , disabled (isBusy model.landSwaps)
-                                                , onClick (ClickedEdit (LandEdit m.id))
-                                                , title "Make this swap in your deck as submitted"
-                                                ]
-                                                [ if model.landSwaps == Busy m.id then
-                                                    spinner
-
-                                                  else
-                                                    text "Apply"
-                                                ]
-                                            )
+                                        verdictButtons env
+                                            { pair = String.join " → " (List.map Tuple.first (named ChangeActionRemove ++ named ChangeActionAdd))
+                                            , busy = isBusy model.landSwaps
+                                            , busyWith = \verdict -> model.landSwaps == Busy ( verdict, m.id )
+                                            , edit = \verdict -> LandEdit verdict m.id
+                                            , declineLabel = "don't suggest it again"
+                                            , declineTitle = "Drop this suggestion; the doc won't suggest this land again"
+                                            }
                                     , reason = m.reason
                                     }
                                 )
