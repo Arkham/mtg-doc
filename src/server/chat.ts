@@ -57,7 +57,8 @@ import { loadDeck, snapshot, startOptimize, twoCardCombos } from "./pipeline.ts"
 import { buildCardIndex, isNamedCard, looksLikeNickname } from "./card-index.ts";
 import { findSynergies, keepPresentSynergies } from "./synergies.ts";
 import { keepGuidesTo } from "./play-guide.ts";
-import { isBasicLand, lookupExact, lookupFuzzy } from "./sources/scryfall.ts";
+import { lookupExact, lookupFuzzy } from "./sources/scryfall.ts";
+import { isBasicLand } from "../shared/basics.ts";
 import { estimateBracket } from "./sources/spellbook.ts";
 import {
   HttpError,

@@ -13,7 +13,7 @@ import type {
   ManaSuggestion,
   Swap,
 } from "../../shared/types.ts";
-import { isBasicLand } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 import type { BracketEstimate } from "../sources/spellbook.ts";
 import { type Deck, cloneDeck, moveCard, namesIn } from "./deck.ts";
 

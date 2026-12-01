@@ -9,7 +9,7 @@ import type {
   Tone,
 } from "../../shared/types.ts";
 import { type EdhrecData, edhrecKey } from "../sources/edhrec.ts";
-import { isBasicLand } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 import type { CardFlags } from "../sources/spellbook.ts";
 import { BRACKETS, type BracketRules } from "./bracket.ts";
 import type { ScoredCard } from "./candidates.ts";

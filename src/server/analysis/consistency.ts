@@ -5,7 +5,7 @@
  */
 import type { DecklistCard, Report } from "../../shared/types.ts";
 import { indexResolver, proseRefs } from "./prose.ts";
-import { isBasicLand } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 
 type Counts = Map<string, number>;
 

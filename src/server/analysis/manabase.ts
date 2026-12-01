@@ -1,7 +1,7 @@
 /** Finds land swaps that fix color shortfalls and replace tapped or colorless lands. */
 import type { Card, Color } from "../../shared/types.ts";
 import { ref } from "../../shared/card-refs.ts";
-import { isBasicLand } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 import { type Deck, cloneDeck, moveCard } from "./deck.ts";
 import { analyzeMana, landColors } from "./mana.ts";
 

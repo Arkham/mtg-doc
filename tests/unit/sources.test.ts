@@ -2,9 +2,9 @@ import "../support/env.ts";
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 import { BRACKET_PAGE, getCommanderData } from "../../src/server/sources/edhrec.ts";
+import { isBasicLand } from "../../src/shared/basics.ts";
 import {
   type ScryfallCard,
-  isBasicLand,
   lookupExact,
   lookupFuzzy,
   lookupPrintedInexact,

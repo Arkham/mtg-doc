@@ -1,6 +1,6 @@
 import type { Card, Color, ColorStat, ManaReport, RampSource } from "../../shared/types.ts";
 import { COLORS } from "../../shared/types.ts";
-import { isBasicLand } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 import { type Deck, identityOf } from "./deck.ts";
 import { isCheapAccel } from "./roles.ts";
 

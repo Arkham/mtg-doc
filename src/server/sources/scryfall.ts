@@ -3,8 +3,6 @@ import { config } from "../config.ts";
 import { classifyRoles } from "../analysis/roles.ts";
 import { isBasicLand } from "../../shared/basics.ts";
 
-export { isBasicLand };
-
 const API = "https://api.scryfall.com";
 /** Endpoints Scryfall limits to 2 requests/second; everything else allows 10/second. */
 const LIMITED = /^\/cards\/(search|named|collection|random)\b/;

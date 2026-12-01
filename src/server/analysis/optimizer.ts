@@ -11,7 +11,8 @@ import type {
   Swap,
 } from "../../shared/types.ts";
 import { chatJson } from "../llm.ts";
-import { isBasicLand, lookupExact, lookupFuzzy } from "../sources/scryfall.ts";
+import { lookupExact, lookupFuzzy } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 import type { BracketRules } from "./bracket.ts";
 import type { ScoredCard } from "./candidates.ts";
 import { type Deck, cloneDeck, commanderText, countRoles, moveCard, totalPrice } from "./deck.ts";

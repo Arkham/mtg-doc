@@ -15,7 +15,6 @@ import { parseDecklist } from "./decklist.ts";
 import { chatJson, decide } from "./llm.ts";
 import {
   SCRYFALL_LANGS,
-  isBasicLand,
   lookupExact,
   lookupFuzzy,
   lookupPrintedInexact,
@@ -23,6 +22,7 @@ import {
   printedToEnglish,
   resolveNames,
 } from "./sources/scryfall.ts";
+import { isBasicLand } from "../shared/basics.ts";
 
 interface RecognizeProgress {
   phase: string;

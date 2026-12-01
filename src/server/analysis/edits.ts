@@ -1,6 +1,6 @@
 /** Pure helpers for chat-driven deck edits: command parsing, validation order and application. */
 import type { Card, DeckChange } from "../../shared/types.ts";
-import { isBasicLand } from "../sources/scryfall.ts";
+import { isBasicLand } from "../../shared/basics.ts";
 import { type Deck, cloneDeck } from "./deck.ts";
 
 export interface ProposedChange {
