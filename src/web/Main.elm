@@ -598,21 +598,14 @@ view model =
                         chrome =
                             Report.chrome env route report.page
                     in
-                    ( [ case chrome.note of
-                            Just Report.Updating ->
-                                p [ class "updating-note", attribute "role" "status" ]
-                                    [ span [ class "spinner", attribute "aria-hidden" "true" ] []
-                                    , text " Updating the report with your changes…"
-                                    ]
+                    ( [ if chrome.updating then
+                            p [ class "updating-note", attribute "role" "status" ]
+                                [ span [ class "spinner", attribute "aria-hidden" "true" ] []
+                                , text "Updating report…"
+                                ]
 
-                            Just Report.Refreshing ->
-                                p [ class "updating-note", attribute "role" "status" ]
-                                    [ span [ class "spinner", attribute "aria-hidden" "true" ] []
-                                    , text " Updating the rest of the report…"
-                                    ]
-
-                            Nothing ->
-                                text ""
+                        else
+                            text ""
 
                       -- Lazy on the page, which the chat isn't part of: typing in the chat, or a reply
                       -- streaming in, doesn't render the report again.

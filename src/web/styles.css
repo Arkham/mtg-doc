@@ -885,18 +885,20 @@ textarea.decklist {
 
 /* ---------- background edits ---------- */
 
+/* On the section pills' row, flush with the content's right edge. */
 .updating-note {
   position: fixed;
   z-index: 35;
   top: calc(var(--topbar-h) + var(--safe-top) + 8px);
-  left: 50%;
-  transform: translateX(-50%);
+  right: calc(max(0px, (100vw - 1180px) / 2) + max(var(--gutter), env(safe-area-inset-right)));
   display: flex;
   align-items: center;
   gap: 8px;
   max-width: calc(100vw - 32px);
+  min-height: 34px;
   margin: 0;
-  padding: 8px 14px;
+  padding: 5px 14px;
+  white-space: nowrap;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   background: var(--raised);

@@ -22,7 +22,7 @@
     <main>
       <p class="updating-note" role="status">
         <span aria-hidden="true" class="spinner">
-        " Updating the rest of the report…"
+        "Updating report…"
       <div class="stack report">
         <section class="hero" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
           <div aria-hidden="true" class="hero-backdrop">

@@ -1,4 +1,4 @@
-module Page.Report exposing (Chrome, ComboFilter, Copy, DecklistView, Model, Msg, Note(..), Out(..), Page, Section, Verdict, chrome, closeHowToPlay, decklistViewDecoder, decklistViewToString, init, load, sectionId, subscriptions, update, view, viewChat)
+module Page.Report exposing (Chrome, ComboFilter, Copy, DecklistView, Model, Msg, Out(..), Page, Section, Verdict, chrome, closeHowToPlay, decklistViewDecoder, decklistViewToString, init, load, sectionId, subscriptions, update, view, viewChat)
 
 import Api
 import Cards
@@ -2570,31 +2570,26 @@ viewToggle v swaps =
 changes are being made, and dialogs over the page.
 -}
 type alias Chrome =
-    { note : Maybe Note
+    { updating : Bool
     , toggle : Maybe (Html Msg)
     , overlays : List (Html Msg)
     }
 
 
-{-| What the page says about changes in progress. Waiting for the edits to stop says nothing:
-the edit is already on the page.
+{-| Whether changes are being made. Waiting for the edits to stop isn't: the edit is already on
+the page.
 -}
-type Note
-    = Updating
-    | Refreshing
-
-
-noteOf : DeckStatus -> Maybe Note
-noteOf status =
+isUpdating : DeckStatus -> Bool
+isUpdating status =
     case status.changes of
         DeckChangesUpdating ->
-            Just Updating
+            True
 
         DeckChangesRefreshing ->
-            Just Refreshing
+            True
 
         _ ->
-            Nothing
+            False
 
 
 chrome : Env -> DeckView -> Page -> Chrome
@@ -2607,7 +2602,7 @@ chrome env requested model =
                         shownView =
                             viewOf full requested
                     in
-                    { note = noteOf model.status
+                    { updating = isUpdating model.status
                     , toggle =
                         if hasBothViews full then
                             Just (viewToggle shownView (List.length full.swaps))
@@ -2646,10 +2641,10 @@ chrome env requested model =
                     }
 
                 Nothing ->
-                    { note = Nothing, toggle = Nothing, overlays = [] }
+                    { updating = False, toggle = Nothing, overlays = [] }
 
         _ ->
-            { note = Nothing, toggle = Nothing, overlays = [] }
+            { updating = False, toggle = Nothing, overlays = [] }
 
 
 {-| The page itself. Drawn lazily: hovering a card elsewhere doesn't redraw the report.
