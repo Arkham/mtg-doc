@@ -32,12 +32,9 @@ function toCombo(v: SpellbookVariant, deck: Set<string>): Combo {
   };
 }
 
-export async function findCombos(
-  commanders: string[],
-  main: string[],
-  identity: string[],
-): Promise<{ present: Combo[]; oneAway: Combo[] }> {
-  const res = await fetch("https://backend.commanderspellbook.com/find-my-combos", {
+/** Asks Commander Spellbook about a deck: its commanders and its main cards. */
+async function ask<T>(path: string, commanders: string[], main: string[], what: string) {
+  const res = await fetch(`https://backend.commanderspellbook.com/${path}`, {
     method: "POST",
     headers: { "content-type": "application/json", "user-agent": config.userAgent },
     body: JSON.stringify({
@@ -46,8 +43,16 @@ export async function findCombos(
     }),
     signal: AbortSignal.timeout(60_000),
   });
-  if (!res.ok) throw new Error(`Commander Spellbook failed: ${res.status}`);
-  const data = (await res.json()) as FindMyCombos;
+  if (!res.ok) throw new Error(`Commander Spellbook ${what} failed: ${res.status}`);
+  return (await res.json()) as T;
+}
+
+export async function findCombos(
+  commanders: string[],
+  main: string[],
+  identity: string[],
+): Promise<{ present: Combo[]; oneAway: Combo[] }> {
+  const data = await ask<FindMyCombos>("find-my-combos", commanders, main, "combo search");
   const deck = new Set([...commanders, ...main]);
   const legal = (v: SpellbookVariant) =>
     v.legalities?.commander !== false &&
@@ -108,17 +113,12 @@ export async function estimateBracket(
   commanders: string[],
   main: string[],
 ): Promise<BracketEstimate> {
-  const res = await fetch("https://backend.commanderspellbook.com/estimate-bracket", {
-    method: "POST",
-    headers: { "content-type": "application/json", "user-agent": config.userAgent },
-    body: JSON.stringify({
-      commanders: commanders.map((card) => ({ card })),
-      main: main.map((card) => ({ card })),
-    }),
-    signal: AbortSignal.timeout(60_000),
-  });
-  if (!res.ok) throw new Error(`Commander Spellbook bracket estimate failed: ${res.status}`);
-  const data = (await res.json()) as EstimateResponse;
+  const data = await ask<EstimateResponse>(
+    "estimate-bracket",
+    commanders,
+    main,
+    "bracket estimate",
+  );
   const cards = new Map<string, CardFlags>();
   for (const c of data.cards) {
     const flags = {

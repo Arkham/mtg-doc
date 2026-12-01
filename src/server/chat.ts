@@ -217,9 +217,7 @@ async function proposeWithLlm(
 /**
  * Resolves and checks proposed changes in application order. The suggested deck must also fit the
  * bracket and budget; the deck as submitted is the user's own, so only Commander's rules apply.
- */
-/**
- * Checks proposed changes against the deck and its rules. `known` are cards already at hand (the
+ * `known` are cards already at hand (the
  * deck's saved ones, those a change carries): adding one of them needs no lookup, and its bracket
  * flags come from the report's own assessments, so only cards new to the deck reach Scryfall and
  * Commander Spellbook.
@@ -380,9 +378,9 @@ export async function chatAboutDeck(
     const assistant: ChatAnswer = {
       id: randomUUID(),
       role: "assistant",
-      content: `On it: re-optimizing for ${confirmed.rerun!.summary}. The report updates when the run finishes.`,
+      content: `On it: re-optimizing for ${confirmed.rerun.summary}. The report updates when the run finishes.`,
       at: new Date().toISOString(),
-      rerun: { ...confirmed.rerun!, jobId },
+      rerun: { ...confirmed.rerun, jobId },
     };
     await updateChat(slug, (ms) => [...ms, user, assistant]);
     return assistant;
@@ -447,7 +445,7 @@ export async function chatAboutDeck(
     proposed = [];
     reply = !llm
       ? SIMPLE_COMMANDS_HELP
-      : /content_filter|content management policy/i.test(String((llm as { error: unknown }).error))
+      : "error" in llm && /content_filter|content management policy/i.test(String(llm.error))
         ? `The AI provider's content filter blocked that request (Magic card names sometimes trip it). Try rephrasing, or use a simple edit. ${SIMPLE_COMMANDS_HELP}`
         : `I couldn't reach the AI model just now. ${SIMPLE_COMMANDS_HELP}`;
   }
@@ -826,13 +824,23 @@ function queueDecline(slug: string, ids: string[]) {
       declinedLands: [...new Set([...(report.declinedLands ?? []), ...lands])],
     };
     updated.cardIndex = await buildCardIndex(updated);
-    const { deck } = await loadDeck(slug, "optimized.txt");
-    await writeResults(slug, updated, {
-      commanders: deck.commanders.map((c) => c.name),
-      entries: toEntries(deck),
-    });
+    await writeResults(slug, updated);
     return updated;
   });
+}
+
+/** One of the doc's swaps, and how to write a change from it. */
+async function suggestedSwap(slug: string, out: string, add: string) {
+  const report = await readReport(slug);
+  const swap = report?.swaps.find((s) => s.out === out && s.in === add);
+  if (!swap) throw new HttpError(404, "That swap is no longer suggested.");
+  const change = (
+    action: DeckChange["action"],
+    name: string,
+    reason: string,
+    card?: Card,
+  ): DeckChange => ({ action, name, qty: 1, reason, ...(card ? { card } : {}) });
+  return { swap, change };
 }
 
 /**
@@ -840,20 +848,14 @@ function queueDecline(slug: string, ids: string[]) {
  * returns the edit's id to poll.
  */
 export async function applySwap(slug: string, out: string, add: string): Promise<string> {
-  const report = await readReport(slug);
-  const swap = report?.swaps.find((s) => s.out === out && s.in === add);
-  if (!swap) throw new HttpError(404, "That swap is no longer suggested.");
-  const change = (action: DeckChange["action"], name: string, card?: Card): DeckChange => ({
-    action,
-    name,
-    qty: 1,
-    reason: swap.reason,
-    ...(card ? { card } : {}),
-  });
+  const { swap, change } = await suggestedSwap(slug, out, add);
   return enqueueEdit(slug, "Apply a swap", () =>
     applyDeckChanges(
       slug,
-      [change("remove", swap.out, swap.outCard), change("add", swap.in, swap.inCard)],
+      [
+        change("remove", swap.out, swap.reason, swap.outCard),
+        change("add", swap.in, swap.reason, swap.inCard),
+      ],
       `Swap: ${swap.out} → ${swap.in}`,
       "original",
     ),
@@ -865,20 +867,15 @@ export async function applySwap(slug: string, out: string, add: string): Promise
  * re-run that keeps edits then never brings the declined card in. Returns the edit's id to poll.
  */
 export async function declineSwap(slug: string, out: string, add: string): Promise<string> {
-  const report = await readReport(slug);
-  const swap = report?.swaps.find((s) => s.out === out && s.in === add);
-  if (!swap) throw new HttpError(404, "That swap is no longer suggested.");
-  const change = (action: DeckChange["action"], name: string, card?: Card): DeckChange => ({
-    action,
-    name,
-    qty: 1,
-    reason: "Declined the doc's swap.",
-    ...(card ? { card } : {}),
-  });
+  const { swap, change } = await suggestedSwap(slug, out, add);
+  const reason = "Declined the doc's swap.";
   return enqueueEdit(slug, "Decline a swap", () =>
     applyDeckChanges(
       slug,
-      [change("remove", swap.in, swap.inCard), change("add", swap.out, swap.outCard)],
+      [
+        change("remove", swap.in, reason, swap.inCard),
+        change("add", swap.out, reason, swap.outCard),
+      ],
       `Declined: ${swap.out} → ${swap.in}`,
       "optimized",
       { whole: true },

@@ -114,18 +114,20 @@ export async function readInitial(slug: string): Promise<string> {
 }
 
 /**
- * Saves a report with its markdown and optimized list, and returns it as saved: every card its
- * copy references is settled against its card index first (see settleRefs). The markdown is always rendered here from
- * the report being saved, so report.md can never fall behind report.json, and a report whose
- * sections disagree with its deck list is never saved.
+ * Saves a report with its markdown and optimized list (or, without one, alongside the list saved
+ * already), and returns it as saved: every card its copy references is settled against its card
+ * index first (see settleRefs). The markdown is always rendered here from the report being saved,
+ * so report.md can never fall behind report.json, and a report whose sections disagree with its
+ * deck list is never saved.
  */
 export async function writeResults(
   slug: string,
   draft: Report,
-  optimized: { commanders: string[]; entries: DeckEntry[] },
+  optimized?: { commanders: string[]; entries: DeckEntry[] },
 ): Promise<Report> {
   const report = settleRefs(draft);
-  const problems = checkReport(report, optimized);
+  const list = optimized ?? parseDecklist(await readDeckFile(slug, "optimized.txt"));
+  const problems = checkReport(report, list);
   if (problems.length)
     throw new Error(
       `Refusing to save an inconsistent report for ${slug}:\n- ${problems.join("\n- ")}`,
@@ -133,10 +135,11 @@ export async function writeResults(
   const dir = deckDir(slug);
   await writeAtomic(path.join(dir, "report.json"), JSON.stringify(report, null, 2));
   await writeAtomic(path.join(dir, "report.md"), renderMarkdown(report));
-  await writeAtomic(
-    path.join(dir, "optimized.txt"),
-    formatDecklist(optimized.commanders, optimized.entries),
-  );
+  if (optimized)
+    await writeAtomic(
+      path.join(dir, "optimized.txt"),
+      formatDecklist(optimized.commanders, optimized.entries),
+    );
   return report;
 }
 
