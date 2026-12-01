@@ -147,18 +147,12 @@ async function refreshed(
     editedOriginal ? estimateBracket(commanders, legalMain(initial)).catch(() => null) : null,
     editedOriginal ? findCombos(commanders, legalMain(initial), identity).catch(() => null) : null,
   ]);
-  const before = editedOriginal
-    ? originalStats(report, initial, isCommander, originalEst, originalFound)
-    : null;
-  const after = snapshot(next, avgLands, isCommander, twoCardCombos(est));
-  const assessed = report.bracket && assessBracket(next, est, after.sim, report.bracket.target);
-  const combos =
-    found ??
-    fallbackCombos(
-      { present: report.combosPresent, oneAway: report.combosOneAway },
-      next,
-      assessed?.combos,
-    );
+  const stats = restated(
+    report,
+    isCommander,
+    { deck: next, est, found },
+    editedOriginal ? { deck: initial, est: originalEst, found: originalFound } : undefined,
+  );
   const bracketTarget = report.bracket?.target ?? 4;
   const manaSuggestions = isCommander
     ? await suggestManaFixes({
@@ -181,20 +175,11 @@ async function refreshed(
   const added = pending.added.filter((n) => inDeck.has(n));
   const newSynergies =
     llmEnabled() && added.length && present
-      ? await findSynergies(next, combos.present, present, added).catch(() => [])
+      ? await findSynergies(next, stats.combosPresent, present, added).catch(() => [])
       : [];
-  const bracket = report.bracket && {
-    ...report.bracket,
-    ...(before ? { before: before.bracket! } : {}),
-    after: assessed!,
-  };
   const draft: Report = {
     ...report,
-    ...(before ? { before: before.snapshot, original: before.original } : {}),
-    after,
-    combosPresent: combos.present,
-    combosOneAway: combos.oneAway.slice(0, 20),
-    bracket: bracket && refreshBracketLists(bracket, next),
+    ...stats,
     manaSuggestions,
     synergies: present && [...present, ...newSynergies],
   };
@@ -212,37 +197,60 @@ async function refreshed(
   return final;
 }
 
+/** What Commander Spellbook says about a list: its bracket estimate and its combos, if known. */
+interface Checks {
+  est: BracketEstimate | null;
+  found: ReturnType<typeof fallbackCombos> | null;
+}
+
 /**
- * Stats, bracket and combos of an edited submitted list. Without a bracket estimate or combo
- * search (right after an edit), the last ones stand in where the list still matches them.
+ * The report's stats, bracket and combos worked out again for the suggested deck, and for the
+ * deck as submitted when `original` has it (after an edit to it). Without a combo search (right
+ * after an edit, or when it fails), the last combos stand in where the list still has them.
  */
-export function originalStats(
+export function restated(
   report: Report,
-  initial: Deck,
   isCommander: boolean,
-  est: BracketEstimate | null,
-  found: ReturnType<typeof fallbackCombos> | null,
-) {
-  const snap = snapshot(initial, report.edhrec?.avgLands ?? null, isCommander, twoCardCombos(est));
-  const bracket = report.bracket
-    ? assessBracket(initial, est, snap.sim, report.bracket.target)
-    : undefined;
+  next: { deck: Deck } & Checks,
+  original?: { deck: Deck } & Checks,
+): Pick<Report, "after" | "combosPresent" | "combosOneAway" | "bracket"> &
+  Partial<Pick<Report, "before" | "original">> {
+  const work = (
+    { deck, est, found }: { deck: Deck } & Checks,
+    previous: { present: Report["combosPresent"]; oneAway: Report["combosOneAway"] },
+  ) => {
+    const snap = snapshot(deck, report.edhrec?.avgLands ?? null, isCommander, twoCardCombos(est));
+    const assessed = report.bracket && assessBracket(deck, est, snap.sim, report.bracket.target);
+    const combos = found ?? fallbackCombos(previous, deck, assessed?.combos);
+    return { snap, assessed, present: combos.present, oneAway: combos.oneAway.slice(0, 20) };
+  };
+  const after = work(next, { present: report.combosPresent, oneAway: report.combosOneAway });
   const o = report.original;
-  const combos =
-    found ??
-    fallbackCombos(
-      { present: o.combosPresent, oneAway: o.combosOneAway },
-      initial,
-      bracket?.combos,
-    );
+  const before = original && work(original, { present: o.combosPresent, oneAway: o.combosOneAway });
   return {
-    snapshot: snap,
-    bracket,
-    original: {
-      decklist: toDecklist(initial, initial),
-      combosPresent: combos.present,
-      combosOneAway: combos.oneAway.slice(0, 20),
-    },
+    after: after.snap,
+    combosPresent: after.present,
+    combosOneAway: after.oneAway,
+    bracket:
+      report.bracket &&
+      refreshBracketLists(
+        {
+          ...report.bracket,
+          after: after.assessed!,
+          ...(before ? { before: before.assessed! } : {}),
+        },
+        next.deck,
+      ),
+    ...(before && original
+      ? {
+          before: before.snap,
+          original: {
+            decklist: toDecklist(original.deck, original.deck),
+            combosPresent: before.present,
+            combosOneAway: before.oneAway,
+          },
+        }
+      : {}),
   };
 }
 

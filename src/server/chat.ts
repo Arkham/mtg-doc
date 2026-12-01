@@ -11,7 +11,7 @@ import type {
   Report,
   Swap,
 } from "../shared/types.ts";
-import { BRACKETS, BracketSchema, assessBracket, flagsFor } from "./analysis/bracket.ts";
+import { BRACKETS, BracketSchema, flagsFor } from "./analysis/bracket.ts";
 import {
   type Deck,
   byName,
@@ -35,12 +35,10 @@ import {
 } from "./analysis/edits.ts";
 import {
   applicableManaSuggestions,
-  fallbackCombos,
   onSubmittedList,
   provisionalEstimate,
   realizedSwaps,
   rebaseSwaps,
-  refreshBracketLists,
   reconcileSwaps,
 } from "./analysis/reconcile.ts";
 import { CARD_REFS_RULE, CardNameSchema, indexResolver } from "./analysis/prose.ts";
@@ -49,11 +47,11 @@ import { makeRerun } from "./analysis/rerun.ts";
 import { makeViolation } from "./analysis/search.ts";
 import { llmEnabled } from "./config.ts";
 import { enqueueEdit } from "./edit-queue.ts";
-import { originalStats, scheduleRefresh } from "./refresh.ts";
+import { restated, scheduleRefresh } from "./refresh.ts";
 import { findAnswer, isAnswer, patchAnswer, readChat, updateChat } from "./chat-history.ts";
 import { chatJson, chatJsonStream, decide } from "./llm.ts";
 import { partialStringField } from "./analysis/partial-json.ts";
-import { loadDeck, snapshot, startOptimize, twoCardCombos } from "./pipeline.ts";
+import { loadDeck, startOptimize } from "./pipeline.ts";
 import { buildCardIndex, isNamedCard, looksLikeNickname } from "./card-index.ts";
 import { findSynergies, keepPresentSynergies } from "./synergies.ts";
 import { keepGuidesTo } from "./play-guide.ts";
@@ -650,37 +648,18 @@ export async function applyDeckChanges(
   const next = rebased.deck;
 
   const commanders = next.commanders.map((c) => c.name);
-  const isCommander = meta.format === "commander";
-  const est = provisionalEstimate(report.bracket?.after, next);
-  const before = editsOriginal
-    ? originalStats(
-        report,
-        initial,
-        isCommander,
-        provisionalEstimate(report.bracket?.before, initial),
-        null,
-      )
-    : null;
-  const after = snapshot(next, report.edhrec?.avgLands ?? null, isCommander, twoCardCombos(est));
-  const assessed = report.bracket && assessBracket(next, est, after.sim, report.bracket.target);
-  const combos = fallbackCombos(
-    { present: report.combosPresent, oneAway: report.combosOneAway },
-    next,
-    assessed?.combos,
-  );
-  const bracket = report.bracket && {
-    ...report.bracket,
-    ...(before ? { before: before.bracket! } : {}),
-    after: assessed!,
-  };
+  // From the last bracket estimate and combos until the refresh checks them afresh.
   const updated: Report = {
     ...report,
-    ...(before ? { before: before.snapshot, original: before.original } : {}),
-    after,
-    combosPresent: combos.present,
-    combosOneAway: combos.oneAway.slice(0, 20),
+    ...restated(
+      report,
+      meta.format === "commander",
+      { deck: next, est: provisionalEstimate(report.bracket?.after, next), found: null },
+      editsOriginal
+        ? { deck: initial, est: provisionalEstimate(report.bracket?.before, initial), found: null }
+        : undefined,
+    ),
     decklist: toDecklist(next, initial),
-    bracket: bracket && refreshBracketLists(bracket, next),
     manaSuggestions: applicableManaSuggestions(report.manaSuggestions, next),
     swaps: reconcileSwaps(
       rebased.swaps,
