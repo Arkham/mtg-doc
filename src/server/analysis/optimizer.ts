@@ -120,8 +120,8 @@ export async function planWithLlm(input: PlanInput): Promise<Plan> {
 ## Commander
 ${commanderText(deck)}
 
-## Target: Bracket ${target} (${rules.name}), tone "${options.tone ?? "max"}"
-${TONE_TEXT[options.tone ?? "max"]}
+## Target: Bracket ${target} (${rules.name}), tone "${options.tone}"
+${TONE_TEXT[options.tone]}
 Hard bracket rules (the final deck MUST satisfy them; every swap is re-validated):
 - Game Changers: ${gcLimit}
 - Mass land denial: ${rules.massLandDenial ? "allowed" : "NOT allowed"}
@@ -294,17 +294,20 @@ export async function applyPlan(
   return { deck: next, swaps, warnings };
 }
 
+/** The basic land of each of the deck's colors, by name, for the land fixes to add. */
+export const lookupBasics = (identity: Color[]) => lookupExact(identity.map((c) => BASIC_FOR[c]));
+
 /** Moves basics between colors until land sources track pip demand; returns the extra swaps. */
-export async function rebalanceBasics(
+export function rebalanceBasics(
   deck: Deck,
   identity: Color[],
   edhrecAvgLands: number | null,
   locked: Set<string>,
-): Promise<{ deck: Deck; swaps: Swap[] }> {
+  basicCards: Map<string, Card>,
+): { deck: Deck; swaps: Swap[] } {
   if (identity.length < 2) return { deck, swaps: [] };
   const next = cloneDeck(deck);
   const swaps: Swap[] = [];
-  const basicCards = await lookupExact(identity.map((c) => BASIC_FOR[c]));
   for (let iter = 0; iter < 8; iter++) {
     const mana = analyzeMana(next, edhrecAvgLands);
     const deficit = (c: Color) => {
@@ -344,7 +347,7 @@ export async function rebalanceBasics(
 }
 
 /** Enforces the recommended land count after the plan, since LLM plans don't always balance it. */
-export async function fixLandCount(
+export function fixLandCount(
   deck: Deck,
   identity: Color[],
   scored: ScoredCard[],
@@ -353,12 +356,12 @@ export async function fixLandCount(
   locked: Set<string>,
   justAdded: Set<string>,
   budget: number,
+  basics: Map<string, Card>,
   violation: Violation = () => null,
-): Promise<{ deck: Deck; swaps: Swap[] }> {
+): { deck: Deck; swaps: Swap[] } {
   const next = cloneDeck(deck);
   const swaps: Swap[] = [];
   const scoreOf = new Map(scored.map((s) => [s.card.name, s]));
-  const basics = await lookupExact(identity.map((c) => BASIC_FOR[c]));
   for (let i = 0; i < Math.min(4, budget); i++) {
     const mana = analyzeMana(next, edhrecAvgLands);
     const effective = mana.landCount + mana.mdfcLands * 0.5;

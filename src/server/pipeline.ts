@@ -31,6 +31,7 @@ import {
   type Plan,
   applyPlan,
   fixLandCount,
+  lookupBasics,
   mergeSwaps,
   planHeuristic,
   planWithLlm,
@@ -77,8 +78,6 @@ import {
 } from "./sources/spellbook.ts";
 import { TaskGraph } from "./task-graph.ts";
 import { Tracer, traceFetch } from "./trace.ts";
-
-traceFetch();
 import {
   clearPendingRefresh,
   readDeckFile,
@@ -90,6 +89,8 @@ import {
   writeRun,
   writeResults,
 } from "./storage.ts";
+
+traceFetch();
 
 const jobs = new Map<string, Job>();
 const tracers = new Map<string, Tracer>();
@@ -107,8 +108,6 @@ export const watchJob = (id: string, listener: () => void) =>
 
 /** Land swaps the optimizer applies on its own to fix the mana base, beyond the spell swaps. */
 const MANA_FIXES = 4;
-/** Land-count fixes a re-run that keeps the user's edits may make beyond the swap cap. */
-const LAND_REPAIRS = 4;
 
 /** What a run reports doing, in the order the progress page lists it. */
 enum Step {
@@ -252,7 +251,7 @@ enum Task {
   /** The baseline's mana analysis with EDHREC's average land count. */
   BaselineMana = "baselineMana",
   Research = "research",
-  /** Lands to consider for the mana base, looked up while the rest runs. */
+  /** Lands to consider for the mana base, and the deck's basics, looked up while the rest runs. */
   LandPool = "landPool",
   GameChangers = "gameChangers",
   /** Upgrade candidates from EDHREC and combos, looked up and classified. */
@@ -393,12 +392,17 @@ async function run(job: Job, opts: RunOptions) {
         return r;
       }),
     )
-    .task(Task.LandPool, [Task.Start], ({ [Task.Start]: start }) =>
-      isCommander ? landCandidates(start.identity, start.options.budgetPerCard) : [],
-    )
+    .task(Task.LandPool, [Task.Start], async ({ [Task.Start]: start }) => {
+      if (!isCommander) return { lands: [], basics: new Map<string, Card>() };
+      const [lands, basics] = await Promise.all([
+        landCandidates(start.identity, start.options.budgetPerCard),
+        lookupBasics(start.identity),
+      ]);
+      return { lands, basics };
+    })
     .task(Task.GameChangers, [Task.Start, Task.Baseline], (done) => {
       const { identity, options } = done[Task.Start];
-      return wantsGameChangers(done[Task.Baseline].target, options.tone ?? "max")
+      return wantsGameChangers(done[Task.Baseline].target, options.tone)
         ? searchCards(`is:gamechanger id<=${identity.join("") || "c"} legal:commander`)
         : [];
     })
@@ -438,7 +442,7 @@ async function run(job: Job, opts: RunOptions) {
           const { combos, estBefore } = done[Task.Spellbook];
           const { before, target } = done[Task.Baseline];
           const known = done[Task.KnownUpgrades];
-          // Web research and Game Changers come after EDHREC and combos, as they always did.
+          // Web research and Game Changers rank after EDHREC and combos.
           const pool = upgradePool(
             deck,
             [
@@ -576,7 +580,7 @@ async function run(job: Job, opts: RunOptions) {
       if (!start.pinned) return null;
       const d = start.submitted;
       const [est, found] = await Promise.all([
-        isCommander ? start.estimate(Step.Guides, d) : null,
+        isCommander ? start.estimate(Step.Combos, d) : null,
         findCombos(start.commanderNames, start.legalMain(d), start.identity).catch(() => null),
       ]);
       return { est, found };
@@ -798,7 +802,7 @@ async function fixAndVerify(
     combos: { present: Combo[]; oneAway: Combo[] };
     baseline: { before: DeckSnapshot; target: Bracket };
     avgLands: number | null;
-    landPool: Card[];
+    landPool: { lands: Card[]; basics: Map<string, Card> };
     upgrades: { ctx: SolverContext; solver: SolverResult };
     plan: Plan;
     isCommander: boolean;
@@ -826,7 +830,7 @@ async function fixAndVerify(
   for (const m of applied.warnings) warn(m);
   const locked = new Set([...options.locked, ...commanderNames]);
   const landFix = isCommander
-    ? await fixLandCount(
+    ? fixLandCount(
         applied.deck,
         identity,
         ctx.scored,
@@ -835,18 +839,19 @@ async function fixAndVerify(
         locked,
         new Set(applied.swaps.map((x) => x.in)),
         // Lands the user's own edits cut are repairs, not suggestions, so the cap doesn't apply.
-        pinned ? LAND_REPAIRS : options.maxSwaps - applied.swaps.length,
+        pinned ? Infinity : options.maxSwaps - applied.swaps.length,
+        landPool.basics,
         ctx.violation,
       )
     : { deck: applied.deck, swaps: [] };
   const rebalanced = isCommander
-    ? await rebalanceBasics(landFix.deck, identity, avgLands, locked)
+    ? rebalanceBasics(landFix.deck, identity, avgLands, locked, landPool.basics)
     : { deck: landFix.deck, swaps: [] };
   // Replace tapped/colorless lands and fix color shortfalls with better lands, then keep a few
   // more improvements as suggestions the user can apply.
   const excluded = new Set(options.excluded);
   const lands = isCommander
-    ? [...ctx.candidates.map((c) => c.card), ...landPool].filter((c) => !excluded.has(c.name))
+    ? [...ctx.candidates.map((c) => c.card), ...landPool.lands].filter((c) => !excluded.has(c.name))
     : [];
   const value = new Map([...ctx.scored, ...ctx.candidates].map((c) => [c.card.name, c.score]));
   const manaFixed = isCommander

@@ -107,14 +107,19 @@ describe("moveCard", () => {
   });
 });
 
-describe("mana base fixes (real basics)", () => {
-  test("fixLandCount adds lands to a land-light deck without cutting short roles", async () => {
+describe("mana base fixes", () => {
+  const basics = new Map([
+    ["Forest", forest],
+    ["Swamp", swamp],
+  ]);
+
+  test("fixLandCount adds lands to a land-light deck without cutting short roles", () => {
     const removal = spell("Removal", { oracleText: "Destroy target creature." });
     const deck = testDeck(31, [removal]);
     const scored = deck.slots
       .filter((s) => !s.card.isLand)
       .map((s) => solverCard(s.card, s.card.name === "Removal" ? 0 : 0.2));
-    const r = await fixLandCount(
+    const r = fixLandCount(
       deck,
       ["B", "G"],
       scored,
@@ -123,6 +128,7 @@ describe("mana base fixes (real basics)", () => {
       new Set(["Cmdr"]),
       new Set(),
       4,
+      basics,
     );
     assert.ok(r.swaps.length >= 3);
     assert.ok(r.swaps.every((s) => s.inCard?.isLand && s.category === "mana"));
@@ -130,7 +136,7 @@ describe("mana base fixes (real basics)", () => {
     assert.ok(analyzeMana(r.deck, null).landCount > 31);
   });
 
-  test("rebalanceBasics shifts basics toward the color that's short", async () => {
+  test("rebalanceBasics shifts basics toward the color that's short", () => {
     const blackHeavy = Array.from({ length: 30 }, (_, i) =>
       spell(`Black ${i}`, { manaCost: "{B}{B}", colorIdentity: ["B"] }),
     );
@@ -144,13 +150,13 @@ describe("mana base fixes (real basics)", () => {
       ],
     };
     const before = analyzeMana(deck, null).colors.find((c) => c.color === "B")!.landSources;
-    const r = await rebalanceBasics(deck, ["B", "G"], null, new Set());
+    const r = rebalanceBasics(deck, ["B", "G"], null, new Set(), basics);
     const after = analyzeMana(r.deck, null).colors.find((c) => c.color === "B")!.landSources;
     assert.ok(after > before);
     assert.ok(r.swaps.every((s) => s.out === "Forest" && s.in === "Swamp"));
   });
 
-  test("rebalanceBasics counts mana rocks as sources, so it moves fewer basics", async () => {
+  test("rebalanceBasics counts mana rocks as sources, so it moves fewer basics", () => {
     const blackHeavy = Array.from({ length: 30 }, (_, i) =>
       spell(`Black ${i}`, { manaCost: "{B}{B}", colorIdentity: ["B"] }),
     );
@@ -172,8 +178,8 @@ describe("mana base fixes (real basics)", () => {
         ...Array.from({ length: 33 - extra.length }, (_, i) => ({ card: spell(`G ${i}`), qty: 1 })),
       ],
     });
-    const plain = await rebalanceBasics(deckWith([]), ["B", "G"], null, new Set());
-    const withRocks = await rebalanceBasics(deckWith(rocks), ["B", "G"], null, new Set());
+    const plain = rebalanceBasics(deckWith([]), ["B", "G"], null, new Set(), basics);
+    const withRocks = rebalanceBasics(deckWith(rocks), ["B", "G"], null, new Set(), basics);
     assert.ok(withRocks.swaps.length < plain.swaps.length);
   });
 

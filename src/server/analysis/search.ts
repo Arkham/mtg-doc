@@ -199,7 +199,7 @@ export function buildSolverContext(opts: {
 }): SolverContext {
   const { deck, identity, target, options } = opts;
   const rules = BRACKETS[target];
-  const tone = options.tone ?? "max";
+  const tone = options.tone;
   const edh = { bracket: opts.edhBracket, all: opts.edhAll };
   const presentComboCards = new Set(opts.combosPresent.flatMap((c) => c.cards));
   // Two-card combos are what bracket rules restrict; only reward completing ones the bracket allows.
