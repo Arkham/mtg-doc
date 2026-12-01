@@ -21,6 +21,11 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+      # The Elm tools elm-tooling installs and the packages elm, elm-review and elm-test-rs fetch.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elm
+          key: elm-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
       - run: pnpm install --frozen-lockfile
       - run: pnpm format:check
       - run: pnpm lint
@@ -31,9 +36,33 @@ jobs:
       - run: pnpm test:elm
       - run: pnpm build
 
-  e2e:
-    name: Browser tests (desktop, iPhone, iPad)
+  playwright:
+    name: Playwright version
     runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pnpm-lock.yaml
+          sparse-checkout-cone-mode: false
+      # The browser image must match the installed @playwright/test, so it's read from the lockfile.
+      - id: version
+        run: |
+          version=$(sed -n "/^      '@playwright\/test':/{n;n;s/^ *version: *\([^(]*\).*/\1/p;q}" pnpm-lock.yaml)
+          test -n "$version"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+  e2e:
+    name: Browser tests (${{ matrix.project }})
+    needs: playwright
+    runs-on: ubuntu-latest
+    # Browsers and their system libraries come with the image, instead of installing on every run.
+    container: mcr.microsoft.com/playwright:v${{ needs.playwright.outputs.version }}-noble
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [desktop, iphone, ipad]
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -41,13 +70,16 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elm
+          key: elm-${{ hashFiles('elm.json', 'review/elm.json', 'elm-tooling.json') }}
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec playwright install --with-deps chromium webkit
-      - run: pnpm test:e2e
+      - run: pnpm test:e2e --project ${{ matrix.project }}
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: playwright-report
+          name: playwright-report-${{ matrix.project }}
           path: |
             playwright-report
             test-results
