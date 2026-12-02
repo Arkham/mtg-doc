@@ -42,8 +42,11 @@
                     "14"
             <input class="deck-filter" placeholder="Search cards or commanders…" type="search" .value="">
           <div class="panel wishlist">
-            <p class="muted small">
-              "14 cards the suggested swaps bring in, 14 copies in all · $37.98"
+            <div class="wishlist-head">
+              <p class="muted small">
+                "14 cards the suggested swaps bring in, 14 copies in all · $37.98"
+              <button class="small-btn">
+                "Copy as text"
             <ul class="card-hits wishlist-cards">
               <li>
                 <div class="card-hit-name">

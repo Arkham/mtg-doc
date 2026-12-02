@@ -10,6 +10,7 @@ import Html exposing (Html, a, button, div, figure, h1, h2, img, input, li, node
 import Html.Attributes exposing (accept, attribute, disabled, height, hidden, multiple, style, value, width)
 import Html.Events exposing (on, onClick, onInput, preventDefaultOn)
 import Json.Decode as D
+import Json.Encode
 import Loadable exposing (Loadable(..))
 import Process
 import Route
@@ -61,6 +62,10 @@ type alias Model =
     , drag : Bool
     , filter : String
     , showing : Showing
+    , copied : Bool
+
+    -- Copies so far, so a notice only ends with the copy that started it.
+    , copies : Int
     }
 
 
@@ -83,6 +88,8 @@ type Msg
     | GotJob String (Result String RecognitionJob)
     | ChangedFilter String
     | ChoseShowing Showing
+    | CopiedWishlist
+    | CopyNoticeEnded Int
 
 
 {-| A deck read from photos or a list, ready for review.
@@ -105,6 +112,8 @@ init env decks =
       , drag = False
       , filter = ""
       , showing = Decks
+      , copied = False
+      , copies = 0
       }
     , Api.decksUnlessKnown env.site decks GotDecks
     )
@@ -260,6 +269,22 @@ update config msg model =
         ChoseShowing showing ->
             ( { model | showing = showing }, Cmd.none, Nothing )
 
+        CopiedWishlist ->
+            ( { model | copied = True, copies = model.copies + 1 }
+            , Process.sleep 1500 |> Task.perform (\_ -> CopyNoticeEnded (model.copies + 1))
+            , Nothing
+            )
+
+        CopyNoticeEnded count ->
+            ( if count == model.copies then
+                { model | copied = False }
+
+              else
+                model
+            , Cmd.none
+            , Nothing
+            )
+
 
 done : Loadable AppConfig -> Recognition -> Model -> ( Model, Cmd Msg, Maybe Out )
 done config result model =
@@ -412,6 +437,7 @@ deckGallery env model decks =
 
             Wishes ->
                 wishlist env
+                    model
                     wishes
                     (List.filter (\w -> matches (w.name ++ " " ++ String.join " " (List.map deckWords w.decks))) wishes)
         ]
@@ -420,8 +446,8 @@ deckGallery env model decks =
 {-| The cards every deck's swaps bring in, each with how many decks want it (one copy each) and
 which: the chips open those decks' suggestions.
 -}
-wishlist : Env -> List Wish -> List Wish -> Html Msg
-wishlist env wishes shown =
+wishlist : Env -> Model -> List Wish -> List Wish -> Html Msg
+wishlist env model wishes shown =
     let
         copies =
             List.sum (List.map (.decks >> List.length) wishes)
@@ -440,20 +466,39 @@ wishlist env wishes shown =
                 { index = Dict.empty, gallery = Nothing, canHover = env.canHover, lift = CardMsg }
     in
     div [ class "panel wishlist" ]
-        [ p [ class "muted small" ]
-            [ text
-                (plural (List.length wishes) "card" "cards"
-                    ++ " the suggested swaps bring in, "
-                    ++ plural copies "copy" "copies"
-                    ++ " in all · "
-                    ++ Format.money (Just (List.sum priced))
-                    ++ (if unpriced > 0 then
-                            " (" ++ String.fromInt unpriced ++ " without a price)"
+        [ div [ class "wishlist-head" ]
+            [ p [ class "muted small" ]
+                [ text
+                    (plural (List.length wishes) "card" "cards"
+                        ++ " the suggested swaps bring in, "
+                        ++ plural copies "copy" "copies"
+                        ++ " in all · "
+                        ++ Format.money (Just (List.sum priced))
+                        ++ (if unpriced > 0 then
+                                " (" ++ String.fromInt unpriced ++ " without a price)"
 
-                        else
-                            ""
-                       )
-                )
+                            else
+                                ""
+                           )
+                    )
+                ]
+            , button [ class "small-btn", disabled (List.isEmpty shown) ]
+                [ text
+                    (if model.copied then
+                        "✓ Copied"
+
+                     else if List.length shown == List.length wishes then
+                        "Copy as text"
+
+                     else
+                        "Copy these " ++ String.fromInt (List.length shown)
+                    )
+                , node "mtg-copy"
+                    [ Html.Attributes.property "text" (Json.Encode.string (Wishlist.toText shown))
+                    , on "copied" (D.succeed CopiedWishlist)
+                    ]
+                    []
+                ]
             ]
         , ul [ class "card-hits wishlist-cards" ]
             (List.map

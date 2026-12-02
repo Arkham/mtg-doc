@@ -62,7 +62,7 @@ test.describe("static site", () => {
     const rows = page.locator(".wishlist-cards li");
     expect(await rows.count()).toBeGreaterThan(6);
     await expect(tab.locator(".count")).toHaveText(String(await rows.count()));
-    await expect(page.locator(".wishlist > p").first()).toHaveText(
+    await expect(page.locator(".wishlist-head p")).toHaveText(
       /^\d+ cards the suggested swaps bring in, \d+ copies in all · \$\d+\.\d\d/,
     );
     const first = rows.first();
@@ -94,6 +94,37 @@ test.describe("static site", () => {
 
     await (isMobile ? first.locator(".deck-chip").tap() : first.locator(".deck-chip").click());
     await expect(page.getByRole("heading", { name: "Optimized deck" })).toBeVisible();
+  });
+
+  test("the wishlist copies as text, one line a card with the copies it takes", async ({
+    page,
+    isMobile,
+  }) => {
+    // WebKit can't be granted clipboard access: keep what's written instead.
+    await page.addInitScript(() => {
+      const w = window as unknown as { copied: string[] };
+      w.copied = [];
+      Object.defineProperty(navigator, "clipboard", {
+        value: { writeText: async (t: string) => void w.copied.push(t) },
+      });
+    });
+    const copied = () => page.evaluate(() => (window as unknown as { copied: string[] }).copied);
+    const tap = (l: ReturnType<Page["locator"]>) => (isMobile ? l.tap() : l.click());
+    await page.goto(STATIC_URL);
+    await tap(page.getByRole("tab", { name: /Wishlist/ }));
+    await expect(page.locator(".wishlist-cards li").first()).toBeVisible();
+    const names = await page.locator(".wishlist-cards .card-name a").allTextContents();
+
+    await tap(page.getByRole("button", { name: "Copy as text" }));
+    await expect(page.getByRole("button", { name: "✓ Copied" })).toBeVisible();
+    expect(await copied()).toEqual([names.map((n) => `1 ${n}\n`).join("")]);
+    await expect(page.getByRole("button", { name: "Copy as text" })).toBeVisible();
+
+    // A search narrows what's copied to the cards it shows.
+    await page.getByPlaceholder("Search cards or commanders…").fill(names[1]);
+    await tap(page.getByRole("button", { name: "Copy these 1" }));
+    await expect.poll(copied).toHaveLength(2);
+    expect((await copied())[1]).toBe(`1 ${names[1]}\n`);
   });
 
   test("back from a deck, the deck list is where it was left, by the browser or the Back button", async ({

@@ -1050,8 +1050,19 @@ textarea.decklist {
 .section-head > .home-section-title + .segmented {
   margin-left: auto;
 }
-.wishlist > p {
-  margin: 0 0 4px;
+.wishlist-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.wishlist-head p {
+  margin: 0;
+}
+.wishlist-head .small-btn {
+  margin-top: 0;
 }
 .wishlist-cards {
   columns: 2 340px;

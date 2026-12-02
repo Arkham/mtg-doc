@@ -1,4 +1,4 @@
-module Wishlist exposing (Wish, fromDecks)
+module Wishlist exposing (Wish, fromDecks, toText)
 
 {-| Every card the decks' suggested swaps bring in, across all decks: what their owners would have
 to get. Ordered like `collectWishlist` in src/server/analysis/wishlist.ts.
@@ -25,6 +25,13 @@ fromDecks decks =
     List.foldr addDeck Dict.empty decks
         |> Dict.values
         |> List.sortBy (\w -> ( negate (List.length w.decks), Collate.key w.name ))
+
+
+{-| One line a card, with the copies it takes: the format deck builders and stores import.
+-}
+toText : List Wish -> String
+toText wishes =
+    String.concat (List.map (\w -> String.fromInt (List.length w.decks) ++ " " ++ w.name ++ "\n") wishes)
 
 
 addDeck : DeckSummary -> Dict String Wish -> Dict String Wish

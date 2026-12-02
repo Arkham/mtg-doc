@@ -67,4 +67,12 @@ suite =
                         , ( "Birds of Paradise", Just 9, [ "a", "d" ] )
                         , ( "Arcane Signet", Just 1, [ "b" ] )
                         ]
+        , test "copies as text, one line a card with the copies it takes" <|
+            \_ ->
+                [ deck "a" [ ( "Sol Ring", Nothing ), ( "Birds of Paradise", Just 9 ) ]
+                , deck "b" [ ( "Sol Ring", Just 2 ) ]
+                ]
+                    |> Wishlist.fromDecks
+                    |> Wishlist.toText
+                    |> Expect.equal "2 Sol Ring\n1 Birds of Paradise\n"
         ]
