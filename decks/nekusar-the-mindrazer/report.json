@@ -50,67 +50,6 @@
   ],
   "swaps": [
     {
-      "out": "Helm of the Ghastlord",
-      "in": "Howling Mine",
-      "category": "bracket",
-      "reason": "[[Helm of the Ghastlord]] pairs with [[Niv-Mizzet, the Firemind]] for an unwanted loop; [[Howling Mine]] keeps the extra-draw engine running while [[Nekusar, the Mindrazer]] turns every extra card into damage.",
-      "outCard": {
-        "name": "Helm of the Ghastlord",
-        "oracleId": "66fa528f-0e3a-450f-9035-1ba5a8a921e6",
-        "manaCost": "{3}{U/B}",
-        "cmc": 4,
-        "typeLine": "Enchantment — Aura",
-        "oracleText": "Enchant creature\nAs long as enchanted creature is blue, it gets +1/+1 and has \"Whenever this creature deals damage to an opponent, draw a card.\"\nAs long as enchanted creature is black, it gets +1/+1 and has \"Whenever this creature deals damage to an opponent, that player discards a card.\"",
-        "colors": [
-          "B",
-          "U"
-        ],
-        "colorIdentity": [
-          "B",
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 7.39,
-        "image": "https://cards.scryfall.io/normal/front/6/5/653dd5b7-1ad3-4df1-bd2a-4e6ae362a8a2.jpg?1783942732",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/5/653dd5b7-1ad3-4df1-bd2a-4e6ae362a8a2.jpg?1783942732",
-        "scryfallUri": "https://scryfall.com/card/shm/166/helm-of-the-ghastlord?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "inCard": {
-        "name": "Howling Mine",
-        "oracleId": "d26b27db-a567-4631-b4b6-7294222fbdd1",
-        "manaCost": "{2}",
-        "cmc": 2,
-        "typeLine": "Artifact",
-        "oracleText": "At the beginning of each player's draw step, if this artifact is untapped, that player draws an additional card.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 5.58,
-        "image": "https://cards.scryfall.io/normal/front/c/d/cdae9939-03a4-4561-92cd-01f498d29a7a.jpg?1783937037",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/d/cdae9939-03a4-4561-92cd-01f498d29a7a.jpg?1783937037",
-        "scryfallUri": "https://scryfall.com/card/c16/257/howling-mine?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": []
-    },
-    {
       "out": "Decree of Pain",
       "in": "Dark Deal",
       "category": "synergy",
@@ -245,7 +184,7 @@
       "out": "Frozen Aether",
       "in": "Thought Vessel",
       "category": "ramp",
-      "reason": "[[Frozen Aether]] taxes our own mana too; [[Thought Vessel]] ramps and removes hand size limits, which matters with all the forced draw.",
+      "reason": "[[Frozen Aether]] doesn't advance the damage plan; [[Thought Vessel]] ramps and removes hand size limits, which matters with all the forced draw.",
       "outCard": {
         "name": "Frozen Aether",
         "oracleId": "32452ccf-88c7-41d6-93e5-15d31f29726d",
@@ -298,71 +237,6 @@
         "scryfallUri": "https://scryfall.com/card/msc/222/thought-vessel?utm_source=api",
         "roles": [
           "ramp"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Leyline of Punishment",
-      "in": "Waste Not",
-      "category": "synergy",
-      "reason": "[[Leyline of Punishment]] is too narrow; [[Waste Not]] turns wheel and discard effects into mana and extra cards, fitting the discard subtheme.",
-      "outCard": {
-        "name": "Leyline of Punishment",
-        "oracleId": "2608df54-dfbe-417d-aef5-49afbdfb03da",
-        "manaCost": "{2}{R}{R}",
-        "cmc": 4,
-        "typeLine": "Enchantment",
-        "oracleText": "If this card is in your opening hand, you may begin the game with it on the battlefield.\nPlayers can't gain life.\nDamage can't be prevented.",
-        "colors": [
-          "R"
-        ],
-        "colorIdentity": [
-          "R"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 2.74,
-        "image": "https://cards.scryfall.io/normal/front/5/1/51a2eec5-f892-4466-b6c6-960626ba5640.jpg?1783941804",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/1/51a2eec5-f892-4466-b6c6-960626ba5640.jpg?1783941804",
-        "scryfallUri": "https://scryfall.com/card/m11/148/leyline-of-punishment?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Waste Not",
-        "oracleId": "00fdcc19-88ed-46c3-91f0-095806228105",
-        "manaCost": "{1}{B}",
-        "cmc": 2,
-        "typeLine": "Enchantment",
-        "oracleText": "Whenever an opponent discards a creature card, create a 2/2 black Zombie creature token.\nWhenever an opponent discards a land card, add {B}{B}.\nWhenever an opponent discards a noncreature, nonland card, draw a card.",
-        "colors": [
-          "B"
-        ],
-        "colorIdentity": [
-          "B"
-        ],
-        "producedMana": [
-          "B"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 8.3,
-        "image": "https://cards.scryfall.io/normal/front/2/f/2f5500a2-c6d6-40d7-b586-59b854733160.jpg?1783937067",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/f/2f5500a2-c6d6-40d7-b586-59b854733160.jpg?1783937067",
-        "scryfallUri": "https://scryfall.com/card/c16/117/waste-not?utm_source=api",
-        "roles": [
-          "draw"
         ]
       },
       "alternatives": []
@@ -1127,13 +1001,13 @@
       "landCount": 36,
       "mdfcLands": 0,
       "recommendedLands": 36,
-      "avgCmc": 3.03,
+      "avgCmc": 3,
       "curve": {
         "0": 1,
         "1": 7,
-        "2": 16,
+        "2": 17,
         "3": 16,
-        "4": 15,
+        "4": 14,
         "5": 6,
         "6": 1,
         "7+": 1
@@ -1141,8 +1015,8 @@
       "colors": [
         {
           "color": "U",
-          "pips": 30.5,
-          "pipShare": 0.335,
+          "pips": 30,
+          "pipShare": 0.33,
           "landSources": 20,
           "rampSources": [
             {
@@ -1180,8 +1054,8 @@
         },
         {
           "color": "B",
-          "pips": 26.5,
-          "pipShare": 0.291,
+          "pips": 27,
+          "pipShare": 0.297,
           "landSources": 20,
           "rampSources": [
             {
@@ -1277,50 +1151,33 @@
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 21.4,
+      "mulliganRate": 21.8,
       "landDropByTurn": {
         "1": 99.9,
-        "2": 99.6,
-        "3": 89.2,
-        "4": 72,
-        "5": 52.9,
-        "6": 36.3,
-        "7": 22.5,
-        "8": 13.4
+        "2": 99.7,
+        "3": 89.1,
+        "4": 71.6,
+        "5": 53,
+        "6": 35.3,
+        "7": 21.9,
+        "8": 12.2
       },
-      "commanderOnCurve": 60.4,
+      "commanderOnCurve": 59.9,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
-        "3": 2.5,
-        "4": 26.6,
-        "5": 60.4,
-        "6": 78.2,
-        "7": 86,
-        "8": 90.5
+        "3": 2.6,
+        "4": 26.3,
+        "5": 59.9,
+        "6": 78.1,
+        "7": 85.3,
+        "8": 90.4
       },
-      "allColorsByTurn3": 85.6,
+      "allColorsByTurn3": 86.4,
       "avgManaTurn4": 4.38,
-      "screwRate": 6.8,
+      "screwRate": 6.7,
       "floodRate": 0.4,
-      "combos": [
-        {
-          "cards": [
-            "Helm of the Ghastlord",
-            "Niv-Mizzet, the Firemind"
-          ],
-          "byTurn": {
-            "1": 0,
-            "2": 0,
-            "3": 0,
-            "4": 0,
-            "5": 0.2,
-            "6": 0.5,
-            "7": 1,
-            "8": 1.5
-          }
-        }
-      ]
+      "combos": []
     },
     "roles": [
       {
@@ -1380,20 +1237,20 @@
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 305.15
+    "totalPriceUsd": 306.06
   },
   "after": {
     "mana": {
       "landCount": 36,
       "mdfcLands": 0,
-      "recommendedLands": 35,
-      "avgCmc": 2.83,
+      "recommendedLands": 36,
+      "avgCmc": 2.86,
       "curve": {
         "0": 1,
         "1": 7,
-        "2": 20,
+        "2": 19,
         "3": 18,
-        "4": 10,
+        "4": 11,
         "5": 5,
         "6": 2
       },
@@ -1401,7 +1258,7 @@
         {
           "color": "U",
           "pips": 28,
-          "pipShare": 0.326,
+          "pipShare": 0.318,
           "landSources": 20,
           "rampSources": [
             {
@@ -1440,7 +1297,7 @@
         {
           "color": "B",
           "pips": 28,
-          "pipShare": 0.326,
+          "pipShare": 0.318,
           "landSources": 20,
           "rampSources": [
             {
@@ -1474,8 +1331,8 @@
         },
         {
           "color": "R",
-          "pips": 30,
-          "pipShare": 0.349,
+          "pips": 32,
+          "pipShare": 0.364,
           "landSources": 18,
           "rampSources": [
             {
@@ -1530,30 +1387,30 @@
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 21.3,
+      "mulliganRate": 21.4,
       "landDropByTurn": {
         "1": 99.9,
         "2": 99.8,
         "3": 89.4,
         "4": 71.9,
-        "5": 53.4,
-        "6": 35.7,
+        "5": 53.3,
+        "6": 35.3,
         "7": 21.8,
-        "8": 12.6
+        "8": 12.3
       },
       "commanderOnCurve": 69.2,
       "commanderByTurn": {
         "1": 0,
         "2": 0,
         "3": 4,
-        "4": 36.2,
+        "4": 36.5,
         "5": 69.2,
-        "6": 81.3,
-        "7": 87.2,
-        "8": 91.8
+        "6": 81.2,
+        "7": 87.3,
+        "8": 91.7
       },
-      "allColorsByTurn3": 88.2,
-      "avgManaTurn4": 4.48,
+      "allColorsByTurn3": 88.3,
+      "avgManaTurn4": 4.49,
       "screwRate": 6.4,
       "floodRate": 0.4,
       "combos": []
@@ -1571,7 +1428,7 @@
       },
       {
         "role": "draw",
-        "count": 35,
+        "count": 34,
         "target": 10
       },
       {
@@ -1611,12 +1468,12 @@
       },
       {
         "role": "other",
-        "count": 13,
+        "count": 14,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 388.91
+    "totalPriceUsd": 386.07
   },
   "combosPresent": [],
   "combosOneAway": [
@@ -2086,31 +1943,15 @@
     "minTurns": 7,
     "tone": "balanced",
     "before": {
-      "bracket": 4,
-      "spellbookTag": "S",
+      "bracket": 3,
+      "spellbookTag": "P",
       "gameChangers": [
         "Rhystic Study"
       ],
       "massLandDenial": [],
       "extraTurns": [],
-      "combos": [
-        {
-          "cards": [
-            "Helm of the Ghastlord",
-            "Niv-Mizzet, the Firemind"
-          ],
-          "produces": [
-            "Infinite card draw",
-            "Infinite draw triggers",
-            "Near-infinite damage"
-          ],
-          "twoCard": true,
-          "tag": "S",
-          "earlyPct": 0.5,
-          "url": "https://commanderspellbook.com/combo/384-4971/"
-        }
-      ],
-      "power": 38,
+      "combos": [],
+      "power": 30,
       "position": "low",
       "checks": [
         {
@@ -2135,8 +1976,8 @@
         },
         {
           "label": "Two-card combos",
-          "ok": false,
-          "detail": "Helm of the Ghastlord + Niv-Mizzet, the Firemind"
+          "ok": true,
+          "detail": "none"
         }
       ]
     },
@@ -2308,18 +2149,6 @@
       "delta": 0
     },
     {
-      "name": "Blood Crypt",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg?1784036817",
-      "scryfallUri": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
-      "priceUsd": 6.37,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Bojuka Bog",
       "manaCost": "",
       "qty": 1,
@@ -2380,18 +2209,6 @@
       "delta": 0
     },
     {
-      "name": "Dark Deal",
-      "manaCost": "{2}{B}",
-      "qty": 1,
-      "group": "Sorcery",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/d/6/d6f0fcd5-232f-4e99-8cfc-ea0fe9c915a6.jpg?1783904806",
-      "scryfallUri": "https://scryfall.com/card/tle/161/dark-deal?utm_source=api",
-      "priceUsd": 2.46,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Darksteel Ingot",
       "manaCost": "{3}",
       "qty": 1,
@@ -2414,18 +2231,6 @@
       "priceUsd": 0.41,
       "isNew": false,
       "delta": 0
-    },
-    {
-      "name": "Dragonskull Summit",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/d/2/d20e433a-eb62-4301-bc20-bfe27468b033.jpg?1783903203",
-      "scryfallUri": "https://scryfall.com/card/msc/238/dragonskull-summit?utm_source=api",
-      "priceUsd": 0.68,
-      "isNew": true,
-      "delta": 1
     },
     {
       "name": "Evolving Wilds",
@@ -2464,30 +2269,6 @@
       "delta": 0
     },
     {
-      "name": "Fevered Visions",
-      "manaCost": "{1}{U}{R}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/3/e/3ee3fc2b-c2e4-421d-ac1d-6a111bb44f44.jpg?1783937715",
-      "scryfallUri": "https://scryfall.com/card/soi/244/fevered-visions?utm_source=api",
-      "priceUsd": 0.75,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Forced Fruition",
-      "manaCost": "{4}{U}{U}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 6,
-      "image": "https://cards.scryfall.io/normal/front/f/7/f7ea1c6e-c0af-40b0-b492-8d71f496903e.jpg?1783942903",
-      "scryfallUri": "https://scryfall.com/card/lrw/66/forced-fruition?utm_source=api",
-      "priceUsd": 11.53,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Grixis Panorama",
       "manaCost": "",
       "qty": 1,
@@ -2510,18 +2291,6 @@
       "priceUsd": 6.49,
       "isNew": false,
       "delta": 0
-    },
-    {
-      "name": "Howling Mine",
-      "manaCost": "{2}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/c/d/cdae9939-03a4-4561-92cd-01f498d29a7a.jpg?1783937037",
-      "scryfallUri": "https://scryfall.com/card/c16/257/howling-mine?utm_source=api",
-      "priceUsd": 5.58,
-      "isNew": true,
-      "delta": 1
     },
     {
       "name": "Incendiary Command",
@@ -2608,6 +2377,18 @@
       "delta": 0
     },
     {
+      "name": "Leyline of Punishment",
+      "manaCost": "{2}{R}{R}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 4,
+      "image": "https://cards.scryfall.io/normal/front/5/1/51a2eec5-f892-4466-b6c6-960626ba5640.jpg?1783941804",
+      "scryfallUri": "https://scryfall.com/card/m11/148/leyline-of-punishment?utm_source=api",
+      "priceUsd": 2.74,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Lightning Greaves",
       "manaCost": "{2}",
       "qty": 1,
@@ -2618,18 +2399,6 @@
       "priceUsd": 3.92,
       "isNew": false,
       "delta": 0
-    },
-    {
-      "name": "Liliana's Caress",
-      "manaCost": "{1}{B}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/0/d/0d995382-57a6-40a4-9050-31f57cb8dae3.jpg?1783941814",
-      "scryfallUri": "https://scryfall.com/card/m11/103/lilianas-caress?utm_source=api",
-      "priceUsd": 7.71,
-      "isNew": true,
-      "delta": 1
     },
     {
       "name": "Magus of the Wheel",
@@ -2654,18 +2423,6 @@
       "priceUsd": 0.9,
       "isNew": false,
       "delta": 0
-    },
-    {
-      "name": "Megrim",
-      "manaCost": "{2}{B}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/3/b/3b04fca4-b4de-4343-ba58-d8aea39edc19.jpg?1783942380",
-      "scryfallUri": "https://scryfall.com/card/m10/104/megrim?utm_source=api",
-      "priceUsd": 1.36,
-      "isNew": true,
-      "delta": 1
     },
     {
       "name": "Mikokoro, Center of the Sea",
@@ -2800,18 +2557,6 @@
       "delta": 0
     },
     {
-      "name": "Orcish Bowmasters",
-      "manaCost": "{1}{B}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
-      "scryfallUri": "https://scryfall.com/card/ltr/103/orcish-bowmasters?utm_source=api",
-      "priceUsd": 42.36,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Otherworld Atlas",
       "manaCost": "{4}",
       "qty": 1,
@@ -2822,18 +2567,6 @@
       "priceUsd": 1.27,
       "isNew": false,
       "delta": 0
-    },
-    {
-      "name": "Phyrexian Tyranny",
-      "manaCost": "{U}{B}{R}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/6/1/61cd85ec-13b3-4d63-b144-5baa39ad6524.jpg?1783921810",
-      "scryfallUri": "https://scryfall.com/card/2x2/262/phyrexian-tyranny?utm_source=api",
-      "priceUsd": 1.36,
-      "isNew": true,
-      "delta": 1
     },
     {
       "name": "Propaganda",
@@ -3016,30 +2749,6 @@
       "delta": 0
     },
     {
-      "name": "Steam Vents",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg?1784036844",
-      "scryfallUri": "https://scryfall.com/card/trk/298/steam-vents?utm_source=api",
-      "priceUsd": 6.86,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Sulfur Falls",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/2/b/2b20fa73-c6de-49c1-b3d0-6ebd543a00d0.jpg?1789599921",
-      "scryfallUri": "https://scryfall.com/card/frc/84/sulfur-falls?utm_source=api",
-      "priceUsd": 0.26,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Swamp",
       "manaCost": "",
       "qty": 6,
@@ -3112,18 +2821,6 @@
       "delta": 0
     },
     {
-      "name": "Thought Vessel",
-      "manaCost": "{2}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1783903209",
-      "scryfallUri": "https://scryfall.com/card/msc/222/thought-vessel?utm_source=api",
-      "priceUsd": 2.92,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Torbran, Thane of Red Fell",
       "manaCost": "{1}{R}{R}{R}",
       "qty": 1,
@@ -3144,6 +2841,18 @@
       "image": "https://cards.scryfall.io/normal/front/0/3/03919c86-1c4a-43b0-a2db-54ca6ae1ac57.jpg?1783931557",
       "scryfallUri": "https://scryfall.com/card/thb/121/underworld-dreams?utm_source=api",
       "priceUsd": 2.5,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Vampire Nighthawk",
+      "manaCost": "{1}{B}{B}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/7/a/7aff07f9-9528-4149-9af0-f4e3c66c9dc5.jpg?1787562825",
+      "scryfallUri": "https://scryfall.com/card/fdn/757/vampire-nighthawk?utm_source=api",
+      "priceUsd": 0.19,
       "isNew": false,
       "delta": 0
     },
@@ -3172,30 +2881,6 @@
       "delta": 0
     },
     {
-      "name": "Waste Not",
-      "manaCost": "{1}{B}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 2,
-      "image": "https://cards.scryfall.io/normal/front/2/f/2f5500a2-c6d6-40d7-b586-59b854733160.jpg?1783937067",
-      "scryfallUri": "https://scryfall.com/card/c16/117/waste-not?utm_source=api",
-      "priceUsd": 8.3,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Watery Grave",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
-      "scryfallUri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
-      "priceUsd": 7.19,
-      "isNew": true,
-      "delta": 1
-    },
-    {
       "name": "Wayfarer's Bauble",
       "manaCost": "{1}",
       "qty": 1,
@@ -3206,18 +2891,6 @@
       "priceUsd": 0.32,
       "isNew": false,
       "delta": 0
-    },
-    {
-      "name": "Wheel and Deal",
-      "manaCost": "{3}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 4,
-      "image": "https://cards.scryfall.io/normal/front/6/1/61f50a1a-f3d0-4fcf-bd32-0e173b0d3247.jpg?1783945075",
-      "scryfallUri": "https://scryfall.com/card/ons/121/wheel-and-deal?utm_source=api",
-      "priceUsd": 17.97,
-      "isNew": true,
-      "delta": 1
     },
     {
       "name": "Wheel of Fate",
@@ -3268,16 +2941,184 @@
       "delta": 0
     },
     {
-      "name": "Vampire Nighthawk",
-      "manaCost": "{1}{B}{B}",
+      "name": "Waste Not",
+      "manaCost": "{1}{B}",
       "qty": 1,
-      "group": "Creature",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/7/a/7aff07f9-9528-4149-9af0-f4e3c66c9dc5.jpg?1787562825",
-      "scryfallUri": "https://scryfall.com/card/fdn/757/vampire-nighthawk?utm_source=api",
-      "priceUsd": 0.19,
+      "group": "Enchantment",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/2/f/2f5500a2-c6d6-40d7-b586-59b854733160.jpg?1783937067",
+      "scryfallUri": "https://scryfall.com/card/c16/117/waste-not?utm_source=api",
+      "priceUsd": 8.3,
       "isNew": false,
       "delta": 0
+    },
+    {
+      "name": "Dark Deal",
+      "manaCost": "{2}{B}",
+      "qty": 1,
+      "group": "Sorcery",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/d/6/d6f0fcd5-232f-4e99-8cfc-ea0fe9c915a6.jpg?1783904806",
+      "scryfallUri": "https://scryfall.com/card/tle/161/dark-deal?utm_source=api",
+      "priceUsd": 2.46,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Orcish Bowmasters",
+      "manaCost": "{1}{B}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
+      "scryfallUri": "https://scryfall.com/card/ltr/103/orcish-bowmasters?utm_source=api",
+      "priceUsd": 42.36,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Thought Vessel",
+      "manaCost": "{2}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1783903209",
+      "scryfallUri": "https://scryfall.com/card/msc/222/thought-vessel?utm_source=api",
+      "priceUsd": 2.92,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Fevered Visions",
+      "manaCost": "{1}{U}{R}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/3/e/3ee3fc2b-c2e4-421d-ac1d-6a111bb44f44.jpg?1783937715",
+      "scryfallUri": "https://scryfall.com/card/soi/244/fevered-visions?utm_source=api",
+      "priceUsd": 0.75,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Forced Fruition",
+      "manaCost": "{4}{U}{U}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 6,
+      "image": "https://cards.scryfall.io/normal/front/f/7/f7ea1c6e-c0af-40b0-b492-8d71f496903e.jpg?1783942903",
+      "scryfallUri": "https://scryfall.com/card/lrw/66/forced-fruition?utm_source=api",
+      "priceUsd": 11.53,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Phyrexian Tyranny",
+      "manaCost": "{U}{B}{R}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/6/1/61cd85ec-13b3-4d63-b144-5baa39ad6524.jpg?1783921810",
+      "scryfallUri": "https://scryfall.com/card/2x2/262/phyrexian-tyranny?utm_source=api",
+      "priceUsd": 1.36,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Wheel and Deal",
+      "manaCost": "{3}{U}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 4,
+      "image": "https://cards.scryfall.io/normal/front/6/1/61f50a1a-f3d0-4fcf-bd32-0e173b0d3247.jpg?1783945075",
+      "scryfallUri": "https://scryfall.com/card/ons/121/wheel-and-deal?utm_source=api",
+      "priceUsd": 17.97,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Blood Crypt",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg?1784036817",
+      "scryfallUri": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
+      "priceUsd": 6.37,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Megrim",
+      "manaCost": "{2}{B}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/3/b/3b04fca4-b4de-4343-ba58-d8aea39edc19.jpg?1783942380",
+      "scryfallUri": "https://scryfall.com/card/m10/104/megrim?utm_source=api",
+      "priceUsd": 1.36,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Liliana's Caress",
+      "manaCost": "{1}{B}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 2,
+      "image": "https://cards.scryfall.io/normal/front/0/d/0d995382-57a6-40a4-9050-31f57cb8dae3.jpg?1783941814",
+      "scryfallUri": "https://scryfall.com/card/m11/103/lilianas-caress?utm_source=api",
+      "priceUsd": 7.71,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Watery Grave",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
+      "scryfallUri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
+      "priceUsd": 7.19,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Steam Vents",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg?1784036844",
+      "scryfallUri": "https://scryfall.com/card/trk/298/steam-vents?utm_source=api",
+      "priceUsd": 6.86,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Sulfur Falls",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/2/b/2b20fa73-c6de-49c1-b3d0-6ebd543a00d0.jpg?1789599921",
+      "scryfallUri": "https://scryfall.com/card/frc/84/sulfur-falls?utm_source=api",
+      "priceUsd": 0.26,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Dragonskull Summit",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/d/2/d20e433a-eb62-4301-bc20-bfe27468b033.jpg?1783903203",
+      "scryfallUri": "https://scryfall.com/card/msc/238/dragonskull-summit?utm_source=api",
+      "priceUsd": 0.68,
+      "isNew": true,
+      "delta": 1
     }
   ],
   "original": {
@@ -3543,18 +3384,6 @@
         "image": "https://cards.scryfall.io/normal/front/6/3/63a565e3-d7a8-469d-898f-49fef634c107.jpg?1783903818",
         "scryfallUri": "https://scryfall.com/card/soc/123/harmonic-prodigy?utm_source=api",
         "priceUsd": 6.49,
-        "isNew": false,
-        "delta": 0
-      },
-      {
-        "name": "Helm of the Ghastlord",
-        "manaCost": "{3}{U/B}",
-        "qty": 1,
-        "group": "Enchantment",
-        "cmc": 4,
-        "image": "https://cards.scryfall.io/normal/front/6/5/653dd5b7-1ad3-4df1-bd2a-4e6ae362a8a2.jpg?1783942732",
-        "scryfallUri": "https://scryfall.com/card/shm/166/helm-of-the-ghastlord?utm_source=api",
-        "priceUsd": 7.39,
         "isNew": false,
         "delta": 0
       },
@@ -4231,6 +4060,18 @@
         "delta": 0
       },
       {
+        "name": "Waste Not",
+        "manaCost": "{1}{B}",
+        "qty": 1,
+        "group": "Enchantment",
+        "cmc": 2,
+        "image": "https://cards.scryfall.io/normal/front/2/f/2f5500a2-c6d6-40d7-b586-59b854733160.jpg?1783937067",
+        "scryfallUri": "https://scryfall.com/card/c16/117/waste-not?utm_source=api",
+        "priceUsd": 8.3,
+        "isNew": false,
+        "delta": 0
+      },
+      {
         "name": "Wayfarer's Bauble",
         "manaCost": "{1}",
         "qty": 1,
@@ -4303,24 +4144,7 @@
         "delta": 0
       }
     ],
-    "combosPresent": [
-      {
-        "id": "384-4971",
-        "cards": [
-          "Helm of the Ghastlord",
-          "Niv-Mizzet, the Firemind"
-        ],
-        "missing": [],
-        "produces": [
-          "Infinite card draw",
-          "Infinite draw triggers",
-          "Near-infinite damage"
-        ],
-        "description": "Draw a card.\nNiv-Mizzet triggers, dealing 1 damage to any opponent.\nNiv-Mizzet triggers, causing you to draw a card.\nRepeat from step 2.",
-        "bracketTag": "S",
-        "url": "https://commanderspellbook.com/combo/384-4971/"
-      }
-    ],
+    "combosPresent": [],
     "combosOneAway": [
       {
         "id": "513-5034--46",
@@ -4679,7 +4503,7 @@
   },
   "manaSuggestions": [
     {
-      "id": "eceba8a8-826f-4ad7-8b2c-5fd5a2d8ecc8",
+      "id": "41781e60-8915-487a-a753-71876a8f818a",
       "reason": "[[Crumbling Necropolis]] always enters tapped; [[City of Brass]] makes black and red and blue untapped.",
       "changes": [
         {
@@ -4759,7 +4583,7 @@
       ]
     },
     {
-      "id": "be4dbd7f-f632-4092-8ea2-8759fcb36ee6",
+      "id": "6c86cc9a-83a9-4e0e-b8ac-9a39a8e4a83a",
       "reason": "[[Vivid Creek]] always enters tapped; [[Shivan Reef]] makes red and blue untapped.",
       "changes": [
         {
@@ -4840,7 +4664,7 @@
       ]
     },
     {
-      "id": "89537a28-f65f-42a6-a1d9-389e88117c1a",
+      "id": "099038fc-4fcb-47d5-8805-4c8783a05d8c",
       "reason": "[[Vivid Marsh]] always enters tapped; [[Mana Confluence]] makes black and red and blue untapped.",
       "changes": [
         {
@@ -5014,6 +4838,42 @@
         "Nekusar, the Mindrazer"
       ],
       "explanation": "[[Journeyer's Kite]] is an extra artifact for metalcraft and puts an extra card in hand for [[Molten Psyche]]; with metalcraft active, the redraw damages opponents and [[Nekusar, the Mindrazer]] taxes each card they draw."
+    },
+    {
+      "title": "Dark Deal Discard-to-Draw Engine",
+      "cards": [
+        "Waste Not",
+        "Dark Deal",
+        "Nekusar, the Mindrazer"
+      ],
+      "explanation": "[[Dark Deal]] makes opponents discard their hands before drawing fewer cards, so [[Waste Not]] converts the discards into resources and [[Nekusar, the Mindrazer]] punishes the draws."
+    },
+    {
+      "title": "Wheel and Deal Value Burn",
+      "cards": [
+        "Waste Not",
+        "Wheel and Deal",
+        "Nekusar, the Mindrazer"
+      ],
+      "explanation": "[[Wheel and Deal]] can force only opponents to discard and refill, giving [[Waste Not]] discard value and [[Nekusar, the Mindrazer]] draw damage in one shot."
+    },
+    {
+      "title": "Magus Wheel Resource Burst",
+      "cards": [
+        "Waste Not",
+        "Magus of the Wheel",
+        "Nekusar, the Mindrazer"
+      ],
+      "explanation": "[[Magus of the Wheel]] empties every hand and refills it, so [[Waste Not]] turns the discarded cards into tokens, mana, and cards while [[Nekusar, the Mindrazer]] punishes the refill."
+    },
+    {
+      "title": "Whispering Madness Bowmasters",
+      "cards": [
+        "Waste Not",
+        "Whispering Madness",
+        "Orcish Bowmasters"
+      ],
+      "explanation": "[[Whispering Madness]] forces opponents to discard into [[Waste Not]] and then draw a fresh hand, which [[Orcish Bowmasters]] punishes repeatedly while amassing an army."
     }
   ],
   "cardIndex": {
@@ -5835,105 +5695,109 @@
   },
   "howToPlay": {
     "original": {
-      "summary": "This deck makes everyone draw extra cards and then punishes each draw with [[Nekusar, the Mindrazer]] and friends. It wins by bleeding the whole table through mass discard effects like [[Windfall]] or by looping [[Niv-Mizzet, the Firemind]] with [[Helm of the Ghastlord]].",
+      "summary": "This deck uses [[Nekusar, the Mindrazer]] and extra draws to drain the table while [[Propaganda]] effects slow attacks. It wins by turning mass draws and wheels into repeated damage.",
       "early": [
-        "Play [[Kami of the Crescent Moon]] early to start bleeding opponents.",
-        "[[Razorkin Needlehead]] punishes opponents before your commander arrives.",
-        "Ramp with [[Wayfarer's Bauble]] or [[Solemn Simulacrum]] so [[Nekusar, the Mindrazer]] lands early."
+        "Play [[Sol Ring]] or [[Arcane Signet]] to speed out [[Nekusar, the Mindrazer]].",
+        "Use [[Kami of the Crescent Moon]] or [[Seizan, Perverter of Truth]] to start extra draws.",
+        "Drop [[Fate Unraveler]] or [[Underworld Dreams]] early to punish those draws."
       ],
       "mid": [
-        "Cast [[Nekusar, the Mindrazer]] once you can protect it.",
-        "[[Underworld Dreams]] and [[Fate Unraveler]] add extra punishment for opponents.",
-        "[[Torbran, Thane of Red Fell]] and [[Harmonic Prodigy]] multiply your punishment."
+        "Cast [[Windfall]] after opponents build hands to trigger [[Nekusar, the Mindrazer]].",
+        "Add [[Psychosis Crawler]] and [[Reliquary Tower]] so your own draws hurt them.",
+        "Use [[Propaganda]] and [[Collective Restraint]] to slow attackers while you ping."
       ],
       "late": [
-        "[[Teferi's Puzzle Box]] with [[Niv-Mizzet, the Firemind]] closes games quickly.",
-        "[[Psychosis Crawler]] finishes once [[Reliquary Tower]] keeps your hand huge.",
-        "[[Ob Nixilis, Captive Kingpin]] grows huge from the small life losses."
+        "Stack [[Underworld Dreams]], [[Fate Unraveler]], and [[Spiteful Visions]] to close games.",
+        "Finish with [[Molten Disaster]] or [[Decree of Pain]] after opponents are low.",
+        "Protect key pieces with [[Swiftfoot Boots]] or [[Lightning Greaves]]."
       ],
       "winConditions": [
-        "[[Spiteful Visions]] and [[Nekusar, the Mindrazer]] bleed the table dry.",
-        "[[Windfall]] and [[Whispering Madness]] turn huge hands into huge losses.",
-        "[[Helm of the Ghastlord]] on [[Niv-Mizzet, the Firemind]] wins outright."
+        "Damage from [[Nekusar, the Mindrazer]] plus draw punishers wins through repeated draws.",
+        "[[Psychosis Crawler]] converts your hand size into opponent life loss.",
+        "[[Windfall]] and [[Whispering Madness]] refill hands and trigger mass damage."
       ],
       "keyCards": [
         {
           "name": "Nekusar, the Mindrazer",
-          "why": "Your commander; every opponent draw becomes damage."
-        },
-        {
-          "name": "Niv-Mizzet, the Firemind",
-          "why": "Turns your own card draws into removal and combo piece."
+          "why": "Commander; turns extra cards into damage."
         },
         {
           "name": "Windfall",
-          "why": "Refills hands and triggers your punishers all at once."
+          "why": "Refills hands and triggers punishment together."
         },
         {
-          "name": "Teferi's Puzzle Box",
-          "why": "Forces constant reshuffles that bleed opponents repeatedly."
+          "name": "Underworld Dreams",
+          "why": "Punishes opponent card gains repeatedly."
         },
         {
-          "name": "Ob Nixilis, Captive Kingpin",
-          "why": "Grows huge from the steady small life losses."
+          "name": "Psychosis Crawler",
+          "why": "Turns your hand size into opponent life loss."
         },
         {
           "name": "Reliquary Tower",
-          "why": "Keeps your enormous hand through all the refills."
+          "why": "Keeps your large hand after discard effects."
         }
       ],
-      "mulligan": "Keep hands that ramp with [[Sol Ring]] or [[Arcane Signet]] and punish early.",
+      "mulligan": "Keep ramp, a draw punisher, and lands for [[Nekusar, the Mindrazer]].",
       "watchOut": [
-        "Protect [[Nekusar, the Mindrazer]] with [[Swiftfoot Boots]] or [[Lightning Greaves]].",
-        "You also fill opponents' hands, so expect their answers to arrive.",
-        "[[Manabarbs]] hurts you as well if you tap heavily."
+        "Opponents may remove [[Nekusar, the Mindrazer]]; keep [[Swiftfoot Boots]] or [[Lightning Greaves]] ready.",
+        "Your extra draws can help opponents; use [[Reliquary Tower]] and selective timing.",
+        "Opponents will attack your enchantments; hold [[Crosis's Charm]] for answers."
       ]
     },
     "optimized": {
-      "summary": "Play [[Nekusar, the Mindrazer]] and punish every extra draw with damage and discard payoffs. Mass draw spells like [[Windfall]] refill hands and drain through [[Underworld Dreams]].",
+      "summary": "This deck punishes every card opponents draw, using wheels and forced draws to drain the whole table. It wins by stacking damage-on-draw effects around [[Nekusar, the Mindrazer]] and finishing with big hand payoffs.",
       "early": [
-        "Play [[Kami of the Crescent Moon]] to start everyone drawing extra.",
-        "Cast [[Howling Mine]] and [[Spiteful Visions]] to tax every draw.",
-        "Use [[Sol Ring]] or [[Arcane Signet]] to accelerate into [[Nekusar, the Mindrazer]]."
+        "Play [[Sol Ring]] or [[Arcane Signet]] to ramp into [[Nekusar, the Mindrazer]] quickly.",
+        "[[Fevered Visions]] and [[Kami of the Crescent Moon]] begin the pain early.",
+        "[[Nightscape Familiar]] makes your blue and red spells cheaper while blocking early."
       ],
       "mid": [
-        "Cast [[Windfall]] or [[Whispering Madness]] while [[Megrim]] punishes discards.",
-        "Drop [[Underworld Dreams]] and [[Fate Unraveler]] before mass draw effects.",
-        "Keep [[Reliquary Tower]] so your huge hand survives draw payoffs."
+        "Resolve [[Underworld Dreams]] or [[Fate Unraveler]] so opposing draws hurt twice.",
+        "[[Windfall]] and [[Whispering Madness]] refill hands and trigger your damage enchantments at once.",
+        "[[Waste Not]] turns forced discards into mana, Zombies, and extra cards."
       ],
       "late": [
-        "Finish with [[Psychosis Crawler]] draining everyone as you draw cards.",
-        "Use [[Torbran, Thane of Red Fell]] to amplify red damage from [[Nekusar, the Mindrazer]].",
-        "Cast [[Forced Fruition]] only when your damage engines are ready."
+        "[[Forced Fruition]] turns every opposing spell into a huge, painful burst of draws.",
+        "[[Teferi's Puzzle Box]] with [[Niv-Mizzet, the Firemind]] burns for every card drawn.",
+        "[[Torbran, Thane of Red Fell]] turns your pinging into a fast clock."
       ],
       "winConditions": [
-        "Mass draw spells like [[Windfall]] trigger [[Nekusar, the Mindrazer]] and [[Underworld Dreams]] for lethal drain.",
-        "[[Psychosis Crawler]] and [[Spiteful Visions]] turn every draw into table damage.",
-        "[[Megrim]] and [[Liliana's Caress]] punish the discard from [[Windfall]]."
+        "[[Nekusar, the Mindrazer]] plus [[Underworld Dreams]] and friends drains opponents while they draw.",
+        "[[Psychosis Crawler]] grows huge and drains the table through big wheels like [[Windfall]].",
+        "[[Ob Nixilis, Captive Kingpin]] turns each exact-life ping into counters and exiled cards."
       ],
       "keyCards": [
         {
           "name": "Nekusar, the Mindrazer",
-          "why": "Turns every extra draw into damage."
+          "why": "Commander; forces extra draws and punishes every one."
         },
         {
           "name": "Windfall",
-          "why": "Refills hands and triggers your draw payoffs."
+          "why": "Empty hands then refill them, triggering your whole engine."
         },
         {
           "name": "Waste Not",
-          "why": "Converts opponent discards into mana and bodies."
+          "why": "Converts forced discards into mana, Zombies, and cards."
         },
         {
-          "name": "Phyrexian Tyranny",
-          "why": "Taxes every draw with life loss."
+          "name": "Underworld Dreams",
+          "why": "Adds damage to every single opponent draw."
+        },
+        {
+          "name": "Teferi's Puzzle Box",
+          "why": "Churns hands into fresh cards on every draw step."
+        },
+        {
+          "name": "Reliquary Tower",
+          "why": "Lets you keep the enormous hands wheels reward you with."
         }
       ],
-      "mulligan": "Keep ramp or cheap draw engines plus lands for [[Nekusar, the Mindrazer]].",
+      "mulligan": "Keep hands with lands plus a cheap pain effect like [[Fevered Visions]] or [[Kami of the Crescent Moon]].",
       "watchOut": [
-        "Your draw engines help opponents; time [[Forced Fruition]] carefully.",
-        "Protect [[Nekusar, the Mindrazer]] with [[Swiftfoot Boots]] or [[Lightning Greaves]].",
-        "Beware opponents punishing your own large hand."
+        "Your extra draws feed opponents, so expect their hands and answers to grow.",
+        "Opponents will kill [[Nekusar, the Mindrazer]] fast, so keep [[Swiftfoot Boots]] handy.",
+        "You can deck yourself with all the forced draws, so watch your library."
       ]
     }
   },
@@ -5989,6 +5853,25 @@
           "name": "Vampire Nighthawk",
           "qty": 1,
           "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T11:29:34.313Z",
+      "request": "swap helm of the ghastlord with waste not",
+      "target": "original",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Helm of the Ghastlord",
+          "qty": 1,
+          "reason": "Aura that needs a creature to stick; you'd rather have a standalone discard payoff."
+        },
+        {
+          "action": "add",
+          "name": "Waste Not",
+          "qty": 1,
+          "reason": "Every wheel and discard spell you cast turns into mana and extra cards, feeding [[Nekusar, the Mindrazer]]."
         }
       ]
     }

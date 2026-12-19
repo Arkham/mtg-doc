@@ -950,6 +950,91 @@ async function fixAndVerify(
     after = snapshot(finalDeck, avgLands, isCommander, twoCardCombos(estAfter));
     assessAfter = assessBracket(finalDeck, estAfter, after.sim, target);
   }
+  // The reviewed plan can drop a required cut, or its replacement can form another combo.
+  // Force out one card at a time from what still breaks the bracket and re-check until it fits.
+  const originalNames = new Set(deck.slots.map((c) => c.card.name));
+  for (let i = 0; i < 8 && isCommander && assessAfter.bracket > target; i++) {
+    const rules = BRACKETS[target];
+    const inDeck = () =>
+      [...finalDeck.commanders, ...finalDeck.slots.map((s) => s.card)].map((c) => c.name);
+    const cards = inDeck();
+    const offending = (estAfter?.combos ?? []).filter(
+      (c) => c.relevant && breaksBracket(c, target) && c.cards.every((n) => cards.includes(n)),
+    );
+    const score = (name: string) => value.get(name) ?? 0;
+    let outName: string | null = null;
+    if (offending.length) {
+      const counts = new Map<string, number>();
+      for (const c of offending)
+        for (const n of c.cards)
+          if (cards.includes(n) && !locked.has(n)) counts.set(n, (counts.get(n) ?? 0) + 1);
+      outName =
+        [...counts].sort((a, b) => b[1] - a[1] || score(a[0]) - score(b[0]))[0]?.[0] ?? null;
+    } else {
+      const info = finalDeck.slots
+        .map((s) => ({ card: s.card, flags: flagsFor(s.card, estAfter) }))
+        .filter((x) => !locked.has(x.card.name));
+      const pickLowest = (xs: typeof info) =>
+        [...xs].sort((a, b) => score(a.card.name) - score(b.card.name))[0]?.card.name ?? null;
+      const banned = info.find((x) => x.flags.banned);
+      if (banned) outName = banned.card.name;
+      if (outName === null && !rules.massLandDenial)
+        outName = pickLowest(info.filter((x) => x.flags.massLandDenial));
+      if (outName === null && info.filter((x) => x.flags.extraTurn).length > rules.extraTurnCards)
+        outName = pickLowest(info.filter((x) => x.flags.extraTurn));
+      if (outName === null) {
+        const gcs = info.filter((x) => x.flags.gameChanger);
+        if (gcs.length > rules.gameChangers) outName = pickLowest(gcs);
+        else {
+          const fast = gcs.filter((x) => x.flags.permanentFastMana);
+          if (fast.length > rules.fastManaGameChangers) outName = pickLowest(fast);
+        }
+      }
+    }
+    if (!outName) break;
+    const outCard = finalDeck.slots.find((c) => c.card.name === outName)!.card;
+    const inNow = new Set(inDeck());
+    const replacement = ctx.candidates.find(
+      (c) =>
+        !inNow.has(c.card.name) &&
+        c.card.isLand === outCard.isLand &&
+        !ctx.violation(c.card, finalDeck, outCard),
+    )?.card;
+    if (!replacement) break;
+    moveCard(finalDeck, outCard, replacement);
+    const addedBy = swaps.find((x) => x.in === outName);
+    if (!originalNames.has(outName) && addedBy) {
+      const why = `${ref(outName)} broke bracket ${target}; ${ref(replacement.name)} is the best legal replacement.`;
+      swaps = swaps.map((x) =>
+        x === addedBy
+          ? {
+              ...x,
+              in: replacement.name,
+              inCard: replacement,
+              category: "bracket",
+              reason: why,
+              alternatives: x.alternatives?.filter((a) => a.name !== replacement.name),
+            }
+          : x,
+      );
+    } else {
+      swaps = [
+        ...swaps,
+        {
+          out: outName,
+          in: replacement.name,
+          category: "bracket",
+          reason: `${ref(outName)} breaks bracket ${target}; ${ref(replacement.name)} is the best legal replacement.`,
+          outCard,
+          inCard: replacement,
+        },
+      ];
+    }
+    found = combosOf(finalDeck);
+    estAfter = await estimate(Step.Verify, finalDeck);
+    after = snapshot(finalDeck, avgLands, isCommander, twoCardCombos(estAfter));
+    assessAfter = assessBracket(finalDeck, estAfter, after.sim, target);
+  }
   if (isCommander && assessAfter.bracket > target) {
     warn(`The deck still reads as bracket ${assessAfter.bracket}; see the bracket checks.`);
   }

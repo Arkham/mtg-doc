@@ -22,7 +22,6 @@ Deck
 1 Forced Fruition
 1 Grixis Panorama
 1 Harmonic Prodigy
-1 Howling Mine
 1 Incendiary Command
 8 Island
 1 Izzet Signet
@@ -30,6 +29,7 @@ Deck
 1 Journeyer's Kite
 1 Kami of the Crescent Moon
 1 Kederekt Parasite
+1 Leyline of Punishment
 1 Lightning Greaves
 1 Liliana's Caress
 1 Magus of the Wheel

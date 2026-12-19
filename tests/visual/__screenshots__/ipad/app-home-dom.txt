@@ -63,61 +63,6 @@ Deck
                     "17"
           <div class="deck-grid">
             <div class="deck-card" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
-              <a aria-label="Lathril, Blade of the Elves" class="deck-card-link" href="#/deck/lathril-blade-of-the-elves">
-              <div class="deck-art">
-                <span>
-                  "🃏"
-                <div class="deck-art-top">
-                  <span aria-label="{B}{G}" class="mana-cost">
-                    <span class="mana-face">
-                      <img alt="{B}" height="20" src="/symbols/B.svg" width="20">
-                      <img alt="{G}" height="20" src="/symbols/G.svg" width="20">
-                  <span class="bracket-badge b4 sm" title="Bracket 4: High-Power">
-                    "4"
-                <strong class="deck-art-name">
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/fdn/242/lathril-blade-of-the-elves?utm_source=api" rel="noreferrer" target="_blank">
-                      "Lathril, Blade of the Elves"
-              <div class="deck-card-body">
-                <div class="deck-stats">
-                  <div class="deck-stat">
-                    <span class="deck-stat-label">
-                      "Bracket"
-                    <div class="deck-stat-value">
-                      <strong>
-                        "4"
-                      <span>
-                        "High-Power"
-                    <div class="deck-power b4" title="Power score, out of 100">
-                      <div class="deck-power-track">
-                        <div style="width: 67%">
-                      <span>
-                        "67"
-                    <span class="deck-stat-foot">
-                      "6 Game Changers"
-                  <div class="deck-stat">
-                    <span class="deck-stat-label">
-                      "Curve"
-                    <div class="deck-stat-value">
-                      <strong>
-                        "3.06"
-                      <span>
-                        "Average MV"
-                    <div aria-hidden="true" class="mini-curve">
-                      <i style="height: 6%">
-                      <i style="height: 50%">
-                      <i style="height: 72.222222%">
-                      <i style="height: 100%">
-                      <i style="height: 94.444444%">
-                      <i style="height: 27.777778%">
-                      <i style="height: 6%">
-                      <i style="height: 6%">
-                    <span class="deck-stat-foot">
-                      "35 lands · 15 ramp"
-                <span class="deck-suggest">
-                  <img alt="" height="18" src="./icon-64.png" width="18">
-                  "14 suggested swaps for bracket 3"
-            <div class="deck-card" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
               <a aria-label="Lathril, Blade of the Elves" class="deck-card-link" href="#/deck/lathril-blade-of-the-elves-2">
               <div class="deck-art">
                 <span>
@@ -172,3 +117,58 @@ Deck
                 <span class="deck-suggest">
                   <img alt="" height="18" src="./icon-64.png" width="18">
                   "9 suggested swaps for bracket 2"
+            <div class="deck-card" style="--aura-1: #8f5bd8; --aura-2: #3dbb6c; --aura-3: #3dbb6c">
+              <a aria-label="Lathril, Blade of the Elves" class="deck-card-link" href="#/deck/lathril-blade-of-the-elves">
+              <div class="deck-art">
+                <span>
+                  "🃏"
+                <div class="deck-art-top">
+                  <span aria-label="{B}{G}" class="mana-cost">
+                    <span class="mana-face">
+                      <img alt="{B}" height="20" src="/symbols/B.svg" width="20">
+                      <img alt="{G}" height="20" src="/symbols/G.svg" width="20">
+                  <span class="bracket-badge b4 sm" title="Bracket 4: High-Power">
+                    "4"
+                <strong class="deck-art-name">
+                  <span class="card-name ">
+                    <a href="https://scryfall.com/card/fdn/242/lathril-blade-of-the-elves?utm_source=api" rel="noreferrer" target="_blank">
+                      "Lathril, Blade of the Elves"
+              <div class="deck-card-body">
+                <div class="deck-stats">
+                  <div class="deck-stat">
+                    <span class="deck-stat-label">
+                      "Bracket"
+                    <div class="deck-stat-value">
+                      <strong>
+                        "4"
+                      <span>
+                        "High-Power"
+                    <div class="deck-power b4" title="Power score, out of 100">
+                      <div class="deck-power-track">
+                        <div style="width: 67%">
+                      <span>
+                        "67"
+                    <span class="deck-stat-foot">
+                      "6 Game Changers"
+                  <div class="deck-stat">
+                    <span class="deck-stat-label">
+                      "Curve"
+                    <div class="deck-stat-value">
+                      <strong>
+                        "3.06"
+                      <span>
+                        "Average MV"
+                    <div aria-hidden="true" class="mini-curve">
+                      <i style="height: 6%">
+                      <i style="height: 50%">
+                      <i style="height: 72.222222%">
+                      <i style="height: 100%">
+                      <i style="height: 94.444444%">
+                      <i style="height: 27.777778%">
+                      <i style="height: 6%">
+                      <i style="height: 6%">
+                    <span class="deck-stat-foot">
+                      "35 lands · 15 ramp"
+                <span class="deck-suggest">
+                  <img alt="" height="18" src="./icon-64.png" width="18">
+                  "14 suggested swaps for bracket 3"
