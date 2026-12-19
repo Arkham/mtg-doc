@@ -2,28 +2,27 @@
   <span class="badge">
     "🎯 Bracket"
   <span class="swap-buttons">
-    <button aria-label="Decline Survival of the Fittest → Elvish Promenade, keep Survival of the Fittest" class="small-btn ghost" title="Keep Survival of the Fittest in the suggested deck">
+    <button aria-label="Decline Vampiric Tutor → Elvish Promenade, keep Vampiric Tutor" class="small-btn ghost" title="Keep Vampiric Tutor in the suggested deck">
       "Decline"
-    <button aria-label="Apply Survival of the Fittest → Elvish Promenade to your deck" class="small-btn" title="Make this swap in your deck as submitted">
+    <button aria-label="Apply Vampiric Tutor → Elvish Promenade to your deck" class="small-btn" title="Make this swap in your deck as submitted">
       "Apply"
 <div class="swap-cards">
   <div class="mini-card out">
     <span class="card-name mini-card-img">
-      <a href="https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api" rel="noreferrer" target="_blank">
-        <img alt="Survival of the Fittest" loading="eager" src="https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453">
+      <a href="https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api" rel="noreferrer" target="_blank">
+        <img alt="Vampiric Tutor" loading="eager" src="https://cards.scryfall.io/normal/front/3/4/34a0203f-9cce-43a4-9cb7-8ce6647895cd.jpg?1783918468">
     <div class="mini-card-text">
       <span class="side-label">
         "Cut"
       <span class="card-name mini-card-name">
-        <a href="https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api" rel="noreferrer" target="_blank">
-          "Survival of the Fittest"
+        <a href="https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api" rel="noreferrer" target="_blank">
+          "Vampiric Tutor"
       <div class="muted small mini-card-meta">
-        <span aria-label="{1}{G}" class="mana-cost">
+        <span aria-label="{B}" class="mana-cost">
           <span class="mana-face">
-            <img alt="{1}" height="13" src="/symbols/1.svg" width="13">
-            <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
+            <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
         <span>
-          "$81.52"
+          "$49.85"
   <div aria-hidden="true" class="arrow">
     "→"
   <div class="mini-card in">
@@ -46,8 +45,8 @@
 <div class="reason">
   <p>
     <span class="card-name ">
-      <a href="https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api" rel="noreferrer" target="_blank">
-        "Survival of the Fittest"
+      <a href="https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api" rel="noreferrer" target="_blank">
+        "Vampiric Tutor"
     " is over the 3 Game Changer limit; "
     <span class="card-name ">
       <a href="https://scryfall.com/card/khc/59/elvish-promenade?utm_source=api" rel="noreferrer" target="_blank">
@@ -58,11 +57,11 @@
       "Also consider: "
     <span>
       <span class="card-name ">
-        <a href="https://scryfall.com/card/ecc/122/glissa-sunslayer?utm_source=api" rel="noreferrer" target="_blank">
-          "Glissa Sunslayer"
+        <a href="https://scryfall.com/card/khc/14/wolverine-riders?utm_source=api" rel="noreferrer" target="_blank">
+          "Wolverine Riders"
     <span>
       <span class="muted">
         " · "
       <span class="card-name ">
-        <a href="https://scryfall.com/card/khc/14/wolverine-riders?utm_source=api" rel="noreferrer" target="_blank">
-          "Wolverine Riders"
+        <a href="https://scryfall.com/card/cmm/290/freyalise-llanowars-fury?utm_source=api" rel="noreferrer" target="_blank">
+          "Freyalise, Llanowar's Fury"

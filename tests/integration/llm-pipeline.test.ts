@@ -133,7 +133,7 @@ describe("pipeline with an LLM (stubbed Responses API)", () => {
       r.text.includes("constraint solver has proposed swaps"),
     )!;
     assert.deepEqual(review.body.text, { format: { type: "json_object" } });
-    assert.match(review.text, /Target: Bracket 3 \(Upgraded\), tone "max"/);
+    assert.match(review.text, /Target: Bracket 3 \(Clash\), tone "max"/);
     assert.match(review.text, /DECK BUDGET/);
     assert.match(review.text, /Game Changer slots/);
   });
@@ -233,7 +233,7 @@ describe("pipeline with an LLM (stubbed Responses API)", () => {
 
     const proposal = await chatAboutDeck(slug, "can you make it bracket 2?");
     assert.deepEqual(proposal.rerun?.options, { bracket: 2 });
-    assert.match(proposal.rerun!.summary, /bracket 2 \(Core\)/);
+    assert.match(proposal.rerun!.summary, /bracket 2 \(Battlecruiser\)/);
     assert.equal(proposal.rerun!.jobId, undefined, "nothing starts before confirming");
     assert.equal(proposal.changes, undefined, "a re-run replaces card changes");
     assert.equal((await readMeta(slug)).options.bracket, 3);
@@ -399,6 +399,7 @@ describe("pipeline with an LLM (stubbed Responses API)", () => {
     });
 
     // A yes to proposed changes applies them, like the Apply button.
+    const beforeLikeForLike = stub.requests.length;
     const proposal = await chatAboutDeck(slug, "Give me a fairer mana rock");
     const yes = await chatAboutDeck(slug, "yes please");
     assert.match(yes.content, /^On it: applying 2 changes\./);
@@ -409,7 +410,9 @@ describe("pipeline with an LLM (stubbed Responses API)", () => {
     });
     assert.ok((await readReport(slug))!.decklist!.some((c) => c.name === "Mind Stone"));
     assert.ok(
-      !stub.requests.some((r) => JSON.stringify(r.body).includes('"reoptimize"')),
+      !stub.requests
+        .slice(beforeLikeForLike)
+        .some((r) => JSON.stringify(r.body).includes('"reoptimize"')),
       "a like-for-like swap opens no gap, so there's nothing to ask",
     );
 

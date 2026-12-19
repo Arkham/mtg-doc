@@ -5,37 +5,38 @@ Deck
 1 Arcane Denial
 1 Arcane Signet
 1 Baleful Mastery
-1 Blue Sun's Zenith
+1 Blood Crypt
 1 Bojuka Bog
 1 Burnished Hart
-1 Collective Restraint
 1 Command Tower
 1 Crosis's Charm
 1 Crumbling Necropolis
-1 Cyclonic Rift
+1 Dark Deal
 1 Darksteel Ingot
 1 Dimir Signet
+1 Dragonskull Summit
 1 Evolving Wilds
 1 Exotic Orchard
 1 Fate Unraveler
+1 Fevered Visions
+1 Forced Fruition
 1 Grixis Panorama
 1 Harmonic Prodigy
-1 Helm of the Ghastlord
+1 Howling Mine
 1 Incendiary Command
 8 Island
-1 Izzet Guildgate
 1 Izzet Signet
 1 Jace's Archivist
 1 Journeyer's Kite
 1 Kami of the Crescent Moon
 1 Kederekt Parasite
 1 Lightning Greaves
+1 Liliana's Caress
 1 Magus of the Wheel
 1 Mana Sculpt
-1 Manabarbs
+1 Megrim
 1 Mikokoro, Center of the Sea
 1 Minds Aglow
-1 Mnemonic Wall
 1 Molten Disaster
 1 Molten Psyche
 1 Molten Slagheap
@@ -45,13 +46,13 @@ Deck
 1 Ob Nixilis, Captive Kingpin
 1 Ob Nixilis, the Hate-Twisted
 1 Opal Palace
+1 Orcish Bowmasters
 1 Otherworld Atlas
+1 Phyrexian Tyranny
 1 Propaganda
 1 Prosperity
 1 Psychosis Crawler
-1 Rakdos Carnarium
 1 Razorkin Needlehead
-1 Reflecting Pool
 1 Reforge the Soul
 1 Reliquary Tower
 1 Rhystic Study
@@ -64,14 +65,14 @@ Deck
 1 Spiteful Visions
 1 Starstorm
 1 Steam Vents
-1 Sudden Spoiling
+1 Sulfur Falls
 6 Swamp
 1 Swiftfoot Boots
-1 Talisman of Creativity
 1 Teferi's Puzzle Box
 1 Temple Bell
 1 Terminate
 1 Terramorphic Expanse
+1 Thought Vessel
 1 Torbran, Thane of Red Fell
 1 Underworld Dreams
 1 Vampire Nighthawk
@@ -83,6 +84,5 @@ Deck
 1 Wheel and Deal
 1 Wheel of Fate
 1 Whispering Madness
-1 Wild Ricochet
 1 Windfall
 1 Winds of Change

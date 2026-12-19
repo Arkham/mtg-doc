@@ -4,7 +4,7 @@ export type Int = number;
 /** A deck's name in URLs and its folder under decks/. */
 export type Slug = string;
 
-/** A Commander bracket: 1 Exhibition, 2 Core, 3 Upgraded, 4 Optimized, 5 cEDH. */
+/** A Commander bracket: 1 Exhibition, 2 Battlecruiser, 3 Clash, 4 High-Power, 5 Unlimited. */
 export type Bracket = 1 | 2 | 3 | 4 | 5;
 
 /** What a change does to a deck list. */
@@ -17,6 +17,9 @@ export type DeckFormat = "commander" | "other";
 export type NameMatch = "exact" | "fuzzy" | "unresolved";
 
 export type Color = "W" | "U" | "B" | "R" | "G";
+
+/** Scryfall's categories for Game Changers. */
+export type GameChangerCategory = "disruption" | "tutor" | "advantage" | "fastmana" | "combo";
 export const COLORS: Color[] = ["W", "U", "B", "R", "G"];
 
 export type Role =
@@ -49,6 +52,8 @@ export interface Card {
   legalCommander: boolean;
   canBeCommander: boolean;
   gameChanger: boolean;
+  /** Scryfall's category for a Game Changer; absent on older saved card data. */
+  gameChangerCategory?: GameChangerCategory;
   priceUsd: number | null;
   power?: string;
   toughness?: string;

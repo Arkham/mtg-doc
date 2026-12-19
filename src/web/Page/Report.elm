@@ -1,4 +1,4 @@
-module Page.Report exposing (Chrome, ComboFilter, Copy, DecklistView, Model, Msg, Out(..), Page, Section, Verdict, chrome, closeHowToPlay, decklistViewDecoder, decklistViewToString, init, load, sectionId, subscriptions, update, view, viewChat)
+module Page.Report exposing (Chrome, ComboFilter, Copy, DecklistView, Model, Msg, Out(..), Page, Section, Verdict, chrome, closeBracketHelp, closeHowToPlay, decklistViewDecoder, decklistViewToString, init, load, sectionId, subscriptions, update, view, viewChat)
 
 import Api
 import Cards
@@ -120,6 +120,7 @@ type alias Page =
     , copies : Int
     , optimizedText : Maybe String
     , howToPlay : Bool
+    , bracketHelp : Bool
     , showSwaps : Bool
     , decklistView : DecklistView
     , comboFilter : ComboFilter
@@ -161,6 +162,8 @@ type Msg
     | CopyNoticeEnded Int
     | ClickedHowToPlay
     | AskedToCloseHowToPlay
+    | ClickedBracketHelp
+    | AskedToCloseBracketHelp
     | ToggledSwaps
     | ChoseDecklistView DecklistView
     | ChoseComboFilter ComboFilter
@@ -211,6 +214,7 @@ init env decklistView slug =
             , copies = 0
             , optimizedText = Nothing
             , howToPlay = False
+            , bracketHelp = False
             , showSwaps = False
             , decklistView = decklistView
             , comboFilter = AllCombos
@@ -438,6 +442,12 @@ update env msg model =
 
         AskedToCloseHowToPlay ->
             none (setPage (\p -> { p | howToPlay = False }) model)
+
+        ClickedBracketHelp ->
+            none (setPage (\p -> { p | bracketHelp = True }) model)
+
+        AskedToCloseBracketHelp ->
+            none (setPage (\p -> { p | bracketHelp = False }) model)
 
         ToggledSwaps ->
             none (setPage (\p -> { p | showSwaps = not model.page.showSwaps }) model)
@@ -1689,7 +1699,7 @@ targetBracket model current =
                     )
                 ]
                 (List.map
-                    (\b -> option [ Ui.Attr.optionValue (String.fromInt (bracketToInt b)), selected (b == target) ] [ text ("Bracket " ++ String.fromInt (bracketToInt b)) ])
+                    (\b -> option [ Ui.Attr.optionValue (String.fromInt (bracketToInt b)), selected (b == target) ] [ text (String.fromInt (bracketToInt b) ++ ": " ++ Bracket.names b) ])
                     bracketValues
                 )
             ]
@@ -2610,34 +2620,45 @@ chrome env requested model =
                         else
                             Nothing
                     , overlays =
-                        if model.howToPlay then
-                            let
-                                optimized =
-                                    shownView == Optimized
-                            in
-                            [ HowToPlay.view
-                                { base = env.base
-                                , titleId = "how-to-play-title"
-                                , onClose = AskedToCloseHowToPlay
-                                , ctx = { index = full.cardIndex, gallery = Nothing, canHover = env.canHover, lift = CardMsg }
+                        (if model.bracketHelp then
+                            [ Bracket.bracketHelp
+                                { titleId = "bracket-help-title"
+                                , onClose = AskedToCloseBracketHelp
                                 }
-                                { commanders = full.commanders
-                                , commanderCards = full.commanderCards
-                                , bracket = (Views.shown full requested).bracket
-                                }
-                                (full.howToPlay
-                                    |> Maybe.andThen
-                                        (if optimized then
-                                            .optimized
-
-                                         else
-                                            .original
-                                        )
-                                )
                             ]
 
-                        else
+                         else
                             []
+                        )
+                            ++ (if model.howToPlay then
+                                    let
+                                        optimized =
+                                            shownView == Optimized
+                                    in
+                                    [ HowToPlay.view
+                                        { base = env.base
+                                        , titleId = "how-to-play-title"
+                                        , onClose = AskedToCloseHowToPlay
+                                        , ctx = { index = full.cardIndex, gallery = Nothing, canHover = env.canHover, lift = CardMsg }
+                                        }
+                                        { commanders = full.commanders
+                                        , commanderCards = full.commanderCards
+                                        , bracket = (Views.shown full requested).bracket
+                                        }
+                                        (full.howToPlay
+                                            |> Maybe.andThen
+                                                (if optimized then
+                                                    .optimized
+
+                                                 else
+                                                    .original
+                                                )
+                                        )
+                                    ]
+
+                                else
+                                    []
+                               )
                     }
 
                 Nothing ->
@@ -3042,6 +3063,7 @@ viewReport env requested model detail full =
 
                             else
                                 Nothing
+                        , onHelp = ClickedBracketHelp
                         }
                     ]
             )
@@ -3243,3 +3265,8 @@ editLog ctx edits =
 closeHowToPlay : Msg
 closeHowToPlay =
     AskedToCloseHowToPlay
+
+
+closeBracketHelp : Msg
+closeBracketHelp =
+    AskedToCloseBracketHelp

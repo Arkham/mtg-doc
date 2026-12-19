@@ -2,52 +2,55 @@ Commander
 1 Derevi, Empyrial Tactician
 
 Deck
-1 Acidic Slime
+1 Ancient Tomb
 1 Arcane Denial
 1 Aura Shards
 1 Bant Charm
-1 Bant Panorama
 1 Basalt Monolith
 1 Bident of Thassa
 1 Birds of Paradise
 1 Bloom Tender
 1 Breeding Pool
+1 Chord of Calling
+1 Chrome Mox
 1 Command Tower
+1 Crop Rotation
 1 Cyclonic Rift
-1 Darksteel Ingot
 1 Darksteel Mutation
-1 Drannith Magistrate
+1 Displacer Kitten
 1 Emiel the Blessed
 1 Enlightened Tutor
+1 Esper Sentinel
 1 Eternal Witness
 1 Exotic Orchard
 1 Faeburrow Elder
-1 Faerie Conclave
 1 Fierce Guardianship
 1 Finale of Devastation
 1 Flooded Strand
+1 Force of Will
 6 Forest
-1 Glare of Subdual
+1 Gaea's Cradle
+1 Gemstone Caverns
 1 Hallowed Fountain
 1 Hokori, Dust Drinker
-1 Intrepid Hero
 9 Island
 1 Karmic Guide
-1 Kazandu Tuskcaller
 1 Kinnan, Bonder Prodigy
 1 Kodama's Reach
 1 Krosan Grip
-1 Land Equilibrium
 1 Lightning Greaves
 1 Lu Xun, Scholar General
 1 Mana Vault
 1 Mirror Entity
 1 Misty Rainforest
+1 Mox Amber
+1 Mox Diamond
 1 Murkfiend Liege
+1 Mystic Remora
+1 Noble Hierarch
 1 Oblation
 1 Opal Palace
 1 Opposition
-1 Path to Exile
 5 Plains
 1 Ray of Command
 1 Reveillark
@@ -58,17 +61,13 @@ Deck
 1 Rubinia Soulsinger
 1 Saltcrusted Steppe
 1 Seedborn Muse
-1 Selesnya Guildgate
-1 Selesnya Sanctuary
 1 Simic Guildgate
-1 Smothering Tithe
 1 Sol Ring
 1 Squirrel Nest
 1 Stoic Angel
 1 Stonecloaker
 1 Stonybrook Schoolmaster
 1 Stroke of Genius
-1 Sun Titan
 1 Sword of the Paruns
 1 Swords to Plowshares
 1 Sylvan Library
@@ -82,5 +81,6 @@ Deck
 1 Voidmage Prodigy
 1 Wash Out
 1 Windborn Muse
+1 Windswept Heath
 1 Winter Orb
 1 Worldly Tutor

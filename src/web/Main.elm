@@ -496,16 +496,23 @@ update msg model =
                     ( model, Cmd.none )
 
 
-{-| Escape also closes How to play, which listens for it like the search does.
+{-| Escape also closes the report's dialogs, which listen for it like the search does.
 -}
 withHowToPlayClosed : ( Model, Cmd Msg ) -> ( Model, Cmd Msg )
 withHowToPlayClosed ( model, cmd ) =
     case model.page of
         ReportPage report ->
-            if report.page.howToPlay then
+            if report.page.howToPlay || report.page.bracketHelp then
                 let
+                    close =
+                        if report.page.bracketHelp then
+                            Report.closeBracketHelp
+
+                        else
+                            Report.closeHowToPlay
+
                     ( next, c2 ) =
-                        update (ReportMsg Report.closeHowToPlay) model
+                        update (ReportMsg close) model
                 in
                 ( next, Cmd.batch [ cmd, c2 ] )
 

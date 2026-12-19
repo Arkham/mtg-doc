@@ -237,6 +237,16 @@ test.describe("static site", () => {
     await shot(page, "static-how-to-play", { fullPage: false });
   });
 
+  test("how the brackets compare", async ({ page, isMobile }) => {
+    await page.goto(`${STATIC_URL}decks/${DECK}/`);
+    await tap(
+      page.locator("#bracket").getByRole("button", { name: "Compare the brackets" }),
+      isMobile,
+    );
+    await expect(page.getByRole("dialog", { name: "How the brackets compare" })).toBeVisible();
+    await shot(page, "static-bracket-help", { fullPage: false });
+  });
+
   test("card search", async ({ page }) => {
     await page.goto(`${STATIC_URL}decks/${DECK}/`);
     await page.getByRole("button", { name: "Find a card" }).click();
@@ -282,6 +292,10 @@ test.describe("static site", () => {
     await page.goto(`${STATIC_URL}decks/${DECK}/optimized/`);
     const combos = page.locator("#combos");
     await tap(combos.getByRole("tab", { name: /1 card away/ }), isMobile);
+    await expect(combos.getByRole("tab", { name: /1 card away/ })).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
     const all = combos.getByRole("button", { name: /Show all/ });
     if (await all.count()) await tap(all, isMobile);
     await shotOf(combos, "static-combos-away", "#combos");

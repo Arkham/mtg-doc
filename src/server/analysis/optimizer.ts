@@ -81,6 +81,7 @@ const fmtCard = (s: ScoredCard & { flags?: SolverCard["flags"] }) =>
     s.synergy !== null ? `syn ${s.synergy >= 0 ? "+" : ""}${Math.round(s.synergy * 100)}%` : "",
     `score ${s.score.toFixed(2)}`,
     s.flags?.gameChanger ? "GAME CHANGER" : "",
+    s.flags?.permanentFastMana ? "PERMANENT FAST MANA" : "",
     s.flags?.massLandDenial ? "MASS LAND DENIAL" : "",
     s.flags?.extraTurn ? "EXTRA TURN" : "",
     s.comboPiece ? "COMBO" : "",
@@ -115,6 +116,8 @@ export async function planWithLlm(input: PlanInput): Promise<Plan> {
     .slice(0, 70)
     .map((s) => `- ${fmtCard(s)} | via ${s.source.join(", ")}`);
   const gcLimit = rules.gameChangers === Infinity ? "unlimited" : String(rules.gameChangers);
+  const fastManaLimit =
+    rules.fastManaGameChangers === Infinity ? "unlimited" : String(rules.fastManaGameChangers);
   const prompt = `You are an expert Commander (EDH) deckbuilder. A constraint solver has proposed swaps for this deck. Review them like a strong player would, then produce the final list with explanations.
 
 ## Commander
@@ -124,9 +127,10 @@ ${commanderText(deck)}
 ${TONE_TEXT[options.tone]}
 Hard bracket rules (the final deck MUST satisfy them; every swap is re-validated):
 - Game Changers: ${gcLimit}
+- Fast-mana Game Changers: ${fastManaLimit}
 - Mass land denial: ${rules.massLandDenial ? "allowed" : "NOT allowed"}
-- Extra-turn cards: ${rules.extraTurnCards === Infinity ? "allowed" : `at most ${rules.extraTurnCards}, never chained`}
-- Two-card infinite combos: ${rules.twoCardCombos === "any" ? "allowed" : rules.twoCardCombos === "late" ? "only ones that don't come together before turn 6" : "NOT allowed"}
+- Extra-turn cards: ${rules.extraTurnCards === Infinity ? "allowed" : `at most ${rules.extraTurnCards}; don't plan to take more than one additional turn`}
+- Two-card infinite combos: ${rules.twoCardCombos === "any" ? "allowed" : "NOT allowed"}
 - Players should expect at least ${rules.minTurns} turns before anyone wins or loses.
 
 ## Solver proposals (ordered; gain = data-driven improvement)
@@ -145,7 +149,10 @@ ${(() => {
     if (flagged.get(p.in.name)) after.add(p.in.name);
   }
   const limit = rules.gameChangers === Infinity ? "unlimited" : rules.gameChangers;
-  return `After the proposals: ${after.size}/${limit} (${[...after].join(", ") || "none"}). To add a different Game Changer when slots are full, cut one of these in the same swap.`;
+  const fastLimit =
+    rules.fastManaGameChangers === Infinity ? "unlimited" : rules.fastManaGameChangers;
+  const fast = [...after].filter((n) => flagged.get(n) && rules.fastManaGameChangers === 0);
+  return `After the proposals: ${after.size}/${limit} (${[...after].join(", ") || "none"}); fast-mana limit ${fastLimit}${fast.length ? ` (avoid: ${fast.join(", ")})` : ""}. To add a different Game Changer when slots are full, cut one of these in the same swap.`;
 })()}
 
 ## Cards excluded to stay in the bracket (do not add these)

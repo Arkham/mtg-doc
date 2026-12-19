@@ -480,7 +480,7 @@ async function run(job: Job, opts: RunOptions) {
           // Combos that already break the target bracket must lose a piece.
           const locked = new Set([...options.locked, ...start.commanderNames]);
           const forcedCombo = (estBefore?.combos ?? [])
-            .filter((c) => c.relevant && breaksBracket(c, target, before.sim))
+            .filter((c) => c.relevant && breaksBracket(c, target))
             .flatMap((c) => {
               const piece = ctx.scored
                 .filter((x) => c.cards.includes(x.card.name) && !locked.has(x.card.name))
@@ -932,7 +932,7 @@ async function fixAndVerify(
   for (let i = 0; i < 3 && isCommander && assessAfter.bracket > target; i++) {
     const added = new Set(swaps.map((x) => x.in));
     const offending = (estAfter?.combos ?? []).filter(
-      (c) => c.relevant && breaksBracket(c, target, after.sim),
+      (c) => c.relevant && breaksBracket(c, target),
     );
     const revert = swaps.filter(
       (x) => offending.some((c) => c.cards.includes(x.in)) && added.has(x.in),

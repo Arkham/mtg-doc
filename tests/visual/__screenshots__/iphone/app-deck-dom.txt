@@ -36,9 +36,9 @@
                   "♛"
                 " Commander"
               <a class="bracket-link" href="#bracket">
-                <span class="bracket-badge b4 sm" title="Bracket 4: Optimized">
+                <span class="bracket-badge b4 sm" title="Bracket 4: High-Power">
                   "4"
-                "Bracket 4 · Upgraded"
+                "Bracket 4 · Clash"
             <div class="hero-title">
               <h1>
                 "Lathril, Blade of the Elves"
@@ -188,13 +188,16 @@
         <section class="panel" id="bracket">
           <div class="bracket-panel">
             <div class="bracket-head">
-              <span class="bracket-badge b4 lg" title="Bracket 4: Optimized">
+              <span class="bracket-badge b4 lg" title="Bracket 4: High-Power">
                 "4"
               <div class="bracket-title">
-                <h2>
-                  "Bracket 4: Optimized"
+                <div class="bracket-heading">
+                  <h2>
+                    "Bracket 4: High-Power"
+                  <button aria-label="Compare the brackets" class="bracket-help" title="Compare the brackets">
+                    "?"
                 <div class="muted small">
-                  "Target 3 · Max power · High Upgraded · Commander Spellbook: Ruthless"
+                  "Target 3 · Max power · High Clash · Commander Spellbook: Ruthless"
               <div class="bracket-actions">
                 <div class="target-bracket">
                   <label>
@@ -202,15 +205,15 @@
                       "Aim for"
                     <select aria-label="Target bracket" .value="3">
                       <option>
-                        "Bracket 1"
+                        "1: Exhibition"
                       <option>
-                        "Bracket 2"
+                        "2: Battlecruiser"
                       <option>
-                        "Bracket 3"
+                        "3: Clash"
                       <option>
-                        "Bracket 4"
+                        "4: High-Power"
                       <option>
-                        "Bracket 5"
+                        "5: Unlimited"
             <div aria-label="Power 67 of 100" class="power-meter">
               <div class="power-track">
                 <div class="power-fill" style="width: 67%">
@@ -224,7 +227,7 @@
                 <span>
                   "power 67 · high"
                 <span>
-                  "cEDH"
+                  "Unlimited"
             <ul class="checks">
               <li class="bad">
                 <span aria-hidden="true" class="check-icon">
@@ -233,6 +236,13 @@
                   "Game Changers"
                 <span class="muted">
                   "6 of 3 allowed"
+              <li class="bad">
+                <span aria-hidden="true" class="check-icon">
+                  "✕"
+                <strong>
+                  "Fast-mana Game Changers"
+                <span class="muted">
+                  "Gaea's Cradle (none allowed)"
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
                   "✓"
@@ -253,14 +263,14 @@
                 <strong>
                   "Two-card combos"
                 <span class="muted">
-                  "only late-game ones"
+                  "none"
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
                   "⏱"
                 <strong>
                   "Game length"
                 <span class="muted">
-                  "expect at least 6 turns before anyone wins"
+                  "expect at least 7 turns before anyone wins"
             <div class="grid2 bracket-grid">
               <div>
                 <h3>
@@ -296,11 +306,6 @@
                   "Best others for this deck: "
                   <span>
                     <span class="card-name ">
-                      <a href="https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api" rel="noreferrer" target="_blank">
-                        "Seedborn Muse"
-                  <span>
-                    " · "
-                    <span class="card-name ">
                       <a href="https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api" rel="noreferrer" target="_blank">
                         "Worldly Tutor"
                   <span>
@@ -313,6 +318,11 @@
                     <span class="card-name ">
                       <a href="https://scryfall.com/card/cmm/150/demonic-tutor?utm_source=api" rel="noreferrer" target="_blank">
                         "Demonic Tutor"
+                  <span>
+                    " · "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api" rel="noreferrer" target="_blank">
+                        "Vampiric Tutor"
         <section class="panel" id="decklist">
           <header class="panel-head compact">
             <div class="panel-head-text">

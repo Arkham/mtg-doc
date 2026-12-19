@@ -344,7 +344,7 @@ test.describe("static site", () => {
     await expect(
       page.getByRole("heading", { level: 1, name: /Lathril, Blade of the Elves/ }),
     ).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Bracket 3: Upgraded" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Bracket 3: Clash" })).toBeVisible();
     await expect(page.locator(".checks li.bad")).toHaveCount(0);
     // The decklist section shows the swaps that made it at the tap of a button.
     const decklist = page.locator("#decklist");
@@ -367,6 +367,33 @@ test.describe("static site", () => {
     await expect(page.getByRole("heading", { name: "What we changed" })).toBeVisible();
     await expect(page.getByText("Run it again")).toHaveCount(0);
     await expectNoHorizontalOverflow(page);
+  });
+
+  test("the bracket section's ? dialog explains how the brackets differ", async ({ page }) => {
+    await page.goto(`${STATIC_URL}decks/${OPTIMIZED}/`);
+    const help = page.locator("#bracket").getByRole("button", { name: "Compare the brackets" });
+    await expect(help).toHaveText("?");
+    await help.click();
+    const dialog = page.getByRole("dialog", { name: "How the brackets compare" });
+    await expect(dialog).toBeVisible();
+    for (const text of [
+      "Bracket 1",
+      "Exhibition",
+      "Bracket 2",
+      "Battlecruiser",
+      "Bracket 3",
+      "Clash",
+      "Bracket 4",
+      "High-Power",
+      "Bracket 5",
+      "Unlimited",
+      "no more than one extra-turn card",
+      "up-to-three permanent fast mana",
+      "includes cEDH",
+    ])
+      await expect(dialog).toContainText(text);
+    await dialog.getByRole("button", { name: "Close" }).click();
+    await expect(dialog).toHaveCount(0);
   });
 
   test("the ♛ sits level with the capitals of its label", async ({ page }) => {
@@ -655,12 +682,10 @@ test.describe("static site", () => {
     );
   });
 
-  test("combos list shows those in the deck and one card away together", async ({ page }) => {
+  test("combos list filters between the deck and one card away", async ({ page }) => {
     await page.goto(`${STATIC_URL}#/deck/${OPTIMIZED}`);
     const combos = page.locator("#combos");
-    const present = combos.locator(".combo-row.present");
     const away = combos.locator(".combo-row.away");
-    await expect(present.first()).toContainText("In your deck");
     await expect(away.first()).toContainText("1 card away");
     await expect(away.first().locator(".combo-partners li").first()).toContainText("with");
     const showAll = combos.getByRole("button", { name: /Show all \d+ cards/ });
@@ -669,25 +694,27 @@ test.describe("static site", () => {
     expect(new Set(names).size).toBe(names.length);
 
     await combos.getByRole("tab", { name: /In deck/ }).click();
+    await expect(combos.getByRole("tab", { name: /In deck/ })).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
     await expect(away).toHaveCount(0);
-    await expect(present.first()).toBeVisible();
+    await expect(combos).toContainText("None found.");
     await combos.getByRole("tab", { name: /1 card away/ }).click();
-    await expect(present).toHaveCount(0);
+    await expect(combos.getByRole("tab", { name: /1 card away/ })).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
     await expect(away.first()).toBeVisible();
     await expectNoHorizontalOverflow(page);
   });
 
-  test("the bracket shows the top three two-card combos, links to the rest, and none when there are none", async ({
-    page,
-  }) => {
+  test("the bracket hides two-card combos the target bracket doesn't allow", async ({ page }) => {
     await page.goto(`${STATIC_URL}decks/${OVERPOWERED}/optimized/`);
     const bracket = page.locator("#bracket");
-    await expect(bracket.locator(".combo-speed li")).toHaveCount(3);
-    await bracket.getByRole("link", { name: /See all \d+ in Combos/ }).click();
-    await expect(page.locator("#combos")).toBeInViewport();
-    await expect(page.locator(".section-nav button.active")).toHaveText("Combos");
-    expect(page.url()).not.toContain("#");
-    // The deck as submitted has none: no heading over an empty list.
+    await expect(bracket.getByRole("heading", { name: "Two-card combos" })).toHaveCount(0);
+    await expect(bracket.getByRole("link", { name: /See all \d+ in Combos/ })).toHaveCount(0);
+    // The deck as submitted has none either: no heading over an empty list.
     await page
       .getByRole("tablist", { name: "Which deck" })
       .getByRole("tab", { name: "Your deck" })
@@ -908,7 +935,7 @@ test.describe("static site", () => {
     ).toBeVisible();
     await expect(dialog.getByRole("link", { name: "Llanowar Elves" })).toBeVisible();
     // The table talk, as the old pre-game summary had it.
-    await expect(dialog.getByText("6+ turns")).toBeVisible();
+    await expect(dialog.getByText("7+ turns")).toBeVisible();
     await expectNoHorizontalOverflow(page);
     if (page.viewportSize()!.width <= 640) {
       const box = (await dialog.boundingBox())!;

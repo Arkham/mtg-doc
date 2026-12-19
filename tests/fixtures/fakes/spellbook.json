@@ -4007,7 +4007,7 @@
    "banned": false
   },
   "Biorhythm": {
-   "gameChanger": true,
+   "gameChanger": false,
    "massLandDenial": false,
    "extraTurn": false,
    "banned": false
@@ -4121,7 +4121,7 @@
    "banned": false
   },
   "Panoptic Mirror": {
-   "gameChanger": true,
+   "gameChanger": false,
    "massLandDenial": false,
    "extraTurn": false,
    "banned": false

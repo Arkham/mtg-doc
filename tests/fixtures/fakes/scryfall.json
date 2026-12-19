@@ -204,6 +204,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "combo",
    "scryfall_uri": "https://scryfall.com/card/2xm/76/ad-nauseam?utm_source=api",
    "edhrec_rank": 1365,
    "legalities": {
@@ -442,6 +443,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api",
    "edhrec_rank": 69,
    "legalities": {
@@ -1169,7 +1171,7 @@
     "G"
    ],
    "layout": "normal",
-   "game_changer": true,
+   "game_changer": false,
    "scryfall_uri": "https://scryfall.com/card/9ed/231/biorhythm?utm_source=api",
    "edhrec_rank": 9231,
    "legalities": {
@@ -1543,6 +1545,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "advantage",
    "scryfall_uri": "https://scryfall.com/card/war/79/bolass-citadel?utm_source=api",
    "edhrec_rank": 279,
    "legalities": {
@@ -1637,6 +1640,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "power": "2",
    "toughness": "2",
    "scryfall_uri": "https://scryfall.com/card/mh2/273/braids-cabal-minion?utm_source=api",
@@ -2314,6 +2318,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/2xm/240/chrome-mox?utm_source=api",
    "edhrec_rank": 156,
    "legalities": {
@@ -2858,6 +2863,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/dmr/154/crop-rotation?utm_source=api",
    "edhrec_rank": 220,
    "legalities": {
@@ -3474,6 +3480,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/cmm/150/demonic-tutor?utm_source=api",
    "edhrec_rank": 64,
    "legalities": {
@@ -5170,6 +5177,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "advantage",
    "scryfall_uri": "https://scryfall.com/card/m20/247/field-of-the-dead?utm_source=api",
    "edhrec_rank": 498,
    "legalities": {
@@ -5498,6 +5506,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/usg/321/gaeas-cradle?utm_source=api",
    "edhrec_rank": 444,
    "legalities": {
@@ -5696,7 +5705,8 @@
     "W"
    ],
    "layout": "normal",
-   "game_changer": false,
+   "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/tsr/280/gemstone-caverns?utm_source=api",
    "edhrec_rank": 179,
    "legalities": {
@@ -5855,6 +5865,7 @@
    "color_identity": [],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "scryfall_uri": "https://scryfall.com/card/me2/229/glacial-chasm?utm_source=api",
    "edhrec_rank": 2250,
    "legalities": {
@@ -6392,6 +6403,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/ulg/126/grim-monolith?utm_source=api",
    "edhrec_rank": 676,
    "legalities": {
@@ -7479,6 +7491,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/2x2/79/imperial-seal?utm_source=api",
    "edhrec_rank": 546,
    "legalities": {
@@ -8563,6 +8576,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/vma/271/lions-eye-diamond?utm_source=api",
    "edhrec_rank": 741,
    "legalities": {
@@ -8949,6 +8963,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/2x2/308/mana-vault?utm_source=api",
    "edhrec_rank": 152,
    "legalities": {
@@ -9033,6 +9048,33 @@
    "image_uris": {
     "normal": "https://cards.scryfall.io/normal/front/4/c/4c92e444-2a33-4e67-a8be-8cf5d564e589.jpg?1783908631",
     "art_crop": "https://cards.scryfall.io/art_crop/front/4/c/4c92e444-2a33-4e67-a8be-8cf5d564e589.jpg?1783908631"
+   }
+  },
+  {
+   "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b",
+   "oracle_id": "9b2cdbed-c733-409b-b0e4-2c8960c25111",
+   "name": "Maskwood Nexus",
+   "lang": "en",
+   "mana_cost": "{4}",
+   "cmc": 4,
+   "type_line": "Artifact",
+   "oracle_text": "Creatures you control are every creature type. The same is true for creature spells you control and creature cards you own that aren't on the battlefield.\n{3}, {T}: Create a 2/2 blue Shapeshifter creature token with changeling. (It is every creature type.)",
+   "colors": [],
+   "color_identity": [],
+   "layout": "normal",
+   "game_changer": false,
+   "scryfall_uri": "https://scryfall.com/card/clb/865/maskwood-nexus?utm_source=api",
+   "edhrec_rank": 493,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.12",
+    "usd_foil": null
+   },
+   "image_uris": {
+    "normal": "https://cards.scryfall.io/normal/front/1/2/1246c42d-57c0-4cba-959a-15ad89d8a50b.jpg?1783922389",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/1/2/1246c42d-57c0-4cba-959a-15ad89d8a50b.jpg?1783922389"
    }
   },
   {
@@ -9442,6 +9484,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/vma/305/mishras-workshop?utm_source=api",
    "edhrec_rank": 3578,
    "legalities": {
@@ -9666,6 +9709,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/tpr/228/mox-diamond?utm_source=api",
    "edhrec_rank": 249,
    "legalities": {
@@ -9895,6 +9939,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/ema/177/natural-order?utm_source=api",
    "edhrec_rank": 1526,
    "legalities": {
@@ -10053,6 +10098,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "advantage",
    "scryfall_uri": "https://scryfall.com/card/ima/98/necropotence?utm_source=api",
    "edhrec_rank": 526,
    "legalities": {
@@ -10369,6 +10415,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "power": "3",
    "toughness": "2",
    "scryfall_uri": "https://scryfall.com/card/cmr/141/opposition-agent?utm_source=api",
@@ -10434,6 +10481,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "power": "1",
    "toughness": "1",
    "scryfall_uri": "https://scryfall.com/card/ltr/103/orcish-bowmasters?utm_source=api",
@@ -10651,7 +10699,7 @@
    "colors": [],
    "color_identity": [],
    "layout": "normal",
-   "game_changer": true,
+   "game_changer": false,
    "scryfall_uri": "https://scryfall.com/card/dst/136/panoptic-mirror?utm_source=api",
    "edhrec_rank": 9691,
    "legalities": {
@@ -12291,6 +12339,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "advantage",
    "power": "2",
    "toughness": "4",
    "scryfall_uri": "https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api",
@@ -13238,6 +13287,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
    "edhrec_rank": 2375,
    "legalities": {
@@ -13943,6 +13993,7 @@
    ],
    "layout": "modal_dfc",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "scryfall_uri": "https://scryfall.com/card/khm/112/tergrid-god-of-fright-tergrids-lantern?utm_source=api",
    "edhrec_rank": 1602,
    "legalities": {
@@ -14185,6 +14236,7 @@
    "color_identity": [],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "advantage",
    "scryfall_uri": "https://scryfall.com/card/ltr/246/the-one-ring?utm_source=api",
    "edhrec_rank": 96,
    "legalities": {
@@ -14279,6 +14331,7 @@
    "color_identity": [],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "scryfall_uri": "https://scryfall.com/card/me3/212/the-tabernacle-at-pendrell-vale?utm_source=api",
    "edhrec_rank": 8787,
    "legalities": {
@@ -15611,6 +15664,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api",
    "edhrec_rank": 117,
    "legalities": {
@@ -16870,6 +16924,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api",
    "edhrec_rank": 174,
    "legalities": {
@@ -17176,6 +17231,7 @@
    "color_identity": [],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "scryfall_uri": "https://scryfall.com/card/ice/353/glacial-chasm?utm_source=api",
    "edhrec_rank": 2250,
    "legalities": {
@@ -17203,6 +17259,7 @@
    "color_identity": [],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "scryfall_uri": "https://scryfall.com/card/v12/7/glacial-chasm?utm_source=api",
    "edhrec_rank": 2250,
    "legalities": {
@@ -18509,6 +18566,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/mir/307/lions-eye-diamond?utm_source=api",
    "edhrec_rank": 741,
    "legalities": {
@@ -19131,6 +19189,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/atq/81/mishras-workshop?utm_source=api",
    "edhrec_rank": 3605,
    "legalities": {
@@ -19165,6 +19224,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/sth/138/mox-diamond?utm_source=api",
    "edhrec_rank": 247,
    "legalities": {
@@ -19199,6 +19259,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "fastmana",
    "scryfall_uri": "https://scryfall.com/card/v10/10/mox-diamond?utm_source=api",
    "edhrec_rank": 247,
    "legalities": {
@@ -19498,6 +19559,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/wc98/bs129/survival-of-the-fittest?utm_source=api",
    "edhrec_rank": 2378,
    "legalities": {
@@ -19529,6 +19591,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/g09/4/survival-of-the-fittest?utm_source=api",
    "edhrec_rank": 2378,
    "legalities": {
@@ -19560,6 +19623,7 @@
    ],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "tutor",
    "scryfall_uri": "https://scryfall.com/card/exo/129/survival-of-the-fittest?utm_source=api",
    "edhrec_rank": 2378,
    "legalities": {
@@ -20723,6 +20787,7 @@
    "color_identity": [],
    "layout": "normal",
    "game_changer": true,
+   "game_changer_category": "disruption",
    "scryfall_uri": "https://scryfall.com/card/leg/307/the-tabernacle-at-pendrell-vale?utm_source=api",
    "edhrec_rank": 8822,
    "legalities": {

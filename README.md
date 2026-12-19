@@ -101,19 +101,23 @@ decks/lathril-blade-of-the-elves/
 Pick a target bracket (or keep the current one) and how hard to push: **Max**, **Balanced** or
 **Casual**. The optimizer then improves the deck as much as it can without breaking that bracket:
 
-- Rules come from the official Commander Brackets: Game Changer limits (0 / 0 / 3 / any), no mass land
-  denial or chained extra turns below bracket 4, no two-card combos in brackets 1-2 and only
-  late-game ones in bracket 3, plus the minimum game length for each bracket.
-- Game Changers come from Scryfall's live `is:gamechanger` data; mass land denial, extra turns and
-  combo severity come from Commander Spellbook's bracket estimator.
+- Rules come from the official Commander Brackets (December 2026 update): Exhibitions, Battlecruiser,
+  Clash, High-Power and Unlimited. Game Changer limits are 0 / 0 / 3 / 6 / unlimited, with permanent
+  fast mana banned in bracket 3 and capped at 3 of the 6 in bracket 4. Mass land denial is only
+  allowed in bracket 5, two-card combos are not allowed below bracket 4, brackets 1-3 expect no more
+  than one extra-turn card, and each bracket has its own minimum game length.
+- Game Changers and their categories (including permanent fast mana) come from Scryfall's live
+  `is:gamechanger` data; mass land denial, extra turns and combo severity come from Commander
+  Spellbook's bracket estimator.
 - Recommendations come from EDHREC's page for the target bracket (e.g. `/upgraded`), so a
   bracket 3 deck is tuned toward what bracket 3 decks actually play.
 - The goldfish simulator estimates how often each two-card combo comes together before the bracket's
-  minimum game length; combos that show up too early don't count as "late-game".
+  minimum game length, shown next to each combo in the bracket section.
 - Every swap is checked against the rules, the final deck is re-verified with Commander Spellbook,
   and any swap that sneaks in a forbidden combo is undone.
 - The report shows the bracket checks, Game Changer slots (and the best other options), combo speed,
-  strong cards skipped to stay in the bracket, and a **Pre-game summary** screen to show the table.
+  strong cards skipped to stay in the bracket, a **?** dialog comparing all five brackets, and a
+  **Pre-game summary** screen to show the table.
 
 ## How the optimizer decides
 

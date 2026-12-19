@@ -44,6 +44,7 @@ export function trim(c: Live) {
       "produced_mana",
       "layout",
       "game_changer",
+      "game_changer_category",
       "power",
       "toughness",
       "loyalty",

@@ -1,4 +1,4 @@
-import type { Card, Color } from "../../shared/types.ts";
+import type { Card, Color, GameChangerCategory } from "../../shared/types.ts";
 import { config } from "../config.ts";
 import { classifyRoles } from "../analysis/roles.ts";
 import { isBasicLand } from "../../shared/basics.ts";
@@ -82,6 +82,7 @@ export interface ScryfallCard {
   legalities: Record<string, string>;
   prices: { usd?: string | null; usd_foil?: string | null };
   game_changer?: boolean;
+  game_changer_category?: string | null;
   power?: string;
   toughness?: string;
   loyalty?: string;
@@ -89,6 +90,17 @@ export interface ScryfallCard {
   card_faces?: ScryfallFace[];
   scryfall_uri: string;
 }
+
+const GAME_CHANGER_CATEGORIES: readonly GameChangerCategory[] = [
+  "disruption",
+  "tutor",
+  "advantage",
+  "fastmana",
+  "combo",
+];
+
+const gameChangerCategory = (value: string | null | undefined): GameChangerCategory | undefined =>
+  GAME_CHANGER_CATEGORIES.find((c) => c === value);
 
 export function toCard(sc: ScryfallCard): Card {
   const faces = sc.card_faces ?? [];
@@ -120,6 +132,9 @@ export function toCard(sc: ScryfallCard): Card {
     entersTapped,
     legalCommander: sc.legalities.commander === "legal",
     gameChanger: Boolean(sc.game_changer),
+    ...(gameChangerCategory(sc.game_changer_category)
+      ? { gameChangerCategory: gameChangerCategory(sc.game_changer_category) }
+      : {}),
     canBeCommander:
       (/\bLegendary\b/.test(frontType) && /\b(Creature|Vehicle|Spacecraft)\b/.test(frontType)) ||
       /can be your commander/i.test(oracleText),

@@ -138,7 +138,7 @@ function deckSummary(
     `Cards: ${totalCards(deck)} (Commander decks need exactly 100) · price $${totalPrice(deck)}`,
     `Roles (count/typical): ${roles}`,
     b
-      ? `Target bracket ${b.target} (${b.name}); this list reads as bracket ${assessed!.bracket}. Game Changers ${assessed!.gameChangers.length}/${b.gameChangerLimit ?? "any"} (${assessed!.gameChangers.join(", ") || "none"}); mass land denial ${BRACKETS[b.target].massLandDenial ? "allowed" : "not allowed"}; two-card combos ${BRACKETS[b.target].twoCardCombos}.`
+      ? `Target bracket ${b.target} (${BRACKETS[b.target].name}); this list reads as bracket ${assessed!.bracket}. Game Changers ${assessed!.gameChangers.length}/${b.gameChangerLimit ?? "any"} (${assessed!.gameChangers.join(", ") || "none"}); fast-mana Game Changers ${BRACKETS[b.target].fastManaGameChangers === Infinity ? "unlimited" : BRACKETS[b.target].fastManaGameChangers}; mass land denial ${BRACKETS[b.target].massLandDenial ? "allowed" : "not allowed"}; two-card combos ${BRACKETS[b.target].twoCardCombos}.`
       : "",
     report
       ? `Optimizer settings: target bracket ${report.options.bracket ?? "keep current"}, deck budget ${report.options.budgetTotal ? `$${report.options.budgetTotal}` : "none"}, per-card budget ${report.options.budgetPerCard ? `$${report.options.budgetPerCard}` : "none"}, up to ${report.options.maxSwaps} swaps, tone ${report.options.tone}, web research ${report.options.webResearch ? "on" : "off"}`
