@@ -10,7 +10,7 @@
     "maxSwaps": 15,
     "budgetPerCard": null,
     "budgetTotal": null,
-    "bracket": 3,
+    "bracket": 4,
     "tone": "max",
     "locked": [],
     "webResearch": true

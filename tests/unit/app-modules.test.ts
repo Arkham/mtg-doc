@@ -229,7 +229,7 @@ describe("storage", () => {
     assert.ok(!listed.some((d) => d.slug === b), "folders without deck.json are ignored");
   });
 
-  test("lists decks by ascending bracket, with decks not analyzed yet ahead of them", () => {
+  test("lists decks by descending bracket, with decks not analyzed yet ahead of them", () => {
     const deck = (slug: string, createdAt: string, bracket?: number, power?: number) =>
       ({ slug, createdAt, bracket, power }) as DeckSummary;
     const sorted = [
@@ -244,7 +244,7 @@ describe("storage", () => {
     ].sort(byBracket);
     assert.deepEqual(
       sorted.map((d) => d.slug),
-      ["newer", "new", "b2", "b3", "b4-high-new", "b4-high-old", "b4-low", "b5"],
+      ["newer", "new", "b5", "b4-high-new", "b4-high-old", "b4-low", "b3", "b2"],
     );
   });
 

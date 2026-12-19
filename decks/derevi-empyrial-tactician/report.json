@@ -41,7 +41,7 @@
   ],
   "generatedAt": "2026-12-19T11:16:50.691Z",
   "model": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-  "strategy": "This list turns Derevi into a fast, creature-based combo deck that still leverages the commander's tap/untap trigger: [[Winter Orb]] and [[Hokori, Dust Drinker]] lock the table while [[Seedborn Muse]] and Derevi break parity, and the actual win comes from infinite mana lines like [[Kinnan, Bonder Prodigy]] plus [[Basalt Monolith]], [[Bloom Tender]] or [[Faeburrow Elder]] with [[Sword of the Paruns]], [[Emiel the Blessed]], and the [[Reveillark]] loop. The swaps replace slow clunky permanents with fast mana ([[Mana Vault]], [[Chrome Mox]], [[Mox Diamond]], [[Mox Amber]], [[Ancient Tomb]], [[Gemstone Caverns]], [[Gaea's Cradle]]), efficient mana creatures ([[Birds of Paradise]], [[Noble Hierarch]]), and premium interaction/tutors ([[Force of Will]], [[Mystic Remora]], [[Esper Sentinel]], [[Crop Rotation]], [[Chord of Calling]], [[Displacer Kitten]]). That is what a bracket-5 Derevi deck needs: explosive starts, cheap protection, and enough tutors to consistently assemble the combo while the stax package buys time.",
+  "strategy": "This list turns Derevi into a fast, creature-based combo deck that still leverages the commander's tap/untap trigger: [[Winter Orb]] and [[Hokori, Dust Drinker]] lock the table while [[Seedborn Muse]] and Derevi break parity, and the actual win comes from infinite mana lines like [[Kinnan, Bonder Prodigy]] plus [[Basalt Monolith]], [[Bloom Tender]] or [[Faeburrow Elder]] with [[Sword of the Paruns]], [[Emiel the Blessed]], and the [[Reveillark]] loop. The swaps replace slow clunky permanents with fast mana ([[Mana Vault]]), efficient mana creatures ([[Birds of Paradise]], [[Noble Hierarch]]), and premium interaction/tutors ([[Mystic Remora]], [[Crop Rotation]]). That is what a bracket-5 Derevi deck needs: explosive starts, cheap protection, and enough tutors to consistently assemble the combo while the stax package buys time.",
   "themes": [
     "Combo",
     "Fast Mana",
@@ -114,204 +114,10 @@
       "alternatives": []
     },
     {
-      "out": "Evolving Wilds",
-      "in": "Gaea's Cradle",
-      "category": "mana",
-      "reason": "[[Gaea's Cradle]] is a huge mana engine in a creature-dense Derevi deck and a prime [[Crop Rotation]] target, while [[Evolving Wilds]] enters tapped and costs a full turn of tempo. It also untaps off [[Seedborn Muse]] alongside the rest of the board.",
-      "outCard": {
-        "name": "Evolving Wilds",
-        "oracleId": "a75445d3-1303-4bb5-89ad-26ea93fecd48",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.29,
-        "image": "https://cards.scryfall.io/normal/front/c/0/c0318a48-30e4-4ef7-be3d-5e561c5ce428.jpg?1783903203",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/0/c0318a48-30e4-4ef7-be3d-5e561c5ce428.jpg?1783903203",
-        "scryfallUri": "https://scryfall.com/card/msc/240/evolving-wilds?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Gaea's Cradle",
-        "oracleId": "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Legendary Land",
-        "oracleText": "{T}: Add {G} for each creature you control.",
-        "colors": [],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [
-          "G"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "fastmana",
-        "canBeCommander": false,
-        "priceUsd": 1696.21,
-        "image": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg?1783946299",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg?1783946299",
-        "scryfallUri": "https://scryfall.com/card/usg/321/gaeas-cradle?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Sun Titan",
-      "in": "Chrome Mox",
-      "category": "ramp",
-      "reason": "[[Sun Titan]] is too slow at six mana for this bracket; [[Chrome Mox]] provides a free colored source to power out turn-two Derevi and turn-three combo pieces. Early velocity matters far more than late recursion that the deck already gets from [[Eternal Witness]] and [[Reveillark]].",
-      "outCard": {
-        "name": "Sun Titan",
-        "oracleId": "b2e950fb-cb7e-40a0-a311-5bbdd0477b29",
-        "manaCost": "{4}{W}{W}",
-        "cmc": 6,
-        "typeLine": "Creature — Giant",
-        "oracleText": "Vigilance\nWhenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",
-        "colors": [
-          "W"
-        ],
-        "colorIdentity": [
-          "W"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.34,
-        "power": "6",
-        "toughness": "6",
-        "image": "https://cards.scryfall.io/normal/front/3/d/3d6eacf2-f6c7-4ede-b5a5-7463602699ae.jpg?1783903797",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/3/d/3d6eacf2-f6c7-4ede-b5a5-7463602699ae.jpg?1783903797",
-        "scryfallUri": "https://scryfall.com/card/soc/178/sun-titan?utm_source=api",
-        "roles": [
-          "recursion"
-        ]
-      },
-      "inCard": {
-        "name": "Chrome Mox",
-        "oracleId": "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
-        "manaCost": "{0}",
-        "cmc": 0,
-        "typeLine": "Artifact",
-        "oracleText": "Imprint — When this artifact enters, you may exile a nonartifact, nonland card from your hand.\n{T}: Add one mana of any of the exiled card's colors.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "fastmana",
-        "canBeCommander": false,
-        "priceUsd": 165.3,
-        "image": "https://cards.scryfall.io/normal/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116",
-        "scryfallUri": "https://scryfall.com/card/2xm/240/chrome-mox?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Sunblast Angel",
-      "in": "Force of Will",
-      "category": "interaction",
-      "reason": "[[Force of Will]] is a free counter to protect the combo turn or stop an opposing win, which is essential at bracket 5; [[Sunblast Angel]] is a six-mana conditional wipe that rarely resolves in time. The deck's wipe slots are better served by [[Cyclonic Rift]] and [[Rout]].",
-      "outCard": {
-        "name": "Sunblast Angel",
-        "oracleId": "8b34d1df-4024-497d-bd28-a7caa8c3fa24",
-        "manaCost": "{4}{W}{W}",
-        "cmc": 6,
-        "typeLine": "Creature — Angel",
-        "oracleText": "Flying\nWhen this creature enters, destroy all tapped creatures.",
-        "colors": [
-          "W"
-        ],
-        "colorIdentity": [
-          "W"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.35,
-        "power": "4",
-        "toughness": "5",
-        "image": "https://cards.scryfall.io/normal/front/6/8/680f7d5c-d518-4ebb-92d5-e835cd9eafe0.jpg?1783926229",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/8/680f7d5c-d518-4ebb-92d5-e835cd9eafe0.jpg?1783926229",
-        "scryfallUri": "https://scryfall.com/card/afc/74/sunblast-angel?utm_source=api",
-        "roles": [
-          "wipe"
-        ]
-      },
-      "inCard": {
-        "name": "Force of Will",
-        "oracleId": "956381ba-6d37-4a8a-846c-bad79222dbee",
-        "manaCost": "{3}{U}{U}",
-        "cmc": 5,
-        "typeLine": "Instant",
-        "oracleText": "You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target spell.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "disruption",
-        "canBeCommander": false,
-        "priceUsd": 60.65,
-        "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-        "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
-        "roles": [
-          "counter"
-        ]
-      },
-      "alternatives": []
-    },
-    {
       "out": "Cultivate",
       "in": "Crop Rotation",
       "category": "ramp",
-      "reason": "[[Crop Rotation]] is an instant-speed tutor that can fetch [[Gaea's Cradle]], [[Ancient Tomb]] or [[Gemstone Caverns]] at the moment it matters and protects against land destruction. [[Cultivate]] is a sorcery-speed three-drop that doesn't help assemble the combo or the stax lock.",
+      "reason": "[[Crop Rotation]] is an instant-speed tutor that can fetch a land at the moment it matters and protects against land destruction. [[Cultivate]] is a sorcery-speed three-drop that doesn't help assemble the combo or the stax lock.",
       "outCard": {
         "name": "Cultivate",
         "oracleId": "8b755881-a72d-4e21-a369-d2924eb4585a",
@@ -372,211 +178,10 @@
       "alternatives": []
     },
     {
-      "out": "Acidic Slime",
-      "in": "Mox Diamond",
-      "category": "ramp",
-      "reason": "[[Mox Diamond]] is free mana that accelerates Derevi out and feeds artifact-based combos, whereas [[Acidic Slime]] is a five-mana fragile answer. The deck's removal suite ([[Aura Shards]], [[Krosan Grip]], [[Trygon Predator]]) already covers what the Slime does.",
-      "outCard": {
-        "name": "Acidic Slime",
-        "oracleId": "21f45043-5419-4019-8b6c-e5294bd5f549",
-        "manaCost": "{3}{G}{G}",
-        "cmc": 5,
-        "typeLine": "Creature — Ooze",
-        "oracleText": "Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)\nWhen this creature enters, destroy target artifact, enchantment, or land.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.37,
-        "power": "2",
-        "toughness": "2",
-        "image": "https://cards.scryfall.io/normal/front/9/3/932d48fb-42b5-4aaa-a91c-d35cdb5e41a3.jpg?1783915638",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/9/3/932d48fb-42b5-4aaa-a91c-d35cdb5e41a3.jpg?1783915638",
-        "scryfallUri": "https://scryfall.com/card/cmm/270/acidic-slime?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "inCard": {
-        "name": "Mox Diamond",
-        "oracleId": "f3c5978a-70fa-431f-933b-b954bd0db0ea",
-        "manaCost": "{0}",
-        "cmc": 0,
-        "typeLine": "Artifact",
-        "oracleText": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "fastmana",
-        "canBeCommander": false,
-        "priceUsd": 1161.4,
-        "image": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445",
-        "scryfallUri": "https://scryfall.com/card/tpr/228/mox-diamond?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Bant Panorama",
-      "in": "Gemstone Caverns",
-      "category": "mana",
-      "reason": "[[Gemstone Caverns]] is free acceleration on the draw and a colored source for turn-one interaction or Derevi, while [[Bant Panorama]] costs mana to fix. It also gives another land that [[Crop Rotation]] can find and [[Seedborn Muse]] untaps.",
-      "outCard": {
-        "name": "Bant Panorama",
-        "oracleId": "0a1d817d-dce8-4e83-a380-909f7c9eee46",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add {C}.\n{1}, {T}, Sacrifice this land: Search your library for a basic Forest, Plains, or Island card, put it onto the battlefield tapped, then shuffle.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "C"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.35,
-        "image": "https://cards.scryfall.io/normal/front/d/c/dc506497-4ecd-41d3-9042-f92f498251b0.jpg?1783923205",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/d/c/dc506497-4ecd-41d3-9042-f92f498251b0.jpg?1783923205",
-        "scryfallUri": "https://scryfall.com/card/ncc/387/bant-panorama?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Gemstone Caverns",
-        "oracleId": "c0adbddc-b070-4c5f-afe0-0474c72a9251",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Legendary Land",
-        "oracleText": "If this card is in your opening hand and you're not the starting player, you may begin the game with Gemstone Caverns on the battlefield with a luck counter on it. If you do, exile a card from your hand.\n{T}: Add {C}. If Gemstone Caverns has a luck counter on it, instead add one mana of any color.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "C",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "fastmana",
-        "canBeCommander": false,
-        "priceUsd": 62.87,
-        "image": "https://cards.scryfall.io/normal/front/7/f/7f273641-c5f3-48bc-b89e-3cff52d26a0b.jpg?1797246648",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/7/f/7f273641-c5f3-48bc-b89e-3cff52d26a0b.jpg?1797246648",
-        "scryfallUri": "https://scryfall.com/card/tsr/280/gemstone-caverns?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": []
-    },
-    {
-      "out": "Darksteel Ingot",
-      "in": "Mox Amber",
-      "category": "ramp",
-      "reason": "[[Mox Amber]] costs zero and produces mana as soon as a legend like [[Derevi, Empyrial Tactician]] or [[Kinnan, Bonder Prodigy]] is on board, and it untaps freely with Derevi's trigger. [[Darksteel Ingot]] is a slower three-mana rock that doesn't advance the combo plan.",
-      "outCard": {
-        "name": "Darksteel Ingot",
-        "oracleId": "a2529491-7389-4cfa-92d2-145eda779603",
-        "manaCost": "{3}",
-        "cmc": 3,
-        "typeLine": "Artifact",
-        "oracleText": "Indestructible (Effects that say \"destroy\" don't destroy this artifact.)\n{T}: Add one mana of any color.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.36,
-        "image": "https://cards.scryfall.io/normal/front/f/2/f279fcf1-e4f5-4873-9d73-8d62e0343b81.jpg?1783911890",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/2/f279fcf1-e4f5-4873-9d73-8d62e0343b81.jpg?1783911890",
-        "scryfallUri": "https://scryfall.com/card/otc/256/darksteel-ingot?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "inCard": {
-        "name": "Mox Amber",
-        "oracleId": "7a43bd27-fdd8-41f0-9bc4-92568f3408f1",
-        "manaCost": "{0}",
-        "cmc": 0,
-        "typeLine": "Legendary Artifact",
-        "oracleText": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "B",
-          "G",
-          "R",
-          "U",
-          "W"
-        ],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "fastmana",
-        "canBeCommander": false,
-        "priceUsd": 88.87,
-        "image": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
-        "scryfallUri": "https://scryfall.com/card/dom/224/mox-amber?utm_source=api",
-        "roles": [
-          "ramp"
-        ]
-      },
-      "alternatives": []
-    },
-    {
       "out": "Dissipate",
       "in": "Mystic Remora",
       "category": "draw",
-      "reason": "[[Mystic Remora]] refills the hand early in a deck that needs cards to find tutors and combo pieces, while [[Dissipate]] is a clunky three-mana counter. [[Force of Will]] and [[Fierce Guardianship]] already cover the must-counter moments.",
+      "reason": "[[Mystic Remora]] refills the hand early in a deck that needs cards to find tutors and combo pieces, while [[Dissipate]] is a clunky three-mana counter. [[Fierce Guardianship]] already covers the must-counter moments.",
       "outCard": {
         "name": "Dissipate",
         "oracleId": "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -636,145 +241,10 @@
       "alternatives": []
     },
     {
-      "out": "Glare of Subdual",
-      "in": "Esper Sentinel",
-      "category": "draw",
-      "reason": "[[Esper Sentinel]] draws cards, is a one-drop creature that triggers Derevi's tap/untap engine, and is a [[Chord of Calling]] target. [[Glare of Subdual]] is redundant with the [[Winter Orb]] and [[Hokori, Dust Drinker]] lock and draws nothing.",
-      "outCard": {
-        "name": "Glare of Subdual",
-        "oracleId": "bcfc112e-0482-4616-8ca9-32338a37fa82",
-        "manaCost": "{2}{G}{W}",
-        "cmc": 4,
-        "typeLine": "Enchantment",
-        "oracleText": "Tap an untapped creature you control: Tap target artifact or creature.",
-        "colors": [
-          "G",
-          "W"
-        ],
-        "colorIdentity": [
-          "G",
-          "W"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.52,
-        "image": "https://cards.scryfall.io/normal/front/e/1/e1b6e40f-02d6-498f-bb3b-6a9e19ed46f6.jpg?1783937552",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/e/1/e1b6e40f-02d6-498f-bb3b-6a9e19ed46f6.jpg?1783937552",
-        "scryfallUri": "https://scryfall.com/card/ema/202/glare-of-subdual?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Esper Sentinel",
-        "oracleId": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
-        "manaCost": "{W}",
-        "cmc": 1,
-        "typeLine": "Artifact Creature — Human Soldier",
-        "oracleText": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power.",
-        "colors": [
-          "W"
-        ],
-        "colorIdentity": [
-          "W"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 60.12,
-        "power": "1",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893",
-        "scryfallUri": "https://scryfall.com/card/mh2/12/esper-sentinel?utm_source=api",
-        "roles": [
-          "draw"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Faerie Mastermind",
-          "image": "https://cards.scryfall.io/normal/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820",
-          "scryfallUri": "https://scryfall.com/card/soc/114/faerie-mastermind?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Faerie Conclave",
-      "in": "Ancient Tomb",
-      "category": "mana",
-      "reason": "[[Ancient Tomb]] accelerates Derevi and the combo pieces out two turns faster, while [[Faerie Conclave]] enters tapped and is too slow. It also pairs with [[Crop Rotation]] and the untap engines.",
-      "outCard": {
-        "name": "Faerie Conclave",
-        "oracleId": "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "This land enters tapped.\n{T}: Add {U}.\n{1}{U}: This land becomes a 2/1 blue Faerie creature with flying until end of turn. It's still a land.",
-        "colors": [],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [
-          "U"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": true,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 0.64,
-        "image": "https://cards.scryfall.io/normal/front/8/f/8f4ab639-b439-462e-acc3-69b5d6bb29da.jpg?1783936205",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/8/f/8f4ab639-b439-462e-acc3-69b5d6bb29da.jpg?1783936205",
-        "scryfallUri": "https://scryfall.com/card/cma/248/faerie-conclave?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "inCard": {
-        "name": "Ancient Tomb",
-        "oracleId": "23467047-6dba-4498-b783-1ebc4f74b8c2",
-        "manaCost": "",
-        "cmc": 0,
-        "typeLine": "Land",
-        "oracleText": "{T}: Add {C}{C}. This land deals 2 damage to you.",
-        "colors": [],
-        "colorIdentity": [],
-        "producedMana": [
-          "C"
-        ],
-        "isLand": true,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "fastmana",
-        "canBeCommander": false,
-        "priceUsd": 132.53,
-        "image": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743",
-        "scryfallUri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api",
-        "roles": [
-          "land"
-        ]
-      },
-      "alternatives": []
-    },
-    {
       "out": "Kataki, War's Wage",
       "in": "Birds of Paradise",
       "category": "ramp",
-      "reason": "[[Kataki, War's Wage]] taxes this deck's own mana rocks ([[Sol Ring]], [[Mana Vault]], [[Chrome Mox]], [[Mox Diamond]], [[Mox Amber]], [[Basalt Monolith]]), making it a nonbo. [[Birds of Paradise]] is one-mana fixing, an evasive Derevi trigger, and a chord tutor target.",
+      "reason": "[[Kataki, War's Wage]] taxes this deck's own mana rocks ([[Sol Ring]], [[Basalt Monolith]]), making it a nonbo. [[Birds of Paradise]] is one-mana fixing, an evasive Derevi trigger, and a chord tutor target.",
       "outCard": {
         "name": "Kataki, War's Wage",
         "oracleId": "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
@@ -919,164 +389,6 @@
           "name": "Delighted Halfling",
           "image": "https://cards.scryfall.io/normal/front/7/1/71384418-173a-4f77-adab-56e52fa23692.jpg?1783916276",
           "scryfallUri": "https://scryfall.com/card/ltr/158/delighted-halfling?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Intrepid Hero",
-      "in": "Displacer Kitten",
-      "category": "combo",
-      "reason": "[[Displacer Kitten]] blinks [[Derevi, Empyrial Tactician]] for repeated untap triggers. [[Intrepid Hero]] is a fragile creature that only answers one narrow permanent type.",
-      "outCard": {
-        "name": "Intrepid Hero",
-        "oracleId": "63c1dfcc-9d47-4dee-b4e6-1f50e716cf9e",
-        "manaCost": "{2}{W}",
-        "cmc": 3,
-        "typeLine": "Creature — Human Soldier",
-        "oracleText": "{T}: Destroy target creature with power 4 or greater.",
-        "colors": [
-          "W"
-        ],
-        "colorIdentity": [
-          "W"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 1.08,
-        "power": "1",
-        "toughness": "1",
-        "image": "https://cards.scryfall.io/normal/front/4/3/43ec71e9-0024-4f8f-b499-541fb7607fcd.jpg?1783940516",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/4/3/43ec71e9-0024-4f8f-b499-541fb7607fcd.jpg?1783940516",
-        "scryfallUri": "https://scryfall.com/card/m13/20/intrepid-hero?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "inCard": {
-        "name": "Displacer Kitten",
-        "oracleId": "09ef446c-a13d-49d9-a94c-cd5f5a2d440b",
-        "manaCost": "{3}{U}",
-        "cmc": 4,
-        "typeLine": "Creature — Cat Beast",
-        "oracleText": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": true,
-        "gameChangerCategory": "combo",
-        "canBeCommander": false,
-        "priceUsd": 44.76,
-        "power": "2",
-        "toughness": "2",
-        "image": "https://cards.scryfall.io/normal/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
-        "scryfallUri": "https://scryfall.com/card/clb/63/displacer-kitten?utm_source=api",
-        "roles": [
-          "removal"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Delighted Halfling",
-          "image": "https://cards.scryfall.io/normal/front/7/1/71384418-173a-4f77-adab-56e52fa23692.jpg?1783916276",
-          "scryfallUri": "https://scryfall.com/card/ltr/158/delighted-halfling?utm_source=api"
-        },
-        {
-          "name": "Ranger-Captain of Eos",
-          "image": "https://cards.scryfall.io/normal/front/a/f/af3928b4-813a-4120-8799-de34235d60ac.jpg?1783933158",
-          "scryfallUri": "https://scryfall.com/card/mh1/21/ranger-captain-of-eos?utm_source=api"
-        }
-      ]
-    },
-    {
-      "out": "Land Equilibrium",
-      "in": "Chord of Calling",
-      "category": "other",
-      "reason": "[[Chord of Calling]] is an instant-speed tutor that finds [[Kinnan, Bonder Prodigy]], [[Bloom Tender]] or [[Faeburrow Elder]] at the exact moment to go infinite, which is the deck's primary win route. [[Land Equilibrium]] is symmetrical and adds little alongside the [[Winter Orb]] and [[Hokori, Dust Drinker]] lock.",
-      "outCard": {
-        "name": "Land Equilibrium",
-        "oracleId": "a3711453-b17d-4b1c-b726-9b41f36d07ab",
-        "manaCost": "{2}{U}{U}",
-        "cmc": 4,
-        "typeLine": "Enchantment",
-        "oracleText": "If an opponent who controls at least as many lands as you do would put a land onto the battlefield, that player instead puts that land onto the battlefield then sacrifices a land of their choice.",
-        "colors": [
-          "U"
-        ],
-        "colorIdentity": [
-          "U"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 123.1,
-        "image": "https://cards.scryfall.io/normal/front/5/1/51c5df75-746c-4e4b-84f1-76b689d317d7.jpg?1783942234",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/5/1/51c5df75-746c-4e4b-84f1-76b689d317d7.jpg?1783942234",
-        "scryfallUri": "https://scryfall.com/card/me3/40/land-equilibrium?utm_source=api",
-        "roles": [
-          "other"
-        ]
-      },
-      "inCard": {
-        "name": "Chord of Calling",
-        "oracleId": "6789a170-f2c5-4fc0-8a45-2b2361e67410",
-        "manaCost": "{X}{G}{G}{G}",
-        "cmc": 3,
-        "typeLine": "Instant",
-        "oracleText": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nSearch your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.",
-        "colors": [
-          "G"
-        ],
-        "colorIdentity": [
-          "G"
-        ],
-        "producedMana": [],
-        "isLand": false,
-        "isMdfcLand": false,
-        "entersTapped": false,
-        "legalCommander": true,
-        "gameChanger": false,
-        "canBeCommander": false,
-        "priceUsd": 7.33,
-        "image": "https://cards.scryfall.io/normal/front/b/1/b18fe7e0-8344-40cc-b242-83f01c6be7a6.jpg?1783913306",
-        "imageArt": "https://cards.scryfall.io/art_crop/front/b/1/b18fe7e0-8344-40cc-b242-83f01c6be7a6.jpg?1783913306",
-        "scryfallUri": "https://scryfall.com/card/rvr/134/chord-of-calling?utm_source=api",
-        "roles": [
-          "tutor"
-        ]
-      },
-      "alternatives": [
-        {
-          "name": "Delighted Halfling",
-          "image": "https://cards.scryfall.io/normal/front/7/1/71384418-173a-4f77-adab-56e52fa23692.jpg?1783916276",
-          "scryfallUri": "https://scryfall.com/card/ltr/158/delighted-halfling?utm_source=api"
-        },
-        {
-          "name": "Ranger-Captain of Eos",
-          "image": "https://cards.scryfall.io/normal/front/a/f/af3928b4-813a-4120-8799-de34235d60ac.jpg?1783933158",
-          "scryfallUri": "https://scryfall.com/card/mh1/21/ranger-captain-of-eos?utm_source=api"
-        },
-        {
-          "name": "Neoform",
-          "image": "https://cards.scryfall.io/normal/front/9/2/92d8f67e-4f2f-4a1f-b190-7c3f39e477e4.jpg?1783933392",
-          "scryfallUri": "https://scryfall.com/card/war/206/neoform?utm_source=api"
         }
       ]
     },
@@ -1656,26 +968,34 @@
     "mana": {
       "landCount": 37,
       "mdfcLands": 0,
-      "recommendedLands": 35,
-      "avgCmc": 2.82,
+      "recommendedLands": 36,
+      "avgCmc": 3.11,
       "curve": {
-        "0": 3,
-        "1": 10,
+        "1": 9,
         "2": 11,
-        "3": 17,
-        "4": 13,
-        "5": 8
+        "3": 18,
+        "4": 14,
+        "5": 8,
+        "6": 2
       },
       "colors": [
         {
           "color": "W",
-          "pips": 30,
-          "pipShare": 0.319,
-          "landSources": 16,
+          "pips": 35,
+          "pipShare": 0.357,
+          "landSources": 17,
           "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
             {
               "name": "Bloom Tender",
               "share": 0.5
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
             },
             {
               "name": "Faeburrow Elder",
@@ -1684,22 +1004,6 @@
             {
               "name": "Kodama's Reach",
               "share": 0.375
-            },
-            {
-              "name": "Chrome Mox",
-              "share": 0.75
-            },
-            {
-              "name": "Mox Diamond",
-              "share": 0.75
-            },
-            {
-              "name": "Mox Amber",
-              "share": 0.75
-            },
-            {
-              "name": "Birds of Paradise",
-              "share": 0.5
             },
             {
               "name": "Noble Hierarch",
@@ -1708,7 +1012,7 @@
           ],
           "sources": 20,
           "targetSources": 17,
-          "targetReason": "heaviest-card",
+          "targetReason": "share",
           "heaviestCard": {
             "name": "Emiel the Blessed",
             "manaCost": "{2}{W}{W}"
@@ -1716,13 +1020,21 @@
         },
         {
           "color": "U",
-          "pips": 31.5,
-          "pipShare": 0.335,
-          "landSources": 20,
+          "pips": 30.5,
+          "pipShare": 0.311,
+          "landSources": 22,
           "rampSources": [
+            {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
             {
               "name": "Bloom Tender",
               "share": 0.5
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
             },
             {
               "name": "Faeburrow Elder",
@@ -1733,27 +1045,11 @@
               "share": 0.375
             },
             {
-              "name": "Chrome Mox",
-              "share": 0.75
-            },
-            {
-              "name": "Mox Diamond",
-              "share": 0.75
-            },
-            {
-              "name": "Mox Amber",
-              "share": 0.75
-            },
-            {
-              "name": "Birds of Paradise",
-              "share": 0.5
-            },
-            {
               "name": "Noble Hierarch",
               "share": 0.5
             }
           ],
-          "sources": 24,
+          "sources": 25,
           "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
@@ -1764,12 +1060,20 @@
         {
           "color": "G",
           "pips": 32.5,
-          "pipShare": 0.346,
+          "pipShare": 0.332,
           "landSources": 19,
           "rampSources": [
             {
+              "name": "Birds of Paradise",
+              "share": 0.5
+            },
+            {
               "name": "Bloom Tender",
               "share": 0.5
+            },
+            {
+              "name": "Darksteel Ingot",
+              "share": 0.375
             },
             {
               "name": "Faeburrow Elder",
@@ -1780,79 +1084,61 @@
               "share": 0.375
             },
             {
-              "name": "Chrome Mox",
-              "share": 0.75
-            },
-            {
-              "name": "Mox Diamond",
-              "share": 0.75
-            },
-            {
-              "name": "Mox Amber",
-              "share": 0.75
-            },
-            {
-              "name": "Birds of Paradise",
-              "share": 0.5
-            },
-            {
               "name": "Noble Hierarch",
               "share": 0.5
             }
           ],
-          "sources": 23,
-          "targetSources": 21,
+          "sources": 22,
+          "targetSources": 17,
           "targetReason": "heaviest-card",
           "heaviestCard": {
-            "name": "Chord of Calling",
-            "manaCost": "{X}{G}{G}{G}"
+            "name": "Acidic Slime",
+            "manaCost": "{3}{G}{G}"
           }
         }
       ],
       "tappedLands": [
+        "Faerie Conclave",
         "Simic Guildgate"
       ],
       "colorlessLands": [
-        "Temple of the False God",
-        "Ancient Tomb"
+        "Temple of the False God"
       ],
       "basics": {
         "Forest": 6,
         "Island": 9,
         "Plains": 5
       },
-      "rampCount": 13,
-      "issues": [
-        "2 colorless-only lands strain a 3-color mana base."
-      ]
+      "rampCount": 11,
+      "issues": []
     },
     "sim": {
       "games": 10000,
-      "mulliganRate": 19.7,
+      "mulliganRate": 19.1,
       "landDropByTurn": {
-        "1": 100,
-        "2": 99.8,
-        "3": 89.9,
-        "4": 74,
-        "5": 56.1,
-        "6": 38.7,
-        "7": 24.8,
-        "8": 14.8
+        "1": 99.9,
+        "2": 99.7,
+        "3": 90.1,
+        "4": 73.7,
+        "5": 54.5,
+        "6": 37.9,
+        "7": 24.1,
+        "8": 14.4
       },
-      "commanderOnCurve": 80.7,
+      "commanderOnCurve": 76.5,
       "commanderByTurn": {
         "1": 0,
-        "2": 34.3,
-        "3": 80.7,
-        "4": 90.8,
-        "5": 94.5,
-        "6": 96.5,
-        "7": 97.7,
-        "8": 98.3
+        "2": 18,
+        "3": 76.5,
+        "4": 88.5,
+        "5": 92.8,
+        "6": 95.3,
+        "7": 97,
+        "8": 98
       },
-      "allColorsByTurn3": 93,
-      "avgManaTurn4": 4.98,
-      "screwRate": 5.9,
+      "allColorsByTurn3": 91.7,
+      "avgManaTurn4": 4.72,
+      "screwRate": 6.1,
       "floodRate": 0.4,
       "combos": [
         {
@@ -1865,11 +1151,11 @@
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 1.4,
-            "5": 5.5,
-            "6": 8.9,
-            "7": 11.3,
-            "8": 13.7
+            "4": 0.5,
+            "5": 2.5,
+            "6": 5.1,
+            "7": 6.9,
+            "8": 8.4
           }
         },
         {
@@ -1881,12 +1167,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 0.5,
-            "4": 3.8,
-            "5": 7.3,
-            "6": 9.6,
-            "7": 11.7,
-            "8": 13.9
+            "3": 0.1,
+            "4": 1.9,
+            "5": 4,
+            "6": 5.5,
+            "7": 6.9,
+            "8": 8.4
           }
         },
         {
@@ -1897,12 +1183,12 @@
           "byTurn": {
             "1": 0,
             "2": 0,
-            "3": 2.4,
-            "4": 6.7,
-            "5": 9,
-            "6": 11,
-            "7": 12.6,
-            "8": 14.5
+            "3": 0.9,
+            "4": 3.9,
+            "5": 5.3,
+            "6": 6.5,
+            "7": 8.1,
+            "8": 9.4
           }
         },
         {
@@ -1912,30 +1198,13 @@
           ],
           "byTurn": {
             "1": 0,
-            "2": 0.1,
-            "3": 3.9,
-            "4": 7,
-            "5": 8.9,
-            "6": 10.9,
-            "7": 12.4,
-            "8": 14.5
-          }
-        },
-        {
-          "cards": [
-            "Derevi, Empyrial Tactician",
-            "Emiel the Blessed",
-            "Gaea's Cradle"
-          ],
-          "byTurn": {
-            "1": 0,
             "2": 0,
-            "3": 2.6,
-            "4": 7.4,
-            "5": 9.6,
-            "6": 11.5,
-            "7": 13.5,
-            "8": 15.4
+            "3": 2.2,
+            "4": 4.2,
+            "5": 5.5,
+            "6": 6.8,
+            "7": 8.1,
+            "8": 9.4
           }
         },
         {
@@ -1945,13 +1214,13 @@
           ],
           "byTurn": {
             "1": 0,
-            "2": 0.5,
-            "3": 6.2,
-            "4": 8,
-            "5": 9.4,
-            "6": 11.2,
-            "7": 12.8,
-            "8": 14.5
+            "2": 0,
+            "3": 3.8,
+            "4": 4.9,
+            "5": 5.9,
+            "6": 7.1,
+            "7": 8.2,
+            "8": 9.4
           }
         }
       ]
@@ -1964,32 +1233,32 @@
       },
       {
         "role": "ramp",
-        "count": 13,
+        "count": 11,
         "target": 10
       },
       {
         "role": "draw",
-        "count": 10,
+        "count": 9,
         "target": 10
       },
       {
         "role": "removal",
-        "count": 8,
+        "count": 9,
         "target": 8
       },
       {
         "role": "wipe",
-        "count": 2,
+        "count": 3,
         "target": 2
       },
       {
         "role": "counter",
-        "count": 5,
+        "count": 4,
         "target": 0
       },
       {
         "role": "tutor",
-        "count": 3,
+        "count": 2,
         "target": 0
       },
       {
@@ -1999,7 +1268,7 @@
       },
       {
         "role": "recursion",
-        "count": 3,
+        "count": 4,
         "target": 2
       },
       {
@@ -2009,12 +1278,12 @@
       },
       {
         "role": "other",
-        "count": 18,
+        "count": 20,
         "target": null
       }
     ],
     "totalCards": 100,
-    "totalPriceUsd": 4298.93
+    "totalPriceUsd": 946.29
   },
   "combosPresent": [
     {
@@ -2050,26 +1319,6 @@
       "description": "Activate Bloom Tender by tapping it, adding at least {G}{W}{U}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Bloom Tender\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/2608-4499-5168/"
-    },
-    {
-      "id": "2404-2608-4499",
-      "cards": [
-        "Derevi, Empyrial Tactician",
-        "Emiel the Blessed",
-        "Gaea's Cradle"
-      ],
-      "missing": [],
-      "produces": [
-        "Infinite untap of permanents you control",
-        "Infinite blinking",
-        "Infinite creature ETB",
-        "Infinite creature LTB",
-        "Infinite green mana",
-        "Infinite mana permanents you control can produce"
-      ],
-      "description": "Activate Gaea's Cradle by tapping it, adding at least {G}{G}{G}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Gaea's Cradle.\nRepeat.",
-      "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/2404-2608-4499/"
     },
     {
       "id": "2364-2608-4499",
@@ -2227,25 +1476,6 @@
       "url": "https://commanderspellbook.com/combo/513-2364--47/"
     },
     {
-      "id": "513-3682",
-      "cards": [
-        "Hullbreaker Horror",
-        "Mox Amber"
-      ],
-      "missing": [
-        "Hullbreaker Horror"
-      ],
-      "produces": [
-        "Infinite creature ETB",
-        "Infinite creature LTB",
-        "Infinite colored mana",
-        "Infinite storm count"
-      ],
-      "description": "Activate Mox Amber by tapping it, adding {1}.\nCast the permanent by paying at most one colored mana.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Mox Amber by paying {0}\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.",
-      "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/513-3682/"
-    },
-    {
       "id": "4131-4547",
       "cards": [
         "Basalt Monolith",
@@ -2278,26 +1508,6 @@
       "url": "https://commanderspellbook.com/combo/4131-4235/"
     },
     {
-      "id": "1170-4761-5034",
-      "cards": [
-        "Teferi, Time Raveler",
-        "Displacer Kitten",
-        "Sol Ring"
-      ],
-      "missing": [
-        "Teferi, Time Raveler"
-      ],
-      "produces": [
-        "Infinite card draw",
-        "Infinite draw triggers",
-        "Near-infinite colorless mana",
-        "Near-infinite storm count"
-      ],
-      "description": "Cast Sol Ring by paying {1}.\nDisplacer Kitten triggers, blinking Teferi.\nActivate Sol Ring by tapping it, adding {C}{C}.\nActivate Teferi's second loyalty ability by removing three loyalty counters from it, returning Sol Ring from the battlefield to your hand and drawing a card.\nRepeat.",
-      "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/1170-4761-5034/"
-    },
-    {
       "id": "542-5034",
       "cards": [
         "Tidespout Tyrant",
@@ -2313,45 +1523,6 @@
       "description": "Cast Sol Ring by paying its mana cost.\nTidespout Tyrant triggers, returning a nontoken permanent that can be cast using {C} from the battlefield to your hand.\nActivate Sol Ring by tapping it, adding {C}{C}.\nCast the nontoken permanent returned in step 2 by paying its mana cost.\nTidespout Tyrant triggers, returning Sol Ring from the battlefield to your hand.\nRepeat.",
       "bracketTag": "S",
       "url": "https://commanderspellbook.com/combo/542-5034/"
-    },
-    {
-      "id": "1170-2364-4761",
-      "cards": [
-        "Teferi, Time Raveler",
-        "Displacer Kitten",
-        "Mana Vault"
-      ],
-      "missing": [
-        "Teferi, Time Raveler"
-      ],
-      "produces": [
-        "Infinite card draw",
-        "Infinite draw triggers",
-        "Near-infinite colorless mana",
-        "Near-infinite storm count"
-      ],
-      "description": "Cast Mana Vault by paying {1}.\nDisplacer Kitten triggers, blinking Teferi.\nActivate Mana Vault by tapping it, adding {C}{C}{C}\nActivate Teferi's second loyalty ability by removing three loyalty counters from it, returning Mana Vault from the battlefield to your hand and drawing a card.\nRepeat.",
-      "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/1170-2364-4761/"
-    },
-    {
-      "id": "1170-3363-4761",
-      "cards": [
-        "The One Ring",
-        "Displacer Kitten",
-        "Teferi, Time Raveler"
-      ],
-      "missing": [
-        "Teferi, Time Raveler"
-      ],
-      "produces": [
-        "Prevent all damage that would be dealt to you",
-        "You have protection from everything",
-        "Lock"
-      ],
-      "description": "Cast The One Ring by paying {4}.\nDisplacer Kitten triggers, blinking Teferi.\nWhen The One Ring enters the battlefield, its first ability triggers, causing you to gain protection from everything until your next turn.\nActivate Teferi's second loyalty ability by removing three loyalty counters from it, returning The One Ring to your hand from the battlefield and causing you to draw a card.\nRepeat during each of your turns.",
-      "bracketTag": "S",
-      "url": "https://commanderspellbook.com/combo/1170-3363-4761/"
     },
     {
       "id": "4131-5390",
@@ -2387,29 +1558,6 @@
       "url": "https://commanderspellbook.com/combo/4222-5168/"
     },
     {
-      "id": "802-864-2404",
-      "cards": [
-        "Eternal Witness",
-        "Snap",
-        "Gaea's Cradle"
-      ],
-      "missing": [
-        "Snap"
-      ],
-      "produces": [
-        "Infinite creature ETB",
-        "Infinite creature LTB",
-        "Infinite green mana",
-        "Infinite magecraft triggers",
-        "Infinite mana lands you control can produce",
-        "Infinite storm count",
-        "Infinite untap of lands you control"
-      ],
-      "description": "Activate Gaea's Cradle by tapping it, adding at least {G}{G}{G}{G}.\nActivate another land by tapping it, adding at least {U}.\nCast Snap by paying {1}{U}, returning Eternal Witness from the battlefield to your hand and untapping Gaea's Cradle and the land tapped in step 2.\nCast Eternal Witness by paying {1}{G}{G}.\nWhen Eternal Witness enters, it triggers, returning Snap from your graveyard to your hand.\nRepeat.",
-      "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/802-864-2404/"
-    },
-    {
       "id": "129-4222--140",
       "cards": [
         "Kinnan, Bonder Prodigy",
@@ -2428,25 +1576,26 @@
       "url": "https://commanderspellbook.com/combo/129-4222--140/"
     },
     {
-      "id": "1170-3682-4761",
+      "id": "2404-2608-4499",
       "cards": [
-        "Teferi, Time Raveler",
-        "Displacer Kitten",
-        "Mox Amber"
+        "Derevi, Empyrial Tactician",
+        "Emiel the Blessed",
+        "Gaea's Cradle"
       ],
       "missing": [
-        "Teferi, Time Raveler"
+        "Gaea's Cradle"
       ],
       "produces": [
-        "Infinite card draw",
-        "Infinite draw triggers",
-        "Near-infinite mana among colors of legendary creatures and planeswalkers you control",
-        "Near-infinite storm count",
-        "Near-infinite colored mana"
+        "Infinite untap of permanents you control",
+        "Infinite blinking",
+        "Infinite creature ETB",
+        "Infinite creature LTB",
+        "Infinite green mana",
+        "Infinite mana permanents you control can produce"
       ],
-      "description": "Cast Mox Amber by paying {0}.\nDisplacer Kitten triggers, blinking Teferi.\nActivate Mox Amber by tapping it, adding {1}.\nActivate Teferi's second loyalty ability by removing three loyalty counters from it, returning Mox Amber from the battlefield to your hand and drawing a card.\nRepeat.",
+      "description": "Activate Gaea's Cradle by tapping it, adding at least {G}{G}{G}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Gaea's Cradle.\nRepeat.",
       "bracketTag": "P",
-      "url": "https://commanderspellbook.com/combo/1170-3682-4761/"
+      "url": "https://commanderspellbook.com/combo/2404-2608-4499/"
     },
     {
       "id": "2645-5168",
@@ -2560,6 +1709,101 @@
       "description": "Cast Doppelgang by paying {15}{G}{U}, creating five token copies of Eternal Witness and of the four mana-producing permanents.\nWhen the Eternal Witness tokens enter the battlefield, they trigger, returning Doppelgang and up to four other cards from your graveyard to your hand.\nActivate seventeen of the mana-producing permanent tokens by tapping them, adding at least {15}{G}{U}.\nRepeat.\nOnce you have infinite tokens and mana, you may instead target any other permanents using Doppelgang.",
       "bracketTag": "E",
       "url": "https://commanderspellbook.com/combo/864-5352/"
+    },
+    {
+      "id": "129-3525--140",
+      "cards": [
+        "Kinnan, Bonder Prodigy",
+        "Pemmin's Aura"
+      ],
+      "missing": [
+        "Pemmin's Aura"
+      ],
+      "produces": [
+        "Infinite blue mana",
+        "Infinite mana a specific creature can produce",
+        "Put most creature cards from your library onto the battlefield"
+      ],
+      "description": "Activate the mana dork by tapping it, adding at least {U}.\nKinnan triggers, adding {1}.\nActivate Pemmin's Aura by paying {U}, untapping the mana dork.\nRepeat.",
+      "bracketTag": "S",
+      "url": "https://commanderspellbook.com/combo/129-3525--140/"
+    },
+    {
+      "id": "4131-5149",
+      "cards": [
+        "Power Artifact",
+        "Basalt Monolith"
+      ],
+      "missing": [
+        "Power Artifact"
+      ],
+      "produces": [
+        "Infinite colorless mana"
+      ],
+      "description": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Basalt Monolith's last ability by paying {1}, untapping it.\nRepeat.",
+      "bracketTag": "S",
+      "url": "https://commanderspellbook.com/combo/4131-5149/"
+    },
+    {
+      "id": "67-2034-4681",
+      "cards": [
+        "Karmic Guide",
+        "Reveillark",
+        "Ashnod's Altar"
+      ],
+      "missing": [
+        "Ashnod's Altar"
+      ],
+      "produces": [
+        "Infinite colorless mana",
+        "Infinite death triggers",
+        "Infinite creature ETB",
+        "Infinite creature LTB",
+        "Infinite creature sacrifice triggers",
+        "Infinite recursion of creature cards with power 2 or less"
+      ],
+      "description": "Activate Ashnod's Altar by sacrificing Karmic Guide.\nActivate Ashnod's Altar by sacrificing Reveillark.\nWhen Reveillark dies, it triggers, returning Karmic Guide and up to one other creature with power 2 or less from your graveyard to the battlefield.\nWhen Karmic Guide enters the battlefield, it triggers, returning Reveillark from your graveyard to the battlefield.\nRepeat.",
+      "bracketTag": "E",
+      "url": "https://commanderspellbook.com/combo/67-2034-4681/"
+    },
+    {
+      "id": "570-4222",
+      "cards": [
+        "Faeburrow Elder",
+        "Freed from the Real"
+      ],
+      "missing": [
+        "Freed from the Real"
+      ],
+      "produces": [
+        "Infinite non-blue mana of colors among permanents you control",
+        "Infinite mana of colors among permanents you control"
+      ],
+      "description": "Activate Faeburrow Elder by tapping it, adding {W}{U}{G}.\nActivate Freed from the Real's second ability by paying {U}, untapping Faeburrow Elder.\nRepeat.",
+      "bracketTag": "S",
+      "url": "https://commanderspellbook.com/combo/570-4222/"
+    },
+    {
+      "id": "527-2608-4499",
+      "cards": [
+        "Derevi, Empyrial Tactician",
+        "Emiel the Blessed",
+        "Selvala, Heart of the Wilds"
+      ],
+      "missing": [
+        "Selvala, Heart of the Wilds"
+      ],
+      "produces": [
+        "Infinite untap of permanents you control",
+        "Infinite creature LTB",
+        "Infinite creature ETB",
+        "Infinite colored mana",
+        "Infinite blinking",
+        "Infinite mana permanents you control can produce"
+      ],
+      "description": "Activate Selvala by paying {G} and tapping it, adding at least {3}{G}.\nActivate Emiel by paying {3}, blinking Derevi.\nWhen Derevi enters the battlefield, it triggers, untapping Selvala.\nRepeat.",
+      "bracketTag": "E",
+      "url": "https://commanderspellbook.com/combo/527-2608-4499/"
     }
   ],
   "research": {
@@ -2826,26 +2070,19 @@
       "spellbookTag": "R",
       "gameChangers": [
         "Aura Shards",
+        "Crop Rotation",
         "Cyclonic Rift",
         "Enlightened Tutor",
         "Fierce Guardianship",
+        "Mana Vault",
         "Rhystic Study",
         "Seedborn Muse",
         "The One Ring",
-        "Worldly Tutor",
-        "Mana Vault",
-        "Gaea's Cradle",
-        "Chrome Mox",
-        "Force of Will",
-        "Crop Rotation",
-        "Mox Diamond",
-        "Gemstone Caverns",
-        "Mox Amber",
-        "Ancient Tomb",
-        "Displacer Kitten"
+        "Worldly Tutor"
       ],
       "massLandDenial": [
         "Hokori, Dust Drinker",
+        "Land Equilibrium",
         "Rising Waters",
         "Winter Orb"
       ],
@@ -2921,25 +2158,6 @@
         },
         {
           "cards": [
-            "Derevi, Empyrial Tactician",
-            "Emiel the Blessed",
-            "Gaea's Cradle"
-          ],
-          "produces": [
-            "Infinite untap of permanents you control",
-            "Infinite blinking",
-            "Infinite creature ETB",
-            "Infinite creature LTB",
-            "Infinite green mana",
-            "Infinite mana permanents you control can produce"
-          ],
-          "twoCard": true,
-          "tag": "P",
-          "earlyPct": 0,
-          "url": "https://commanderspellbook.com/combo/2404-2608-4499/"
-        },
-        {
-          "cards": [
             "Emiel the Blessed",
             "Faeburrow Elder",
             "Lightning Greaves"
@@ -2969,23 +2187,23 @@
           "url": "https://commanderspellbook.com/combo/129-4131/"
         }
       ],
-      "power": 88,
-      "position": "mid",
+      "power": 80,
+      "position": "low",
       "checks": [
         {
           "label": "Game Changers",
           "ok": true,
-          "detail": "18 (no limit)"
+          "detail": "10 (no limit)"
         },
         {
           "label": "Fast-mana Game Changers",
           "ok": true,
-          "detail": "7 (no limit)"
+          "detail": "1 (no limit)"
         },
         {
           "label": "Mass land denial",
           "ok": true,
-          "detail": "Hokori, Dust Drinker, Rising Waters, Winter Orb"
+          "detail": "Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb"
         },
         {
           "label": "Extra turns",
@@ -3009,7 +2227,7 @@
       {
         "name": "Gaea's Cradle",
         "score": 1.42,
-        "inDeck": true
+        "inDeck": false
       },
       {
         "name": "Enlightened Tutor",
@@ -3024,12 +2242,12 @@
       {
         "name": "Chrome Mox",
         "score": 1.22,
-        "inDeck": true
+        "inDeck": false
       },
       {
         "name": "Force of Will",
         "score": 1.21,
-        "inDeck": true
+        "inDeck": false
       },
       {
         "name": "Crop Rotation",
@@ -3054,6 +2272,18 @@
       "image": "https://cards.scryfall.io/normal/front/3/a/3a1d0dad-18a8-489e-ac11-08f64b72fda4.jpg?1783936231",
       "scryfallUri": "https://scryfall.com/card/cma/176/derevi-empyrial-tactician?utm_source=api",
       "priceUsd": 6.27,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Acidic Slime",
+      "manaCost": "{3}{G}{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 5,
+      "image": "https://cards.scryfall.io/normal/front/9/3/932d48fb-42b5-4aaa-a91c-d35cdb5e41a3.jpg?1783915638",
+      "scryfallUri": "https://scryfall.com/card/cmm/270/acidic-slime?utm_source=api",
+      "priceUsd": 0.37,
       "isNew": false,
       "delta": 0
     },
@@ -3094,6 +2324,18 @@
       "delta": 0
     },
     {
+      "name": "Bant Panorama",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/d/c/dc506497-4ecd-41d3-9042-f92f498251b0.jpg?1783923205",
+      "scryfallUri": "https://scryfall.com/card/ncc/387/bant-panorama?utm_source=api",
+      "priceUsd": 0.35,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Basalt Monolith",
       "manaCost": "{3}",
       "qty": 1,
@@ -3118,6 +2360,18 @@
       "delta": 0
     },
     {
+      "name": "Birds of Paradise",
+      "manaCost": "{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 1,
+      "image": "https://cards.scryfall.io/normal/front/4/9/492c2f9a-51e7-4e0f-9899-23bf43ea988b.jpg?1783903230",
+      "scryfallUri": "https://scryfall.com/card/msc/170/birds-of-paradise?utm_source=api",
+      "priceUsd": 9.37,
+      "isNew": true,
+      "delta": 1
+    },
+    {
       "name": "Bloom Tender",
       "manaCost": "{1}{G}",
       "qty": 1,
@@ -3128,6 +2382,18 @@
       "priceUsd": 14.64,
       "isNew": false,
       "delta": 0
+    },
+    {
+      "name": "Breeding Pool",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg?1784036820",
+      "scryfallUri": "https://scryfall.com/card/trk/279/breeding-pool?utm_source=api",
+      "priceUsd": 6.3,
+      "isNew": true,
+      "delta": 1
     },
     {
       "name": "Command Tower",
@@ -3142,6 +2408,18 @@
       "delta": 0
     },
     {
+      "name": "Crop Rotation",
+      "manaCost": "{G}",
+      "qty": 1,
+      "group": "Instant",
+      "cmc": 1,
+      "image": "https://cards.scryfall.io/normal/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448",
+      "scryfallUri": "https://scryfall.com/card/dmr/154/crop-rotation?utm_source=api",
+      "priceUsd": 3.66,
+      "isNew": true,
+      "delta": 1
+    },
+    {
       "name": "Cyclonic Rift",
       "manaCost": "{1}{U}",
       "qty": 1,
@@ -3150,6 +2428,18 @@
       "image": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339",
       "scryfallUri": "https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api",
       "priceUsd": 38.81,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Darksteel Ingot",
+      "manaCost": "{3}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/f/2/f279fcf1-e4f5-4873-9d73-8d62e0343b81.jpg?1783911890",
+      "scryfallUri": "https://scryfall.com/card/otc/256/darksteel-ingot?utm_source=api",
+      "priceUsd": 0.36,
       "isNew": false,
       "delta": 0
     },
@@ -3198,6 +2488,18 @@
       "image": "https://cards.scryfall.io/normal/front/3/9/39704000-65d3-4d39-849e-a3b617376bbc.jpg?1783915632",
       "scryfallUri": "https://scryfall.com/card/cmm/286/eternal-witness?utm_source=api",
       "priceUsd": 1.92,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Evolving Wilds",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/c/0/c0318a48-30e4-4ef7-be3d-5e561c5ce428.jpg?1783903203",
+      "scryfallUri": "https://scryfall.com/card/msc/240/evolving-wilds?utm_source=api",
+      "priceUsd": 0.29,
       "isNew": false,
       "delta": 0
     },
@@ -3274,6 +2576,30 @@
       "delta": 0
     },
     {
+      "name": "Glare of Subdual",
+      "manaCost": "{2}{G}{W}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 4,
+      "image": "https://cards.scryfall.io/normal/front/e/1/e1b6e40f-02d6-498f-bb3b-6a9e19ed46f6.jpg?1783937552",
+      "scryfallUri": "https://scryfall.com/card/ema/202/glare-of-subdual?utm_source=api",
+      "priceUsd": 0.52,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Hallowed Fountain",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
+      "scryfallUri": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
+      "priceUsd": 5.66,
+      "isNew": true,
+      "delta": 1
+    },
+    {
       "name": "Hokori, Dust Drinker",
       "manaCost": "{2}{W}{W}",
       "qty": 1,
@@ -3282,6 +2608,18 @@
       "image": "https://cards.scryfall.io/normal/front/5/a/5a03f5d5-d5c3-4a7d-8d44-e60b498b4ed5.jpg?1783944216",
       "scryfallUri": "https://scryfall.com/card/bok/7/hokori-dust-drinker?utm_source=api",
       "priceUsd": 2.11,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Intrepid Hero",
+      "manaCost": "{2}{W}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 3,
+      "image": "https://cards.scryfall.io/normal/front/4/3/43ec71e9-0024-4f8f-b499-541fb7607fcd.jpg?1783940516",
+      "scryfallUri": "https://scryfall.com/card/m13/20/intrepid-hero?utm_source=api",
+      "priceUsd": 1.08,
       "isNew": false,
       "delta": 0
     },
@@ -3346,6 +2684,18 @@
       "delta": 0
     },
     {
+      "name": "Land Equilibrium",
+      "manaCost": "{2}{U}{U}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 4,
+      "image": "https://cards.scryfall.io/normal/front/5/1/51c5df75-746c-4e4b-84f1-76b689d317d7.jpg?1783942234",
+      "scryfallUri": "https://scryfall.com/card/me3/40/land-equilibrium?utm_source=api",
+      "priceUsd": 123.1,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Lightning Greaves",
       "manaCost": "{2}",
       "qty": 1,
@@ -3368,6 +2718,18 @@
       "priceUsd": 0.34,
       "isNew": false,
       "delta": 0
+    },
+    {
+      "name": "Mana Vault",
+      "manaCost": "{1}",
+      "qty": 1,
+      "group": "Artifact",
+      "cmc": 1,
+      "image": "https://cards.scryfall.io/normal/front/c/1/c1a31d52-a407-4ded-bfca-cc812f11afa0.jpg?1783921790",
+      "scryfallUri": "https://scryfall.com/card/2x2/308/mana-vault?utm_source=api",
+      "priceUsd": 111.11,
+      "isNew": true,
+      "delta": 1
     },
     {
       "name": "Mirror Entity",
@@ -3404,6 +2766,30 @@
       "priceUsd": 3.56,
       "isNew": false,
       "delta": 0
+    },
+    {
+      "name": "Mystic Remora",
+      "manaCost": "{U}",
+      "qty": 1,
+      "group": "Enchantment",
+      "cmc": 1,
+      "image": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
+      "scryfallUri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
+      "priceUsd": 17.69,
+      "isNew": true,
+      "delta": 1
+    },
+    {
+      "name": "Noble Hierarch",
+      "manaCost": "{G}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 1,
+      "image": "https://cards.scryfall.io/normal/front/4/0/400382a4-aea2-4827-b06a-1b0b3745908b.jpg?1783930143",
+      "scryfallUri": "https://scryfall.com/card/2xm/177/noble-hierarch?utm_source=api",
+      "priceUsd": 11.24,
+      "isNew": true,
+      "delta": 1
     },
     {
       "name": "Oblation",
@@ -3646,6 +3032,30 @@
       "delta": 0
     },
     {
+      "name": "Sun Titan",
+      "manaCost": "{4}{W}{W}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 6,
+      "image": "https://cards.scryfall.io/normal/front/3/d/3d6eacf2-f6c7-4ede-b5a5-7463602699ae.jpg?1783903797",
+      "scryfallUri": "https://scryfall.com/card/soc/178/sun-titan?utm_source=api",
+      "priceUsd": 0.34,
+      "isNew": false,
+      "delta": 0
+    },
+    {
+      "name": "Sunblast Angel",
+      "manaCost": "{4}{W}{W}",
+      "qty": 1,
+      "group": "Creature",
+      "cmc": 6,
+      "image": "https://cards.scryfall.io/normal/front/6/8/680f7d5c-d518-4ebb-92d5-e835cd9eafe0.jpg?1783926229",
+      "scryfallUri": "https://scryfall.com/card/afc/74/sunblast-angel?utm_source=api",
+      "priceUsd": 0.35,
+      "isNew": false,
+      "delta": 0
+    },
+    {
       "name": "Sword of the Paruns",
       "manaCost": "{4}",
       "qty": 1,
@@ -3680,6 +3090,18 @@
       "priceUsd": 28.96,
       "isNew": false,
       "delta": 0
+    },
+    {
+      "name": "Temple Garden",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/b/9/b9b0589d-f327-46a7-8bac-06b7654c547a.jpg?1784036854",
+      "scryfallUri": "https://scryfall.com/card/trk/301/temple-garden?utm_source=api",
+      "priceUsd": 4.4,
+      "isNew": true,
+      "delta": 1
     },
     {
       "name": "Temple of the False God",
@@ -3790,6 +3212,18 @@
       "delta": 0
     },
     {
+      "name": "Windswept Heath",
+      "manaCost": "",
+      "qty": 1,
+      "group": "Land",
+      "cmc": 0,
+      "image": "https://cards.scryfall.io/normal/front/b/d/bd1d13f7-fd38-4f0b-a8e0-1eac78668117.jpg?1783911233",
+      "scryfallUri": "https://scryfall.com/card/mh3/235/windswept-heath?utm_source=api",
+      "priceUsd": 13.11,
+      "isNew": true,
+      "delta": 1
+    },
+    {
       "name": "Winter Orb",
       "manaCost": "{2}",
       "qty": 1,
@@ -3814,232 +3248,16 @@
       "delta": 0
     },
     {
-      "name": "Mana Vault",
-      "manaCost": "{1}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/c/1/c1a31d52-a407-4ded-bfca-cc812f11afa0.jpg?1783921790",
-      "scryfallUri": "https://scryfall.com/card/2x2/308/mana-vault?utm_source=api",
-      "priceUsd": 111.11,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Gaea's Cradle",
+      "name": "Faerie Conclave",
       "manaCost": "",
       "qty": 1,
       "group": "Land",
       "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/2/5/25b0b816-0583-44aa-9dc5-f3ff48993a51.jpg?1783946299",
-      "scryfallUri": "https://scryfall.com/card/usg/321/gaeas-cradle?utm_source=api",
-      "priceUsd": 1696.21,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Chrome Mox",
-      "manaCost": "{0}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116",
-      "scryfallUri": "https://scryfall.com/card/2xm/240/chrome-mox?utm_source=api",
-      "priceUsd": 165.3,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Force of Will",
-      "manaCost": "{3}{U}{U}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 5,
-      "image": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-      "scryfallUri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
-      "priceUsd": 60.65,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Crop Rotation",
-      "manaCost": "{G}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448",
-      "scryfallUri": "https://scryfall.com/card/dmr/154/crop-rotation?utm_source=api",
-      "priceUsd": 3.66,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Mox Diamond",
-      "manaCost": "{0}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445",
-      "scryfallUri": "https://scryfall.com/card/tpr/228/mox-diamond?utm_source=api",
-      "priceUsd": 1161.4,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Gemstone Caverns",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/7/f/7f273641-c5f3-48bc-b89e-3cff52d26a0b.jpg?1797246648",
-      "scryfallUri": "https://scryfall.com/card/tsr/280/gemstone-caverns?utm_source=api",
-      "priceUsd": 62.87,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Mox Amber",
-      "manaCost": "{0}",
-      "qty": 1,
-      "group": "Artifact",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
-      "scryfallUri": "https://scryfall.com/card/dom/224/mox-amber?utm_source=api",
-      "priceUsd": 88.87,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Mystic Remora",
-      "manaCost": "{U}",
-      "qty": 1,
-      "group": "Enchantment",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
-      "scryfallUri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
-      "priceUsd": 17.69,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Esper Sentinel",
-      "manaCost": "{W}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893",
-      "scryfallUri": "https://scryfall.com/card/mh2/12/esper-sentinel?utm_source=api",
-      "priceUsd": 60.12,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Ancient Tomb",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743",
-      "scryfallUri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api",
-      "priceUsd": 132.53,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Birds of Paradise",
-      "manaCost": "{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/4/9/492c2f9a-51e7-4e0f-9899-23bf43ea988b.jpg?1783903230",
-      "scryfallUri": "https://scryfall.com/card/msc/170/birds-of-paradise?utm_source=api",
-      "priceUsd": 9.37,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Noble Hierarch",
-      "manaCost": "{G}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 1,
-      "image": "https://cards.scryfall.io/normal/front/4/0/400382a4-aea2-4827-b06a-1b0b3745908b.jpg?1783930143",
-      "scryfallUri": "https://scryfall.com/card/2xm/177/noble-hierarch?utm_source=api",
-      "priceUsd": 11.24,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Displacer Kitten",
-      "manaCost": "{3}{U}",
-      "qty": 1,
-      "group": "Creature",
-      "cmc": 4,
-      "image": "https://cards.scryfall.io/normal/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
-      "scryfallUri": "https://scryfall.com/card/clb/63/displacer-kitten?utm_source=api",
-      "priceUsd": 44.76,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Chord of Calling",
-      "manaCost": "{X}{G}{G}{G}",
-      "qty": 1,
-      "group": "Instant",
-      "cmc": 3,
-      "image": "https://cards.scryfall.io/normal/front/b/1/b18fe7e0-8344-40cc-b242-83f01c6be7a6.jpg?1783913306",
-      "scryfallUri": "https://scryfall.com/card/rvr/134/chord-of-calling?utm_source=api",
-      "priceUsd": 7.33,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Breeding Pool",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg?1784036820",
-      "scryfallUri": "https://scryfall.com/card/trk/279/breeding-pool?utm_source=api",
-      "priceUsd": 6.3,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Windswept Heath",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/b/d/bd1d13f7-fd38-4f0b-a8e0-1eac78668117.jpg?1783911233",
-      "scryfallUri": "https://scryfall.com/card/mh3/235/windswept-heath?utm_source=api",
-      "priceUsd": 13.11,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Hallowed Fountain",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
-      "scryfallUri": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
-      "priceUsd": 5.66,
-      "isNew": true,
-      "delta": 1
-    },
-    {
-      "name": "Temple Garden",
-      "manaCost": "",
-      "qty": 1,
-      "group": "Land",
-      "cmc": 0,
-      "image": "https://cards.scryfall.io/normal/front/b/9/b9b0589d-f327-46a7-8bac-06b7654c547a.jpg?1784036854",
-      "scryfallUri": "https://scryfall.com/card/trk/301/temple-garden?utm_source=api",
-      "priceUsd": 4.4,
-      "isNew": true,
-      "delta": 1
+      "image": "https://cards.scryfall.io/normal/front/8/f/8f4ab639-b439-462e-acc3-69b5d6bb29da.jpg?1783936205",
+      "scryfallUri": "https://scryfall.com/card/cma/248/faerie-conclave?utm_source=api",
+      "priceUsd": 0.64,
+      "isNew": false,
+      "delta": 0
     }
   ],
   "original": {
@@ -5551,14 +4769,14 @@
   },
   "manaSuggestions": [
     {
-      "id": "4f422aa4-9b86-4195-9420-987449951ab2",
-      "reason": "[[Simic Guildgate]] always enters tapped; [[Boseiju, Who Endures]] makes green untapped.",
+      "id": "e13af888-9ad1-4e5e-b5f3-178b9cdcf5be",
+      "reason": "[[Simic Guildgate]] always enters tapped; [[Glacial Fortress]] makes blue and white untapped.",
       "changes": [
         {
           "action": "remove",
           "name": "Simic Guildgate",
           "qty": 1,
-          "reason": "[[Simic Guildgate]] always enters tapped; [[Boseiju, Who Endures]] makes green untapped.",
+          "reason": "[[Simic Guildgate]] always enters tapped; [[Glacial Fortress]] makes blue and white untapped.",
           "card": {
             "name": "Simic Guildgate",
             "oracleId": "e8705df9-6439-4930-91b6-229f818559af",
@@ -5592,22 +4810,24 @@
         },
         {
           "action": "add",
-          "name": "Boseiju, Who Endures",
+          "name": "Glacial Fortress",
           "qty": 1,
-          "reason": "[[Simic Guildgate]] always enters tapped; [[Boseiju, Who Endures]] makes green untapped.",
+          "reason": "[[Simic Guildgate]] always enters tapped; [[Glacial Fortress]] makes blue and white untapped.",
           "card": {
-            "name": "Boseiju, Who Endures",
-            "oracleId": "bf1341dd-41a3-49f6-87ec-63170dde4324",
+            "name": "Glacial Fortress",
+            "oracleId": "027dd013-baa7-4111-b3c9-f4d1414e9c45",
             "manaCost": "",
             "cmc": 0,
-            "typeLine": "Legendary Land",
-            "oracleText": "{T}: Add {G}.\nChannel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control.",
+            "typeLine": "Land",
+            "oracleText": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
             "colors": [],
             "colorIdentity": [
-              "G"
+              "U",
+              "W"
             ],
             "producedMana": [
-              "G"
+              "U",
+              "W"
             ],
             "isLand": true,
             "isMdfcLand": false,
@@ -5615,10 +4835,84 @@
             "legalCommander": true,
             "gameChanger": false,
             "canBeCommander": false,
-            "priceUsd": 51.74,
-            "image": "https://cards.scryfall.io/normal/front/2/1/2135ac5a-187b-4dc9-8f82-34e8d1603416.jpg?1783923818",
-            "imageArt": "https://cards.scryfall.io/art_crop/front/2/1/2135ac5a-187b-4dc9-8f82-34e8d1603416.jpg?1783923818",
-            "scryfallUri": "https://scryfall.com/card/neo/266/boseiju-who-endures?utm_source=api",
+            "priceUsd": 0.28,
+            "image": "https://cards.scryfall.io/normal/front/3/c/3c726a60-8de7-4d5e-8ad5-8405e6ac36b5.jpg?1789599901",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/3/c/3c726a60-8de7-4d5e-8ad5-8405e6ac36b5.jpg?1789599901",
+            "scryfallUri": "https://scryfall.com/card/frc/73/glacial-fortress?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "2d327efe-cbb0-4793-bf82-c40a587de848",
+      "reason": "[[Temple of the False God]] only makes colorless mana; [[City of Brass]] makes green and blue and white untapped.",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Temple of the False God",
+          "qty": 1,
+          "reason": "[[Temple of the False God]] only makes colorless mana; [[City of Brass]] makes green and blue and white untapped.",
+          "card": {
+            "name": "Temple of the False God",
+            "oracleId": "cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "{T}: Add {C}{C}. Activate only if you control five or more lands.",
+            "colors": [],
+            "colorIdentity": [],
+            "producedMana": [
+              "C"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 0.28,
+            "image": "https://cards.scryfall.io/normal/front/1/0/1024f555-e0d7-48ac-b86e-c87290eac832.jpg?1783903715",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/1/0/1024f555-e0d7-48ac-b86e-c87290eac832.jpg?1783903715",
+            "scryfallUri": "https://scryfall.com/card/soc/416/temple-of-the-false-god?utm_source=api",
+            "roles": [
+              "land"
+            ]
+          }
+        },
+        {
+          "action": "add",
+          "name": "City of Brass",
+          "qty": 1,
+          "reason": "[[Temple of the False God]] only makes colorless mana; [[City of Brass]] makes green and blue and white untapped.",
+          "card": {
+            "name": "City of Brass",
+            "oracleId": "f25351e3-539b-4bbc-b92d-6480acf4d722",
+            "manaCost": "",
+            "cmc": 0,
+            "typeLine": "Land",
+            "oracleText": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color.",
+            "colors": [],
+            "colorIdentity": [],
+            "producedMana": [
+              "B",
+              "G",
+              "R",
+              "U",
+              "W"
+            ],
+            "isLand": true,
+            "isMdfcLand": false,
+            "entersTapped": false,
+            "legalCommander": true,
+            "gameChanger": false,
+            "canBeCommander": false,
+            "priceUsd": 9.65,
+            "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+            "imageArt": "https://cards.scryfall.io/art_crop/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+            "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
             "roles": [
               "land"
             ]
@@ -5666,15 +4960,6 @@
       "explanation": "[[Emiel the Blessed]] blinks [[Derevi, Empyrial Tactician]] for repeated enter triggers; each blink also triggers [[Aura Shards]] to destroy an artifact or enchantment while Derevi taps or untaps a permanent."
     },
     {
-      "title": "Displacer Kitten value loop",
-      "cards": [
-        "Displacer Kitten",
-        "Eternal Witness",
-        "Cyclonic Rift"
-      ],
-      "explanation": "[[Displacer Kitten]] blinks [[Eternal Witness]] on each noncreature spell, rebuying [[Cyclonic Rift]] or another answer from the graveyard."
-    },
-    {
       "title": "Kinnan mana amplification",
       "cards": [
         "Kinnan, Bonder Prodigy",
@@ -5709,6 +4994,42 @@
         "Derevi, Empyrial Tactician"
       ],
       "explanation": "[[Lu Xun, Scholar General]] and [[Bident of Thassa]] draw on combat damage while [[Derevi, Empyrial Tactician]] untaps attackers and utility permanents."
+    },
+    {
+      "title": "Tap-down then angel sweeper",
+      "cards": [
+        "Sunblast Angel",
+        "Glare of Subdual",
+        "Derevi, Empyrial Tactician"
+      ],
+      "explanation": "[[Glare of Subdual]] and [[Derevi, Empyrial Tactician]] tap opposing creatures, then [[Sunblast Angel]] destroys all tapped creatures."
+    },
+    {
+      "title": "Blink slime suppression",
+      "cards": [
+        "Acidic Slime",
+        "Emiel the Blessed",
+        "Roon of the Hidden Realm"
+      ],
+      "explanation": "[[Emiel the Blessed]] and [[Roon of the Hidden Realm]] blink [[Acidic Slime]] to repeatedly destroy artifacts, enchantments, or lands."
+    },
+    {
+      "title": "Titan fetchland ramp",
+      "cards": [
+        "Sun Titan",
+        "Evolving Wilds",
+        "Bant Panorama"
+      ],
+      "explanation": "[[Sun Titan]] returns [[Evolving Wilds]] or [[Bant Panorama]] from the graveyard on attack, then sacrificing it fetches another land for repeated ramp."
+    },
+    {
+      "title": "Hero untap removal",
+      "cards": [
+        "Intrepid Hero",
+        "Seedborn Muse",
+        "Derevi, Empyrial Tactician"
+      ],
+      "explanation": "[[Seedborn Muse]] untaps [[Intrepid Hero]] each opponent's turn, and [[Derevi, Empyrial Tactician]] can untap it again, letting it destroy large creatures repeatedly."
     }
   ],
   "cardIndex": {
@@ -6222,40 +5543,15 @@
       "scryfallUri": "https://scryfall.com/card/ltr/158/delighted-halfling?utm_source=api",
       "priceUsd": 22.95
     },
-    "Ranger-Captain of Eos": {
-      "image": "https://cards.scryfall.io/normal/front/a/f/af3928b4-813a-4120-8799-de34235d60ac.jpg?1783933158",
-      "scryfallUri": "https://scryfall.com/card/mh1/21/ranger-captain-of-eos?utm_source=api",
-      "priceUsd": 31.65
-    },
     "Neoform": {
       "image": "https://cards.scryfall.io/normal/front/9/2/92d8f67e-4f2f-4a1f-b190-7c3f39e477e4.jpg?1783933392",
       "scryfallUri": "https://scryfall.com/card/war/206/neoform?utm_source=api",
       "priceUsd": 0.97
     },
-    "Boseiju, Who Endures": {
-      "image": "https://cards.scryfall.io/normal/front/2/1/2135ac5a-187b-4dc9-8f82-34e8d1603416.jpg?1783923818",
-      "scryfallUri": "https://scryfall.com/card/neo/266/boseiju-who-endures?utm_source=api",
-      "priceUsd": 51.74
-    },
-    "Faerie Mastermind": {
-      "image": "https://cards.scryfall.io/normal/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820",
-      "scryfallUri": "https://scryfall.com/card/soc/114/faerie-mastermind?utm_source=api",
-      "priceUsd": 13.79
-    },
-    "Teferi, Time Raveler": {
-      "image": "https://cards.scryfall.io/normal/front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg?1783913271",
-      "scryfallUri": "https://scryfall.com/card/rvr/232/teferi-time-raveler?utm_source=api",
-      "priceUsd": 7.3
-    },
     "Ephemerate": {
       "image": "https://cards.scryfall.io/normal/front/2/d/2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa.jpg?1783933164",
       "scryfallUri": "https://scryfall.com/card/mh1/7/ephemerate?utm_source=api",
       "priceUsd": 5.09
-    },
-    "Snap": {
-      "image": "https://cards.scryfall.io/normal/front/f/1/f13406c6-f208-402a-94d3-a94a24f03563.jpg?1783918488",
-      "scryfallUri": "https://scryfall.com/card/dmr/66/snap?utm_source=api",
-      "priceUsd": 2.97
     },
     "Arcane Signet": {
       "image": "https://cards.scryfall.io/normal/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
@@ -6531,6 +5827,16 @@
       "image": "https://cards.scryfall.io/normal/front/a/0/a0d50603-e31f-4cd7-b4b6-49847d99eb2e.jpg?1783904531",
       "scryfallUri": "https://scryfall.com/card/ecc/139/commanders-sphere?utm_source=api",
       "priceUsd": 0.35
+    },
+    "Glacial Fortress": {
+      "image": "https://cards.scryfall.io/normal/front/3/c/3c726a60-8de7-4d5e-8ad5-8405e6ac36b5.jpg?1789599901",
+      "scryfallUri": "https://scryfall.com/card/frc/73/glacial-fortress?utm_source=api",
+      "priceUsd": 0.28
+    },
+    "City of Brass": {
+      "image": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+      "scryfallUri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
+      "priceUsd": 9.65
     }
   },
   "howToPlay": {
@@ -6590,47 +5896,241 @@
       ]
     },
     "optimized": {
-      "summary": "This [[Derevi, Empyrial Tactician]] deck uses stax and blink to untap repeatedly and assemble infinite mana or creature loops. It wins by converting those loops into [[Stroke of Genius]] or [[Finale of Devastation]].",
+      "summary": "[[Derevi, Empyrial Tactician]] taps and untaps key pieces while lock effects slow opponents and combos close games.",
       "early": [
-        "Open with [[Birds of Paradise]], [[Noble Hierarch]], or [[Sol Ring]] for fast mana.",
-        "Play [[Derevi, Empyrial Tactician]] early and attack to untap lands.",
-        "Use [[Worldly Tutor]] or [[Enlightened Tutor]] to find engines."
+        "Open with [[Birds of Paradise]] or [[Noble Hierarch]] to fix colors.",
+        "Play [[Sol Ring]] and [[Bloom Tender]] to accelerate into [[Derevi, Empyrial Tactician]].",
+        "Use [[Worldly Tutor]] or [[Enlightened Tutor]] to find your engine."
       ],
       "mid": [
-        "Tap [[Stonybrook Schoolmaster]] with [[Opposition]] to make blockers and tap threats.",
-        "Drop [[Winter Orb]] or [[Hokori, Dust Drinker]], then untap with [[Derevi, Empyrial Tactician]].",
-        "Blink [[Derevi, Empyrial Tactician]] with [[Emiel the Blessed]] to trigger [[Aura Shards]]."
+        "Deploy [[Winter Orb]] or [[Hokori, Dust Drinker]] while [[Derevi, Empyrial Tactician]] keeps your team working.",
+        "[[Seedborn Muse]] and [[Opposition]] let you tap down threats repeatedly.",
+        "[[Aura Shards]] turns [[Emiel the Blessed]] into repeatable removal."
       ],
       "late": [
-        "Assemble [[Kinnan, Bonder Prodigy]] plus [[Basalt Monolith]] for endless colorless mana.",
-        "Loop [[Derevi, Empyrial Tactician]], [[Emiel the Blessed]], and [[Bloom Tender]] to untap everything.",
-        "Finish with [[Finale of Devastation]] or [[Reveillark]] plus [[Karmic Guide]]."
+        "Assemble [[Kinnan, Bonder Prodigy]] and [[Basalt Monolith]] for endless colorless mana.",
+        "Use [[Finale of Devastation]] to fetch a combo piece and finish.",
+        "[[Reveillark]] plus [[Karmic Guide]] and [[Mirror Entity]] loops your board for the win."
       ],
       "winConditions": [
-        "Infinite mana into [[Stroke of Genius]] or [[Finale of Devastation]] wins.",
-        "Blink loops with [[Emiel the Blessed]] and [[Reveillark]] make endless creatures.",
-        "[[Opposition]] locks blockers while evasive creatures chip in."
+        "[[Kinnan, Bonder Prodigy]] with [[Basalt Monolith]] makes infinite mana.",
+        "[[Derevi, Empyrial Tactician]] with [[Emiel the Blessed]] and [[Bloom Tender]] loops your board.",
+        "[[Reveillark]] with [[Karmic Guide]] and [[Mirror Entity]] returns your board endlessly."
       ],
       "keyCards": [
         {
           "name": "Derevi, Empyrial Tactician",
-          "why": "Turns combat damage into untaps and breaks stax locks."
+          "why": "Taps and untaps key pieces on your attacks."
         },
         {
-          "name": "Emiel the Blessed",
-          "why": "Blinks creatures for value and enables infinite loops."
+          "name": "Seedborn Muse",
+          "why": "Untaps your board while opponents keep playing."
         },
         {
           "name": "Opposition",
-          "why": "Taps down opposing permanents using your creature swarm."
+          "why": "Turns your team into repeatable taps on threats."
+        },
+        {
+          "name": "Emiel the Blessed",
+          "why": "Reuses entry triggers and protects key pieces."
+        },
+        {
+          "name": "Basalt Monolith",
+          "why": "Pairs with [[Kinnan, Bonder Prodigy]] for endless mana."
+        },
+        {
+          "name": "Aura Shards",
+          "why": "Turns each new arrival into repeatable cleanup."
         }
       ],
-      "mulligan": "Keep two mana sources plus [[Worldly Tutor]] or [[Enlightened Tutor]].",
+      "mulligan": "Keep hands with cheap mana, a tutor, and a way to deploy [[Derevi, Empyrial Tactician]].",
       "watchOut": [
-        "Expect graveyard hate against [[Reveillark]] and [[Karmic Guide]] loops.",
-        "Expect exile removal against [[Emiel the Blessed]] and [[Derevi, Empyrial Tactician]].",
-        "Do not overextend into [[Rout]] or [[Cyclonic Rift]]."
+        "Opponents will remove [[Derevi, Empyrial Tactician]], so protect your engine with [[Lightning Greaves]].",
+        "Your lock pieces slow you too, so sequence [[Winter Orb]] carefully.",
+        "Board wipes punish your tapping plan, so keep [[Cyclonic Rift]] or [[Rout]] ready."
       ]
     }
-  }
+  },
+  "edits": [
+    {
+      "at": "2026-12-19T11:59:27.527Z",
+      "request": "Declined: Sun Titan → Chrome Mox",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Chrome Mox",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Sun Titan",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T11:59:32.768Z",
+      "request": "Declined: Sunblast Angel → Force of Will",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Force of Will",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Sunblast Angel",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T11:59:36.289Z",
+      "request": "Declined: Acidic Slime → Mox Diamond",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Mox Diamond",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Acidic Slime",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T11:59:43.545Z",
+      "request": "Declined: Darksteel Ingot → Mox Amber",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Mox Amber",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Darksteel Ingot",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T11:59:48.305Z",
+      "request": "Declined: Glare of Subdual → Esper Sentinel",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Esper Sentinel",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Glare of Subdual",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T11:59:54.400Z",
+      "request": "Declined: Intrepid Hero → Displacer Kitten",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Displacer Kitten",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Intrepid Hero",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T12:00:11.997Z",
+      "request": "Declined: Land Equilibrium → Chord of Calling",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Chord of Calling",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Land Equilibrium",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T12:00:15.670Z",
+      "request": "Declined: Evolving Wilds → Gaea's Cradle",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Gaea's Cradle",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Evolving Wilds",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T12:00:17.928Z",
+      "request": "Declined: Bant Panorama → Gemstone Caverns",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Gemstone Caverns",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Bant Panorama",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T12:00:20.332Z",
+      "request": "Declined: Faerie Conclave → Ancient Tomb",
+      "changes": [
+        {
+          "action": "remove",
+          "name": "Ancient Tomb",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        },
+        {
+          "action": "add",
+          "name": "Faerie Conclave",
+          "qty": 1,
+          "reason": "Declined the doc's swap."
+        }
+      ]
+    }
+  ]
 }

@@ -244,12 +244,12 @@ export async function readDeckFile(
   return fs.readFile(path.join(deckDir(slug), file), "utf8");
 }
 
-/** Lowest bracket first; decks without one yet (still being analyzed) lead, newest first. */
+/** Highest bracket first; decks without one yet (still being analyzed) lead, newest first. */
 export function byBracket(a: DeckSummary, b: DeckSummary): number {
   if ((a.bracket === undefined) !== (b.bracket === undefined))
     return a.bracket === undefined ? -1 : 1;
   return (
-    (a.bracket ?? 0) - (b.bracket ?? 0) ||
+    (b.bracket ?? 0) - (a.bracket ?? 0) ||
     (b.power ?? 0) - (a.power ?? 0) ||
     b.createdAt.localeCompare(a.createdAt)
   );

@@ -1,6 +1,6 @@
 # Wrexial, the Risen Deep: Commander deck report
 
-> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 17 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
+> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 5 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
 
 - Commander: Wrexial, the Risen Deep
 - Deck as submitted: 100 cards, about $981
@@ -245,6 +245,9 @@ Checked against the rules of bracket 5:
 - **Urborg swampwalk and Coffers mana** (Wrexial, the Risen Deep + Urborg, Tomb of Yawgmoth + Cabal Coffers): Urborg, Tomb of Yawgmoth makes every land a Swamp, so Wrexial, the Risen Deep can't be blocked and Cabal Coffers produces huge mana for the deck's expensive spells.
 - **Opponent draw lock** (Narset, Parter of Veils + Notion Thief): Narset, Parter of Veils limits each opponent's draws, while Notion Thief steals any extra draws; together they shut down opposing draw engines and feed your hand.
 - **Stolen Blue Sun** (Notion Thief + Blue Sun's Zenith): Targeting an opponent with Blue Sun's Zenith turns it into a large draw spell for you because Notion Thief replaces those draws.
+- **Stolen creature, copied twice** (Bribery + Sakashima the Impostor + Phyrexian Metamorph): Bribery steals the best creature from an opponent, then Sakashima the Impostor and Phyrexian Metamorph can copy that creature for extra value.
+- **Copy the commander** (Sakashima the Impostor + Wrexial, the Risen Deep): Sakashima the Impostor can enter as a copy of Wrexial, the Risen Deep while keeping its own name, giving extra combat-damage triggers to cast opponents' instants and sorceries.
+- **Protected wipe and recursion** (Oblivion Stone + Wrexial, the Risen Deep + Academy Ruins): Oblivion Stone can wipe the board while preserving Wrexial, the Risen Deep, and Academy Ruins returns the artifact for repeat use.
 
 ## Part 2: The doc's suggestions (not in the deck yet)
 
@@ -256,118 +259,103 @@ This is a mill-to-theft deck: fill opposing graveyards, connect with Wrexial, th
 
 ### How to play the suggested deck
 
-This deck mills opponents, then Wrexial, the Risen Deep steals their instants and sorceries while sea monsters close games. It can also win outright with Duskmantle Guildmage and Mindcrank.
+This list uses Wrexial, the Risen Deep and stolen graveyard tricks to outvalue opponents, then wins with Exsanguinate or Bloodchief Ascension plus Mindcrank.
 
 **Early game**
 
-- Play Ruin Crab early to start milling every opponent.
-- Cast Dreamborn Muse or Mesmeric Orb to keep graveyards filling.
-- Use Ponder and Sensei's Divining Top to find lands and action.
+- Open with Sol Ring or Arcane Signet and keep Counterspell ready.
+- Play Baleful Strix or Shadowmage Infiltrator to stabilize early.
+- Use Ponder or Sensei's Divining Top to fix your opening.
 
 **Mid game**
 
-- Land Wrexial, the Risen Deep after Urborg, Tomb of Yawgmoth makes swampwalk reliable.
-- Cast Whelming Wave to bounce blockers while your Krakens stay.
-- Use Notion Thief against opposing draw spells, then punish with Narset, Parter of Veils.
+- Resolve Rhystic Study or Consecrated Sphinx to bury opponents in cards.
+- Play Bribery for their best threat, then use Sakashima the Impostor as another.
+- Deploy Urborg, Tomb of Yawgmoth and Cabal Coffers before Exsanguinate.
 
 **Late game**
 
-- Kick Rite of Replication on Nemesis of Reason to mill huge chunks.
-- Cast Traumatize to grow Consuming Aberration, then swing with Wrexial, the Risen Deep.
-- Protect your finisher with Whispersilk Cloak or Lightning Greaves before attacking.
+- Use Stormtide Leviathan so Wrexial, the Risen Deep gets through unopposed.
+- Use Cyclonic Rift to clear the way, then finish with stolen threats.
+- Pair Duskmantle Guildmage with Quicksilver Elemental for repeated Mindcrank punishment.
 
 **How it wins**
 
-- Close with Duskmantle Guildmage plus Mindcrank after opponents lose life.
-- Win through combat with Stormtide Leviathan and Wrexial, the Risen Deep.
-- Mill opponents out with Traumatize or kicked Maddening Cacophony.
+- Bloodchief Ascension plus Mindcrank ends games quickly.
+- Duskmantle Guildmage plus Mindcrank can eliminate the table.
+- Hullbreaker Horror with Sol Ring or Mana Vault makes endless resources.
 
 **Key cards**
 
-- Wrexial, the Risen Deep: Turns opponent graveyards into free spells and unblockable damage.
-- Mindcrank: Mills opponents whenever they lose life, enabling combo finishes.
-- Duskmantle Guildmage: Pairs with milling to drain and eventually end games.
-- Mesmeric Orb: Untaps become self-milling fuel for your graveyard plan.
-- Urborg, Tomb of Yawgmoth: Fixes colors and enables swampwalk plus huge mana.
-- Hullbreaker Horror: Bounces blockers and enables infinite mana with cheap artifacts.
+- Wrexial, the Risen Deep: Turns opponent graveyards into free plays.
+- Mindcrank: Pairs with Bloodchief Ascension and Duskmantle Guildmage to win.
+- Cabal Coffers: Makes huge Exsanguinate or Blue Sun's Zenith finishes possible.
+- Notion Thief: Steals extra cards while Narset, Parter of Veils shuts opponents down.
+- Academy Ruins: Returns key pieces after Oblivion Stone clears the board.
 
-**Mulligan:** Keep hands with lands, Sol Ring or Arcane Signet, and Ruin Crab.
+**Mulligan:** Keep hands with Sol Ring or Arcane Signet plus Counterspell and smooth starts.
 
 **Watch out for**
 
-- Opponents may exile graveyards, so keep Wrexial, the Risen Deep protected.
-- Avoid overextending into Cyclonic Rift or Damnation before you have protection.
-- Don't rely only on Mindcrank; opponents can remove the combo pieces.
+- Opponents may remove Wrexial, the Risen Deep before you profit.
+- Your Mindcrank plan needs protection from Force of Will and removal.
+- Do not expose Stormtide Leviathan without Counterspell backup.
 
-### Suggested swaps (17)
+### Suggested swaps (5)
 
 | # | Cut | Add | Category | Why |
 |---|---|---|---|---|
 | 1 | Steel Hellkite | Consuming Aberration | synergy | Consuming Aberration grows every time an opposing card leaves a library and turns the mill plan into a huge evasive clock; Steel Hellkite is a slow beater that does not feed the commander. |
-| 2 | Black Sun's Zenith | Nemesis of Reason | synergy | Nemesis of Reason attacks and repeatedly fills all opposing graveyards, feeding Wrexial, the Risen Deep and the theft plan; Black Sun's Zenith is a slow wipe that shrinks our own board. |
-| 3 | Bribery | Ruin Crab | synergy | Ruin Crab lands early and fills graveyards whenever lands enter, giving Wrexial, the Risen Deep targets; Bribery is a one-shot effect that does not advance the core plan. |
-| 4 | Clone | Duskmantle Guildmage | combo | Duskmantle Guildmage completes the Mindcrank kill and turns every mill trigger into life loss; Clone is a vanilla copy effect that adds no pressure to graveyards. |
-| 5 | Curse of the Swine | Extract from Darkness | synergy | Extract from Darkness mills and reanimates an opposing creature, exactly what the theft lane wants; Curse of the Swine is weak removal that does not support the graveyard engine. |
-| 6 | Exsanguinate | Whelming Wave | interaction | Whelming Wave resets the board while leaving Wrexial, the Risen Deep and Stormtide Leviathan untouched, then lets the commander connect; Exsanguinate is a mana sink that does not help the plan. |
-| 7 | Oblivion Stone | Mesmeric Orb | combo | Mesmeric Orb fills graveyards for every untapped permanent and triggers Bloodchief Ascension; Oblivion Stone is a slow wipe we do not need alongside Damnation and Toxic Deluge. |
-| 8 | Phyrexian Metamorph | Psychic Strike | interaction | Psychic Strike counters a spell and also fills a graveyard, turning on Drown in the Loch and Wrexial, the Risen Deep; Phyrexian Metamorph is flexible but not part of the graveyard plan. |
-| 9 | Praetor's Grasp | Lazav, Dimir Mastermind | synergy | Lazav, Dimir Mastermind copies the best creature that hits a graveyard and is hexproof, adding a stout evasive body; Praetor's Grasp is expensive and does not pressure the board. |
-| 10 | Quicksilver Elemental | Traumatize | synergy | Traumatize fills a chosen graveyard in one shot, setting up Wrexial, the Risen Deep, Consuming Aberration, and Extract from Darkness; Quicksilver Elemental is an off-plan body. |
-| 11 | Sakashima the Impostor | Maddening Cacophony | combo | Maddening Cacophony is a cheap mill spell that with Duskmantle Guildmage turns into a lethal life-loss trigger; Sakashima the Impostor is a slow copy effect. |
-| 12 | Shadowmage Infiltrator | Memory Plunder | synergy | Memory Plunder casts any opposing instant or sorcery for free, the same theft payoff Wrexial, the Risen Deep provides without needing combat; Shadowmage Infiltrator is a fragile draw engine. |
-| 13 | Sudden Death | Mind Grind | synergy | Mind Grind scales with extra mana and fills every opposing graveyard at once, powering Wrexial, the Risen Deep and the Mindcrank kill; Sudden Death is clunky single-target interaction. |
-| 14 | Submerge | Fractured Sanity | synergy | Fractured Sanity fills every opposing graveyard and can be flashed back to do it again, feeding Wrexial, the Risen Deep and Consuming Aberration; Submerge is narrow conditional bounce. |
-| 15 | Thada Adel, Acquisitor | Spreading Seas | synergy | Spreading Seas turns a land into an Island, guaranteeing Wrexial, the Risen Deep's islandwalk and replacing itself; Thada Adel, Acquisitor is a slow artifact theft engine that does not help connect. |
-| 16 | Dimir Guildgate | Shipwreck Marsh | mana | Dimir Guildgate always enters tapped; Shipwreck Marsh makes black and blue untapped. |
-| 17 | Salt Marsh | Evolving Wilds | mana | Salt Marsh always enters tapped; Evolving Wilds fetches a basic land tapped. |
+| 2 | Clone | Duskmantle Guildmage | combo | Duskmantle Guildmage completes the Mindcrank kill and turns every mill trigger into life loss; Clone is a vanilla copy effect that adds no pressure to graveyards. |
+| 3 | Sudden Death | Mind Grind | synergy | Mind Grind scales with extra mana and fills every opposing graveyard at once, powering Wrexial, the Risen Deep and the Mindcrank kill; Sudden Death is clunky single-target interaction. |
+| 4 | Dimir Guildgate | Shipwreck Marsh | mana | Dimir Guildgate always enters tapped; Shipwreck Marsh enters untapped if you control two or more other lands and makes black and blue. |
+| 5 | Salt Marsh | Evolving Wilds | mana | Salt Marsh always enters tapped; Evolving Wilds fetches a basic land tapped. |
 
-Other cards that could take the same slot:
+### More land swaps to consider
 
-- Instead of Psychic Strike: Memory Erosion
-- Instead of Lazav, Dimir Mastermind: Memory Erosion, Whispering Madness
-- Instead of Traumatize: Memory Erosion, Whispering Madness, The Water Crystal
+- Cut Dimir Aqueduct, Add Otawara, Soaring City: Dimir Aqueduct always enters tapped; Otawara, Soaring City makes blue untapped.
 
 ### What the swaps change
 
 | | Deck as submitted | With the swaps |
 |---|---|---|
 | Bracket | 5 | 5 |
-| Power (0-100) | 70 | 80 |
+| Power (0-100) | 70 | 79 |
 | Cards | 100 | 100 |
-| Price | $981 | $948 |
+| Price | $981 | $984 |
 | Lands | 37 (recommended 38) | 37 (recommended 37) |
-| Average mana value of spells | 3.03 | 2.95 |
+| Average mana value of spells | 3.03 | 2.97 |
 | Ramp pieces | 10 | 10 |
 | Lands that enter tapped | 5 | 3 |
 | Sources of U | 26 (24 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 25) | 26 (24 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 24) |
 | Sources of B | 23 (21 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 21) | 23 (21 lands, Arcane Signet, Burnished Hart, Dimir Signet, Fellwar Stone; target 21) |
-| Mulligan rate | 19.6% | 19.6% |
-| Land drop on turn 2 | 99.8% | 99.8% |
-| Land drop on turn 3 | 90% | 90.4% |
-| Land drop on turn 4 | 73.8% | 74.2% |
-| Land drop on turn 5 | 55.3% | 54.8% |
-| Commander cast on curve | 62.3% | 64.1% |
+| Mulligan rate | 19.6% | 20.1% |
+| Land drop on turn 2 | 99.8% | 99.7% |
+| Land drop on turn 3 | 90% | 90% |
+| Land drop on turn 4 | 73.8% | 73.7% |
+| Land drop on turn 5 | 55.3% | 55.7% |
+| Commander cast on curve | 62.3% | 64.3% |
 | All colors by turn 3 | 94% | 94.4% |
-| Mana available on turn 4 | 4.67 | 4.66 |
+| Mana available on turn 4 | 4.67 | 4.67 |
 | Mana screw (under 3 lands on turn 4) | 5.9% | 5.8% |
-| Flood (10+ lands seen by turn 7) | 0.5% | 0.5% |
+| Flood (10+ lands seen by turn 7) | 0.5% | 0.6% |
 | Role: land | 37 | 37 |
 | Role: ramp | 10 (target 10) | 10 (target 10) |
-| Role: draw | 9 (target 10) | 10 (target 10) |
+| Role: draw | 9 (target 10) | 9 (target 10) |
 | Role: removal | 5 (target 8) | 5 (target 8) |
 | Role: wipe | 3 (target 2) | 3 (target 2) |
-| Role: counter | 5 (target 0) | 6 (target 0) |
+| Role: counter | 5 (target 0) | 5 (target 0) |
 | Role: tutor | 5 (target 0) | 5 (target 0) |
-| Role: protection | 3 (target 3) | 4 (target 3) |
+| Role: protection | 3 (target 3) | 3 (target 3) |
 | Role: recursion | 0 (target 2) | 0 (target 2) |
 | Role: wincon | 0 | 0 |
-| Role: other | 25 | 22 |
+| Role: other | 25 | 25 |
 
 - ⚠️ After the swaps: 4 colorless-only lands strain a 2-color mana base.
 
 ### Bracket after the swaps: 5
 
-Power 80 of 100, low in bracket 5 (Unlimited).
+Power 79 of 100, low in bracket 5 (Unlimited).
 
 Checked against the rules of bracket 5:
 
@@ -377,35 +365,20 @@ Checked against the rules of bracket 5:
 - ✅ **Extra turns:** allowed
 - ✅ **Two-card combos:** allowed
 - Game Changers: Cyclonic Rift, Demonic Tutor, Force of Will, Mana Drain, Mana Vault, Mystical Tutor, Narset, Parter of Veils, Necropotence, Notion Thief, Rhystic Study, Vampiric Tutor
-- Two-card combo: Duskmantle Guildmage + Maddening Cacophony (0% of games assembled before turn 1)
-- Two-card combo: Basalt Monolith + Mesmeric Orb (0% of games assembled before turn 1)
 - Two-card combo: Bloodchief Ascension + Mindcrank (0% of games assembled before turn 1)
 - Two-card combo: Duskmantle Guildmage + Mindcrank (0% of games assembled before turn 1)
 
 ### Combos the swaps add
 
 - [Duskmantle Guildmage + Mindcrank](https://commanderspellbook.com/combo/936-5069/): Each opponent loses the game, Infinite mill, Near-infinite lifeloss
-- [Duskmantle Guildmage + Maddening Cacophony](https://commanderspellbook.com/combo/5069-5080/): Each opponent loses the game, Near-infinite lifeloss, Near-infinite mill
-- [Basalt Monolith + Mesmeric Orb](https://commanderspellbook.com/combo/4131-4684/): Infinite self-mill
 
 ### New combos one card away
 
-- Add **Bruvac the Grandiloquent** to complete [Bruvac the Grandiloquent + Maddening Cacophony](https://commanderspellbook.com/combo/95-5080/): Infinite mill
-- Add **Riverchurn Monument** to complete [Riverchurn Monument + Maddening Cacophony](https://commanderspellbook.com/combo/5080-6285/): Infinite mill
-- Add **Bruvac the Grandiloquent** to complete [Bruvac the Grandiloquent + Traumatize](https://commanderspellbook.com/combo/95-781/): Infinite mill for target opponent, Near-infinite self-mill
-- Add **Fraying Sanity** to complete [Fraying Sanity + Traumatize](https://commanderspellbook.com/combo/464-781/): Infinite self-mill, Infinite mill for target opponent
-- Add **Riverchurn Monument** to complete [Riverchurn Monument + Traumatize](https://commanderspellbook.com/combo/781-6285/): Infinite mill for target opponent
-- Add **Phenax, God of Deception** to complete [Phenax, God of Deception + Consuming Aberration + Maddening Cacophony](https://commanderspellbook.com/combo/1055-5080-6498/): Infinite mill for target opponent, Near-infinite mill
-- Add **Phenax, God of Deception** to complete [Phenax, God of Deception + Consuming Aberration + Traumatize](https://commanderspellbook.com/combo/781-1055-6498/): Infinite mill for target opponent
+- Add **Maddening Cacophony** to complete [Duskmantle Guildmage + Maddening Cacophony](https://commanderspellbook.com/combo/5069-5080/): Each opponent loses the game, Near-infinite lifeloss, Near-infinite mill
 
 ### Synergies the swaps add
 
-- **Sea monster one-sided sweep** (Whelming Wave + Wrexial, the Risen Deep + Stormtide Leviathan + Hullbreaker Horror): Whelming Wave returns all creatures except Krakens and Leviathans, leaving Wrexial, the Risen Deep, Stormtide Leviathan, and Hullbreaker Horror as a one-sided board while opponents are reset.
-- **Replicated Nemesis mill** (Rite of Replication + Nemesis of Reason + Wrexial, the Risen Deep): A kicked Rite of Replication on Nemesis of Reason creates several attacking copies that each mill a large amount, filling graveyards for Wrexial, the Risen Deep.
-- **Passive graveyard engine** (Mesmeric Orb + Dreamborn Muse + Ruin Crab): Mesmeric Orb and Dreamborn Muse mill on untaps and upkeeps, while Ruin Crab adds landfall milling; together they fill graveyards without spending spells.
-- **Aberration growth burst** (Traumatize + Consuming Aberration + Wrexial, the Risen Deep): Traumatize fills an opponent's graveyard, which grows Consuming Aberration and gives Wrexial, the Risen Deep spells to cast.
-- **Lazav mill copy engine** (Lazav, Dimir Mastermind + Consuming Aberration + Dreamborn Muse): Lazav, Dimir Mastermind becomes copies of creatures milled by Consuming Aberration and Dreamborn Muse, giving a hexproof threat while graveyards fill.
-- **Tezzeret Orb untap engine** (Tezzeret the Seeker + Mesmeric Orb): Tezzeret the Seeker can fetch Mesmeric Orb and untap artifacts to trigger it, accelerating graveyard filling.
+- **Borrowed guildmage abilities** (Quicksilver Elemental + Duskmantle Guildmage): Quicksilver Elemental can gain the activated abilities of Duskmantle Guildmage and use blue mana to pay their costs, adding redundancy to the mill and life-loss plan.
 
 ### Suggested decklist (100 cards)
 
@@ -413,18 +386,20 @@ Checked against the rules of bracket 5:
 
 - 1 Wrexial, the Risen Deep {3}{U}{U}{B}
 
-#### Creature (13)
+#### Creature (15)
 
-- 1 Ruin Crab {U} _(new)_
 - 1 Baleful Strix {U}{B}
 - 1 Duskmantle Guildmage {U}{B} _(new)_
 - 1 Burnished Hart {3}
 - 1 Trinket Mage {2}{U}
+- 1 Thada Adel, Acquisitor {1}{U}{U}
+- 1 Shadowmage Infiltrator {1}{U}{B}
+- 1 Phyrexian Metamorph {3}{U/P}
 - 1 Dreamborn Muse {2}{U}{U}
+- 1 Sakashima the Impostor {2}{U}{U}
 - 1 Notion Thief {2}{U}{B}
-- 1 Lazav, Dimir Mastermind {U}{U}{B}{B} _(new)_
+- 1 Quicksilver Elemental {3}{U}{U}
 - 1 Consuming Aberration {3}{U}{B} _(new)_
-- 1 Nemesis of Reason {3}{U}{B} _(new)_
 - 1 Consecrated Sphinx {4}{U}{U}
 - 1 Hullbreaker Horror {5}{U}{U}
 - 1 Stormtide Leviathan {5}{U}{U}{U}
@@ -434,7 +409,7 @@ Checked against the rules of bracket 5:
 - 1 Narset, Parter of Veils {1}{U}{U}
 - 1 Tezzeret the Seeker {3}{U}{U}
 
-#### Instant (13)
+#### Instant (12)
 
 - 1 Mystical Tutor {U}
 - 1 Vampiric Tutor {B}
@@ -444,26 +419,25 @@ Checked against the rules of bracket 5:
 - 1 Drown in the Loch {U}{B}
 - 1 Capsize {1}{U}{U}
 - 1 Spell Crumple {1}{U}{U}
-- 1 Psychic Strike {1}{U}{B} _(new)_
 - 1 Snuff Out {3}{B}
-- 1 Memory Plunder {U/B}{U/B}{U/B}{U/B} _(new)_
+- 1 Submerge {4}{U}
 - 1 Force of Will {3}{U}{U}
 - 1 Blue Sun's Zenith {X}{U}{U}{U}
 
 #### Sorcery (13)
 
 - 1 Ponder {U}
-- 1 Maddening Cacophony {1}{U} _(new)_
 - 1 Demonic Tutor {1}{B}
 - 1 Toxic Deluge {2}{B}
-- 1 Fractured Sanity {U}{U}{U} _(new)_
+- 1 Praetor's Grasp {1}{B}{B}
 - 1 Wash Out {3}{U}
 - 1 Rite of Replication {2}{U}{U}
-- 1 Whelming Wave {2}{U}{U} _(new)_
 - 1 Damnation {2}{B}{B}
-- 1 Traumatize {3}{U}{U} _(new)_
+- 1 Bribery {3}{U}{U}
 - 1 Beacon of Unrest {3}{B}{B}
-- 1 Extract from Darkness {3}{U}{B} _(new)_
+- 1 Curse of the Swine {X}{U}{U}
+- 1 Black Sun's Zenith {X}{B}{B}
+- 1 Exsanguinate {X}{B}{B}
 - 1 Mind Grind {X}{U}{B} _(new)_
 
 #### Artifact (16)
@@ -477,18 +451,17 @@ Checked against the rules of bracket 5:
 - 1 Dimir Signet {2}
 - 1 Fellwar Stone {2}
 - 1 Lightning Greaves {2}
-- 1 Mesmeric Orb {2} _(new)_
 - 1 Mind Stone {2}
 - 1 Mindcrank {2}
 - 1 Basalt Monolith {3}
+- 1 Oblivion Stone {3}
 - 1 Sculpting Steel {3}
 - 1 Whispersilk Cloak {3}
 - 1 Thran Dynamo {4}
 
-#### Enchantment (5)
+#### Enchantment (4)
 
 - 1 Bloodchief Ascension {B}
-- 1 Spreading Seas {1}{U} _(new)_
 - 1 Animate Dead {1}{B}
 - 1 Rhystic Study {2}{U}
 - 1 Necropotence {B}{B}{B}
@@ -518,6 +491,21 @@ Checked against the rules of bracket 5:
 - 7 Swamp
 
 Cards marked _(new)_ are the ones the swaps add.
+
+### Changes from chat
+
+- 2026-12-19 “Declined: Black Sun's Zenith → Nemesis of Reason”: −Nemesis of Reason, +Black Sun's Zenith
+- 2026-12-19 “Declined: Bribery → Ruin Crab”: −Ruin Crab, +Bribery
+- 2026-12-19 “Declined: Curse of the Swine → Extract from Darkness”: −Extract from Darkness, +Curse of the Swine
+- 2026-12-19 “Declined: Exsanguinate → Whelming Wave”: −Whelming Wave, +Exsanguinate
+- 2026-12-19 “Declined: Oblivion Stone → Mesmeric Orb”: −Mesmeric Orb, +Oblivion Stone
+- 2026-12-19 “Declined: Phyrexian Metamorph → Psychic Strike”: −Psychic Strike, +Phyrexian Metamorph
+- 2026-12-19 “Declined: Praetor's Grasp → Lazav, Dimir Mastermind”: −Lazav, Dimir Mastermind, +Praetor's Grasp
+- 2026-12-19 “Declined: Quicksilver Elemental → Traumatize”: −Traumatize, +Quicksilver Elemental
+- 2026-12-19 “Declined: Sakashima the Impostor → Maddening Cacophony”: −Maddening Cacophony, +Sakashima the Impostor
+- 2026-12-19 “Declined: Shadowmage Infiltrator → Memory Plunder”: −Memory Plunder, +Shadowmage Infiltrator
+- 2026-12-19 “Declined: Submerge → Fractured Sanity”: −Fractured Sanity, +Submerge
+- 2026-12-19 “Declined: Thada Adel, Acquisitor → Spreading Seas”: −Spreading Seas, +Thada Adel, Acquisitor
 
 ## Background
 

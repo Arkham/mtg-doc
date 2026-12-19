@@ -1,6 +1,6 @@
 # Derevi, Empyrial Tactician: Commander deck report
 
-> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 19 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
+> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 9 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
 
 - Commander: Derevi, Empyrial Tactician
 - Deck as submitted: 100 cards, about $768
@@ -244,7 +244,7 @@ Checked against the rules of bracket 5:
 - Add **Forensic Gadgeteer** to complete [Basalt Monolith + Forensic Gadgeteer](https://commanderspellbook.com/combo/4131-5390/): Infinite colorless mana
 - Add **Freed from the Real** to complete [Bloom Tender + Freed from the Real](https://commanderspellbook.com/combo/4222-5168/): Infinite non-blue mana of colors among permanents you control, Infinite mana of colors among permanents you control
 - Add **Freed from the Real** to complete [Kinnan, Bonder Prodigy + Freed from the Real](https://commanderspellbook.com/combo/129-4222--140/): Infinite blue mana, Infinite mana a specific creature can produce, Put most creature cards from your library onto the battlefield
-- Add **Gaea's Cradle** to complete [Derevi, Empyrial Tactician + Emiel the Blessed + Gaea's Cradle](https://commanderspellbook.com/combo/2404-2608-4499/): Infinite untap of permanents you control, Infinite blinking, Infinite creature ETB, Infinite creature LTB, Infinite green mana, Infinite mana permanents you control can produce (one of the suggested swaps in Part 2 adds it)
+- Add **Gaea's Cradle** to complete [Derevi, Empyrial Tactician + Emiel the Blessed + Gaea's Cradle](https://commanderspellbook.com/combo/2404-2608-4499/): Infinite untap of permanents you control, Infinite blinking, Infinite creature ETB, Infinite creature LTB, Infinite green mana, Infinite mana permanents you control can produce
 - Add **Mana Vault** to complete [Derevi, Empyrial Tactician + Emiel the Blessed + Mana Vault](https://commanderspellbook.com/combo/2364-2608-4499/): Infinite creature LTB, Infinite creature ETB (one of the suggested swaps in Part 2 adds it)
 - Add **Staff of Domination** to complete [Bloom Tender + Staff of Domination](https://commanderspellbook.com/combo/2645-5168/): Tap all creatures opponents control, Infinite lifegain triggers, Infinite lifegain, Infinite card draw, Infinite untap of creatures you control, Infinite draw triggers, Infinite mana creatures you control can produce, Infinite colored mana
 
@@ -258,6 +258,10 @@ Checked against the rules of bracket 5:
 - **The One Ring untap engine** (The One Ring + Seedborn Muse + Derevi, Empyrial Tactician): Seedborn Muse untaps The One Ring during each opponent's untap step, and Derevi, Empyrial Tactician can untap it again, turning it into a repeated card draw engine.
 - **Squirrel Nest engine** (Squirrel Nest + Seedborn Muse + Opposition): Seedborn Muse untaps the land enchanted by Squirrel Nest during each opponent's untap step, making tokens that feed Opposition.
 - **Bident and Lu Xun draw engine** (Bident of Thassa + Lu Xun, Scholar General + Derevi, Empyrial Tactician): Lu Xun, Scholar General and Bident of Thassa draw on combat damage while Derevi, Empyrial Tactician untaps attackers and utility permanents.
+- **Tap-down then angel sweeper** (Sunblast Angel + Glare of Subdual + Derevi, Empyrial Tactician): Glare of Subdual and Derevi, Empyrial Tactician tap opposing creatures, then Sunblast Angel destroys all tapped creatures.
+- **Blink slime suppression** (Acidic Slime + Emiel the Blessed + Roon of the Hidden Realm): Emiel the Blessed and Roon of the Hidden Realm blink Acidic Slime to repeatedly destroy artifacts, enchantments, or lands.
+- **Titan fetchland ramp** (Sun Titan + Evolving Wilds + Bant Panorama): Sun Titan returns Evolving Wilds or Bant Panorama from the graveyard on attack, then sacrificing it fetches another land for repeated ramp.
+- **Hero untap removal** (Intrepid Hero + Seedborn Muse + Derevi, Empyrial Tactician): Seedborn Muse untaps Intrepid Hero each opponent's turn, and Derevi, Empyrial Tactician can untap it again, letting it destroy large creatures repeatedly.
 
 ## Part 2: The doc's suggestions (not in the deck yet)
 
@@ -265,163 +269,140 @@ These are optional changes to the deck in Part 1, aiming for bracket 5 (Unlimite
 
 ### Strategy
 
-This list turns Derevi into a fast, creature-based combo deck that still leverages the commander's tap/untap trigger: Winter Orb and Hokori, Dust Drinker lock the table while Seedborn Muse and Derevi break parity, and the actual win comes from infinite mana lines like Kinnan, Bonder Prodigy plus Basalt Monolith, Bloom Tender or Faeburrow Elder with Sword of the Paruns, Emiel the Blessed, and the Reveillark loop. The swaps replace slow clunky permanents with fast mana (Mana Vault, Chrome Mox, Mox Diamond, Mox Amber, Ancient Tomb, Gemstone Caverns, Gaea's Cradle), efficient mana creatures (Birds of Paradise, Noble Hierarch), and premium interaction/tutors (Force of Will, Mystic Remora, Esper Sentinel, Crop Rotation, Chord of Calling, Displacer Kitten). That is what a bracket-5 Derevi deck needs: explosive starts, cheap protection, and enough tutors to consistently assemble the combo while the stax package buys time.
+This list turns Derevi into a fast, creature-based combo deck that still leverages the commander's tap/untap trigger: Winter Orb and Hokori, Dust Drinker lock the table while Seedborn Muse and Derevi break parity, and the actual win comes from infinite mana lines like Kinnan, Bonder Prodigy plus Basalt Monolith, Bloom Tender or Faeburrow Elder with Sword of the Paruns, Emiel the Blessed, and the Reveillark loop. The swaps replace slow clunky permanents with fast mana (Mana Vault), efficient mana creatures (Birds of Paradise, Noble Hierarch), and premium interaction/tutors (Mystic Remora, Crop Rotation). That is what a bracket-5 Derevi deck needs: explosive starts, cheap protection, and enough tutors to consistently assemble the combo while the stax package buys time.
 
 ### How to play the suggested deck
 
-This Derevi, Empyrial Tactician deck uses stax and blink to untap repeatedly and assemble infinite mana or creature loops. It wins by converting those loops into Stroke of Genius or Finale of Devastation.
+Derevi, Empyrial Tactician taps and untaps key pieces while lock effects slow opponents and combos close games.
 
 **Early game**
 
-- Open with Birds of Paradise, Noble Hierarch, or Sol Ring for fast mana.
-- Play Derevi, Empyrial Tactician early and attack to untap lands.
-- Use Worldly Tutor or Enlightened Tutor to find engines.
+- Open with Birds of Paradise or Noble Hierarch to fix colors.
+- Play Sol Ring and Bloom Tender to accelerate into Derevi, Empyrial Tactician.
+- Use Worldly Tutor or Enlightened Tutor to find your engine.
 
 **Mid game**
 
-- Tap Stonybrook Schoolmaster with Opposition to make blockers and tap threats.
-- Drop Winter Orb or Hokori, Dust Drinker, then untap with Derevi, Empyrial Tactician.
-- Blink Derevi, Empyrial Tactician with Emiel the Blessed to trigger Aura Shards.
+- Deploy Winter Orb or Hokori, Dust Drinker while Derevi, Empyrial Tactician keeps your team working.
+- Seedborn Muse and Opposition let you tap down threats repeatedly.
+- Aura Shards turns Emiel the Blessed into repeatable removal.
 
 **Late game**
 
-- Assemble Kinnan, Bonder Prodigy plus Basalt Monolith for endless colorless mana.
-- Loop Derevi, Empyrial Tactician, Emiel the Blessed, and Bloom Tender to untap everything.
-- Finish with Finale of Devastation or Reveillark plus Karmic Guide.
+- Assemble Kinnan, Bonder Prodigy and Basalt Monolith for endless colorless mana.
+- Use Finale of Devastation to fetch a combo piece and finish.
+- Reveillark plus Karmic Guide and Mirror Entity loops your board for the win.
 
 **How it wins**
 
-- Infinite mana into Stroke of Genius or Finale of Devastation wins.
-- Blink loops with Emiel the Blessed and Reveillark make endless creatures.
-- Opposition locks blockers while evasive creatures chip in.
+- Kinnan, Bonder Prodigy with Basalt Monolith makes infinite mana.
+- Derevi, Empyrial Tactician with Emiel the Blessed and Bloom Tender loops your board.
+- Reveillark with Karmic Guide and Mirror Entity returns your board endlessly.
 
 **Key cards**
 
-- Derevi, Empyrial Tactician: Turns combat damage into untaps and breaks stax locks.
-- Emiel the Blessed: Blinks creatures for value and enables infinite loops.
-- Opposition: Taps down opposing permanents using your creature swarm.
+- Derevi, Empyrial Tactician: Taps and untaps key pieces on your attacks.
+- Seedborn Muse: Untaps your board while opponents keep playing.
+- Opposition: Turns your team into repeatable taps on threats.
+- Emiel the Blessed: Reuses entry triggers and protects key pieces.
+- Basalt Monolith: Pairs with Kinnan, Bonder Prodigy for endless mana.
+- Aura Shards: Turns each new arrival into repeatable cleanup.
 
-**Mulligan:** Keep two mana sources plus Worldly Tutor or Enlightened Tutor.
+**Mulligan:** Keep hands with cheap mana, a tutor, and a way to deploy Derevi, Empyrial Tactician.
 
 **Watch out for**
 
-- Expect graveyard hate against Reveillark and Karmic Guide loops.
-- Expect exile removal against Emiel the Blessed and Derevi, Empyrial Tactician.
-- Do not overextend into Rout or Cyclonic Rift.
+- Opponents will remove Derevi, Empyrial Tactician, so protect your engine with Lightning Greaves.
+- Your lock pieces slow you too, so sequence Winter Orb carefully.
+- Board wipes punish your tapping plan, so keep Cyclonic Rift or Rout ready.
 
-### Suggested swaps (19)
+### Suggested swaps (9)
 
 | # | Cut | Add | Category | Why |
 |---|---|---|---|---|
 | 1 | Path to Exile | Mana Vault | ramp | Mana Vault drops Derevi, Empyrial Tactician a turn earlier and is reset every turn by Derevi's untap trigger or Seedborn Muse, turning into repeatable mana for Kinnan, Bonder Prodigy and the artifact combos. Removal is still covered by Swords to Plowshares, Cyclonic Rift, Bant Charm, Krosan Grip and Aura Shards, so this converts surplus single-target removal into speed. |
-| 2 | Evolving Wilds | Gaea's Cradle | mana | Gaea's Cradle is a huge mana engine in a creature-dense Derevi deck and a prime Crop Rotation target, while Evolving Wilds enters tapped and costs a full turn of tempo. It also untaps off Seedborn Muse alongside the rest of the board. |
-| 3 | Sun Titan | Chrome Mox | ramp | Sun Titan is too slow at six mana for this bracket; Chrome Mox provides a free colored source to power out turn-two Derevi and turn-three combo pieces. Early velocity matters far more than late recursion that the deck already gets from Eternal Witness and Reveillark. |
-| 4 | Sunblast Angel | Force of Will | interaction | Force of Will is a free counter to protect the combo turn or stop an opposing win, which is essential at bracket 5; Sunblast Angel is a six-mana conditional wipe that rarely resolves in time. The deck's wipe slots are better served by Cyclonic Rift and Rout. |
-| 5 | Cultivate | Crop Rotation | ramp | Crop Rotation is an instant-speed tutor that can fetch Gaea's Cradle, Ancient Tomb or Gemstone Caverns at the moment it matters and protects against land destruction. Cultivate is a sorcery-speed three-drop that doesn't help assemble the combo or the stax lock. |
-| 6 | Acidic Slime | Mox Diamond | ramp | Mox Diamond is free mana that accelerates Derevi out and feeds artifact-based combos, whereas Acidic Slime is a five-mana fragile answer. The deck's removal suite (Aura Shards, Krosan Grip, Trygon Predator) already covers what the Slime does. |
-| 7 | Bant Panorama | Gemstone Caverns | mana | Gemstone Caverns is free acceleration on the draw and a colored source for turn-one interaction or Derevi, while Bant Panorama costs mana to fix. It also gives another land that Crop Rotation can find and Seedborn Muse untaps. |
-| 8 | Darksteel Ingot | Mox Amber | ramp | Mox Amber costs zero and produces mana as soon as a legend like Derevi, Empyrial Tactician or Kinnan, Bonder Prodigy is on board, and it untaps freely with Derevi's trigger. Darksteel Ingot is a slower three-mana rock that doesn't advance the combo plan. |
-| 9 | Dissipate | Mystic Remora | draw | Mystic Remora refills the hand early in a deck that needs cards to find tutors and combo pieces, while Dissipate is a clunky three-mana counter. Force of Will and Fierce Guardianship already cover the must-counter moments. |
-| 10 | Glare of Subdual | Esper Sentinel | draw | Esper Sentinel draws cards, is a one-drop creature that triggers Derevi's tap/untap engine, and is a Chord of Calling target. Glare of Subdual is redundant with the Winter Orb and Hokori, Dust Drinker lock and draws nothing. |
-| 11 | Faerie Conclave | Ancient Tomb | mana | Ancient Tomb accelerates Derevi and the combo pieces out two turns faster, while Faerie Conclave enters tapped and is too slow. It also pairs with Crop Rotation and the untap engines. |
-| 12 | Kataki, War's Wage | Birds of Paradise | ramp | Kataki, War's Wage taxes this deck's own mana rocks (Sol Ring, Mana Vault, Chrome Mox, Mox Diamond, Mox Amber, Basalt Monolith), making it a nonbo. Birds of Paradise is one-mana fixing, an evasive Derevi trigger, and a chord tutor target. |
-| 13 | Kazandu Tuskcaller | Noble Hierarch | ramp | Noble Hierarch gives turn-one acceleration and exalted, which makes Derevi connect for the combat-damage trigger that starts the untap engine. Kazandu Tuskcaller is far too slow and doesn't contribute to the combo or lock plan. |
-| 14 | Intrepid Hero | Displacer Kitten | combo | Displacer Kitten blinks Derevi, Empyrial Tactician for repeated untap triggers. Intrepid Hero is a fragile creature that only answers one narrow permanent type. |
-| 15 | Land Equilibrium | Chord of Calling | other | Chord of Calling is an instant-speed tutor that finds Kinnan, Bonder Prodigy, Bloom Tender or Faeburrow Elder at the exact moment to go infinite, which is the deck's primary win route. Land Equilibrium is symmetrical and adds little alongside the Winter Orb and Hokori, Dust Drinker lock. |
-| 16 | Azorius Chancery | Breeding Pool | mana | Azorius Chancery always enters tapped; Breeding Pool makes green and blue untapped. |
-| 17 | Secluded Steppe | Windswept Heath | mana | Secluded Steppe always enters tapped; Windswept Heath makes white and green untapped. |
-| 18 | Selesnya Guildgate | Hallowed Fountain | mana | Selesnya Guildgate always enters tapped; Hallowed Fountain makes blue and white untapped. |
-| 19 | Selesnya Sanctuary | Temple Garden | mana | Selesnya Sanctuary always enters tapped; Temple Garden makes green and white untapped. |
+| 2 | Cultivate | Crop Rotation | ramp | Crop Rotation is an instant-speed tutor that can fetch a land at the moment it matters and protects against land destruction. Cultivate is a sorcery-speed three-drop that doesn't help assemble the combo or the stax lock. |
+| 3 | Dissipate | Mystic Remora | draw | Mystic Remora refills the hand early in a deck that needs cards to find tutors and combo pieces, while Dissipate is a clunky three-mana counter. Fierce Guardianship already covers the must-counter moments. |
+| 4 | Kataki, War's Wage | Birds of Paradise | ramp | Kataki, War's Wage taxes this deck's own mana rocks (Sol Ring, Basalt Monolith), making it a nonbo. Birds of Paradise is one-mana fixing, an evasive Derevi trigger, and a chord tutor target. |
+| 5 | Kazandu Tuskcaller | Noble Hierarch | ramp | Noble Hierarch gives turn-one acceleration and exalted, which makes Derevi connect for the combat-damage trigger that starts the untap engine. Kazandu Tuskcaller is far too slow and doesn't contribute to the combo or lock plan. |
+| 6 | Azorius Chancery | Breeding Pool | mana | Azorius Chancery always enters tapped; Breeding Pool makes green and blue untapped. |
+| 7 | Secluded Steppe | Windswept Heath | mana | Secluded Steppe always enters tapped; Windswept Heath makes white and green untapped. |
+| 8 | Selesnya Guildgate | Hallowed Fountain | mana | Selesnya Guildgate always enters tapped; Hallowed Fountain makes blue and white untapped. |
+| 9 | Selesnya Sanctuary | Temple Garden | mana | Selesnya Sanctuary always enters tapped; Temple Garden makes green and white untapped. |
 
 Other cards that could take the same slot:
 
-- Instead of Esper Sentinel: Faerie Mastermind
 - Instead of Noble Hierarch: Delighted Halfling
-- Instead of Displacer Kitten: Delighted Halfling, Ranger-Captain of Eos
-- Instead of Chord of Calling: Delighted Halfling, Ranger-Captain of Eos, Neoform
 
 ### More land swaps to consider
 
-- Cut Simic Guildgate, Add Boseiju, Who Endures: Simic Guildgate always enters tapped; Boseiju, Who Endures makes green untapped.
+- Cut Simic Guildgate, Add Glacial Fortress: Simic Guildgate always enters tapped; Glacial Fortress makes blue and white untapped.
+- Cut Temple of the False God, Add City of Brass: Temple of the False God only makes colorless mana; City of Brass makes green and blue and white untapped.
 
 ### What the swaps change
 
 | | Deck as submitted | With the swaps |
 |---|---|---|
 | Bracket | 5 | 5 |
-| Power (0-100) | 68 | 88 |
+| Power (0-100) | 68 | 80 |
 | Cards | 100 | 100 |
-| Price | $768 | $4299 |
-| Lands | 37 (recommended 37) | 37 (recommended 35) |
-| Average mana value of spells | 3.21 | 2.82 |
-| Ramp pieces | 8 | 13 |
-| Lands that enter tapped | 6 | 1 |
-| Sources of W | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 20 (16 lands, Bloom Tender, Faeburrow Elder, Kodama's Reach, Chrome Mox, Mox Diamond, Mox Amber, Birds of Paradise, Noble Hierarch; target 17) |
-| Sources of U | 23 (21 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 24 (20 lands, Bloom Tender, Faeburrow Elder, Kodama's Reach, Chrome Mox, Mox Diamond, Mox Amber, Birds of Paradise, Noble Hierarch; target 17) |
-| Sources of G | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 23 (19 lands, Bloom Tender, Faeburrow Elder, Kodama's Reach, Chrome Mox, Mox Diamond, Mox Amber, Birds of Paradise, Noble Hierarch; target 21) |
-| Mulligan rate | 19.3% | 19.7% |
-| Land drop on turn 2 | 99.7% | 99.8% |
-| Land drop on turn 3 | 89.9% | 89.9% |
-| Land drop on turn 4 | 73.7% | 74% |
-| Land drop on turn 5 | 55.6% | 56.1% |
-| Commander cast on curve | 57.6% | 80.7% |
-| All colors by turn 3 | 85.2% | 93% |
-| Mana available on turn 4 | 4.33 | 4.98 |
-| Mana screw (under 3 lands on turn 4) | 6.1% | 5.9% |
+| Price | $768 | $946 |
+| Lands | 37 (recommended 37) | 37 (recommended 36) |
+| Average mana value of spells | 3.21 | 3.11 |
+| Ramp pieces | 8 | 11 |
+| Lands that enter tapped | 6 | 2 |
+| Sources of W | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 20 (17 lands, Birds of Paradise, Bloom Tender, Darksteel Ingot, Faeburrow Elder, Kodama's Reach, Noble Hierarch; target 17) |
+| Sources of U | 23 (21 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 25 (22 lands, Birds of Paradise, Bloom Tender, Darksteel Ingot, Faeburrow Elder, Kodama's Reach, Noble Hierarch; target 17) |
+| Sources of G | 20 (18 lands, Bloom Tender, Cultivate, Darksteel Ingot, Faeburrow Elder, Kodama's Reach; target 17) | 22 (19 lands, Birds of Paradise, Bloom Tender, Darksteel Ingot, Faeburrow Elder, Kodama's Reach, Noble Hierarch; target 17) |
+| Mulligan rate | 19.3% | 19.1% |
+| Land drop on turn 2 | 99.7% | 99.7% |
+| Land drop on turn 3 | 89.9% | 90.1% |
+| Land drop on turn 4 | 73.7% | 73.7% |
+| Land drop on turn 5 | 55.6% | 54.5% |
+| Commander cast on curve | 57.6% | 76.5% |
+| All colors by turn 3 | 85.2% | 91.7% |
+| Mana available on turn 4 | 4.33 | 4.72 |
+| Mana screw (under 3 lands on turn 4) | 6.1% | 6.1% |
 | Flood (10+ lands seen by turn 7) | 0.3% | 0.4% |
 | Role: land | 37 | 37 |
-| Role: ramp | 8 (target 10) | 13 (target 10) |
-| Role: draw | 8 (target 10) | 10 (target 10) |
-| Role: removal | 10 (target 8) | 8 (target 8) |
-| Role: wipe | 3 (target 2) | 2 (target 2) |
-| Role: counter | 5 (target 0) | 5 (target 0) |
-| Role: tutor | 2 (target 0) | 3 (target 0) |
+| Role: ramp | 8 (target 10) | 11 (target 10) |
+| Role: draw | 8 (target 10) | 9 (target 10) |
+| Role: removal | 10 (target 8) | 9 (target 8) |
+| Role: wipe | 3 (target 2) | 3 (target 2) |
+| Role: counter | 5 (target 0) | 4 (target 0) |
+| Role: tutor | 2 (target 0) | 2 (target 0) |
 | Role: protection | 3 (target 3) | 3 (target 3) |
-| Role: recursion | 4 (target 2) | 3 (target 2) |
+| Role: recursion | 4 (target 2) | 4 (target 2) |
 | Role: wincon | 0 | 0 |
-| Role: other | 22 | 18 |
-
-- ⚠️ After the swaps: 2 colorless-only lands strain a 3-color mana base.
+| Role: other | 22 | 20 |
 
 ### Bracket after the swaps: 5
 
-Power 88 of 100, mid in bracket 5 (Unlimited).
+Power 80 of 100, low in bracket 5 (Unlimited).
 
 Checked against the rules of bracket 5:
 
-- ✅ **Game Changers:** 18 (no limit)
-- ✅ **Fast-mana Game Changers:** 7 (no limit)
-- ✅ **Mass land denial:** Hokori, Dust Drinker, Rising Waters, Winter Orb
+- ✅ **Game Changers:** 10 (no limit)
+- ✅ **Fast-mana Game Changers:** 1 (no limit)
+- ✅ **Mass land denial:** Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb
 - ✅ **Extra turns:** allowed
 - ✅ **Two-card combos:** allowed
-- Game Changers: Aura Shards, Cyclonic Rift, Enlightened Tutor, Fierce Guardianship, Rhystic Study, Seedborn Muse, The One Ring, Worldly Tutor, Mana Vault, Gaea's Cradle, Chrome Mox, Force of Will, Crop Rotation, Mox Diamond, Gemstone Caverns, Mox Amber, Ancient Tomb, Displacer Kitten
-- Mass land denial: Hokori, Dust Drinker, Rising Waters, Winter Orb
+- Game Changers: Aura Shards, Crop Rotation, Cyclonic Rift, Enlightened Tutor, Fierce Guardianship, Mana Vault, Rhystic Study, Seedborn Muse, The One Ring, Worldly Tutor
+- Mass land denial: Hokori, Dust Drinker, Land Equilibrium, Rising Waters, Winter Orb
 - Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Faeburrow Elder (0% of games assembled before turn 1)
 - Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Bloom Tender (0% of games assembled before turn 1)
 - Two-card combo: Faeburrow Elder + Sword of the Paruns (0% of games assembled before turn 1)
 - Two-card combo: Bloom Tender + Sword of the Paruns (0% of games assembled before turn 1)
-- Two-card combo: Derevi, Empyrial Tactician + Emiel the Blessed + Gaea's Cradle (0% of games assembled before turn 1)
 - Two-card combo: Kinnan, Bonder Prodigy + Basalt Monolith (0% of games assembled before turn 1)
 
 ### Combos the swaps add
 
-- [Derevi, Empyrial Tactician + Emiel the Blessed + Gaea's Cradle](https://commanderspellbook.com/combo/2404-2608-4499/): Infinite untap of permanents you control, Infinite blinking, Infinite creature ETB, Infinite creature LTB, Infinite green mana, Infinite mana permanents you control can produce
 - [Derevi, Empyrial Tactician + Emiel the Blessed + Mana Vault](https://commanderspellbook.com/combo/2364-2608-4499/): Infinite creature LTB, Infinite creature ETB
 
 ### New combos one card away
 
 - Add **Hullbreaker Horror** to complete [Hullbreaker Horror + Mana Vault](https://commanderspellbook.com/combo/513-2364--47/): Infinite colorless mana, Infinite storm count
-- Add **Hullbreaker Horror** to complete [Hullbreaker Horror + Mox Amber](https://commanderspellbook.com/combo/513-3682/): Infinite creature ETB, Infinite creature LTB, Infinite colored mana, Infinite storm count
-- Add **Teferi, Time Raveler** to complete [Teferi, Time Raveler + Displacer Kitten + Sol Ring](https://commanderspellbook.com/combo/1170-4761-5034/): Infinite card draw, Infinite draw triggers, Near-infinite colorless mana, Near-infinite storm count
-- Add **Teferi, Time Raveler** to complete [Teferi, Time Raveler + Displacer Kitten + Mana Vault](https://commanderspellbook.com/combo/1170-2364-4761/): Infinite card draw, Infinite draw triggers, Near-infinite colorless mana, Near-infinite storm count
-- Add **Teferi, Time Raveler** to complete [The One Ring + Displacer Kitten + Teferi, Time Raveler](https://commanderspellbook.com/combo/1170-3363-4761/): Prevent all damage that would be dealt to you, You have protection from everything, Lock
-- Add **Snap** to complete [Eternal Witness + Snap + Gaea's Cradle](https://commanderspellbook.com/combo/802-864-2404/): Infinite creature ETB, Infinite creature LTB, Infinite green mana, Infinite magecraft triggers, Infinite mana lands you control can produce, Infinite storm count, Infinite untap of lands you control
-- Add **Teferi, Time Raveler** to complete [Teferi, Time Raveler + Displacer Kitten + Mox Amber](https://commanderspellbook.com/combo/1170-3682-4761/): Infinite card draw, Infinite draw triggers, Near-infinite mana among colors of legendary creatures and planeswalkers you control, Near-infinite storm count, Near-infinite colored mana
 - Add **Tidespout Tyrant** to complete [Tidespout Tyrant + Mana Vault](https://commanderspellbook.com/combo/542-2364/): Infinite colorless mana, Infinite storm count
-
-### Synergies the swaps add
-
-- **Displacer Kitten value loop** (Displacer Kitten + Eternal Witness + Cyclonic Rift): Displacer Kitten blinks Eternal Witness on each noncreature spell, rebuying Cyclonic Rift or another answer from the graveyard.
 
 ### Suggested decklist (100 cards)
 
@@ -429,14 +410,14 @@ Checked against the rules of bracket 5:
 
 - 1 Derevi, Empyrial Tactician {G}{W}{U}
 
-#### Creature (24)
+#### Creature (26)
 
-- 1 Esper Sentinel {W} _(new)_
 - 1 Birds of Paradise {G} _(new)_
 - 1 Noble Hierarch {G} _(new)_
 - 1 Bloom Tender {1}{G}
 - 1 Voidmage Prodigy {U}{U}
 - 1 Kinnan, Bonder Prodigy {G}{U}
+- 1 Intrepid Hero {2}{W}
 - 1 Mirror Entity {2}{W}
 - 1 Stonecloaker {2}{W}
 - 1 Stonybrook Schoolmaster {2}{W}
@@ -444,19 +425,21 @@ Checked against the rules of bracket 5:
 - 1 Faeburrow Elder {1}{G}{W}
 - 1 Trygon Predator {1}{G}{U}
 - 1 Windborn Muse {3}{W}
-- 1 Displacer Kitten {3}{U} _(new)_
 - 1 Emiel the Blessed {2}{W}{W}
 - 1 Hokori, Dust Drinker {2}{W}{W}
 - 1 Lu Xun, Scholar General {2}{U}{U}
 - 1 Stoic Angel {1}{G}{W}{U}
 - 1 Reveillark {4}{W}
 - 1 Karmic Guide {3}{W}{W}
+- 1 Acidic Slime {3}{G}{G}
 - 1 Seedborn Muse {3}{G}{G}
 - 1 Murkfiend Liege {2}{G/U}{G/U}{G/U}
 - 1 Roon of the Hidden Realm {2}{G}{W}{U}
 - 1 Rubinia Soulsinger {2}{G}{W}{U}
+- 1 Sun Titan {4}{W}{W}
+- 1 Sunblast Angel {4}{W}{W}
 
-#### Instant (15)
+#### Instant (13)
 
 - 1 Enlightened Tutor {W}
 - 1 Swords to Plowshares {W}
@@ -469,10 +452,8 @@ Checked against the rules of bracket 5:
 - 1 Krosan Grip {2}{G}
 - 1 Bant Charm {G}{W}{U}
 - 1 Ray of Command {3}{U}
-- 1 Force of Will {3}{U}{U} _(new)_
 - 1 Unexpectedly Absent {X}{W}{W}
 - 1 Stroke of Genius {X}{2}{U}
-- 1 Chord of Calling {X}{G}{G}{G} _(new)_
 
 #### Sorcery (4)
 
@@ -481,21 +462,19 @@ Checked against the rules of bracket 5:
 - 1 Rout {3}{W}{W}
 - 1 Finale of Devastation {X}{G}{G}
 
-#### Artifact (11)
+#### Artifact (9)
 
-- 1 Chrome Mox {0} _(new)_
-- 1 Mox Amber {0} _(new)_
-- 1 Mox Diamond {0} _(new)_
 - 1 Mana Vault {1} _(new)_
 - 1 Sol Ring {1}
 - 1 Lightning Greaves {2}
 - 1 Winter Orb {2}
 - 1 Basalt Monolith {3}
+- 1 Darksteel Ingot {3}
 - 1 Sword of the Paruns {4}
 - 1 The One Ring {4}
 - 1 Bident of Thassa {2}{U}{U}
 
-#### Enchantment (8)
+#### Enchantment (10)
 
 - 1 Mystic Remora {U} _(new)_
 - 1 Darksteel Mutation {1}{W}
@@ -504,17 +483,19 @@ Checked against the rules of bracket 5:
 - 1 Squirrel Nest {1}{G}{G}
 - 1 Aura Shards {1}{G}{W}
 - 1 Rising Waters {3}{U}
+- 1 Land Equilibrium {2}{U}{U}
 - 1 Opposition {2}{U}{U}
+- 1 Glare of Subdual {2}{G}{W}
 
 #### Land (37)
 
-- 1 Ancient Tomb _(new)_
+- 1 Bant Panorama
 - 1 Breeding Pool _(new)_
 - 1 Command Tower
+- 1 Evolving Wilds
 - 1 Exotic Orchard
+- 1 Faerie Conclave
 - 1 Flooded Strand
-- 1 Gaea's Cradle _(new)_
-- 1 Gemstone Caverns _(new)_
 - 1 Hallowed Fountain _(new)_
 - 1 Misty Rainforest
 - 1 Opal Palace
@@ -530,6 +511,19 @@ Checked against the rules of bracket 5:
 - 5 Plains
 
 Cards marked _(new)_ are the ones the swaps add.
+
+### Changes from chat
+
+- 2026-12-19 “Declined: Sun Titan → Chrome Mox”: −Chrome Mox, +Sun Titan
+- 2026-12-19 “Declined: Sunblast Angel → Force of Will”: −Force of Will, +Sunblast Angel
+- 2026-12-19 “Declined: Acidic Slime → Mox Diamond”: −Mox Diamond, +Acidic Slime
+- 2026-12-19 “Declined: Darksteel Ingot → Mox Amber”: −Mox Amber, +Darksteel Ingot
+- 2026-12-19 “Declined: Glare of Subdual → Esper Sentinel”: −Esper Sentinel, +Glare of Subdual
+- 2026-12-19 “Declined: Intrepid Hero → Displacer Kitten”: −Displacer Kitten, +Intrepid Hero
+- 2026-12-19 “Declined: Land Equilibrium → Chord of Calling”: −Chord of Calling, +Land Equilibrium
+- 2026-12-19 “Declined: Evolving Wilds → Gaea's Cradle”: −Gaea's Cradle, +Evolving Wilds
+- 2026-12-19 “Declined: Bant Panorama → Gemstone Caverns”: −Gemstone Caverns, +Bant Panorama
+- 2026-12-19 “Declined: Faerie Conclave → Ancient Tomb”: −Ancient Tomb, +Faerie Conclave
 
 ## Background
 

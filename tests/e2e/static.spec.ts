@@ -38,8 +38,8 @@ test.describe("static site", () => {
     const cards = page.locator(".deck-card");
     await expect(cards).toHaveCount(2);
     // Cards describe the decks as submitted; the optimizer's swaps are only a suggestion.
-    await expect(page.locator(".deck-card .bracket-badge")).toHaveText(["2", "4"]);
-    await expect(page.locator(".deck-card").last().locator(".deck-suggest")).toHaveText(
+    await expect(page.locator(".deck-card .bracket-badge")).toHaveText(["4", "2"]);
+    await expect(page.locator(".deck-card").first().locator(".deck-suggest")).toHaveText(
       /\d+ suggested swaps? for bracket 3/,
     );
     await expect(
@@ -240,7 +240,7 @@ test.describe("static site", () => {
     ];
     await expect.poll(() => ahead.filter((u) => requested.map(own).includes(u))).toEqual(ahead);
     const before = requested.length;
-    await page.locator(".deck-card").last().locator(".deck-card-body").click({ force: true });
+    await page.locator(".deck-card").first().locator(".deck-card-body").click({ force: true });
     await expect(page.locator(".hero")).toBeVisible();
     const opened = requested.slice(before).map(own);
     for (const url of ahead) expect(opened).toContain(url);
@@ -891,7 +891,7 @@ test.describe("static site", () => {
     page,
   }) => {
     await page.goto(STATIC_URL);
-    await expect(page.locator(".deck-card").first().locator(".deck-suggest")).toHaveCount(0);
+    await expect(page.locator(".deck-card").nth(1).locator(".deck-suggest")).toHaveCount(0);
 
     // Even a link to the optimized view lands on the deck as submitted.
     await page.goto(`${STATIC_URL}#/deck/${PRIVATE}/optimized`);
