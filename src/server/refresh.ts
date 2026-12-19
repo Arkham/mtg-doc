@@ -5,7 +5,13 @@
  * until the edits stop for a while, so a run of changes is worked out once, not once per change.
  */
 import { randomUUID } from "node:crypto";
-import type { ChatAnswer, DeckChange, DeckChanges, Report } from "../shared/types.ts";
+import type {
+  BracketReport,
+  ChatAnswer,
+  DeckChange,
+  DeckChanges,
+  Report,
+} from "../shared/types.ts";
 import { BRACKETS, assessBracket, flagsFor } from "./analysis/bracket.ts";
 import { type Deck, identityOf, mainInIdentity, toDecklist, toEntries } from "./analysis/deck.ts";
 import {
@@ -197,6 +203,18 @@ async function refreshed(
   return final;
 }
 
+/** The current rules' name, game length and Game Changer limit for a report's target bracket. */
+function bracketMeta(
+  target: BracketReport["target"],
+): Pick<BracketReport, "name" | "minTurns" | "gameChangerLimit"> {
+  const rules = BRACKETS[target];
+  return {
+    name: rules.name,
+    minTurns: rules.minTurns,
+    gameChangerLimit: rules.gameChangers === Infinity ? null : rules.gameChangers,
+  };
+}
+
 /** What Commander Spellbook says about a list: its bracket estimate and its combos, if known. */
 interface Checks {
   est: BracketEstimate | null;
@@ -236,6 +254,7 @@ export function restated(
       refreshBracketLists(
         {
           ...report.bracket,
+          ...bracketMeta(report.bracket.target),
           after: after.assessed!,
           ...(before ? { before: before.assessed! } : {}),
         },

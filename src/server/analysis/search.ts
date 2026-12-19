@@ -11,7 +11,7 @@ import type {
 import { type EdhrecData, edhrecKey } from "../sources/edhrec.ts";
 import { isBasicLand } from "../../shared/basics.ts";
 import type { CardFlags } from "../sources/spellbook.ts";
-import { BRACKETS, type BracketRules } from "./bracket.ts";
+import { BRACKETS, isPermanentFastMana, type BracketRules } from "./bracket.ts";
 import type { ScoredCard } from "./candidates.ts";
 import { type Deck, cardsIn, cloneDeck, countRoles, moveCard, totalPrice } from "./deck.ts";
 
@@ -203,11 +203,7 @@ export function buildSolverContext(opts: {
   const edh = { bracket: opts.edhBracket, all: opts.edhAll };
   const presentComboCards = new Set(opts.combosPresent.flatMap((c) => c.cards));
   // Two-card combos are what bracket rules restrict; only reward completing ones the bracket allows.
-  const comboAllowed = (c: Combo) => {
-    if (c.cards.length > 2 || rules.twoCardCombos === "any") return true;
-    if (rules.twoCardCombos === "none") return false;
-    return c.bracketTag !== "R";
-  };
+  const comboAllowed = (c: Combo) => c.cards.length > 2 || rules.twoCardCombos === "any";
   const oneAwayBonus = new Map<string, number>();
   const blockedByCombo = new Map<string, string>();
   for (const c of opts.oneAway.slice(0, 40)) {
@@ -239,6 +235,7 @@ export function buildSolverContext(opts: {
       opts.spellbookFlags.get(card.name) ?? opts.spellbookFlags.get(card.name.split(" // ")[0]);
     const flags: CardFlags = {
       gameChanger: card.gameChanger || Boolean(sf?.gameChanger),
+      permanentFastMana: isPermanentFastMana(card) || Boolean(sf?.permanentFastMana),
       massLandDenial: Boolean(sf?.massLandDenial),
       extraTurn: Boolean(sf?.extraTurn),
       banned: Boolean(sf?.banned),
@@ -366,7 +363,7 @@ export function makeViolation(opts: {
     if (f.massLandDenial && !rules.massLandDenial)
       return `mass land denial isn't allowed in bracket ${target}`;
     // How many of the deck's other cards (`out` aside) are flagged so; most candidates never ask.
-    const othersFlagged = (flag: "extraTurn" | "gameChanger") =>
+    const othersFlagged = (flag: "extraTurn" | "gameChanger" | "permanentFastMana") =>
       cardsIn(d).filter((c) => c.name !== out?.name && flagOf(c)[flag]).length;
     if (f.extraTurn && othersFlagged("extraTurn") + 1 > rules.extraTurnCards)
       return `extra turns are limited in bracket ${target}`;
@@ -378,6 +375,14 @@ export function makeViolation(opts: {
       return rules.gameChangers === 0
         ? `Game Changers aren't allowed in bracket ${target}`
         : `all ${rules.gameChangers} Game Changer slots are used`;
+    if (
+      f.gameChanger &&
+      f.permanentFastMana &&
+      othersFlagged("permanentFastMana") + 1 > rules.fastManaGameChangers
+    )
+      return rules.fastManaGameChangers === 0
+        ? `permanent fast mana isn't allowed in bracket ${target}`
+        : `all ${rules.fastManaGameChangers} fast-mana Game Changer slots are used`;
     return null;
   };
 }
@@ -419,16 +424,31 @@ export function solve(
 
   // Forced: anything that breaks the target bracket or colour identity goes first.
   const forcedOuts: { card: Card; reason: string }[] = [...extraForced];
-  const gcsInDeck = ctx.scored.filter((s) => s.flags.gameChanger).sort((a, b) => a.score - b.score);
-  const gcOver = Math.max(0, gcsInDeck.length - ctx.rules.gameChangers);
-  for (const s of gcsInDeck.slice(0, gcOver))
+  const gcsInDeck = ctx.scored.filter((s) => s.flags.gameChanger).sort((a, b) => b.score - a.score);
+  const kept = new Set<string>();
+  let keptFast = 0;
+  for (const s of gcsInDeck) {
+    if (kept.size >= ctx.rules.gameChangers) break;
+    if (s.flags.permanentFastMana && keptFast >= ctx.rules.fastManaGameChangers) continue;
+    kept.add(s.card.name);
+    if (s.flags.permanentFastMana) keptFast++;
+  }
+  for (const s of gcsInDeck) {
+    if (kept.has(s.card.name)) continue;
+    const fastBlocked =
+      s.flags.permanentFastMana &&
+      (ctx.rules.fastManaGameChangers === 0 || keptFast >= ctx.rules.fastManaGameChangers);
     forcedOuts.push({
       card: s.card,
-      reason:
-        ctx.rules.gameChangers === 0
+      reason: fastBlocked
+        ? ctx.rules.fastManaGameChangers === 0
+          ? `permanent fast mana; not allowed in bracket ${ctx.target}`
+          : `over the ${ctx.rules.fastManaGameChangers} fast-mana Game Changer limit`
+        : ctx.rules.gameChangers === 0
           ? `Game Changer; bracket ${ctx.target} allows none`
           : `over the ${ctx.rules.gameChangers} Game Changer limit`,
     });
+  }
   for (const s of ctx.scored) {
     if (s.offIdentity)
       forcedOuts.push({ card: s.card, reason: "outside the commander's color identity" });
@@ -515,7 +535,10 @@ export function solve(
         inDeck: deck.slots.some((d) => d.card.name === s.card.name),
       })),
     ...ctx.candidates
-      .filter((c) => c.flags.gameChanger)
+      .filter(
+        (c) =>
+          c.flags.gameChanger && (ctx.rules.fastManaGameChangers > 0 || !c.flags.permanentFastMana),
+      )
       .map((c) => ({ name: c.card.name, score: c.score, inDeck: used.has(c.card.name) })),
   ]
     .sort((a, b) => b.score - a.score)

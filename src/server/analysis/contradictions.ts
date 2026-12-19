@@ -1,6 +1,7 @@
 import type { Report } from "../../shared/types.ts";
 import { refsIn } from "../../shared/card-refs.ts";
 import { guideTexts, withGuideText } from "./play-guide.ts";
+import { BRACKETS } from "./bracket.ts";
 
 const GUIDE_DECK = { original: "the deck as submitted", optimized: "the suggested deck" } as const;
 
@@ -70,7 +71,7 @@ export function reportFacts(r: Report): string {
     `Combos in the deck as submitted: ${combos(r.original.combosPresent)}.`,
     `Combos in the suggested deck: ${combos(r.combosPresent)}.`,
     b &&
-      `Target bracket ${b.target} (${b.name}), tone ${b.tone}. The deck as submitted reads as bracket ${b.before.bracket}, Game Changers: ${b.before.gameChangers.join(", ") || "none"}. The suggested deck reads as bracket ${b.after.bracket}, Game Changers: ${b.after.gameChangers.join(", ") || "none"}${b.gameChangerLimit !== null ? ` (limit ${b.gameChangerLimit})` : ""}; checks: ${b.after.checks.map((c) => `${c.label} ${c.ok ? "ok" : "fails"} (${c.detail})`).join("; ")}.`,
+      `Target bracket ${b.target} (${BRACKETS[b.target].name}), tone ${b.tone}. The deck as submitted reads as bracket ${b.before.bracket}, Game Changers: ${b.before.gameChangers.join(", ") || "none"}. The suggested deck reads as bracket ${b.after.bracket}, Game Changers: ${b.after.gameChangers.join(", ") || "none"}${b.gameChangerLimit !== null ? ` (limit ${b.gameChangerLimit})` : ""}; checks: ${b.after.checks.map((c) => `${c.label} ${c.ok ? "ok" : "fails"} (${c.detail})`).join("; ")}.`,
     r.options.budgetTotal && `Total budget: $${r.options.budgetTotal}.`,
     r.options.budgetPerCard && `Budget per card: $${r.options.budgetPerCard}.`,
   ]

@@ -1,13 +1,13 @@
 # Nekusar, the Mindrazer: Commander deck report
 
-> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 7 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
+> **How to read this report.** Part 1 is the deck exactly as its owner submitted it: the cards they play today, with its stats, bracket, combos and synergies. Part 2 is what the mtg doc suggests changing: 14 optional swaps, what they would change, and the deck they would make. Nothing in Part 2 is in the deck yet: when asked what the deck plays, use Part 1.
 
 - Commander: Nekusar, the Mindrazer
-- Deck as submitted: 100 cards, about $290
-- Bracket as submitted: 3 (Upgraded)
-- Themes: Wheels, Draw Punishment, Group Slug, Discard Value
-- Generated: 2026-11-21T22:22:56.259Z with gpt-6.2-sol
-- EDHREC: https://edhrec.com/commanders/nekusar-the-mindrazer/upgraded (32,996 decks)
+- Deck as submitted: 100 cards, about $306
+- Bracket as submitted: 3 (Clash)
+- Themes: Wheels, Group Slug, Draw Punishment, Discard
+- Generated: 2026-12-19T10:44:26.064Z with accounts/fireworks/models/deepseek-v4p1-flash-1214
+- EDHREC: https://edhrec.com/commanders/nekusar-the-mindrazer/upgraded (33,870 decks)
 
 ## Part 1: The deck as submitted
 
@@ -88,13 +88,13 @@
 #### Enchantment (10)
 
 - 1 Sigil of Sleep {U}
+- 1 Waste Not {1}{B}
 - 1 Propaganda {2}{U}
 - 1 Rhystic Study {2}{U}
 - 1 Underworld Dreams {B}{B}{B}
 - 1 Collective Restraint {3}{U}
 - 1 Frozen Aether {3}{U}
 - 1 Manabarbs {3}{R}
-- 1 Helm of the Ghastlord {3}{U/B}
 - 1 Leyline of Punishment {2}{R}{R}
 - 1 Spiteful Visions {2}{B/R}{B/R}
 
@@ -124,71 +124,70 @@
 
 ### How to play
 
-This deck forces everyone to draw extra cards while Nekusar, the Mindrazer and every draw-punisher bleed the table dry. It wins by stacking those pain effects until opponents simply run out of life.
+This deck uses Nekusar, the Mindrazer and extra draws to drain the table while Propaganda effects slow attacks. It wins by turning mass draws and wheels into repeated damage.
 
 **Early game**
 
-- Land Sol Ring or Arcane Signet so Nekusar, the Mindrazer arrives early.
-- Drop Kederekt Parasite or Underworld Dreams to punish draws before your commander lands.
-- Prefer Command Tower and Exotic Orchard over lands that enter tapped.
+- Play Sol Ring or Arcane Signet to speed out Nekusar, the Mindrazer.
+- Use Kami of the Crescent Moon or Seizan, Perverter of Truth to start extra draws.
+- Drop Fate Unraveler or Underworld Dreams early to punish those draws.
 
 **Mid game**
 
-- Harmonic Prodigy doubles the punishing triggers of your wizard-shaped sources.
-- Teferi's Puzzle Box with Scrawling Crawler turns every draw step into steady life loss.
-- Hold Arcane Denial for real threats, since the extra cards it hands out hurt them too.
+- Cast Windfall after opponents build hands to trigger Nekusar, the Mindrazer.
+- Add Psychosis Crawler and Reliquary Tower so your own draws hurt them.
+- Use Propaganda and Collective Restraint to slow attackers while you ping.
 
 **Late game**
 
-- Fire a large Prosperity or Minds Aglow to close the game in one burst.
-- Psychosis Crawler alongside Nekusar, the Mindrazer means each drawn card bleeds everyone.
-- Torbran, Thane of Red Fell turns every single-point ping into a much bigger hit.
+- Stack Underworld Dreams, Fate Unraveler, and Spiteful Visions to close games.
+- Finish with Molten Disaster or Decree of Pain after opponents are low.
+- Protect key pieces with Swiftfoot Boots or Lightning Greaves.
 
 **How it wins**
 
-- Drain the table with Nekusar, the Mindrazer backed by Underworld Dreams and Fate Unraveler.
-- Niv-Mizzet, the Firemind enchanted by Helm of the Ghastlord draws forever and kills everyone.
-- A huge Blue Sun's Zenith or Prosperity with Psychosis Crawler out finishes the table.
+- Damage from Nekusar, the Mindrazer plus draw punishers wins through repeated draws.
+- Psychosis Crawler converts your hand size into opponent life loss.
+- Windfall and Whispering Madness refill hands and trigger mass damage.
 
 **Key cards**
 
-- Nekusar, the Mindrazer: Your commander turns every opponent draw into damage.
-- Underworld Dreams: Cheap, sticky punishment for every card they draw.
-- Spiteful Visions: Extra draws for everyone, pain for each of them.
-- Prosperity: Converts a pile of mana into lethal draw triggers.
-- Swiftfoot Boots: Keeps your commander alive and swinging immediately.
-- Manabarbs: Taxes every tapped land, especially opponents tapping out.
+- Nekusar, the Mindrazer: Commander; turns extra cards into damage.
+- Windfall: Refills hands and triggers punishment together.
+- Underworld Dreams: Punishes opponent card gains repeatedly.
+- Psychosis Crawler: Turns your hand size into opponent life loss.
+- Reliquary Tower: Keeps your large hand after discard effects.
 
-**Mulligan:** Keep three lands, one mana rock, and either Nekusar, the Mindrazer or a cheap draw-punisher.
+**Mulligan:** Keep ramp, a draw punisher, and lands for Nekusar, the Mindrazer.
 
 **Watch out for**
 
-- Manabarbs hits you too, so tap lands carefully once it resolves.
-- Opponents will save removal for Underworld Dreams and Spiteful Visions.
-- You hand out cards freely, so fast aggressive decks may race your engine.
+- Opponents may remove Nekusar, the Mindrazer; keep Swiftfoot Boots or Lightning Greaves ready.
+- Your extra draws can help opponents; use Reliquary Tower and selective timing.
+- Opponents will attack your enchantments; hold Crosis's Charm for answers.
 
 ### Stats
 
 | | Value |
 |---|---|
 | Cards | 100 |
-| Price | $290 |
+| Price | $306 |
 | Lands | 36 (recommended 36) |
-| Average mana value of spells | 3.03 |
+| Average mana value of spells | 3 |
 | Ramp pieces | 9 |
 | Lands that enter tapped | 9 |
 | Sources of U | 24 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Wayfarer's Bauble; target 21) |
 | Sources of B | 23 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Wayfarer's Bauble; target 21) |
 | Sources of R | 21 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Wayfarer's Bauble; target 21) |
-| Mulligan rate | 21.4% |
-| Land drop on turn 2 | 99.6% |
-| Land drop on turn 3 | 89.2% |
-| Land drop on turn 4 | 72% |
-| Land drop on turn 5 | 52.9% |
-| Commander cast on curve | 60.4% |
-| All colors by turn 3 | 85.6% |
+| Mulligan rate | 21.8% |
+| Land drop on turn 2 | 99.7% |
+| Land drop on turn 3 | 89.1% |
+| Land drop on turn 4 | 71.6% |
+| Land drop on turn 5 | 53% |
+| Commander cast on curve | 59.9% |
+| All colors by turn 3 | 86.4% |
 | Mana available on turn 4 | 4.38 |
-| Mana screw (under 3 lands on turn 4) | 6.8% |
+| Mana screw (under 3 lands on turn 4) | 6.7% |
 | Flood (10+ lands seen by turn 7) | 0.4% |
 | Role: land | 36 |
 | Role: ramp | 9 (target 10) |
@@ -211,22 +210,22 @@ Lands that only make colorless: Mikokoro, Center of the Sea, Reliquary Tower
 
 Goldfish numbers come from 10,000 solo games with a free mulligan and greedy land and ramp plays.
 
-### Bracket 3: Upgraded
+### Bracket 3: Clash
 
-Power 38 of 100. Bracket 3 games are expected to last at least 6 turns.
+Power 30 of 100. Bracket 3 games are expected to last at least 7 turns.
 
 Checked against the rules of bracket 3:
 
 - ✅ **Game Changers:** 1 of 3 allowed
+- ✅ **Fast-mana Game Changers:** none allowed
 - ✅ **Mass land denial:** none
 - ✅ **Extra turns:** none
-- ✅ **Two-card combos:** only late-game ones
+- ✅ **Two-card combos:** none
 - Game Changers: Rhystic Study
-- Two-card combo: Niv-Mizzet, the Firemind + Helm of the Ghastlord (0.2% of games assembled before turn 6)
 
 ### Combos in the deck
 
-- [Niv-Mizzet, the Firemind + Helm of the Ghastlord](https://commanderspellbook.com/combo/384-4971/): Infinite card draw, Infinite draw triggers, Near-infinite damage
+None found.
 
 ### Combos one card away
 
@@ -234,8 +233,8 @@ Checked against the rules of bracket 3:
 - Add **Tidespout Tyrant** to complete [Tidespout Tyrant + Sol Ring](https://commanderspellbook.com/combo/542-5034/): Infinite colorless mana, Infinite storm count
 - Add **Peer into the Abyss** to complete [Peer into the Abyss + Underworld Dreams](https://commanderspellbook.com/combo/1561-2720/): Target opponent loses the game
 - Add **Peer into the Abyss** to complete [Psychosis Crawler + Peer into the Abyss](https://commanderspellbook.com/combo/1561-2384/): Near-infinite lifeloss, Near-infinite card draw, Near-infinite draw triggers
-- Add **Curiosity** to complete [Niv-Mizzet, the Firemind + Curiosity](https://commanderspellbook.com/combo/1089-4971/): Infinite card draw, Infinite draw triggers, Near-infinite damage
-- Add **Niv-Mizzet, Visionary** to complete [Niv-Mizzet, the Firemind + Niv-Mizzet, Visionary](https://commanderspellbook.com/combo/4971-6092/): Near-infinite damage, Infinite card draw, Infinite draw triggers
+- Add **Curiosity** to complete [Curiosity + Niv-Mizzet, the Firemind](https://commanderspellbook.com/combo/1089-4971/): Infinite card draw, Infinite draw triggers, Near-infinite damage
+- Add **Niv-Mizzet, Visionary** to complete [Niv-Mizzet, Visionary + Niv-Mizzet, the Firemind](https://commanderspellbook.com/combo/4971-6092/): Near-infinite damage, Infinite card draw, Infinite draw triggers
 - Add **Peer into the Abyss** to complete [Razorkin Needlehead + Peer into the Abyss](https://commanderspellbook.com/combo/1561-5919/): Near-infinite damage to one opponent, Near-infinite draw triggers for target opponent, Near-infinite card draw for target opponent, Near-infinite lifeloss for target opponent
 - Add **Peer into the Abyss** to complete [Nekusar, the Mindrazer + Peer into the Abyss](https://commanderspellbook.com/combo/1561-1972/): Near-infinite card draw for target opponent, Near-infinite damage to one opponent, Near-infinite draw triggers for target opponent, Target opponent loses the game
 - Add **Peer into the Abyss** to complete [Ob Nixilis, the Hate-Twisted + Peer into the Abyss](https://commanderspellbook.com/combo/1561-5165/): Target player loses the game
@@ -243,166 +242,174 @@ Checked against the rules of bracket 3:
 
 ### Synergies
 
-- **Every Point Pays** (Nekusar, the Mindrazer + Ob Nixilis, Captive Kingpin + Psychosis Crawler + Prosperity): Every card an opponent draws from Prosperity produces a separate 1-damage trigger from Nekusar, the Mindrazer, growing Ob Nixilis, Captive Kingpin and exiling a card you can play. Each card you draw also triggers Psychosis Crawler, and its simultaneous 1-life loss across all opponents triggers Ob Nixilis, Captive Kingpin once per card you draw.
-- **Wheel on Demand** (Nekusar, the Mindrazer + Jace's Archivist + Swiftfoot Boots): Swiftfoot Boots gives Jace's Archivist haste to activate immediately and hexproof to help keep the repeatable wheel online. Nekusar, the Mindrazer turns each opponent's refill into damage.
-- **The Box Keeps Billing** (Nekusar, the Mindrazer + Scrawling Crawler + Teferi's Puzzle Box): Scrawling Crawler adds a card to each player's hand on your upkeep, giving Teferi's Puzzle Box another card to replace if they hold onto it. When both abilities trigger, resolve Nekusar, the Mindrazer first so that extra card also gets replaced; every opponent draw costs them 1 damage and 1 life.
-- **Draw, Ping, Bounce** (Razorkin Needlehead + Sigil of Sleep + Scrawling Crawler): Enchant Razorkin Needlehead with Sigil of Sleep so its damage can bounce a creature every time that creature's controller draws. Scrawling Crawler gives you a round of bounce triggers on your upkeep while adding its own life loss.
-- **Nobody Draws for Free** (Nekusar, the Mindrazer + Scrawling Crawler + Psychosis Crawler): Scrawling Crawler makes everyone draw on your upkeep, and Nekusar, the Mindrazer gives everyone another card on their own draw step. Psychosis Crawler turns your draws into life loss for every opponent, while the other two punish each opponent for their own draws.
-- **Ramp Without the Burn** (Manabarbs + Darksteel Ingot): Manabarbs punishes every player who taps lands for mana, but Darksteel Ingot and the deck's other mana rocks let you develop your mana without ever tapping a land, so you keep casting wheels and pingers while opponents bleed for theirs.
-- **Triple Tap Tax** (Manabarbs + Torbran, Thane of Red Fell): Torbran, Thane of Red Fell turns each Manabarbs trigger into a much harsher punishment, so opponents are squeezed hard every time they tap a land for mana to cast spells or pay attack taxes.
-- **Pay to Attack, Bleed to Tap** (Manabarbs + Propaganda + Collective Restraint): Propaganda and Collective Restraint force attackers to spend mana, and every land tapped to pay that tax bleeds them through Manabarbs, so opponents are damned whether they attack or not.
-- **Indestructible Metalcraft** (Darksteel Ingot + Molten Psyche + Starstorm): Darksteel Ingot survives your own Starstorm and other sweepers, keeping your artifact count high so Molten Psyche reliably hits metalcraft and burns the table alongside each wheel.
-- **Parasite's Red Rider** (Kederekt Parasite + Nekusar, the Mindrazer): Nekusar, the Mindrazer is a red permanent that turns on Kederekt Parasite, so every extra card an opponent draws during their draw step triggers each damage dealer at once.
-- **Visions of Suffering** (Kederekt Parasite + Spiteful Visions): Spiteful Visions is a red permanent that enables Kederekt Parasite and adds an extra draw each draw step; each effect punishes every card drawn.
-- **Needle, Horror, Dreams** (Kederekt Parasite + Razorkin Needlehead + Underworld Dreams): Razorkin Needlehead provides the red permanent Kederekt Parasite needs, and with Underworld Dreams every opponent draw is punished by each of them.
-- **Crescent Moon Parasite** (Kederekt Parasite + Kami of the Crescent Moon + Nekusar, the Mindrazer): Kami of the Crescent Moon and Nekusar, the Mindrazer each add an extra draw to every draw step, and the latter is red to enable Kederekt Parasite; each opponent's draw step becomes a pile of damage triggers.
-- **Fetching Without the Burn** (Terramorphic Expanse + Manabarbs): Terramorphic Expanse is cracked for a land instead of being tapped to produce mana, so it never turns Manabarbs against you, and the land it finds arrives tapped, holding off your own payment even longer while opponents bleed for every land they tap.
-- **Basic Types Make the Tax Bite** (Terramorphic Expanse + Collective Restraint + Propaganda): Terramorphic Expanse searches out basic lands, whose land types count toward the payment Collective Restraint demands, and Propaganda stacks on top so attackers must pay for both while Nekusar, the Mindrazer keeps pinging.
-- **Double Red Made Easy** (Izzet Guildgate + Terramorphic Expanse + Torbran, Thane of Red Fell + Nekusar, the Mindrazer): Izzet Guildgate plus a red basic found by Terramorphic Expanse cover the steep red cost of Torbran, Thane of Red Fell, whose boost makes every draw that Nekusar, the Mindrazer punishes hurt more.
-- **Counter Feeds the Punishment** (Arcane Denial + Nekusar, the Mindrazer): Arcane Denial turns a counter into extra opponent draws, so Nekusar, the Mindrazer pings that opponent for each card and your delayed draw can trigger your own draw-payoffs.
-- **Cheap Removal, Free Ping** (Baleful Mastery + Nekusar, the Mindrazer + Ob Nixilis, Captive Kingpin): Paying the alternate cost of Baleful Mastery exiles a threat while making an opponent draw; that draw becomes a Nekusar, the Mindrazer ping that satisfies Ob Nixilis, Captive Kingpin and exiles a card.
-- **Asymmetric Disaster** (Molten Disaster + Torbran, Thane of Red Fell): Kicked Molten Disaster has split second, and Torbran, Thane of Red Fell makes its damage to opponents and their creatures larger while leaving your side alone.
+- **Mass Discard Into Nekusar Damage** (Nekusar, the Mindrazer + Windfall + Whispering Madness + Jace's Archivist): Nekusar, the Mindrazer turns the mass discard-and-draw effects of Windfall, Whispering Madness, and Jace's Archivist into repeated damage against opponents.
+- **Exact-Life Ob Nixilis Engine** (Ob Nixilis, Captive Kingpin + Nekusar, the Mindrazer + Underworld Dreams + Fate Unraveler): Nekusar, the Mindrazer, Underworld Dreams, and Fate Unraveler each make opponents lose exactly one life per draw, triggering Ob Nixilis, Captive Kingpin to grow and exile cards.
+- **Puzzle Box Burn** (Niv-Mizzet, the Firemind + Teferi's Puzzle Box + Nekusar, the Mindrazer): Teferi's Puzzle Box forces large draws that feed Nekusar, the Mindrazer and Niv-Mizzet, the Firemind, turning both players' draw steps into damage.
+- **Crawler Hand-Size Payoff** (Psychosis Crawler + Nekusar, the Mindrazer + Windfall + Reliquary Tower): Windfall refills hands while Nekusar, the Mindrazer and Psychosis Crawler punish the draws, and Reliquary Tower keeps Psychosis Crawler large.
+- **Protected Bounce Vampire** (Vampire Nighthawk + Sigil of Sleep + Swiftfoot Boots): Swiftfoot Boots protects the carrier, while Vampire Nighthawk plus Sigil of Sleep repeatedly bounces blockers and lifelink pads your life total.
+- **Asymmetric Red Wipe** (Molten Disaster + Torbran, Thane of Red Fell): Torbran, Thane of Red Fell increases the damage Molten Disaster deals to each opponent's creature, letting it clear opposing boards while your own creatures survive.
+- **Kite-Fueled Wheel Damage** (Journeyer's Kite + Windfall + Nekusar, the Mindrazer): Journeyer's Kite adds a land to your hand without drawing, increasing your hand size before Windfall; if your hand is the largest, opponents draw more cards and Nekusar, the Mindrazer deals more damage.
+- **Kite Metalcraft Redraw** (Journeyer's Kite + Molten Psyche + Nekusar, the Mindrazer): Journeyer's Kite is an extra artifact for metalcraft and puts an extra card in hand for Molten Psyche; with metalcraft active, the redraw damages opponents and Nekusar, the Mindrazer taxes each card they draw.
+- **Magus Wheel Resource Burst** (Waste Not + Magus of the Wheel + Nekusar, the Mindrazer): Magus of the Wheel empties every hand and refills it, so Waste Not turns the discarded cards into tokens, mana, and cards while Nekusar, the Mindrazer punishes the refill.
 
 ## Part 2: The doc's suggestions (not in the deck yet)
 
-These are optional changes to the deck in Part 1, aiming for bracket 3 (Upgraded), balanced tone. Making all of them gives the suggested decklist at the end of this part.
+These are optional changes to the deck in Part 1, aiming for bracket 3 (Clash), balanced tone. Making all of them gives the suggested decklist at the end of this part.
 
 ### Strategy
 
-This is a Bracket 3 build with two Game Changers, no mass land denial, no extra turns, and only a late-game two-card combo; it aims to close from turn six onward through accumulated pressure rather than a fast combo.
+The deck now reads as the clash bracket with a reasonable game-changer count and no infinite loops.
 
 ### How to play the suggested deck
 
-This is a Nekusar draw-punishment deck: you force everyone to draw extra cards while Nekusar, the Mindrazer and friends bleed them for each one. You win by stacking those pings and wheel effects until the table dies.
+This deck punishes every card opponents draw, using wheels and forced draws to drain the whole table. It wins by stacking damage-on-draw effects around Nekusar, the Mindrazer and finishing with big hand payoffs.
 
 **Early game**
 
-- Ramp with Sol Ring and Arcane Signet so Nekusar, the Mindrazer arrives ahead of schedule.
-- Deploy Kederekt Parasite or Underworld Dreams early to tax every draw immediately.
-- Nightscape Familiar and Talisman of Creativity make your blue and red spells cheaper.
+- Play Sol Ring or Arcane Signet to ramp into Nekusar, the Mindrazer quickly.
+- Fevered Visions and Kami of the Crescent Moon begin the pain early.
+- Nightscape Familiar makes your blue and red spells cheaper while blocking early.
 
 **Mid game**
 
-- Cast Nekusar, the Mindrazer, then follow with Windfall to punish full hands.
-- Waste Not converts their forced discards into black mana and Zombie tokens.
-- Teferi's Puzzle Box rewrites every draw step and retriggers all your punishers.
+- Resolve Underworld Dreams or Fate Unraveler so opposing draws hurt twice.
+- Windfall and Whispering Madness refill hands and trigger your damage enchantments at once.
+- Waste Not turns forced discards into mana, Zombies, and extra cards.
 
 **Late game**
 
-- Psychosis Crawler and Spiteful Visions drain the whole table as cards flow.
-- Molten Psyche with three artifacts deals massive damage right after a wheel.
-- Torbran, Thane of Red Fell makes every point of your red ping hit harder.
+- Forced Fruition turns every opposing spell into a huge, painful burst of draws.
+- Teferi's Puzzle Box with Niv-Mizzet, the Firemind burns for every card drawn.
+- Torbran, Thane of Red Fell turns your pinging into a fast clock.
 
 **How it wins**
 
-- Nekusar, the Mindrazer plus Underworld Dreams and forced draws kills everyone.
-- Niv-Mizzet, the Firemind enchanted by Helm of the Ghastlord draws your deck infinitely.
-- Blue Sun's Zenith forces enormous draws that each ping through Nekusar, the Mindrazer.
+- Nekusar, the Mindrazer plus Underworld Dreams and friends drains opponents while they draw.
+- Psychosis Crawler grows huge and drains the table through big wheels like Windfall.
+- Ob Nixilis, Captive Kingpin turns each exact-life ping into counters and exiled cards.
 
 **Key cards**
 
-- Nekusar, the Mindrazer: Your engine; every opponent draw deals one damage.
-- Waste Not: Turns wheel discards into mana and Zombie tokens.
-- Windfall: Refills hands so punishers trigger many times at once.
-- Torbran, Thane of Red Fell: Turns each one-damage ping into three damage.
-- Manabarbs: Punishes opponents for tapping lands to answer you.
-- Helm of the Ghastlord: With Niv-Mizzet, the Firemind it draws your deck.
+- Nekusar, the Mindrazer: Commander; forces extra draws and punishes every one.
+- Windfall: Empty hands then refill them, triggering your whole engine.
+- Waste Not: Converts forced discards into mana, Zombies, and cards.
+- Underworld Dreams: Adds damage to every single opponent draw.
+- Teferi's Puzzle Box: Churns hands into fresh cards on every draw step.
+- Reliquary Tower: Lets you keep the enormous hands wheels reward you with.
 
-**Mulligan:** Keep three lands, a mana rock, and one draw-punisher like Underworld Dreams.
+**Mulligan:** Keep hands with lands plus a cheap pain effect like Fevered Visions or Kami of the Crescent Moon.
 
 **Watch out for**
 
-- Cards like Spiteful Visions and Manabarbs also hurt you and your lands.
-- Wheels hand opponents fresh answers, so hold Cyclonic Rift for their turn.
-- Fast aggro can race you before engines matter; Propaganda slows them down.
+- Your extra draws feed opponents, so expect their hands and answers to grow.
+- Opponents will kill Nekusar, the Mindrazer fast, so keep Swiftfoot Boots handy.
+- You can deck yourself with all the forced draws, so watch your library.
 
-### Suggested swaps (7)
+### Suggested swaps (14)
 
 | # | Cut | Add | Category | Why |
 |---|---|---|---|---|
-| 1 | Decree of Pain | Cyclonic Rift | interaction | Cyclonic Rift answers an urgent nonland permanent for two mana or clears opposing blockers and engines at seven without touching your own board. Overloading it also puts cards back into opponents’ hands for your next wheel, while Decree of Pain can wipe out your own damage engines. |
-| 2 | Frozen Aether | Talisman of Creativity | ramp | Talisman of Creativity accelerates your commander and helps cover the deck’s blue and red requirements. Frozen Aether slows opponents down but doesn’t help you get an engine online or leave mana open to protect it. |
-| 3 | Leyline of Punishment | Waste Not | synergy | Waste Not makes the discard half of your wheels productive, turning opposing cards into mana, Zombies, or cards of your own. It contributes in more games than Leyline of Punishment, which mainly matters against lifegain and damage prevention. |
-| 4 | Nivix Guildmage | Wheel and Deal | draw | Wheel and Deal lets you hold up interaction and then wheel opponents at instant speed. It delivers a burst of draw and discard triggers where Nivix Guildmage asks for repeated mana just to filter your own cards. |
-| 5 | Dimir Guildgate | Watery Grave | mana | Watery Grave keeps both colors from Dimir Guildgate but can enter untapped when you need to deploy a payoff or answer a spell on curve. The option to pay two life is worth having in a deck that needs all three colors and often wants mana left over. |
-| 6 | Akoum Refuge | Reflecting Pool | mana | Akoum Refuge always enters tapped; Reflecting Pool enters untapped and can make blue, black, or red if another land you control could produce that color. |
-| 7 | Izzet Boilerworks | Steam Vents | mana | Izzet Boilerworks always enters tapped; Steam Vents makes red or blue and can enter untapped if you pay two life, helping red, which is short. |
+| 1 | Decree of Pain | Dark Deal | synergy | Decree of Pain is too slow for this shell; Dark Deal wheels hands and triggers Nekusar, the Mindrazer and discard payoffs at a much lower cost. |
+| 2 | Collective Restraint | Orcish Bowmasters | synergy | Collective Restraint is a defensive card that doesn't advance the damage plan; Orcish Bowmasters punishes opponents for drawing and adds removal. |
+| 3 | Frozen Aether | Thought Vessel | ramp | Frozen Aether doesn't advance the damage plan; Thought Vessel ramps and removes hand size limits, which matters with all the forced draw. |
+| 4 | Manabarbs | Fevered Visions | synergy | Manabarbs hurts us as much as opponents; Fevered Visions gives opponents extra draws that Nekusar, the Mindrazer punishes and deals damage on its own. |
+| 5 | Nivix Guildmage | Forced Fruition | synergy | Nivix Guildmage is a weak body; Forced Fruition floods opponents' hands, maximizing damage from Nekusar, the Mindrazer and other draw punishers. |
+| 6 | Mnemonic Wall | Phyrexian Tyranny | synergy | Mnemonic Wall is a slow recursion piece; Phyrexian Tyranny taxes every draw and works with the forced-draw plan. |
+| 7 | Sudden Spoiling | Wheel and Deal | synergy | Sudden Spoiling is a reactive trick; Wheel and Deal is an instant-speed wheel that triggers Nekusar, the Mindrazer and discard payoffs. |
+| 8 | Akoum Refuge | Blood Crypt | mana | Akoum Refuge enters tapped and slows the mana; Blood Crypt provides the same colors untapped for smoother early plays. |
+| 9 | Wild Ricochet | Megrim | synergy | Wild Ricochet is too situational; Megrim turns wheel and discard effects into direct damage. |
+| 10 | Blue Sun's Zenith | Liliana's Caress | mana | Blue Sun's Zenith strains the blue mana; Liliana's Caress is a cheap discard punisher that pairs with the wheel package. |
+| 11 | Dimir Guildgate | Watery Grave | mana | Dimir Guildgate always enters tapped; Watery Grave makes black and blue untapped. |
+| 12 | Izzet Boilerworks | Steam Vents | mana | Izzet Boilerworks always enters tapped; Steam Vents makes red and blue untapped. |
+| 13 | Izzet Guildgate | Sulfur Falls | mana | Izzet Guildgate always enters tapped; Sulfur Falls makes red and blue untapped. |
+| 14 | Rakdos Carnarium | Dragonskull Summit | mana | Rakdos Carnarium always enters tapped; Dragonskull Summit makes black and red untapped. |
 
 Other cards that could take the same slot:
 
-- Instead of Cyclonic Rift: Howling Mine
-- Instead of Talisman of Creativity: Thought Vessel, Peer into the Abyss
-- Instead of Waste Not: Sheoldred, the Apocalypse
-- Instead of Wheel and Deal: Forced Fruition, Stormfist Crusader
+- Instead of Blood Crypt: Geier Reach Sanitarium
+- Instead of Megrim: Font of Mythos, Counterspell
+- Instead of Liliana's Caress: Font of Mythos, Counterspell, Phyresis
 
 ### More land swaps to consider
 
-- Cut Island, Add City of Brass: You have plenty of blue sources; City of Brass makes black and red and blue untapped, helping black and red, which are short.
-- Cut Island, Add Sulfur Falls: You have plenty of blue sources; Sulfur Falls makes red and blue untapped, helping red, which is short.
-- Cut Island, Add Shivan Reef: You have plenty of blue sources; Shivan Reef makes red and blue untapped, helping red, which is short.
+- Cut Crumbling Necropolis, Add City of Brass: Crumbling Necropolis always enters tapped; City of Brass makes black and red and blue untapped.
+- Cut Vivid Creek, Add Shivan Reef: Vivid Creek always enters tapped; Shivan Reef makes red and blue untapped.
+- Cut Vivid Marsh, Add Mana Confluence: Vivid Marsh always enters tapped; Mana Confluence makes black and red and blue untapped.
 
 ### What the swaps change
 
 | | Deck as submitted | With the swaps |
 |---|---|---|
 | Bracket | 3 | 3 |
-| Power (0-100) | 38 | 44 |
+| Power (0-100) | 30 | 37 |
 | Cards | 100 | 100 |
-| Price | $290 | $369 |
+| Price | $306 | $386 |
 | Lands | 36 (recommended 36) | 36 (recommended 36) |
-| Average mana value of spells | 3.03 | 2.9 |
+| Average mana value of spells | 3 | 2.86 |
 | Ramp pieces | 9 | 10 |
-| Lands that enter tapped | 9 | 6 |
-| Sources of U | 24 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Wayfarer's Bauble; target 21) | 26 (21 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Talisman of Creativity, Wayfarer's Bauble; target 21) |
+| Lands that enter tapped | 9 | 4 |
+| Sources of U | 24 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Wayfarer's Bauble; target 21) | 24 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Izzet Signet, Wayfarer's Bauble; target 17) |
 | Sources of B | 23 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Wayfarer's Bauble; target 21) | 23 (20 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Dimir Signet, Wayfarer's Bauble; target 21) |
-| Sources of R | 21 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Wayfarer's Bauble; target 21) | 22 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Talisman of Creativity, Wayfarer's Bauble; target 21) |
-| Mulligan rate | 21.4% | 20.5% |
-| Land drop on turn 2 | 99.6% | 99.7% |
-| Land drop on turn 3 | 89.2% | 89% |
-| Land drop on turn 4 | 72% | 71.7% |
-| Land drop on turn 5 | 52.9% | 52.4% |
-| Commander cast on curve | 60.4% | 66.5% |
-| All colors by turn 3 | 85.6% | 88.8% |
-| Mana available on turn 4 | 4.38 | 4.47 |
-| Mana screw (under 3 lands on turn 4) | 6.8% | 6.9% |
+| Sources of R | 21 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Wayfarer's Bauble; target 21) | 21 (18 lands, Arcane Signet, Burnished Hart, Darksteel Ingot, Izzet Signet, Wayfarer's Bauble; target 21) |
+| Mulligan rate | 21.8% | 21.4% |
+| Land drop on turn 2 | 99.7% | 99.8% |
+| Land drop on turn 3 | 89.1% | 89.4% |
+| Land drop on turn 4 | 71.6% | 71.9% |
+| Land drop on turn 5 | 53% | 53.3% |
+| Commander cast on curve | 59.9% | 69.2% |
+| All colors by turn 3 | 86.4% | 88.3% |
+| Mana available on turn 4 | 4.38 | 4.49 |
+| Mana screw (under 3 lands on turn 4) | 6.7% | 6.4% |
 | Flood (10+ lands seen by turn 7) | 0.4% | 0.4% |
 | Role: land | 36 | 36 |
 | Role: ramp | 9 (target 10) | 10 (target 10) |
-| Role: draw | 32 (target 10) | 32 (target 10) |
+| Role: draw | 32 (target 10) | 34 (target 10) |
 | Role: removal | 6 (target 8) | 7 (target 8) |
 | Role: wipe | 2 (target 2) | 1 (target 2) |
 | Role: counter | 2 (target 0) | 2 (target 0) |
 | Role: tutor | 0 (target 0) | 0 (target 0) |
 | Role: protection | 2 (target 3) | 2 (target 3) |
-| Role: recursion | 1 (target 2) | 1 (target 2) |
+| Role: recursion | 1 (target 2) | 0 (target 2) |
 | Role: wincon | 1 | 1 |
 | Role: other | 16 | 14 |
 
-- ⚠️ After the swaps: 6 lands enter tapped unconditionally; aim for 4 or fewer.
 - ⚠️ After the swaps: 2 colorless-only lands strain a 3-color mana base.
 
 ### Bracket after the swaps: 3
 
-Power 44 of 100, mid in bracket 3 (Upgraded).
+Power 37 of 100, low in bracket 3 (Clash).
 
 Checked against the rules of bracket 3:
 
 - ✅ **Game Changers:** 2 of 3 allowed
+- ✅ **Fast-mana Game Changers:** none allowed
 - ✅ **Mass land denial:** none
 - ✅ **Extra turns:** none
-- ✅ **Two-card combos:** only late-game ones
-- Game Changers: Cyclonic Rift, Rhystic Study
-- Two-card combo: Niv-Mizzet, the Firemind + Helm of the Ghastlord (0.1% of games assembled before turn 6)
+- ✅ **Two-card combos:** none
+- Game Changers: Orcish Bowmasters, Rhystic Study
 
 ### Strong cards skipped to stay in the bracket
 
-- Kefka, Court Mage // Kefka, Ruler of Ruin: completes Kefka, Court Mage // Kefka, Ruler of Ruin + Psychosis Crawler, a two-card combo bracket 3 doesn't allow
+- Peer into the Abyss: completes Peer into the Abyss + Underworld Dreams, a two-card combo bracket 3 doesn't allow
+- Curiosity: completes Curiosity + Niv-Mizzet, the Firemind, a two-card combo bracket 3 doesn't allow
+- Ancient Tomb: permanent fast mana isn't allowed in bracket 3
+- Chrome Mox: permanent fast mana isn't allowed in bracket 3
+- Notion Thief: completes Notion Thief + Teferi's Puzzle Box, a two-card combo bracket 3 doesn't allow
+- Mana Vault: permanent fast mana isn't allowed in bracket 3
+- Mox Diamond: permanent fast mana isn't allowed in bracket 3
+- Mox Opal: permanent fast mana isn't allowed in bracket 3
+
+### New combos one card away
+
+- Add **Peer into the Abyss** to complete [Orcish Bowmasters + Peer into the Abyss](https://commanderspellbook.com/combo/1561-3862/): Infinite +1/+1 counters on a creature, Near-infinite card draw for target opponent, Near-infinite damage, Near-infinite draw triggers for target opponent, Target opponent loses the game
 
 ### Synergies the swaps add
 
-- **Discard Pays, Drawing Hurts** (Nekusar, the Mindrazer + Waste Not + Wheel and Deal): Wheel and Deal turns the chosen opponents' discards into creatures, mana, or cards through Waste Not, then gives each of those opponents seven draws to trigger Nekusar, the Mindrazer. You get those payoffs at instant speed, though you also discard your own hand.
-- **Bounce, Then Bin** (Cyclonic Rift + Windfall + Nekusar, the Mindrazer): Overload Cyclonic Rift before your turn to return opposing nonland permanents to hand, then cast Windfall to make opponents discard them before they can rebuild. The swollen hands can raise the draw count for everyone, turning the reset into a burst of damage from Nekusar, the Mindrazer.
-- **Helm Turns Nekusar Rack** (Nekusar, the Mindrazer + Helm of the Ghastlord + Waste Not): Helm of the Ghastlord on Nekusar, the Mindrazer makes each draw-ping also draw you a card and force that opponent to discard; Waste Not turns those discards into mana, creatures, or more cards.
+- **Discard Tax Engine** (Waste Not + Megrim + Liliana's Caress + Windfall): Waste Not converts opponent discards from Windfall into mana, tokens, and cards, while Megrim and Liliana's Caress add direct damage.
+- **Forced Fruition Overload** (Forced Fruition + Nekusar, the Mindrazer + Orcish Bowmasters + Ob Nixilis, Captive Kingpin): Forced Fruition makes opponents draw heavily on each spell, triggering Nekusar, the Mindrazer and Orcish Bowmasters repeatedly while Ob Nixilis, Captive Kingpin converts the single-life losses into cards and counters.
+- **Dark Deal Discard-to-Draw Engine** (Waste Not + Dark Deal + Nekusar, the Mindrazer): Dark Deal makes opponents discard their hands before drawing fewer cards, so Waste Not converts the discards into resources and Nekusar, the Mindrazer punishes the draws.
+- **Wheel and Deal Value Burn** (Waste Not + Wheel and Deal + Nekusar, the Mindrazer): Wheel and Deal can force only opponents to discard and refill, giving Waste Not discard value and Nekusar, the Mindrazer draw damage in one shot.
+- **Whispering Madness Bowmasters** (Waste Not + Whispering Madness + Orcish Bowmasters): Whispering Madness forces opponents to discard into Waste Not and then draw a fresh hand, which Orcish Bowmasters punishes repeatedly while amassing an army.
 
 ### Suggested decklist (100 cards)
 
@@ -414,6 +421,7 @@ Checked against the rules of bracket 3:
 
 - 1 Kederekt Parasite {B}
 - 1 Nightscape Familiar {1}{B}
+- 1 Orcish Bowmasters {1}{B} _(new)_
 - 1 Harmonic Prodigy {1}{R}
 - 1 Kami of the Crescent Moon {U}{U}
 - 1 Razorkin Needlehead {R}{R}
@@ -427,7 +435,6 @@ Checked against the rules of bracket 3:
 - 1 Ob Nixilis, Captive Kingpin {2}{B}{R}
 - 1 Torbran, Thane of Red Fell {1}{R}{R}{R}
 - 1 Psychosis Crawler {5}
-- 1 Mnemonic Wall {4}{U}
 - 1 Seizan, Perverter of Truth {3}{B}{B}
 - 1 Niv-Mizzet, the Firemind {2}{U}{U}{R}{R}
 
@@ -435,26 +442,23 @@ Checked against the rules of bracket 3:
 
 - 1 Ob Nixilis, the Hate-Twisted {3}{B}{B}
 
-#### Instant (11)
+#### Instant (7)
 
 - 1 Arcane Denial {1}{U}
-- 1 Cyclonic Rift {1}{U} _(new)_
 - 1 Terminate {B}{R}
 - 1 Mana Sculpt {1}{U}{U}
-- 1 Sudden Spoiling {1}{B}{B}
 - 1 Crosis's Charm {U}{B}{R}
 - 1 Wheel and Deal {3}{U} _(new)_
 - 1 Baleful Mastery {3}{B}
-- 1 Wild Ricochet {2}{R}{R}
 - 1 Starstorm {X}{R}{R}
-- 1 Blue Sun's Zenith {X}{U}{U}{U}
 
-#### Sorcery (11)
+#### Sorcery (12)
 
 - 1 Wheel of Fate
 - 1 Minds Aglow {U}
 - 1 Winds of Change {R}
 - 1 Windfall {2}{U}
+- 1 Dark Deal {2}{B} _(new)_
 - 1 Molten Psyche {1}{R}{R}
 - 1 Whispering Madness {2}{U}{B}
 - 1 Incendiary Command {3}{R}{R}
@@ -473,40 +477,43 @@ Checked against the rules of bracket 3:
 - 1 Journeyer's Kite {2}
 - 1 Lightning Greaves {2}
 - 1 Swiftfoot Boots {2}
-- 1 Talisman of Creativity {2} _(new)_
+- 1 Thought Vessel {2} _(new)_
 - 1 Darksteel Ingot {3}
 - 1 Temple Bell {3}
 - 1 Otherworld Atlas {4}
 - 1 Teferi's Puzzle Box {4}
 
-#### Enchantment (9)
+#### Enchantment (12)
 
 - 1 Sigil of Sleep {U}
-- 1 Waste Not {1}{B} _(new)_
+- 1 Liliana's Caress {1}{B} _(new)_
+- 1 Waste Not {1}{B}
 - 1 Propaganda {2}{U}
 - 1 Rhystic Study {2}{U}
+- 1 Megrim {2}{B} _(new)_
+- 1 Fevered Visions {1}{U}{R} _(new)_
 - 1 Underworld Dreams {B}{B}{B}
-- 1 Collective Restraint {3}{U}
-- 1 Manabarbs {3}{R}
-- 1 Helm of the Ghastlord {3}{U/B}
+- 1 Phyrexian Tyranny {U}{B}{R} _(new)_
+- 1 Leyline of Punishment {2}{R}{R}
 - 1 Spiteful Visions {2}{B/R}{B/R}
+- 1 Forced Fruition {4}{U}{U} _(new)_
 
 #### Land (36)
 
+- 1 Blood Crypt _(new)_
 - 1 Bojuka Bog
 - 1 Command Tower
 - 1 Crumbling Necropolis
+- 1 Dragonskull Summit _(new)_
 - 1 Evolving Wilds
 - 1 Exotic Orchard
 - 1 Grixis Panorama
-- 1 Izzet Guildgate
 - 1 Mikokoro, Center of the Sea
 - 1 Molten Slagheap
 - 1 Opal Palace
-- 1 Rakdos Carnarium
-- 1 Reflecting Pool _(new)_
 - 1 Reliquary Tower
 - 1 Steam Vents _(new)_
+- 1 Sulfur Falls _(new)_
 - 1 Terramorphic Expanse
 - 1 Vivid Creek
 - 1 Vivid Marsh
@@ -519,41 +526,49 @@ Cards marked _(new)_ are the ones the swaps add.
 
 ### Changes from chat
 
-- 2026-11-21 (made in the deck as submitted) “Swap: Insurrection → Scrawling Crawler”: −Insurrection, +Scrawling Crawler
-- 2026-11-21 (made in the deck as submitted) “Swap: Charmbreaker Devils → Razorkin Needlehead”: −Charmbreaker Devils, +Razorkin Needlehead
-- 2026-11-21 (made in the deck as submitted) “Swap: Price of Knowledge → Teferi's Puzzle Box”: −Price of Knowledge, +Teferi's Puzzle Box
-- 2026-11-26 “Declined: Darksteel Ingot → Talisman of Dominance”: −Talisman of Dominance, +Darksteel Ingot
-- 2026-11-26 “Declined: Manabarbs → Fevered Visions”: −Fevered Visions, +Manabarbs
-- 2026-11-26 (made in the deck as submitted) “Swap: Diviner's Wand → Kederekt Parasite”: −Diviner's Wand, +Kederekt Parasite
-- 2026-11-26 “Declined: Izzet Guildgate → Seething Landscape”: −Seething Landscape, +Izzet Guildgate
-- 2026-11-26 (made in the deck as submitted) “Swap: Rakdos Guildgate → Terramorphic Expanse”: −Rakdos Guildgate, +Terramorphic Expanse
-- 2026-11-26 “Declined: Molten Disaster → Arcane Denial”: −Arcane Denial, +Molten Disaster
-- 2026-11-26 “Declined: Helm of the Ghastlord → Baleful Mastery”: −Baleful Mastery, +Helm of the Ghastlord
-- 2026-11-26 “Declined: Earthquake → Orcish Bowmasters”: −Orcish Bowmasters, +Earthquake
-- 2026-11-26 “Declined: Journeyer's Kite → Dark Deal”: −Dark Deal, +Journeyer's Kite
-- 2026-11-26 (made in the deck as submitted) “i've replaced earthquake with arcane denial”: −Earthquake, +Arcane Denial
-- 2026-11-26 (made in the deck as submitted) “replace grixis charm with baleful mastery”: −Grixis Charm, +Baleful Mastery
+- 2026-12-19 “Declined: Journeyer's Kite → Sheoldred, the Apocalypse”: −Sheoldred, the Apocalypse, +Journeyer's Kite
+- 2026-12-19 “Declined: Molten Disaster → Stormfist Crusader”: −Stormfist Crusader, +Molten Disaster
+- 2026-12-19 “Declined: Vampire Nighthawk → Dictate of Kruphix”: −Dictate of Kruphix, +Vampire Nighthawk
+- 2026-12-19 (made in the deck as submitted) “swap helm of the ghastlord with waste not”: −Helm of the Ghastlord, +Waste Not
 
 ## Background
 
 ### Web research about the commander
 
-1. **Main builds.** Nekusar, the Mindrazer is primarily a **wheels deck**: land a draw or discard payoff, then refill everyone’s hand for burst damage. **Group slug** builds lean more on repeatable forced draw for steady damage. **Control/combo** builds use wheels to strip hands or set up a separate finish. The key choice: if you stop opponents from drawing, you also give up your commander’s damage from those draws. ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/wheels?utm_source=openai))
+##### Main strategies
 
-2. **Key cards and engines.** Start with Windfall, Wheel of Fortune, and Echo of Eons for burst, plus Teferi's Puzzle Box for repeatable pressure. Razorkin Needlehead, Sheoldred, the Apocalypse, and Spiteful Visions keep the punishment going when your commander is gone. Waste Not turns opposing discards into mana, cards, or Zombies; Liliana's Caress makes the discard half of a wheel hurt even if opponents never redraw. ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/wheels?utm_source=openai))
+- Dominant build: forced-draw plus draw punishment, often called wheel/group-slug/burn. EDHREC’s popular tags include Wheels, Group Slug, Burn, Card Draw, Discard, Group Hug, Combo, and Control ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer)).
+- Common variants: stack punishers then wheel; group-slug damage; discard-punishment subtheme; group-hug draw variant ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer); [proxyscriptorium.com](https://proxyscriptorium.com/blogs/deck-guides/how-to-play-nekusar-the-mindrazer-in-commander)).
 
-3. **Common combo lines.**
-   - Teferi's Puzzle Box + Narset, Parter of Veils: opponents take their normal draw, then bottom their hands and get no replacement cards. It’s a hand lock, not a damage combo. ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/good-stuff/combos?utm_source=openai))
-   - Niv-Mizzet, Parun + Curiosity: enchant the Dragon and start with a draw. Ping an opponent, draw again, and repeat for as much damage as your remaining library allows. ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/chaos/combos?utm_source=openai))
-   - Nekusar, the Mindrazer + Tainted Strike + Windfall: give your commander infect before the wheel. If the largest discarded hand has at least ten cards and opponents actually draw ten, the damage gives each of them lethal poison from zero. A seven-card wheel alone isn’t lethal from zero. ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/optimized/toolbox/combos?utm_source=openai))
+##### Key cards and engines
 
-4. **Common mistakes.** Don’t wheel just because you can: without a payoff, you may refill the player who was running out of gas. Don’t cast your commander on curve into open removal if you can wait to protect it or wheel immediately. In faster builds, Dragon Mage is a reasonable cut because it costs seven mana and has to connect in combat; Spellbook is another easy cut because it neither advances the plan nor protects it. ([reddit.com](https://www.reddit.com/r/mtg/comments/1why88a/building_nekusar/?utm_source=openai))
+- Commander engine: Nekusar, the Mindrazer supplies extra draw and punishes opponent draws.
+- Punishers: Underworld Dreams, Fate Unraveler, Razorkin Needlehead, Orcish Bowmasters, Sheoldred, the Apocalypse, Valgavoth, Harrower of Souls, Spiteful Visions, Kederekt Parasite, Stormfist Crusader, Scrawling Crawler.
+- Forced-draw engines: Howling Mine, Font of Mythos, Kami of the Crescent Moon, Anvil of Bogardan, Forced Fruition, Jace's Archivist.
+- Wheel/forced-draw payoffs: Wheel of Fortune, Windfall, Echo of Eons, Reforge the Soul, Wheel of Misfortune, Molten Psyche, Khorvath's Fury, Timetwister, Winds of Change, Prosperity.
+- Discard payoffs: Waste Not, Megrim, Liliana's Caress.
+- Interaction/protection: Fierce Guardianship, Swan Song, Counterspell, An Offer You Can't Refuse, Drown in the Loch, Soul Shatter, Snuff Out, Toxic Deluge, Damnation, Blasphemous Act ([draftsim.com](https://draftsim.com/nekusar-edh-deck/); [proxyscriptorium.com](https://proxyscriptorium.com/blogs/deck-guides/how-to-play-nekusar-the-mindrazer-in-commander)).
 
-5. **Mana base.** Start around **36–37 lands** and prioritize untapped fixing: you need all three colors for your five-mana commander, ideally with mana left for protection or a wheel. Start with Command Tower and Exotic Orchard; add Xander's Lounge for fetchable fixing, but don’t overload on tapped lands. Favor two-mana fixing such as Arcane Signet, Talisman of Dominance, Talisman of Creativity, and Talisman of Indulgence. If you run Razorkin Needlehead or Niv-Mizzet, Parun, check your early double-red or triple-blue/triple-red sources rather than relying on colorless ramp. ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/wheels/average-deck?utm_source=openai))
+##### Popular combos
 
-- [Nekusar, the Mindrazer | EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer/wheels)
-- [Nekusar, the Mindrazer — Combos | EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer/good-stuff/combos)
-- [Nekusar, the Mindrazer — Combos | EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer/chaos/combos)
-- [Nekusar, the Mindrazer — Combos | EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer/optimized/toolbox/combos)
-- [Building Nekusar](https://www.reddit.com/r/mtg/comments/1why88a/building_nekusar/)
-- [Nekusar, the Mindrazer — Average Deck | EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer/wheels/average-deck)
+- Peer into the Abyss + Nekusar, the Mindrazer produces “target opponent loses the game” on EDHREC’s combo list ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/combos)).
+- Underworld Dreams + Peer into the Abyss produces large damage to the target opponent plus draw triggers ([edhrec.com](https://edhrec.com/commanders/nekusar-the-mindrazer/combos)).
+- Sheoldred, the Apocalypse plus wheel effects such as Wheel of Fortune, Windfall, Echo of Eons, or Reforge the Soul produces lethal-scale damage to each opponent ([proxyscriptorium.com](https://proxyscriptorium.com/blogs/deck-guides/how-to-play-nekusar-the-mindrazer-in-commander)).
+
+##### Common mistakes and underperformers
+
+- Pure group hug without enough punishers; too much symmetric draw and too few damage pieces.
+- Over-reliance on Nekusar, the Mindrazer alone; include other punishers plus protection and interaction.
+- Too high a curve or too little ramp; the sample guidance stresses a low curve and interaction.
+- Megrim and Liliana's Caress underperform in draw-only shells without forced discard; Howling Mine and Kami of the Crescent Moon are support pieces, not win engines, and underperform without punishers. The provided excerpts do not give a formal underperformer list; these are build-pitfall inferences ([draftsim.com](https://draftsim.com/nekusar-edh-deck/); [proxyscriptorium.com](https://proxyscriptorium.com/blogs/deck-guides/how-to-play-nekusar-the-mindrazer-in-commander)).
+
+##### Mana base
+
+- Grixis colored base: prioritize duals/triome and basics such as Raugrin Triome, Watery Grave, Blood Crypt, Steam Vents, Drowned Catacomb, Dragonskull Summit, Sulfur Falls, Underground River, Sulfurous Springs, Shivan Reef, Command Tower, Exotic Orchard, Reflecting Pool, Island, Swamp, Mountain.
+- Ramp: Sol Ring, Arcane Signet, Fellwar Stone, Talisman of Creativity, Talisman of Dominance, Talisman of Indulgence, Chrome Mox, Lotus Petal, Dark Ritual.
+- Sample lists use a substantial land count and basic package with low average mana value; prioritize colored sources for Grixis pips and avoid excessive colorless utility lands ([draftsim.com](https://draftsim.com/nekusar-edh-deck/); [proxyscriptorium.com](https://proxyscriptorium.com/blogs/deck-guides/how-to-play-nekusar-the-mindrazer-in-commander)).
+
+- [Nekusar, the Mindrazer Bracket 3 Commander Deck Guide](https://draftsim.com/nekusar-edh-deck/)
+- [Nekusar, the Mindrazer — Combos | EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer/combos)
+- [Nekusar, the Mindrazer - EDHREC](https://edhrec.com/commanders/nekusar-the-mindrazer)
+- [Nekusar, the Mindrazer EDH Deck Guide | Proxy Scriptorium](https://proxyscriptorium.com/blogs/deck-guides/how-to-play-nekusar-the-mindrazer-in-commander)

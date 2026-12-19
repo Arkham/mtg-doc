@@ -12,7 +12,7 @@ type Handler = (
   body: Record<string, unknown>,
   call: number,
   url: string,
-) => { status?: number; json?: unknown; text?: string };
+) => { status?: number; json?: unknown; text?: string; headers?: Record<string, string> };
 const realFetch = globalThis.fetch;
 let calls: { url: string; body: Record<string, unknown>; auth: string | null }[] = [];
 
@@ -23,7 +23,10 @@ function stub(handler: Handler) {
     const body = JSON.parse(String(init?.body ?? "{}"));
     calls.push({ url, body, auth: new Headers(init?.headers).get("authorization") });
     const r = handler(body, calls.length, url);
-    return new Response(r.text ?? JSON.stringify(r.json ?? {}), { status: r.status ?? 200 });
+    return new Response(r.text ?? JSON.stringify(r.json ?? {}), {
+      status: r.status ?? 200,
+      headers: r.headers,
+    });
   }) as typeof fetch;
 }
 
@@ -137,6 +140,36 @@ describe("chatJson", () => {
 });
 
 describe("webSearch", () => {
+  test("falls back to search results and page excerpts when the provider's search is off", async () => {
+    stub((body, _call, url) => {
+      if (url.startsWith("https://lite.duckduckgo.com/"))
+        return {
+          text: `<a rel="nofollow" href="//duckduckgo.com/l/?uddg=${encodeURIComponent("https://example.test/guide")}" class='result-link'>Example Guide</a>`,
+        };
+      if (url === "https://example.test/guide")
+        return {
+          headers: { "content-type": "text/html" },
+          text: `<html><script>ignored()</script><body><h1>Guide</h1><p>${"Play Sol Ring and Lathril. ".repeat(20)}</p></body></html>`,
+        };
+      if (Array.isArray(body.tools) && body.tools.length)
+        return {
+          json: message(
+            "I couldn't run the web search — web search isn't available on this account.",
+          ),
+        };
+      return { json: message("Summary with [[Sol Ring]].") };
+    });
+    const r = await llm.webSearch("find combos", "Lathril guide");
+    assert.deepEqual(calls[0].body.tools, [{ type: "web_search" }]);
+    assert.deepEqual(r.citations, [{ url: "https://example.test/guide", title: "Example Guide" }]);
+    assert.equal(r.text, "Summary with [[Sol Ring]].");
+    assert.ok(calls.some((c) => c.url === "https://lite.duckduckgo.com/lite/?q=Lathril%20guide"));
+    const summary = calls.at(-1)!;
+    assert.equal(summary.url, "https://llm.test/v1/responses");
+    assert.equal(summary.body.tools, undefined);
+    assert.match(JSON.stringify(summary.body.input), /Play Sol Ring and Lathril/);
+  });
+
   test("uses the web_search tool and returns deduplicated citations", async () => {
     stub(() => ({
       json: {

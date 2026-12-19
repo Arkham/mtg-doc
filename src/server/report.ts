@@ -254,7 +254,7 @@ export function renderMarkdown(withRefs: Report): string {
   if (suggestions) {
     const rb = r.bracket;
     const opts = [
-      rb && `bracket ${rb.target} (${rb.name})`,
+      rb && `bracket ${rb.target} (${BRACKETS[rb.target].name})`,
       rb && `${rb.tone} tone`,
       r.options.budgetTotal && `a total budget of $${r.options.budgetTotal}`,
       r.options.budgetPerCard && `at most $${r.options.budgetPerCard} per card`,
@@ -323,7 +323,7 @@ export function renderMarkdown(withRefs: Report): string {
     if (rb) {
       lines.push(`### Bracket after the swaps: ${rb.after.bracket}`, "");
       lines.push(
-        `Power ${rb.after.power} of 100, ${rb.after.position} in bracket ${rb.target} (${rb.name}).`,
+        `Power ${rb.after.power} of 100, ${rb.after.position} in bracket ${rb.target} (${BRACKETS[rb.target].name}).`,
         "",
       );
       lines.push(...bracketLines(rb.after, rb.target, rb.minTurns));

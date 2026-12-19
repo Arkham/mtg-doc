@@ -36,9 +36,9 @@
                   "♛"
                 " Commander"
               <a class="bracket-link" href="#bracket">
-                <span class="bracket-badge b2 sm" title="Bracket 2: Core">
+                <span class="bracket-badge b2 sm" title="Bracket 2: Battlecruiser">
                   "2"
-                "Bracket 2 · Core"
+                "Bracket 2 · Battlecruiser"
             <div class="hero-title">
               <h1>
                 "Lathril, Blade of the Elves"
@@ -184,13 +184,16 @@
         <section class="panel" id="bracket">
           <div class="bracket-panel">
             <div class="bracket-head">
-              <span class="bracket-badge b2 lg" title="Bracket 2: Core">
+              <span class="bracket-badge b2 lg" title="Bracket 2: Battlecruiser">
                 "2"
               <div class="bracket-title">
-                <h2>
-                  "Bracket 2: Core"
+                <div class="bracket-heading">
+                  <h2>
+                    "Bracket 2: Battlecruiser"
+                  <button aria-label="Compare the brackets" class="bracket-help" title="Compare the brackets">
+                    "?"
                 <div class="muted small">
-                  "Target 2 · Casual · High Core · Commander Spellbook: Exhibition"
+                  "Target 2 · Casual · High Battlecruiser · Commander Spellbook: Exhibition"
               <div class="bracket-actions">
                 <div class="target-bracket">
                   <label>
@@ -198,15 +201,15 @@
                       "Aim for"
                     <select aria-label="Target bracket" .value="2">
                       <option>
-                        "Bracket 1"
+                        "1: Exhibition"
                       <option>
-                        "Bracket 2"
+                        "2: Battlecruiser"
                       <option>
-                        "Bracket 3"
+                        "3: Clash"
                       <option>
-                        "Bracket 4"
+                        "4: High-Power"
                       <option>
-                        "Bracket 5"
+                        "5: Unlimited"
             <div aria-label="Power 34 of 100" class="power-meter">
               <div class="power-track">
                 <div class="power-fill" style="width: 34%">
@@ -220,7 +223,7 @@
                 <span>
                   "power 34 · high"
                 <span>
-                  "cEDH"
+                  "Unlimited"
             <ul class="checks">
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
@@ -229,6 +232,13 @@
                   "Game Changers"
                 <span class="muted">
                   "0 of 0 allowed"
+              <li class="ok">
+                <span aria-hidden="true" class="check-icon">
+                  "✓"
+                <strong>
+                  "Fast-mana Game Changers"
+                <span class="muted">
+                  "none allowed"
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
                   "✓"

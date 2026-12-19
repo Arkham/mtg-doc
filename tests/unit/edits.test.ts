@@ -165,7 +165,7 @@ describe("re-run proposals", () => {
     const { makeRerun } = await import("../../src/server/analysis/rerun.ts");
     assert.deepEqual(makeRerun({ bracket: 2, budgetTotal: 300, tone: "casual" }, current), {
       options: { bracket: 2, tone: "casual" },
-      summary: "bracket 2 (Core), casual tone",
+      summary: "bracket 2 (Battlecruiser), casual tone",
     });
     assert.deepEqual(
       makeRerun({ bracket: 3 }, current),

@@ -26,13 +26,13 @@
       <option>
         "1: Exhibition"
       <option>
-        "2: Core"
+        "2: Battlecruiser"
       <option>
-        "3: Upgraded"
+        "3: Clash"
       <option>
-        "4: Optimized"
+        "4: High-Power"
       <option>
-        "5: cEDH"
+        "5: Unlimited"
   <div class="field">
     <span>
       "Push"

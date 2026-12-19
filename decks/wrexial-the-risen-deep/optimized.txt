@@ -11,13 +11,13 @@ Deck
 1 Black Sun's Zenith
 1 Bloodchief Ascension
 1 Blue Sun's Zenith
-1 Bolas's Citadel
+1 Bribery
 1 Burnished Hart
 1 Cabal Coffers
 1 Capsize
-1 Clone
 1 Command Tower
 1 Consecrated Sphinx
+1 Consuming Aberration
 1 Counterspell
 1 Creeping Tar Pit
 1 Curse of the Swine
@@ -25,13 +25,14 @@ Deck
 1 Damnation
 1 Demonic Tutor
 1 Dimir Aqueduct
-1 Dimir Guildgate
 1 Dimir Signet
 1 Dreadship Reef
 1 Dreamborn Muse
 1 Drown in the Loch
 1 Drowned Catacomb
+1 Duskmantle Guildmage
 1 Everflowing Chalice
+1 Evolving Wilds
 1 Exotic Orchard
 1 Expedition Map
 1 Exsanguinate
@@ -42,6 +43,7 @@ Deck
 1 Lightning Greaves
 1 Mana Drain
 1 Mana Vault
+1 Mind Grind
 1 Mind Stone
 1 Mindcrank
 1 Mystical Tutor
@@ -49,7 +51,6 @@ Deck
 1 Necropotence
 1 Notion Thief
 1 Oblivion Stone
-1 Opposition Agent
 1 Phyrexian Metamorph
 1 Polluted Delta
 1 Ponder
@@ -59,16 +60,16 @@ Deck
 1 Rhystic Study
 1 Rite of Replication
 1 Sakashima the Impostor
-1 Salt Marsh
 1 Sculpting Steel
 1 Sensei's Divining Top
 1 Shadowmage Infiltrator
+1 Shipwreck Marsh
 1 Snuff Out
 1 Sol Ring
 1 Spell Crumple
+1 Stormtide Leviathan
 1 Strip Mine
 1 Submerge
-1 Sudden Death
 1 Sunken Hollow
 7 Swamp
 1 Terramorphic Expanse
@@ -84,4 +85,3 @@ Deck
 1 Wash Out
 1 Watery Grave
 1 Whispersilk Cloak
-1 Windfall

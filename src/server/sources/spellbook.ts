@@ -69,6 +69,8 @@ export async function findCombos(
 
 export interface CardFlags {
   gameChanger: boolean;
+  /** A Game Changer in Scryfall's "fastmana" category. */
+  permanentFastMana: boolean;
   massLandDenial: boolean;
   extraTurn: boolean;
   banned: boolean;
@@ -123,6 +125,7 @@ export async function estimateBracket(
   for (const c of data.cards) {
     const flags = {
       gameChanger: c.gameChanger,
+      permanentFastMana: false,
       massLandDenial: c.massLandDenial,
       extraTurn: c.extraTurn,
       banned: c.banned,

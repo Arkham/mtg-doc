@@ -93,7 +93,7 @@ test.describe("local app", () => {
     await expect(link).toBeVisible({ timeout: 180_000 });
     await expect(link).toHaveAttribute("href", /\/optimized$/);
     await expect(page.getByRole("heading", { name: "Optimized deck" })).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Bracket 3: Upgraded" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Bracket 3: Clash" })).toBeVisible();
 
     // The run is saved with the deck, and replays: it plays by itself, pauses, and moves to any
     // moment by button or key.

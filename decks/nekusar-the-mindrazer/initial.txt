@@ -23,7 +23,6 @@ Deck
 1 Frozen Aether
 1 Grixis Panorama
 1 Harmonic Prodigy
-1 Helm of the Ghastlord
 1 Incendiary Command
 8 Island
 1 Izzet Boilerworks
@@ -80,6 +79,7 @@ Deck
 1 Vampire Nighthawk
 1 Vivid Creek
 1 Vivid Marsh
+1 Waste Not
 1 Wayfarer's Bauble
 1 Wheel of Fate
 1 Whispering Madness

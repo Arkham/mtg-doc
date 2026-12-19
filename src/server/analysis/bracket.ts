@@ -11,16 +11,18 @@ import type { BracketEstimate, CardFlags, ClassifiedCombo } from "../sources/spe
 import { type Deck, cardsIn } from "./deck.ts";
 
 /**
- * Official Commander Brackets (beta, Oct 2025 / Feb 2026 updates).
+ * Official Commander Brackets (beta, Dec 2026 update).
  * minTurns: turns players should expect before anyone wins or loses.
  */
 export interface BracketRules {
   name: string;
   gameChangers: number;
+  /** Max Game Changers from Scryfall's "fastmana" category. */
+  fastManaGameChangers: number;
   massLandDenial: boolean;
-  /** Max extra-turn cards; chaining is what's disallowed below bracket 4. */
+  /** Max extra-turn cards; the heuristic for "intent to take multiple extra turns". */
   extraTurnCards: number;
-  twoCardCombos: "none" | "late" | "any";
+  twoCardCombos: "none" | "any";
   minTurns: number;
 }
 
@@ -28,47 +30,49 @@ export const BRACKETS: Record<Bracket, BracketRules> = {
   1: {
     name: "Exhibition",
     gameChangers: 0,
+    fastManaGameChangers: 0,
     massLandDenial: false,
-    extraTurnCards: 0,
+    extraTurnCards: 1,
     twoCardCombos: "none",
     minTurns: 9,
   },
   2: {
-    name: "Core",
+    name: "Battlecruiser",
     gameChangers: 0,
+    fastManaGameChangers: 0,
     massLandDenial: false,
     extraTurnCards: 1,
     twoCardCombos: "none",
     minTurns: 8,
   },
   3: {
-    name: "Upgraded",
+    name: "Clash",
     gameChangers: 3,
+    fastManaGameChangers: 0,
     massLandDenial: false,
     extraTurnCards: 1,
-    twoCardCombos: "late",
-    minTurns: 6,
+    twoCardCombos: "none",
+    minTurns: 7,
   },
   4: {
-    name: "Optimized",
-    gameChangers: Infinity,
-    massLandDenial: true,
+    name: "High-Power",
+    gameChangers: 6,
+    fastManaGameChangers: 3,
+    massLandDenial: false,
     extraTurnCards: Infinity,
     twoCardCombos: "any",
-    minTurns: 4,
+    minTurns: 5,
   },
   5: {
-    name: "cEDH",
+    name: "Unlimited",
     gameChangers: Infinity,
+    fastManaGameChangers: Infinity,
     massLandDenial: true,
     extraTurnCards: Infinity,
     twoCardCombos: "any",
     minTurns: 1,
   },
 };
-
-/** A two-card combo counts as "early" when assembled this often before the bracket's minimum game length. */
-const EARLY_COMBO_PCT = 15;
 
 const SPELLBOOK_TAG_BRACKET: Record<string, Bracket> = { E: 1, C: 2, O: 2, P: 3, S: 3, R: 4, B: 4 };
 
@@ -86,10 +90,13 @@ const higher = (a: Bracket, b: Bracket): Bracket => (a > b ? a : b);
 export const isTwoCard = (c: ClassifiedCombo) =>
   c.relevant && (c.definitelyTwoCard || c.arguablyTwoCard);
 
+export const isPermanentFastMana = (card: Card) => card.gameChangerCategory === "fastmana";
+
 export function flagsFor(card: Card, est: BracketEstimate | null): CardFlags {
   const f = est?.cards.get(card.name) ?? est?.cards.get(card.name.split(" // ")[0]);
   return {
     gameChanger: card.gameChanger || Boolean(f?.gameChanger),
+    permanentFastMana: isPermanentFastMana(card) || Boolean(f?.permanentFastMana),
     massLandDenial: Boolean(f?.massLandDenial),
     extraTurn: Boolean(f?.extraTurn),
     banned: Boolean(f?.banned),
@@ -104,21 +111,16 @@ function earlyPct(combo: ClassifiedCombo, sim: SimResult | null, minTurns: numbe
 }
 
 /** Whether a combo breaks a bracket's combo rule. */
-export function comboViolates(
-  combo: ClassifiedCombo,
-  bracket: Bracket,
-  early: number | null,
-): boolean {
+export function comboViolates(combo: ClassifiedCombo, bracket: Bracket): boolean {
   const rule = BRACKETS[bracket].twoCardCombos;
-  if (rule === "any" || !isTwoCard(combo)) return combo.lock && bracket <= 3;
+  if (!isTwoCard(combo)) return combo.lock && bracket <= 3;
   if (rule === "none") return true;
-  // Bracket 3 allows late-game two-card combos; Spellbook "Ruthless" ones are bracket-4 material.
-  return combo.tag === "R" || (early ?? 0) > EARLY_COMBO_PCT || combo.extraTurn || combo.lock;
+  return combo.lock && bracket <= 3;
 }
 
-/** Whether a combo breaks a bracket's rules, going by how early the simulation assembles it. */
-export const breaksBracket = (combo: ClassifiedCombo, bracket: Bracket, sim: SimResult | null) =>
-  comboViolates(combo, bracket, earlyPct(combo, sim, BRACKETS[bracket].minTurns));
+/** Whether a combo breaks a bracket's rules. */
+export const breaksBracket = (combo: ClassifiedCombo, bracket: Bracket) =>
+  comboViolates(combo, bracket);
 
 /** Heuristic 0-100 power score from the signals bracket checkers commonly use. */
 function powerScore(deck: Deck, gcCount: number, twoCardCombos: number, sim: SimResult | null) {
@@ -159,6 +161,9 @@ export function assessBracket(
 ): BracketAssessment {
   const flags = cardsIn(deck).map((c) => ({ card: c, f: flagsFor(c, est) }));
   const gameChangers = flags.filter((x) => x.f.gameChanger).map((x) => x.card.name);
+  const fastMana = flags
+    .filter((x) => x.f.gameChanger && x.f.permanentFastMana)
+    .map((x) => x.card.name);
   const massLandDenial = flags.filter((x) => x.f.massLandDenial).map((x) => x.card.name);
   const extraTurns = flags.filter((x) => x.f.extraTurn).map((x) => x.card.name);
   const relevantCombos = (est?.combos ?? []).filter((c) => c.relevant);
@@ -167,18 +172,18 @@ export function assessBracket(
     const r = BRACKETS[b];
     return (
       gameChangers.length <= r.gameChangers &&
+      fastMana.length <= r.fastManaGameChangers &&
       (r.massLandDenial || massLandDenial.length === 0) &&
       extraTurns.length <= r.extraTurnCards &&
-      relevantCombos.every((c) => !breaksBracket(c, b, sim))
+      relevantCombos.every((c) => !breaksBracket(c, b))
     );
   };
-  let bracket: Bracket = ([1, 2, 3, 4] as const).find(fits) ?? 4;
-  // Spellbook's tag sets a floor (never cEDH: its tags go up to bracket 4).
-  if (est?.tag) bracket = higher(bracket, SPELLBOOK_TAG_BRACKET[est.tag] ?? 1);
   // Brackets 1 and 2 share rules; 1 is about theme/intent, so never infer it automatically.
-  if (bracket === 1) bracket = 2;
+  let inferred: Bracket = ([2, 3, 4, 5] as const as readonly Bracket[]).find(fits) ?? 5;
+  // Spellbook's tag sets a floor (its tags go up to bracket 4).
+  if (est?.tag) inferred = higher(inferred, SPELLBOOK_TAG_BRACKET[est.tag] ?? 1);
 
-  const ref = target ?? bracket;
+  const ref = target ?? inferred;
   const rules = BRACKETS[ref];
   const combos: BracketCombo[] = relevantCombos.map((c) => ({
     cards: c.cards,
@@ -188,7 +193,18 @@ export function assessBracket(
     earlyPct: earlyPct(c, sim, rules.minTurns),
     url: c.url,
   }));
-  const violating = relevantCombos.filter((c) => breaksBracket(c, ref, sim));
+  const violating = relevantCombos.filter((c) => breaksBracket(c, ref));
+
+  const fastManaDetail =
+    rules.fastManaGameChangers === Infinity
+      ? `${fastMana.length} (no limit)`
+      : rules.fastManaGameChangers === 0
+        ? fastMana.length
+          ? `${fastMana.join(", ")} (none allowed)`
+          : "none allowed"
+        : fastMana.length
+          ? `${fastMana.length} of ${rules.fastManaGameChangers} allowed (${fastMana.join(", ")})`
+          : `0 of ${rules.fastManaGameChangers} allowed`;
 
   const checks: BracketCheck[] = [
     {
@@ -200,25 +216,36 @@ export function assessBracket(
           : `${gameChangers.length} of ${rules.gameChangers} allowed`,
     },
     {
+      label: "Fast-mana Game Changers",
+      ok: fastMana.length <= rules.fastManaGameChangers,
+      detail: fastManaDetail,
+    },
+    {
       label: "Mass land denial",
       ok: rules.massLandDenial || massLandDenial.length === 0,
-      detail: massLandDenial.length ? massLandDenial.join(", ") : "none",
+      detail: massLandDenial.length
+        ? massLandDenial.join(", ")
+        : rules.massLandDenial
+          ? "allowed"
+          : "none",
     },
     {
       label: "Extra turns",
       ok: extraTurns.length <= rules.extraTurnCards,
-      detail: extraTurns.length ? extraTurns.join(", ") : "none",
+      detail: extraTurns.length
+        ? extraTurns.join(", ")
+        : rules.extraTurnCards === Infinity
+          ? "allowed"
+          : "none",
     },
     {
       label: "Two-card combos",
       ok: violating.length === 0,
       detail: violating.length
         ? violating.map((c) => c.cards.join(" + ")).join("; ")
-        : rules.twoCardCombos === "late"
-          ? "only late-game ones"
-          : rules.twoCardCombos === "none"
-            ? "none"
-            : "allowed",
+        : rules.twoCardCombos === "none"
+          ? "none"
+          : "allowed",
     },
   ];
 
@@ -226,7 +253,7 @@ export function assessBracket(
   const [lo, hi] = POWER_RANGE[ref];
   const rel = (power - lo) / (hi - lo);
   return {
-    bracket,
+    bracket: inferred,
     spellbookTag: est?.tag ?? null,
     gameChangers,
     massLandDenial,

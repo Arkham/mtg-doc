@@ -300,6 +300,7 @@ export function provisionalEstimate(
     for (const name of list) {
       const flags = cards.get(name) ?? {
         gameChanger: false,
+        permanentFastMana: false,
         massLandDenial: false,
         extraTurn: false,
         banned: false,

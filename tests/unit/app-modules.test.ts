@@ -16,7 +16,7 @@ import { config } from "../../src/server/config.ts";
 import { recognizeText } from "../../src/server/ocr.ts";
 import {
   createDeckFolder,
-  byPower,
+  byBracket,
   listDecks,
   readDeckFile,
   readMeta,
@@ -229,20 +229,22 @@ describe("storage", () => {
     assert.ok(!listed.some((d) => d.slug === b), "folders without deck.json are ignored");
   });
 
-  test("lists decks strongest first, with decks not analyzed yet ahead of them", () => {
-    const deck = (slug: string, createdAt: string, power?: number) =>
-      ({ slug, createdAt, power }) as DeckSummary;
+  test("lists decks by descending bracket, with decks not analyzed yet ahead of them", () => {
+    const deck = (slug: string, createdAt: string, bracket?: number, power?: number) =>
+      ({ slug, createdAt, bracket, power }) as DeckSummary;
     const sorted = [
-      deck("weak", "2024-03", 30),
+      deck("b5", "2024-01", 5, 80),
       deck("new", "2024-01"),
-      deck("strong", "2024-01", 70),
-      deck("tie-old", "2024-01", 50),
+      deck("b2", "2024-01", 2, 20),
+      deck("b4-low", "2024-01", 4, 40),
+      deck("b4-high-old", "2024-01", 4, 60),
+      deck("b4-high-new", "2024-02", 4, 60),
+      deck("b3", "2024-02", 3, 50),
       deck("newer", "2024-02"),
-      deck("tie-new", "2024-02", 50),
-    ].sort(byPower);
+    ].sort(byBracket);
     assert.deepEqual(
       sorted.map((d) => d.slug),
-      ["newer", "new", "strong", "tie-new", "tie-old", "weak"],
+      ["newer", "new", "b5", "b4-high-new", "b4-high-old", "b4-low", "b3", "b2"],
     );
   });
 

@@ -209,9 +209,111 @@ export async function chatJsonStream<T extends z.ZodType>(
   }
 }
 
+const decodeEntities = (s: string) =>
+  s
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&#x27;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)));
+
+/** Plain text from a web page: no scripts, styles or tags, with entities decoded. */
+function pageText(html: string): string {
+  return decodeEntities(
+    html
+      .replace(/<(script|style|svg|noscript)[\s\S]*?<\/\1>/gi, " ")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim(),
+  );
+}
+
+interface SearchHit {
+  title: string;
+  url: string;
+}
+
+/** Top search results from DuckDuckGo Lite; used when the provider's web_search tool is off. */
+async function webSearchHits(query: string): Promise<SearchHit[]> {
+  const res = await fetch(`https://lite.duckduckgo.com/lite/?q=${encodeURIComponent(query)}`, {
+    headers: { "user-agent": config.userAgent, accept: "text/html" },
+    signal: AbortSignal.timeout(30_000),
+  });
+  if (!res.ok) throw new LlmError(`Web search failed (${res.status})`);
+  const html = await res.text();
+  const hits: SearchHit[] = [];
+  const re = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
+  for (const m of html.matchAll(re)) {
+    if (!/class=['"]result-link['"]/.test(m[1])) continue;
+    const href = /href=['"]([^'"]+)['"]/.exec(m[1])?.[1];
+    if (!href) continue;
+    let url = href.replace(/&amp;/g, "&");
+    try {
+      if (url.startsWith("//")) url = `https:${url}`;
+      const parsed = new URL(url);
+      const target = parsed.searchParams.get("uddg");
+      if (target) url = target;
+    } catch {
+      continue;
+    }
+    const title = decodeEntities(m[2].replace(/<[^>]+>/g, "")).trim();
+    if (!title || !/^https?:/i.test(url) || hits.some((h) => h.url === url)) continue;
+    hits.push({ title, url });
+    if (hits.length >= 5) break;
+  }
+  return hits;
+}
+
+async function webSearchFallback(
+  prompt: string,
+  query: string,
+): Promise<{ text: string; citations: { title: string; url: string }[] }> {
+  const hits = await webSearchHits(query);
+  if (!hits.length) throw new LlmError("Web search returned no results");
+  const loaded = await Promise.all(
+    hits.map(async (hit) => {
+      try {
+        const res = await fetch(hit.url, {
+          headers: { "user-agent": config.userAgent, accept: "text/html" },
+          signal: AbortSignal.timeout(15_000),
+        });
+        if (!res.ok) return null;
+        const type = res.headers.get("content-type") ?? "";
+        if (!type.includes("text/html") && !type.includes("text/plain")) return null;
+        const text = pageText(await res.text()).slice(0, 3500);
+        return text.length < 120 ? null : { ...hit, text };
+      } catch {
+        // A site that blocks or times out is skipped; the other results still answer.
+        return null;
+      }
+    }),
+  );
+  const pages = loaded
+    .filter((p): p is { title: string; url: string; text: string } => !!p)
+    .slice(0, 4);
+  if (!pages.length) throw new LlmError("Web search pages could not be read");
+  const excerpts = pages.map((p, i) => `[${i + 1}] ${p.title}\n${p.url}\n${p.text}`).join("\n\n");
+  const res = await respond({
+    model: config.llm.model,
+    input: toResponsesInput([
+      {
+        role: "user",
+        content: `${prompt}\n\nUse these search results and page excerpts, cite their URLs in parentheses where relevant, and reply with just the research brief, with no preamble about the sources:\n\n${excerpts}`,
+      },
+    ]),
+    reasoning: { effort: config.llm.reasoning },
+  });
+  const text = outputText(res);
+  if (!text) throw new LlmError("Web search returned an empty summary");
+  return { text, citations: pages.map(({ url, title }) => ({ url, title })) };
+}
+
 /** Runs a prompt with the built-in web_search tool and returns the answer with its cited sources. */
 export async function webSearch(
   prompt: string,
+  query = prompt,
 ): Promise<{ text: string; citations: { title: string; url: string }[] }> {
   const res = await respond({
     model: config.llm.model,
@@ -230,8 +332,10 @@ export async function webSearch(
       }
     }
   }
+  const text = outputText(res);
+  if (citations.size === 0) return webSearchFallback(prompt, query);
   return {
-    text: outputText(res),
+    text,
     citations: [...citations].map(([url, title]) => ({ url, title })),
   };
 }

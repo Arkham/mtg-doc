@@ -51,7 +51,7 @@
                     <span class="mana-face">
                       <img alt="{B}" height="20" src="./symbols/B.svg" width="20">
                       <img alt="{G}" height="20" src="./symbols/G.svg" width="20">
-                  <span class="bracket-badge b4 sm" title="Bracket 4: Optimized">
+                  <span class="bracket-badge b4 sm" title="Bracket 4: High-Power">
                     "4"
                 <strong class="deck-art-name">
                   <span class="card-name ">
@@ -66,7 +66,7 @@
                       <strong>
                         "4"
                       <span>
-                        "Optimized"
+                        "High-Power"
                     <div class="deck-power b4" title="Power score, out of 100">
                       <div class="deck-power-track">
                         <div style="width: 67%">
@@ -106,7 +106,7 @@
                     <span class="mana-face">
                       <img alt="{B}" height="20" src="./symbols/B.svg" width="20">
                       <img alt="{G}" height="20" src="./symbols/G.svg" width="20">
-                  <span class="bracket-badge b2 sm" title="Bracket 2: Core">
+                  <span class="bracket-badge b2 sm" title="Bracket 2: Battlecruiser">
                     "2"
                 <strong class="deck-art-name">
                   <span class="card-name ">
@@ -121,7 +121,7 @@
                       <strong>
                         "2"
                       <span>
-                        "Core"
+                        "Battlecruiser"
                     <div class="deck-power b2" title="Power score, out of 100">
                       <div class="deck-power-track">
                         <div style="width: 34%">

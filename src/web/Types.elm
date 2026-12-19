@@ -36,6 +36,7 @@ module Types exposing
     , EditState(..)
     , EditStatus
     , EditTarget(..)
+    , GameChangerCategory(..)
     , Job
     , JobStatus(..)
     , JobStep
@@ -177,6 +178,7 @@ module Types exposing
     , encodeEditState
     , encodeEditStatus
     , encodeEditTarget
+    , encodeGameChangerCategory
     , encodeJob
     , encodeJobStatus
     , encodeJobStep
@@ -220,6 +222,10 @@ module Types exposing
     , encodeTraceRequest
     , encodeTraceTask
     , encodeTraceTaskState
+    , gameChangerCategoryDecoder
+    , gameChangerCategoryFromString
+    , gameChangerCategoryToString
+    , gameChangerCategoryValues
     , jobDecoder
     , jobStatusDecoder
     , jobStepDecoder
@@ -674,6 +680,9 @@ encodeBracketReportGameChangerOption value =
 
 
 {-| isMdfcLand: Front face is a spell but the back face is a land (MDFC).
+
+gameChangerCategory: Scryfall's category for a Game Changer; absent on older saved card data.
+
 -}
 type alias Card =
     { name : String
@@ -691,6 +700,7 @@ type alias Card =
     , legalCommander : Bool
     , canBeCommander : Bool
     , gameChanger : Bool
+    , gameChangerCategory : Maybe GameChangerCategory
     , priceUsd : Maybe Float
     , power : Maybe String
     , toughness : Maybe String
@@ -720,6 +730,7 @@ cardDecoder =
         |> P.required "legalCommander" D.bool
         |> P.required "canBeCommander" D.bool
         |> P.required "gameChanger" D.bool
+        |> P.optional "gameChangerCategory" (D.map Just gameChangerCategoryDecoder) Nothing
         |> P.required "priceUsd" (D.nullable D.float)
         |> P.optional "power" (D.map Just D.string) Nothing
         |> P.optional "toughness" (D.map Just D.string) Nothing
@@ -749,6 +760,7 @@ encodeCard value =
             , Just ( "legalCommander", E.bool value.legalCommander )
             , Just ( "canBeCommander", E.bool value.canBeCommander )
             , Just ( "gameChanger", E.bool value.gameChanger )
+            , Maybe.map (\v -> ( "gameChangerCategory", encodeGameChangerCategory v )) value.gameChangerCategory
             , Just ( "priceUsd", Maybe.withDefault E.null (Maybe.map E.float value.priceUsd) )
             , Maybe.map (\v -> ( "power", E.string v )) value.power
             , Maybe.map (\v -> ( "toughness", E.string v )) value.toughness
@@ -1932,6 +1944,81 @@ encodeEditTarget =
 editTargetValues : List EditTarget
 editTargetValues =
     [ EditTargetOriginal, EditTargetOptimized ]
+
+
+type GameChangerCategory
+    = GameChangerCategoryDisruption
+    | GameChangerCategoryTutor
+    | GameChangerCategoryAdvantage
+    | GameChangerCategoryFastmana
+    | GameChangerCategoryCombo
+
+
+gameChangerCategoryToString : GameChangerCategory -> String
+gameChangerCategoryToString value =
+    case value of
+        GameChangerCategoryDisruption ->
+            "disruption"
+
+        GameChangerCategoryTutor ->
+            "tutor"
+
+        GameChangerCategoryAdvantage ->
+            "advantage"
+
+        GameChangerCategoryFastmana ->
+            "fastmana"
+
+        GameChangerCategoryCombo ->
+            "combo"
+
+
+gameChangerCategoryFromString : String -> Maybe GameChangerCategory
+gameChangerCategoryFromString value =
+    case value of
+        "disruption" ->
+            Just GameChangerCategoryDisruption
+
+        "tutor" ->
+            Just GameChangerCategoryTutor
+
+        "advantage" ->
+            Just GameChangerCategoryAdvantage
+
+        "fastmana" ->
+            Just GameChangerCategoryFastmana
+
+        "combo" ->
+            Just GameChangerCategoryCombo
+
+        _ ->
+            Nothing
+
+
+gameChangerCategoryDecoder : Decoder GameChangerCategory
+gameChangerCategoryDecoder =
+    D.string
+        |> D.andThen
+            (\value ->
+                case gameChangerCategoryFromString value of
+                    Just v ->
+                        D.succeed v
+
+                    Nothing ->
+                        D.fail ("Unknown GameChangerCategory: " ++ value)
+            )
+
+
+encodeGameChangerCategory : GameChangerCategory -> E.Value
+encodeGameChangerCategory =
+    gameChangerCategoryToString >> E.string
+
+
+{-| Every GameChangerCategory, in order.
+-}
+gameChangerCategoryValues : List GameChangerCategory
+gameChangerCategoryValues =
+    [ GameChangerCategoryDisruption, GameChangerCategoryTutor, GameChangerCategoryAdvantage, GameChangerCategoryFastmana, GameChangerCategoryCombo ]
 
 
 {-| trace: What the run is doing, task by task and request by request.

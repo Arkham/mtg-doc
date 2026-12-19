@@ -25,6 +25,7 @@ Deck
 1 Eternal Witness
 1 Evolving Wilds
 1 Fecundity
+1 Food Chain
 7 Forest
 1 Fresh Meat
 1 Gaze of Granite
@@ -65,7 +66,6 @@ Deck
 1 Relic Crush
 1 Sakura-Tribe Elder
 1 Savage Lands
-1 Shivan Harvest
 1 Skirsdag High Priest
 1 Skullclamp
 1 Skyshroud Claim

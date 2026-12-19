@@ -82,6 +82,19 @@ describe("makeViolation", () => {
     assert.match(v(cands[2].card, deck)!, /extra turns/);
   });
 
+  test("bracket 3 bans permanent fast mana, and bracket 4 caps it at three", () => {
+    const fast = (n: string) =>
+      solverCard(spell(n), 0.5, { gameChanger: true, permanentFastMana: true });
+    const plain = scoredDeck();
+    const bracket3 = context(plain.deck, plain.scored, [fast("Fast 1")], 3).violation;
+    assert.match(bracket3(fast("Fast 1").card, plain.deck)!, /permanent fast mana isn't allowed/);
+    const three = [fast("Fast 1"), fast("Fast 2"), fast("Fast 3")];
+    const own3 = scoredDeck(three);
+    const bracket4 = context(own3.deck, own3.scored, [fast("Fast 4")], 4).violation;
+    assert.match(bracket4(fast("Fast 4").card, own3.deck)!, /all 3 fast-mana/);
+    assert.equal(bracket4(fast("Fast 4").card, own3.deck, three[0].card), null);
+  });
+
   test("blocks banned cards and combo pieces the bracket forbids", () => {
     const { deck, scored } = scoredDeck();
     const banned = solverCard(spell("Banned"), 0.5, { banned: true });
@@ -153,6 +166,40 @@ describe("solve", () => {
     const forced = result.swaps.filter((s) => s.forced);
     assert.deepEqual(forced.map((s) => s.out.name).sort(), ["GC 3", "GC 4"]);
     assert.ok(forced.every((s) => /Game Changer limit/.test(s.forced!)));
+  });
+
+  test("forces out fast-mana Game Changers over the bracket's cap, keeping the best", () => {
+    const fast = [0.9, 0.8, 0.7, 0.2].map((v, i) =>
+      solverCard(spell(`Fast ${i}`), v, { gameChanger: true, permanentFastMana: true }),
+    );
+    const { deck, scored } = scoredDeck(fast);
+    const result = solve(
+      context(deck, scored, [solverCard(spell("Replacement"), 0.3)], 4),
+      OPTIONS,
+      NO_ROLES,
+    );
+    const forced = result.swaps.filter((s) => s.forced);
+    assert.deepEqual(
+      forced.map((s) => s.out.name),
+      ["Fast 3"],
+    );
+    assert.match(forced[0].forced!, /fast-mana Game Changer limit/);
+  });
+
+  test("bracket 3 forces out every permanent fast mana Game Changer", () => {
+    const fast = solverCard(spell("Fast"), 0.9, {
+      gameChanger: true,
+      permanentFastMana: true,
+    });
+    const { deck, scored } = scoredDeck([fast]);
+    const result = solve(
+      context(deck, scored, [solverCard(spell("Replacement"), 0.3)], 3),
+      OPTIONS,
+      NO_ROLES,
+    );
+    const swap = result.swaps.find((s) => s.out.name === "Fast");
+    assert.ok(swap);
+    assert.match(swap!.forced!, /permanent fast mana; not allowed in bracket 3/);
   });
 
   test("forces out off-color cards with a same-type replacement", () => {

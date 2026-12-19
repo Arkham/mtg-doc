@@ -1,12 +1,12 @@
-module Ui.Bracket exposing (badge, names, panel)
+module Ui.Bracket exposing (badge, bracketHelp, names, panel)
 
 import Dict
-import Html exposing (Html, a, details, div, h2, h3, li, p, span, strong, summary, text, ul)
+import Html exposing (Html, a, article, button, details, div, h2, h3, header, li, node, p, span, strong, summary, text, ul)
 import Html.Attributes exposing (attribute, style)
-import Html.Events exposing (preventDefaultOn)
+import Html.Events exposing (onClick, preventDefaultOn)
 import Json.Decode as D
 import Types exposing (Bracket(..), BracketAssessment, BracketAssessmentPosition(..), BracketReport, BracketReportExcluded, Tone(..), bracketToInt)
-import Ui.Attr exposing (class, href, rel, target, title)
+import Ui.Attr exposing (class, href, id, rel, target, title)
 import Ui.Card as Card
 
 
@@ -17,16 +17,16 @@ names bracket =
             "Exhibition"
 
         Bracket2 ->
-            "Core"
+            "Battlecruiser"
 
         Bracket3 ->
-            "Upgraded"
+            "Clash"
 
         Bracket4 ->
-            "Optimized"
+            "High-Power"
 
         Bracket5 ->
-            "cEDH"
+            "Unlimited"
 
 
 toneLabel : Tone -> String
@@ -93,8 +93,152 @@ powerMeter power position =
         , div [ class "power-labels small muted" ]
             [ span [] [ text "casual" ]
             , span [] [ text ("power " ++ String.fromFloat power ++ " · " ++ position) ]
-            , span [] [ text "cEDH" ]
+            , span [] [ text "Unlimited" ]
             ]
+        ]
+
+
+type alias BracketGuide =
+    { bracket : Bracket
+    , tagline : String
+    , facts : List ( String, String )
+    }
+
+
+bracketGuides : List BracketGuide
+bracketGuides =
+    [ { bracket = Bracket1
+      , tagline = "Theme, flavor and the rule of cool come first."
+      , facts =
+            [ ( "Game length", "9+ turns" )
+            , ( "Game Changers", "None" )
+            , ( "Fast-mana GCs", "None" )
+            , ( "2-card combos", "No" )
+            , ( "Extra turns", "1 card max" )
+            , ( "Land denial", "No" )
+            ]
+      }
+    , { bracket = Bracket2
+      , tagline = "Traditional, incremental Commander with a focused plan."
+      , facts =
+            [ ( "Game length", "8+ turns" )
+            , ( "Game Changers", "None" )
+            , ( "Fast-mana GCs", "None" )
+            , ( "2-card combos", "No" )
+            , ( "Extra turns", "1 card max" )
+            , ( "Land denial", "No" )
+            ]
+      }
+    , { bracket = Bracket3
+      , tagline = "More disruption and consistency. No fast mana or two-card combos."
+      , facts =
+            [ ( "Game length", "7+ turns" )
+            , ( "Game Changers", "Up to 3" )
+            , ( "Fast-mana GCs", "None" )
+            , ( "2-card combos", "No" )
+            , ( "Extra turns", "1 card max" )
+            , ( "Land denial", "No" )
+            ]
+      }
+    , { bracket = Bracket4
+      , tagline = "Well-tuned, explosive decks with most restrictions lifted."
+      , facts =
+            [ ( "Game length", "5+ turns" )
+            , ( "Game Changers", "Up to 6" )
+            , ( "Fast-mana GCs", "Up to 3" )
+            , ( "2-card combos", "Yes" )
+            , ( "Extra turns", "Yes" )
+            , ( "Land denial", "No" )
+            ]
+      }
+    , { bracket = Bracket5
+      , tagline = "The strongest decks, prioritizing winning; includes cEDH."
+      , facts =
+            [ ( "Game length", "Very fast" )
+            , ( "Game Changers", "Unlimited" )
+            , ( "Fast-mana GCs", "Unlimited" )
+            , ( "2-card combos", "Yes" )
+            , ( "Extra turns", "Yes" )
+            , ( "Land denial", "Yes" )
+            ]
+      }
+    ]
+
+
+guideCard : BracketGuide -> Html msg
+guideCard g =
+    article [ class ("bracket-guide-card b" ++ String.fromInt (bracketToInt g.bracket)) ]
+        [ div [ class "bracket-guide-head" ]
+            [ badge g.bracket "sm"
+            , div [ class "bracket-guide-name" ]
+                [ span [ class "bracket-guide-kicker" ]
+                    [ text ("Bracket " ++ String.fromInt (bracketToInt g.bracket)) ]
+                , strong [] [ text (names g.bracket) ]
+                ]
+            ]
+        , p [ class "bracket-guide-tagline" ] [ text g.tagline ]
+        , ul [ class "bracket-guide-facts" ]
+            (List.map
+                (\( label, value ) ->
+                    li []
+                        [ span [] [ text label ]
+                        , strong [] [ text value ]
+                        ]
+                )
+                g.facts
+            )
+        ]
+
+
+{-| The dialog explaining how the five brackets differ.
+-}
+bracketHelp : { titleId : String, onClose : msg } -> Html msg
+bracketHelp opts =
+    div
+        [ class "modal-backdrop"
+        , Html.Events.on "click"
+            (D.at [ "target", "className" ] D.string
+                |> D.andThen
+                    (\target ->
+                        -- Only a click on the backdrop itself, not on the dialog.
+                        if target == "modal-backdrop" then
+                            D.succeed opts.onClose
+
+                        else
+                            D.fail "inside"
+                    )
+            )
+        ]
+        [ div [ class "modal bracket-guide-modal", attribute "role" "dialog", attribute "aria-modal" "true", attribute "aria-labelledby" opts.titleId ]
+            [ header [ class "modal-head" ]
+                [ div [ class "bracket-guide-title" ]
+                    [ h2 [ id opts.titleId ] [ text "How the brackets compare" ]
+                    , span [ class "bracket-guide-updated" ] [ text "December 2026 update" ]
+                    ]
+                , button [ class "modal-close", onClick opts.onClose ]
+                    [ text "Close", node "mtg-focus" [ attribute "restore" "" ] [] ]
+                ]
+            , div [ class "modal-body bracket-guide" ]
+                [ p [ class "bracket-guide-intro muted small" ]
+                    [ text "Commander Brackets describe the kind of game you are looking for, not just which cards are legal. Each bracket allows more than the one below it." ]
+                , div [ class "bracket-guide-grid" ] (List.map guideCard bracketGuides)
+                , div [ class "bracket-guide-note small muted" ]
+                    [ p []
+                        [ strong [] [ text "Extra turns: " ]
+                        , text "in brackets 1-3 the heuristic is no more than one extra-turn card, and you should not plan to take more than one additional turn."
+                        ]
+                    , p []
+                        [ strong [] [ text "Fast mana: " ]
+                        , text "bracket 4's up-to-three permanent fast mana Game Changers count toward its six Game Changers."
+                        ]
+                    , p []
+                        [ strong [] [ text "Bracket 5: " ]
+                        , text "no restrictions; it includes cEDH, though not every Bracket 5 deck is cEDH."
+                        ]
+                    ]
+                ]
+            ]
+        , node "mtg-scroll-lock" [] []
         ]
 
 
@@ -113,9 +257,10 @@ panel :
         , excluded : List BracketReportExcluded
         , actions : Maybe (Html msg)
         , toCombos : Maybe msg
+        , onHelp : msg
         }
     -> Html msg
-panel ctx b { assessment, before, excluded, actions, toCombos } =
+panel ctx b { assessment, before, excluded, actions, toCombos, onHelp } =
     let
         a_ =
             assessment
@@ -157,7 +302,16 @@ panel ctx b { assessment, before, excluded, actions, toCombos } =
         [ div [ class "bracket-head" ]
             ([ badge a_.bracket "lg"
              , div [ class "bracket-title" ]
-                [ h2 [] [ text ("Bracket " ++ String.fromInt (bracketToInt bracket) ++ ": " ++ names bracket) ]
+                [ div [ class "bracket-heading" ]
+                    [ h2 [] [ text ("Bracket " ++ String.fromInt (bracketToInt bracket) ++ ": " ++ names bracket) ]
+                    , button
+                        [ class "bracket-help"
+                        , onClick onHelp
+                        , attribute "aria-label" "Compare the brackets"
+                        , title "Compare the brackets"
+                        ]
+                        [ text "?" ]
+                    ]
                 , div [ class "muted small" ]
                     [ text
                         ("Target "

@@ -15,6 +15,7 @@ import {
   toCard,
 } from "../../src/server/sources/scryfall.ts";
 import { estimateBracket, findCombos } from "../../src/server/sources/spellbook.ts";
+import { cleanResearchMarkdown } from "../../src/server/sources/research.ts";
 
 const base: ScryfallCard = {
   name: "X",
@@ -70,6 +71,12 @@ describe("toCard", () => {
     });
     assert.equal(c.canBeCommander, true);
     assert.equal(c.gameChanger, true);
+    assert.equal(c.gameChangerCategory, undefined);
+    assert.equal(
+      toCard({ ...base, game_changer: true, game_changer_category: "fastmana" })
+        .gameChangerCategory,
+      "fastmana",
+    );
     assert.equal(c.priceUsd, 4.5);
     assert.equal(
       toCard({
@@ -101,6 +108,7 @@ describe("Scryfall client (fake)", () => {
       "falls back to the cheapest priced printing",
     );
     assert.equal(found.get("Lion's Eye Diamond")!.gameChanger, true);
+    assert.equal(found.get("Lion's Eye Diamond")!.gameChangerCategory, "fastmana");
     assert.equal(
       found.get("Growing Rites of Itlimoc")!.name,
       "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",
@@ -171,6 +179,22 @@ describe("EDHREC client (fake)", () => {
 
   test("returns null for unknown commanders", async () => {
     assert.equal(await getCommanderData(["Definitely Not A Commander Zz"]), null);
+  });
+});
+
+describe("research markdown", () => {
+  test("drops preamble, formats section labels as headings and links bare URLs", () => {
+    const cleaned = cleanResearchMarkdown(
+      "Based on the provided EDHREC excerpts:\n\n**Strategies/archetypes**\n- Wheels and group slug (https://edhrec.com/commanders/x; https://www.example.com/guide).\n\n2. **Popular combos**: [[Sol Ring]] + [[Sol Ring]].\n",
+    );
+    assert.equal(
+      cleaned,
+      "### Main strategies\n\n- Wheels and group slug ([edhrec.com](https://edhrec.com/commanders/x); [example.com](https://www.example.com/guide)).\n\n### Popular combos\n\n[[Sol Ring]] + [[Sol Ring]].",
+    );
+    assert.equal(
+      cleanResearchMarkdown("### Main strategies\n\n— First line"),
+      "### Main strategies\n\n- First line",
+    );
   });
 });
 

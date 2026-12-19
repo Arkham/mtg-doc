@@ -72,6 +72,7 @@ export function testDeck(lands = 37, spells: Card[] = []): Deck {
 
 export const NO_FLAGS = {
   gameChanger: false,
+  permanentFastMana: false,
   massLandDenial: false,
   extraTurn: false,
   banned: false,

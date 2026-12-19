@@ -30,7 +30,7 @@ function normalizeRerun(raw: RerunOptions | null, current: OptimizeOptions): Rer
   return out;
 }
 
-/** Plain-language list of what a re-run changes, e.g. "bracket 2 (Core), deck budget $300". */
+/** Plain-language list of what a re-run changes, e.g. "bracket 2 (Battlecruiser), deck budget $300". */
 function describeRerun(o: RerunOptions): string {
   const parts: string[] = [];
   if (o.bracket !== undefined)

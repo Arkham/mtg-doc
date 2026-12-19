@@ -36,9 +36,9 @@
                   "♛"
                 " Commander"
               <a class="bracket-link" href="#bracket">
-                <span class="bracket-badge b3 sm" title="Bracket 3: Upgraded">
+                <span class="bracket-badge b3 sm" title="Bracket 3: Clash">
                   "3"
-                "Bracket 3 · Upgraded"
+                "Bracket 3 · Clash"
             <div class="hero-title">
               <h1>
                 "Lathril, Blade of the Elves"
@@ -159,20 +159,22 @@
             <div class="stat">
               <span class="stat-label">
                 "Avg mana value"
-              <strong class="">
-                "3.06"
+              <strong class="warn">
+                "3.08"
+              <span class="stat-was">
+                "was 3.06"
             <div class="stat">
               <span class="stat-label">
                 "Interaction"
               <strong class="ok">
-                "7"
+                "8"
               <span class="stat-was">
                 "was 6"
             <div class="stat">
               <span class="stat-label">
                 "Commander on curve"
               <strong class="ok">
-                "86.6%"
+                "86.4%"
               <span class="stat-was">
                 "was 81.2%"
             <div class="stat">
@@ -186,24 +188,27 @@
               <span class="stat-label">
                 "Cost of new cards"
               <strong class="">
-                "$37.98"
+                "$41.09"
             <div class="stat">
               <span class="stat-label">
                 "Deck price (budget $300)"
               <strong class="ok">
-                "$297"
+                "$300"
               <span class="stat-was">
                 "was $2279"
         <section class="panel" id="bracket">
           <div class="bracket-panel">
             <div class="bracket-head">
-              <span class="bracket-badge b3 lg" title="Bracket 3: Upgraded">
+              <span class="bracket-badge b3 lg" title="Bracket 3: Clash">
                 "3"
               <div class="bracket-title">
-                <h2>
-                  "Bracket 3: Upgraded"
+                <div class="bracket-heading">
+                  <h2>
+                    "Bracket 3: Clash"
+                  <button aria-label="Compare the brackets" class="bracket-help" title="Compare the brackets">
+                    "?"
                 <div class="muted small">
-                  "Target 3 · Max power · Mid Upgraded · was bracket 4 · Commander Spellbook: Spicy"
+                  "Target 3 · Max power · Low Clash · was bracket 4 · Commander Spellbook: Powerful"
               <div class="bracket-actions">
                 <div class="target-bracket">
                   <label>
@@ -211,18 +216,18 @@
                       "Aim for"
                     <select aria-label="Target bracket" .value="3">
                       <option>
-                        "Bracket 1"
+                        "1: Exhibition"
                       <option>
-                        "Bracket 2"
+                        "2: Battlecruiser"
                       <option>
-                        "Bracket 3"
+                        "3: Clash"
                       <option>
-                        "Bracket 4"
+                        "4: High-Power"
                       <option>
-                        "Bracket 5"
-            <div aria-label="Power 53 of 100" class="power-meter">
+                        "5: Unlimited"
+            <div aria-label="Power 41 of 100" class="power-meter">
               <div class="power-track">
-                <div class="power-fill" style="width: 53%">
+                <div class="power-fill" style="width: 41%">
                 <span class="power-tick" style="left: 25%">
                 <span class="power-tick" style="left: 40%">
                 <span class="power-tick" style="left: 65%">
@@ -231,9 +236,9 @@
                 <span>
                   "casual"
                 <span>
-                  "power 53 · mid"
+                  "power 41 · low"
                 <span>
-                  "cEDH"
+                  "Unlimited"
             <ul class="checks">
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
@@ -241,7 +246,14 @@
                 <strong>
                   "Game Changers"
                 <span class="muted">
-                  "0 of 3 allowed"
+                  "1 of 3 allowed"
+              <li class="ok">
+                <span aria-hidden="true" class="check-icon">
+                  "✓"
+                <strong>
+                  "Fast-mana Game Changers"
+                <span class="muted">
+                  "none allowed"
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
                   "✓"
@@ -262,23 +274,25 @@
                 <strong>
                   "Two-card combos"
                 <span class="muted">
-                  "only late-game ones"
+                  "none"
               <li class="ok">
                 <span aria-hidden="true" class="check-icon">
                   "⏱"
                 <strong>
                   "Game length"
                 <span class="muted">
-                  "expect at least 6 turns before anyone wins"
+                  "expect at least 7 turns before anyone wins"
             <div class="grid2 bracket-grid">
               <div>
                 <h3>
                   "Game Changers "
                   <span class="muted">
-                    "0 / 3"
+                    "1 / 3"
                 <div class="gc-slots">
-                  <div class="gc-slot empty">
-                    "open slot"
+                  <div class="gc-slot filled">
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api" rel="noreferrer" target="_blank">
+                        "Seedborn Muse"
                   <div class="gc-slot empty">
                     "open slot"
                   <div class="gc-slot empty">
@@ -286,11 +300,6 @@
                 <p class="small muted gc-options">
                   "Best others for this deck: "
                   <span>
-                    <span class="card-name ">
-                      <a href="https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api" rel="noreferrer" target="_blank">
-                        "Seedborn Muse"
-                  <span>
-                    " · "
                     <span class="card-name ">
                       <a href="https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api" rel="noreferrer" target="_blank">
                         "Worldly Tutor"
@@ -304,72 +313,26 @@
                     <span class="card-name ">
                       <a href="https://scryfall.com/card/cmm/150/demonic-tutor?utm_source=api" rel="noreferrer" target="_blank">
                         "Demonic Tutor"
-              <div>
-                <h3>
-                  "Two-card combos"
-                <ul class="combo-speed">
-                  <li>
-                    <span>
-                      <span class="card-name ">
-                        <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                          "Staff of Domination"
-                      <span class="muted">
-                        " + "
-                      <span class="card-name ">
-                        <a href="https://scryfall.com/card/j25/687/marwyn-the-nurturer?utm_source=api" rel="noreferrer" target="_blank">
-                          "Marwyn, the Nurturer"
-                      " "
-                      <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/2436-2645/" rel="noreferrer" target="_blank">
-                        "↗"
-                    <span class="small muted">
-                      "3.2% of games assembled before turn 6"
-                  <li>
-                    <span>
-                      <span class="card-name ">
-                        <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                          "Staff of Domination"
-                      <span class="muted">
-                        " + "
-                      <span class="card-name ">
-                        <a href="https://scryfall.com/card/mh3/286/priest-of-titania?utm_source=api" rel="noreferrer" target="_blank">
-                          "Priest of Titania"
-                      " "
-                      <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1376-2645/" rel="noreferrer" target="_blank">
-                        "↗"
-                    <span class="small muted">
-                      "3.1% of games assembled before turn 6"
-                  <li>
-                    <span>
-                      <span class="card-name ">
-                        <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                          "Staff of Domination"
-                      <span class="muted">
-                        " + "
-                      <span class="card-name ">
-                        <a href="https://scryfall.com/card/khc/79/wirewood-channeler?utm_source=api" rel="noreferrer" target="_blank">
-                          "Wirewood Channeler"
-                      " "
-                      <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1902-2645/" rel="noreferrer" target="_blank">
-                        "↗"
-                    <span class="small muted">
-                      "3% of games assembled before turn 6"
-                <a class="small combo-speed-more" href="#combos">
-                  "See all 5 in Combos ↓"
+                  <span>
+                    " · "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api" rel="noreferrer" target="_blank">
+                        "Vampiric Tutor"
             <details class="excluded" .open=false>
               <summary>
                 "8 strong cards skipped to stay within your limits"
               <ul>
                 <li>
                   <span class="card-name ">
-                    <a href="https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api" rel="noreferrer" target="_blank">
-                      "Seedborn Muse"
+                    <a href="https://scryfall.com/card/khc/14/wolverine-riders?utm_source=api" rel="noreferrer" target="_blank">
+                      "Wolverine Riders"
                   " "
                   <span class="muted small">
                     "· would put the deck over the $300 budget"
                 <li>
                   <span class="card-name ">
-                    <a href="https://scryfall.com/card/khc/14/wolverine-riders?utm_source=api" rel="noreferrer" target="_blank">
-                      "Wolverine Riders"
+                    <a href="https://scryfall.com/card/mh3/149/eladamri-korvecdal?utm_source=api" rel="noreferrer" target="_blank">
+                      "Eladamri, Korvecdal"
                   " "
                   <span class="muted small">
                     "· would put the deck over the $300 budget"
@@ -382,8 +345,22 @@
                     "· would put the deck over the $300 budget"
                 <li>
                   <span class="card-name ">
+                    <a href="https://scryfall.com/card/ecc/114/realmwalker?utm_source=api" rel="noreferrer" target="_blank">
+                      "Realmwalker"
+                  " "
+                  <span class="muted small">
+                    "· would put the deck over the $300 budget"
+                <li>
+                  <span class="card-name ">
                     <a href="https://scryfall.com/card/2x2/132/allosaurus-shepherd?utm_source=api" rel="noreferrer" target="_blank">
                       "Allosaurus Shepherd"
+                  " "
+                  <span class="muted small">
+                    "· would put the deck over the $300 budget"
+                <li>
+                  <span class="card-name ">
+                    <a href="https://scryfall.com/card/ema/171/heritage-druid?utm_source=api" rel="noreferrer" target="_blank">
+                      "Heritage Druid"
                   " "
                   <span class="muted small">
                     "· would put the deck over the $300 budget"
@@ -398,20 +375,6 @@
                   <span class="card-name ">
                     <a href="https://scryfall.com/card/mat/48/tyvar-the-bellicose?utm_source=api" rel="noreferrer" target="_blank">
                       "Tyvar the Bellicose"
-                  " "
-                  <span class="muted small">
-                    "· would put the deck over the $300 budget"
-                <li>
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/shm/267/umbral-mantle?utm_source=api" rel="noreferrer" target="_blank">
-                      "Umbral Mantle"
-                  " "
-                  <span class="muted small">
-                    "· would put the deck over the $300 budget"
-                <li>
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/blb/260/three-tree-city?utm_source=api" rel="noreferrer" target="_blank">
-                      "Three Tree City"
                   " "
                   <span class="muted small">
                     "· would put the deck over the $300 budget"
@@ -456,7 +419,7 @@
               <h3>
                 "Creature "
                 <span class="muted">
-                  "(40)"
+                  "(42)"
               <ul>
                 <li class="">
                   <span class="qty">
@@ -687,6 +650,19 @@
                       <img alt="{1}" height="13" src="/symbols/1.svg" width="13">
                       <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
                       <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
+                <li class="new">
+                  <span class="qty">
+                    "1"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/ecc/122/glissa-sunslayer?utm_source=api" rel="noreferrer" target="_blank">
+                      "Glissa Sunslayer"
+                  <span class="badge new">
+                    "new"
+                  <span aria-label="{1}{B}{G}" class="mana-cost">
+                    <span class="mana-face">
+                      <img alt="{1}" height="13" src="/symbols/1.svg" width="13">
+                      <img alt="{B}" height="13" src="/symbols/B.svg" width="13">
+                      <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
                 <li class="">
                   <span class="qty">
                     "1"
@@ -873,6 +849,19 @@
                   <span class="qty">
                     "1"
                   <span class="card-name grow">
+                    <a href="https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api" rel="noreferrer" target="_blank">
+                      "Seedborn Muse"
+                  <span class="badge new">
+                    "new"
+                  <span aria-label="{3}{G}{G}" class="mana-cost">
+                    <span class="mana-face">
+                      <img alt="{3}" height="13" src="/symbols/3.svg" width="13">
+                      <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
+                      <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
+                <li class="new">
+                  <span class="qty">
+                    "1"
+                  <span class="card-name grow">
                     <a href="https://scryfall.com/card/ecl/193/selfless-safewright?utm_source=api" rel="noreferrer" target="_blank">
                       "Selfless Safewright"
                   <span class="badge new">
@@ -989,7 +978,7 @@
               <h3>
                 "Sorcery "
                 <span class="muted">
-                  "(5)"
+                  "(4)"
               <ul>
                 <li class="">
                   <span class="qty">
@@ -1024,19 +1013,6 @@
                     <span class="mana-face">
                       <img alt="{3}" height="13" src="/symbols/3.svg" width="13">
                       <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
-                <li class="new">
-                  <span class="qty">
-                    "1"
-                  <span class="card-name grow">
-                    <a href="https://scryfall.com/card/trc/464/harmonize?utm_source=api" rel="noreferrer" target="_blank">
-                      "Harmonize"
-                  <span class="badge new">
-                    "new"
-                  <span aria-label="{2}{G}{G}" class="mana-cost">
-                    <span class="mana-face">
-                      <img alt="{2}" height="13" src="/symbols/2.svg" width="13">
-                      <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
-                      <img alt="{G}" height="13" src="/symbols/G.svg" width="13">
                 <li class="">
                   <span class="qty">
                     "1"
@@ -1054,7 +1030,7 @@
               <h3>
                 "Artifact "
                 <span class="muted">
-                  "(5)"
+                  "(4)"
               <ul>
                 <li class="">
                   <span class="qty">
@@ -1083,17 +1059,6 @@
                   <span aria-label="{2}" class="mana-cost">
                     <span class="mana-face">
                       <img alt="{2}" height="13" src="/symbols/2.svg" width="13">
-                <li class="new">
-                  <span class="qty">
-                    "1"
-                  <span class="card-name grow">
-                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                      "Staff of Domination"
-                  <span class="badge new">
-                    "new"
-                  <span aria-label="{3}" class="mana-cost">
-                    <span class="mana-face">
-                      <img alt="{3}" height="13" src="/symbols/3.svg" width="13">
                 <li class="">
                   <span class="qty">
                     "1"
@@ -1174,14 +1139,6 @@
                   <span class="card-name grow">
                     <a href="https://scryfall.com/card/trc/521/command-tower?utm_source=api" rel="noreferrer" target="_blank">
                       "Command Tower"
-                <li class="new">
-                  <span class="qty">
-                    "1"
-                  <span class="card-name grow">
-                    <a href="https://scryfall.com/card/khm/254/darkbore-pathway-slitherbore-pathway?utm_source=api" rel="noreferrer" target="_blank">
-                      "Darkbore Pathway // Slitherbore Pathway"
-                  <span class="badge new">
-                    "new"
                 <li class="">
                   <span class="qty">
                     "1"
@@ -1240,6 +1197,14 @@
                   <span class="card-name grow">
                     <a href="https://scryfall.com/card/msc/265/secluded-courtyard?utm_source=api" rel="noreferrer" target="_blank">
                       "Secluded Courtyard"
+                  <span class="badge new">
+                    "new"
+                <li class="new">
+                  <span class="qty">
+                    "1"
+                  <span class="card-name grow">
+                    <a href="https://scryfall.com/card/msc/275/unclaimed-territory?utm_source=api" rel="noreferrer" target="_blank">
+                      "Unclaimed Territory"
                   <span class="badge new">
                     "new"
                 <li class="">
@@ -1310,7 +1275,7 @@
                     <div class="bar after " style="width: 73.333333%">
                     <div class="target" style="left: 56.666667%" title="target 17">
                   <span class="small color-why">
-                    "27% of the colored mana symbols in your spells are black. The target is higher because "
+                    "28% of the colored mana symbols in your spells are black. The target is higher because "
                     <span class="card-name ">
                       <a href="https://scryfall.com/card/soc/300/casualties-of-war?utm_source=api" rel="noreferrer" target="_blank">
                         "Casualties of War"
@@ -1364,7 +1329,7 @@
                     <div class="bar after " style="width: 100%">
                     <div class="target" style="left: 83.333333%" title="target 25">
                   <span class="small color-why">
-                    "73% of the colored mana symbols in your spells are green.  25 are lands; "
+                    "72% of the colored mana symbols in your spells are green.  25 are lands; "
                     <span class="card-name ">
                       <a href="https://scryfall.com/card/trc/485/arcane-signet?utm_source=api" rel="noreferrer" target="_blank">
                         "Arcane Signet"
@@ -1466,18 +1431,18 @@
                       "3"
                   <div class="curve-col">
                     <div class="curve-bars">
-                      <span class="curve-count" style="bottom: 84.745763%" title="was 17">
-                        "19"
+                      <span class="curve-count" style="bottom: 80.285459%" title="was 17">
+                        "18"
                       <div class="bar before" style="height: 75.825156%" title="before: 17">
-                      <div class="bar after" style="height: 84.745763%" title="after: 19">
+                      <div class="bar after" style="height: 80.285459%" title="after: 18">
                     <span class="curve-mv">
                       "4"
                   <div class="curve-col">
                     <div class="curve-bars">
-                      <span class="curve-count" style="bottom: 22.301517%">
-                        "5"
+                      <span class="curve-count" style="bottom: 26.76182%" title="was 5">
+                        "6"
                       <div class="bar before" style="height: 22.301517%" title="before: 5">
-                      <div class="bar after" style="height: 22.301517%" title="after: 5">
+                      <div class="bar after" style="height: 26.76182%" title="after: 6">
                     <span class="curve-mv">
                       "5"
                   <div class="curve-col">
@@ -1550,12 +1515,12 @@
                         <span class="edit-chip add">
                           "+ "
                           <span class="card-name ">
-                            <a href="https://scryfall.com/card/khm/254/darkbore-pathway-slitherbore-pathway?utm_source=api" rel="noreferrer" target="_blank">
-                              "Darkbore Pathway // Slitherbore Pathway"
+                            <a href="https://scryfall.com/card/msc/275/unclaimed-territory?utm_source=api" rel="noreferrer" target="_blank">
+                              "Unclaimed Territory"
                       <span class="swap-buttons">
-                        <button aria-label="Decline Jungle Hollow → Darkbore Pathway // Slitherbore Pathway, keep Jungle Hollow" class="small-btn ghost" title="Keep Jungle Hollow in the suggested deck">
+                        <button aria-label="Decline Jungle Hollow → Unclaimed Territory, keep Jungle Hollow" class="small-btn ghost" title="Keep Jungle Hollow in the suggested deck">
                           "Decline"
-                        <button aria-label="Apply Jungle Hollow → Darkbore Pathway // Slitherbore Pathway to your deck" class="small-btn" title="Make this swap in your deck as submitted">
+                        <button aria-label="Apply Jungle Hollow → Unclaimed Territory to your deck" class="small-btn" title="Make this swap in your deck as submitted">
                           "Apply"
                     <div class="muted small">
                       <span class="card-name ">
@@ -1563,8 +1528,8 @@
                           "Jungle Hollow"
                       " always enters tapped; "
                       <span class="card-name ">
-                        <a href="https://scryfall.com/card/khm/254/darkbore-pathway-slitherbore-pathway?utm_source=api" rel="noreferrer" target="_blank">
-                          "Darkbore Pathway // Slitherbore Pathway"
+                        <a href="https://scryfall.com/card/msc/275/unclaimed-territory?utm_source=api" rel="noreferrer" target="_blank">
+                          "Unclaimed Territory"
                       " makes black and green untapped."
               <dl class="land-notes">
                 <dt>
@@ -1614,10 +1579,10 @@
                         "22.2%"
                       <td>
                         <strong>
-                          "22.7%"
+                          "22.6%"
                       <td>
                         <span class="warn">
-                          "+0.5%"
+                          "+0.4%"
                     <tr>
                       <td>
                         "Land drop on turn 2"
@@ -1636,10 +1601,10 @@
                         "88.7%"
                       <td>
                         <strong>
-                          "88%"
+                          "88.1%"
                       <td>
                         <span class="warn">
-                          "-0.7%"
+                          "-0.6%"
                     <tr>
                       <td>
                         "Land drop on turn 4"
@@ -1647,10 +1612,10 @@
                         "70.1%"
                       <td>
                         <strong>
-                          "69.6%"
+                          "69.8%"
                       <td>
                         <span class="warn">
-                          "-0.5%"
+                          "-0.3%"
                     <tr>
                       <td>
                         "Land drop on turn 5"
@@ -1658,10 +1623,10 @@
                         "50.5%"
                       <td>
                         <strong>
-                          "50.2%"
+                          "49.6%"
                       <td>
                         <span class="warn">
-                          "-0.3%"
+                          "-0.9%"
                     <tr>
                       <td>
                         "Commander cast on curve"
@@ -1669,10 +1634,10 @@
                         "81.2%"
                       <td>
                         <strong>
-                          "86.6%"
+                          "86.4%"
                       <td>
                         <span class="ok">
-                          "+5.4%"
+                          "+5.2%"
                     <tr>
                       <td>
                         "Commander cast by turn 5"
@@ -1680,10 +1645,10 @@
                         "91.3%"
                       <td>
                         <strong>
-                          "92.5%"
+                          "92.4%"
                       <td>
                         <span class="ok">
-                          "+1.2%"
+                          "+1.1%"
                     <tr>
                       <td>
                         "All colors by turn 3"
@@ -1691,10 +1656,10 @@
                         "93.2%"
                       <td>
                         <strong>
-                          "95.9%"
+                          "95.8%"
                       <td>
                         <span class="ok">
-                          "+2.7%"
+                          "+2.6%"
                     <tr>
                       <td>
                         "Mana available turn 4"
@@ -1724,10 +1689,10 @@
                         "0.3%"
                       <td>
                         <strong>
-                          "0.2%"
+                          "0.3%"
                       <td>
-                        <span class="ok">
-                          "-0.1%"
+                        <span class="muted">
+                          "±0"
             <div>
               <h3 class="split-first">
                 "Card roles"
@@ -1761,7 +1726,7 @@
                         "8"
                       <td class="">
                         <strong>
-                          "11"
+                          "10"
                       <td class="muted">
                         "10+"
                     <tr>
@@ -1771,7 +1736,7 @@
                         "5"
                       <td class="warn">
                         <strong>
-                          "6"
+                          "7"
                       <td class="muted">
                         "8+"
                     <tr>
@@ -1844,148 +1809,102 @@
                   <span>
                     "All "
                     <span class="count">
-                      "17"
+                      "6"
                 <button aria-selected="false" role="tab">
                   <span>
                     "In deck "
                     <span class="count">
-                      "5"
+                      "0"
                 <button aria-selected="false" role="tab">
                   <span>
                     "1 card away "
                     <span class="count">
-                      "12"
+                      "6"
           <ul class="combo-rows">
-            <li class="combo-row present">
+            <li class="combo-row away">
               <div class="combo-thumbs">
                 <span class="card-name ">
                   <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
                     <img alt="Staff of Domination" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/f/d/fde838c8-2f32-4e7d-a236-0bc42dd7abd9.jpg?1783928743">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/mh3/286/priest-of-titania?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Priest of Titania" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/e/b/eb11921b-1b28-483f-a707-4de21a6daa31.jpg?1783911212">
               <div class="combo-body">
                 <div class="combo-title">
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                      "Staff of Domination"
                   <span class="muted">
-                    " + "
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/mh3/286/priest-of-titania?utm_source=api" rel="noreferrer" target="_blank">
-                      "Priest of Titania"
-                  " "
-                  <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1376-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite untap of creatures you control · Infinite mana creatures you control can produce · Infinite green mana">
-                    "↗"
+                    "Add"
+                  " "
+                  <strong>
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
+                        "Staff of Domination"
+                  <span class="muted small">
+                    " $11.34"
                 <div class="combo-tags">
-                  <span class="badge new">
-                    "✓ In your deck"
+                  <span class="badge">
+                    "1 card away"
                   <span class="outcome">
                     "Infinite mana"
-            <li class="combo-row present">
-              <div class="combo-thumbs">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Staff of Domination" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/f/d/fde838c8-2f32-4e7d-a236-0bc42dd7abd9.jpg?1783928743">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/hoc/204/elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Elvish Archdruid" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/0/0/006ff5a3-355b-4a7d-b402-bb3c8d32a585.jpg?1785497593">
-              <div class="combo-body">
-                <div class="combo-title">
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                      "Staff of Domination"
-                  <span class="muted">
-                    " + "
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/hoc/204/elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
-                      "Elvish Archdruid"
-                  " "
-                  <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/2645-3151/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite untap of creatures you control · Infinite mana creatures you control can produce · Infinite green mana">
-                    "↗"
-                <div class="combo-tags">
-                  <span class="badge new">
-                    "✓ In your deck"
-                  <span class="outcome">
-                    "Infinite mana"
-            <li class="combo-row present">
-              <div class="combo-thumbs">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Staff of Domination" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/f/d/fde838c8-2f32-4e7d-a236-0bc42dd7abd9.jpg?1783928743">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/j25/687/marwyn-the-nurturer?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Marwyn, the Nurturer" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/4/c/4c92e444-2a33-4e67-a8be-8cf5d564e589.jpg?1783908631">
-              <div class="combo-body">
-                <div class="combo-title">
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                      "Staff of Domination"
-                  <span class="muted">
-                    " + "
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/j25/687/marwyn-the-nurturer?utm_source=api" rel="noreferrer" target="_blank">
-                      "Marwyn, the Nurturer"
-                  " "
-                  <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/2436-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control · Infinite green mana">
-                    "↗"
-                <div class="combo-tags">
-                  <span class="badge new">
-                    "✓ In your deck"
-                  <span class="outcome">
-                    "Infinite mana"
-            <li class="combo-row present">
-              <div class="combo-thumbs">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Staff of Domination" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/f/d/fde838c8-2f32-4e7d-a236-0bc42dd7abd9.jpg?1783928743">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/afr/176/circle-of-dreams-druid?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Circle of Dreams Druid" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/b/e/be6fdec0-a2c4-4da2-ae14-961185eaee66.jpg?1783926466">
-              <div class="combo-body">
-                <div class="combo-title">
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                      "Staff of Domination"
-                  <span class="muted">
-                    " + "
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/afr/176/circle-of-dreams-druid?utm_source=api" rel="noreferrer" target="_blank">
-                      "Circle of Dreams Druid"
-                  " "
-                  <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1526-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control · Infinite green mana">
-                    "↗"
-                <div class="combo-tags">
-                  <span class="badge new">
-                    "✓ In your deck"
-                  <span class="outcome">
-                    "Infinite mana"
-            <li class="combo-row present">
-              <div class="combo-thumbs">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Staff of Domination" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/f/d/fde838c8-2f32-4e7d-a236-0bc42dd7abd9.jpg?1783928743">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/khc/79/wirewood-channeler?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Wirewood Channeler" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/5/6/5670ae47-befb-4aaf-a77a-d7dbd4d8dc08.jpg?1783928307">
-              <div class="combo-body">
-                <div class="combo-title">
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                      "Staff of Domination"
-                  <span class="muted">
-                    " + "
-                  <span class="card-name ">
-                    <a href="https://scryfall.com/card/khc/79/wirewood-channeler?utm_source=api" rel="noreferrer" target="_blank">
-                      "Wirewood Channeler"
-                  " "
-                  <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1902-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite colored mana · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control">
-                    "↗"
-                <div class="combo-tags">
-                  <span class="badge new">
-                    "✓ In your deck"
-                  <span class="outcome">
-                    "Infinite mana"
+                  <span class="muted small">
+                    "completes 5 combos"
+                <ul class="combo-partners">
+                  <li>
+                    <span class="muted small">
+                      "with"
+                    " "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/mh3/286/priest-of-titania?utm_source=api" rel="noreferrer" target="_blank">
+                        "Priest of Titania"
+                    <span class="muted small">
+                      " · Infinite mana"
+                    " "
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1376-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite untap of creatures you control · Infinite mana creatures you control can produce · Infinite green mana">
+                      "↗"
+                  <li>
+                    <span class="muted small">
+                      "with"
+                    " "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/hoc/204/elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Elvish Archdruid"
+                    <span class="muted small">
+                      " · Infinite mana"
+                    " "
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/2645-3151/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite untap of creatures you control · Infinite mana creatures you control can produce · Infinite green mana">
+                      "↗"
+                  <li>
+                    <span class="muted small">
+                      "with"
+                    " "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/j25/687/marwyn-the-nurturer?utm_source=api" rel="noreferrer" target="_blank">
+                        "Marwyn, the Nurturer"
+                    <span class="muted small">
+                      " · Infinite mana"
+                    " "
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/2436-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control · Infinite green mana">
+                      "↗"
+                  <li>
+                    <span class="muted small">
+                      "with"
+                    " "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/afr/176/circle-of-dreams-druid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Circle of Dreams Druid"
+                    <span class="muted small">
+                      " · Infinite mana"
+                    " "
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1526-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control · Infinite green mana">
+                      "↗"
+                  <li>
+                    <span class="muted small">
+                      "with"
+                    " "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/khc/79/wirewood-channeler?utm_source=api" rel="noreferrer" target="_blank">
+                        "Wirewood Channeler"
+                    <span class="muted small">
+                      " · Infinite mana"
+                    " "
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1902-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite colored mana · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control">
+                      "↗"
             <li class="combo-row away">
               <div class="combo-thumbs">
                 <span class="card-name ">
@@ -2009,8 +1928,6 @@
                     "Infinite mana"
                   <span class="muted small">
                     "completes 5 combos"
-                  <span class="badge warn" title="would put the deck over the $300 budget">
-                    "Outside bracket 3"
                 <ul class="combo-partners">
                   <li>
                     <span class="muted small">
@@ -2094,7 +2011,7 @@
                   <span class="outcome">
                     "Infinite mana"
                   <span class="muted small">
-                    "completes 4 combos"
+                    "completes 5 combos"
                 <ul class="combo-partners">
                   <li>
                     <span class="muted small">
@@ -2144,6 +2061,18 @@
                     " "
                     <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1526-5200/" rel="noreferrer" target="_blank" title="Infinite mana creatures you control can produce · Infinite untap of creatures you control · Infinite green mana">
                       "↗"
+                  <li>
+                    <span class="muted small">
+                      "with"
+                    " "
+                    <span class="card-name ">
+                      <a href="https://scryfall.com/card/khc/79/wirewood-channeler?utm_source=api" rel="noreferrer" target="_blank">
+                        "Wirewood Channeler"
+                    <span class="muted small">
+                      " · Infinite mana"
+                    " "
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1902-5200/" rel="noreferrer" target="_blank" title="Infinite colored mana · Infinite mana creatures you control can produce · Infinite untap of creatures you control">
+                      "↗"
             <li class="combo-row away">
               <div class="combo-thumbs">
                 <span class="card-name ">
@@ -2166,7 +2095,7 @@
                   <span class="outcome">
                     "Infinite mana"
                   <span class="muted small">
-                    "completes 2 combos"
+                    "completes 3 combos"
                 <ul class="combo-partners">
                   <li>
                     <span class="muted small">
@@ -2212,37 +2141,17 @@
                     " "
                     <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/215-1526-1909-4852/" rel="noreferrer" target="_blank" title="Infinite blinking of some creatures · Infinite green mana">
                       "↗"
-            <li class="combo-row away">
-              <div class="combo-thumbs">
-                <span class="card-name ">
-                  <a href="https://scryfall.com/card/ecc/116/selvala-heart-of-the-wilds?utm_source=api" rel="noreferrer" target="_blank">
-                    <img alt="Selvala, Heart of the Wilds" class="card-thumb" loading="eager" src="https://cards.scryfall.io/normal/front/8/1/812856be-cf51-42de-96d2-4ac91e71d442.jpg?1783904541">
-              <div class="combo-body">
-                <div class="combo-title">
-                  <span class="muted">
-                    "Add"
-                  " "
-                  <strong>
-                    <span class="card-name ">
-                      <a href="https://scryfall.com/card/ecc/116/selvala-heart-of-the-wilds?utm_source=api" rel="noreferrer" target="_blank">
-                        "Selvala, Heart of the Wilds"
-                  <span class="muted small">
-                    " $6.17"
-                <div class="combo-tags">
-                  <span class="badge">
-                    "1 card away"
-                  <span class="outcome">
-                    "Infinite mana"
-                <ul class="combo-partners">
                   <li>
                     <span class="muted small">
                       "with"
                     " "
                     <span class="card-name ">
-                      <a href="https://scryfall.com/card/cmr/343/staff-of-domination?utm_source=api" rel="noreferrer" target="_blank">
-                        "Staff of Domination"
+                      <a href="https://scryfall.com/card/j25/52/dionus-elvish-archdruid?utm_source=api" rel="noreferrer" target="_blank">
+                        "Dionus, Elvish Archdruid"
+                    <span class="muted small">
+                      " · Infinite mana"
                     " "
-                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/527-2645/" rel="noreferrer" target="_blank" title="Infinite card draw · Infinite colored mana · Infinite draw triggers · Infinite lifegain · Infinite lifegain triggers · Infinite mana creatures you control can produce · Infinite untap of creatures you control">
+                    <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/215-6111/" rel="noreferrer" target="_blank" title="Infinite creature ETB · Infinite storm count · Infinite mana Elves you control can produce · Infinite untap of Elves you control · Infinite +1/+1 counters on certain creatures · Infinite creature LTB">
                       "↗"
             <li class="combo-row away">
               <div class="combo-thumbs">
@@ -2277,7 +2186,7 @@
                     <a aria-label="View combo on Commander Spellbook" class="small spellbook-link" href="https://commanderspellbook.com/combo/1084-7151/" rel="noreferrer" target="_blank" title="Near-infinite creature ETB · Near-infinite creature tokens · Near-infinite proliferate · Reduce any number of opposing creatures' toughness to 0 whenever an Elf enters under your control · Reduce the toughness of creatures opponents control to 0">
                       "↗"
           <button class="ghost small-btn">
-            "Show all 12 cards one away"
+            "Show all 6 cards one away"
         <section class="panel" id="synergies">
           <header class="panel-head">
             <div class="panel-head-text">
